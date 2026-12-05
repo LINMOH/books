@@ -5,7 +5,8 @@
  *  - 使用 macOS 自带的 qlmanage + sips 为 pdf 生成封面缩略图
  *  - 输出 public/library.json 与 public/covers/*.jpg
  *
- * 产物体积很小（仅元数据 + 封面缩略图），书籍原文仍留在 books/ 由本地服务按需读取。
+ * 产物体积很小（仅元数据 + 封面缩略图）；书籍原文不入站点产物：
+ * 本地由 dev/preview 服务读取 books/，线上由 VITE_BOOKS_BASE 指向的地址（如 GitHub raw）直连。
  */
 import fs from 'node:fs'
 import os from 'node:os'
@@ -429,6 +430,13 @@ function parsePdf(filePath, fileName, id) {
 
 function main() {
   fs.mkdirSync(COVERS_DIR, { recursive: true })
+
+  // books/ 存在时（本地开发、CI 检出仓库后）重新扫描生成；
+  // 若缺失则跳过，沿用已提交的 public/library.json 与封面。
+  if (!fs.existsSync(BOOKS_DIR)) {
+    console.log('⚠ 未找到 books/ 目录，跳过扫描，沿用现有 public/library.json')
+    return
+  }
 
   const entries = fs
     .readdirSync(BOOKS_DIR, { withFileTypes: true })

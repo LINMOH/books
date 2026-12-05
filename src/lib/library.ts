@@ -27,8 +27,11 @@ export function useLibrary() {
 
 /** 书籍原始文件地址（epub 为目录，需以 / 结尾） */
 export function bookFileUrl(book: Book): string {
-  const base = `${import.meta.env.BASE_URL}books/${encodeURIComponent(book.path)}`
-  return book.format === 'epub' ? `${base}/` : base
+  // 本地由 dev/preview 服务读取 books/；线上可通过 VITE_BOOKS_BASE
+  // 指向托管书籍原文的地址（如 GitHub raw），避开 Pages 的 1GB 限制。
+  const booksBase = import.meta.env.VITE_BOOKS_BASE || `${import.meta.env.BASE_URL}books/`
+  const url = `${booksBase}${encodeURIComponent(book.path)}`
+  return book.format === 'epub' ? `${url}/` : url
 }
 
 export function bookById(id: string): Book | undefined {

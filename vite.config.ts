@@ -105,6 +105,9 @@ function serveBooks(): Plugin {
 }
 
 export default defineConfig({
+  // GitHub Pages 项目站点需部署在 /<repo>/ 子路径下，用 BASE_PATH 注入；
+  // 本地开发保持默认 '/'。
+  base: process.env.BASE_PATH || '/',
   plugins: [vue(), serveBooks()],
   resolve: {
     alias: {
