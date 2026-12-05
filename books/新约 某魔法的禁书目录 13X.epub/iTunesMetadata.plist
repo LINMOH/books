@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7077888</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 13X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586852</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>A4348B3D4AD828749EAECEF9240FD3EA</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>AD8CE17934CE1282D571B5BD556E8333</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:2f19965f-9acc-434e-9fe6-8fda18f76d9a</string>
+		<key>unique-id</key>
+		<integer>-2935226758374043469</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;地球灭亡之际，上条当麻与御坂美琴的追逐战拉开帷幕——！&lt;/p&gt;
+&lt;p&gt;上条当麻正在全速前进。&lt;/p&gt;
+&lt;p&gt;他骑着高科技自行车「特技自行车」，在学园都市中逃窜。背后是生怕被甩掉的，紧紧搂住他腰部的御坂美琴。&lt;/p&gt;
+&lt;p&gt;——两人身后，「巨大的黑暗」正逼近。&lt;/p&gt;
+&lt;p&gt;那股「黑暗」以超越次元的压倒性破坏力追赶上条。&lt;/p&gt;
+&lt;p&gt;这一次无法像欧提努斯那样和解。&lt;/p&gt;
+&lt;p&gt;也不是像圣日耳曼那样的「假货」。真正的魔神，真正的格雷姆林正在逼近。&lt;/p&gt;
+&lt;p&gt;如今，上条和美琴已无力抵抗。两人已经用尽了所有办法，但意外的人物却伸出了救援之手……！&lt;/p&gt;
+&lt;p&gt;同一时刻，依靠着彼此，共同作战的美琴心中开始酝酿一种不安的「对上条的情感」……&lt;/p&gt;
+&lt;p&gt;为了拯救地球而展开追逐战！「格雷姆林：魔神袭来」篇登场！&lt;/p&gt;
+&lt;p&gt;当科学与魔法交汇之时，故事就从此开始——！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 13X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:32Z</date>
+</dict>
+</plist>

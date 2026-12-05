@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="book-id" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>批判性思维（原书第4版）</dc:title>
+    <dc:language>zh-CN</dc:language>
+    <dc:creator opf:role="aut">理查德·保罗</dc:creator>
+    <dc:creator opf:role="aut">琳达·埃尔德</dc:creator>
+    <dc:contributor opf:role="trl">林胜强</dc:contributor>
+    <dc:contributor opf:role="trl">杜国平</dc:contributor>
+    <dc:publisher>中信出版集团</dc:publisher>
+    <dc:date opf:event="publication">2024-05</dc:date>
+    <dc:description>《批判性思维（原书第4版）》是美国学者理查德·保罗与琳达·埃尔德合著的批判性思维经典教材。全书以“思维的质量决定生活的质量”为主线，系统论述批判性思维的内涵与训练方法：绪论与第一至三章阐明批判性思维的基本概念、思维发展阶段与自我理解；第四至九章详述思维的要素、理智的标准、提问技巧、深度学习与自我评估；第十至二十章分别讨论决策与问题解决、论证理论、非理性心智、道德推理、媒体偏见与宣教、思维谬误、学科信息运用与策略性思维；附录收录批判性思维简史、术语表与参考文献，另附导读手册。书中配有大量“独立思考”练习与图解，帮助读者将思维训练落实到日常生活与专业学习中。</dc:description>
+    <dc:identifier id="book-id">readest:c3979db0</dc:identifier>
+    <meta name="cover" content="img1"/>
+    <meta name="Sigil version" content="2.7.6"/>
+    <dc:date opf:event="modification" xmlns:opf="http://www.idpf.org/2007/opf">2026-09-26</dc:date>
+  </metadata>
+  <manifest>
+    <item id="chap2" href="OEBPS/chapter2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap3" href="OEBPS/chapter3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap4" href="OEBPS/chapter4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap5" href="OEBPS/chapter5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap6" href="OEBPS/chapter6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap7" href="OEBPS/chapter7.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap8" href="OEBPS/chapter8.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap9" href="OEBPS/chapter9.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap10" href="OEBPS/chapter10.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap11" href="OEBPS/chapter11.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap12" href="OEBPS/chapter12.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap13" href="OEBPS/chapter13.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap14" href="OEBPS/chapter14.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap15" href="OEBPS/chapter15.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap16" href="OEBPS/chapter16.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap17" href="OEBPS/chapter17.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap18" href="OEBPS/chapter18.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap19" href="OEBPS/chapter19.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap20" href="OEBPS/chapter20.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap21" href="OEBPS/chapter21.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap22" href="OEBPS/chapter22.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap23" href="OEBPS/chapter23.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap24" href="OEBPS/chapter24.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap25" href="OEBPS/chapter25.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap26" href="OEBPS/chapter26.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap27" href="OEBPS/chapter27.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap28" href="OEBPS/chapter28.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap29" href="OEBPS/chapter29.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap30" href="OEBPS/chapter30.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap31" href="OEBPS/chapter31.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap32" href="OEBPS/chapter32.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap33" href="OEBPS/chapter33.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap34" href="OEBPS/chapter34.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap35" href="OEBPS/chapter35.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap36" href="OEBPS/chapter36.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap37" href="OEBPS/chapter37.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap38" href="OEBPS/chapter38.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap39" href="OEBPS/chapter39.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap40" href="OEBPS/chapter40.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap41" href="OEBPS/chapter41.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap42" href="OEBPS/chapter42.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap43" href="OEBPS/chapter43.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap44" href="OEBPS/chapter44.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap45" href="OEBPS/chapter45.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap46" href="OEBPS/chapter46.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap47" href="OEBPS/chapter47.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap48" href="OEBPS/chapter48.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap49" href="OEBPS/chapter49.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap50" href="OEBPS/chapter50.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap51" href="OEBPS/chapter51.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap52" href="OEBPS/chapter52.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap53" href="OEBPS/chapter53.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap54" href="OEBPS/chapter54.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap55" href="OEBPS/chapter55.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap56" href="OEBPS/chapter56.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap57" href="OEBPS/chapter57.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap58" href="OEBPS/chapter58.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap59" href="OEBPS/chapter59.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap60" href="OEBPS/chapter60.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap61" href="OEBPS/chapter61.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap62" href="OEBPS/chapter62.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap63" href="OEBPS/chapter63.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap64" href="OEBPS/chapter64.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap65" href="OEBPS/chapter65.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap66" href="OEBPS/chapter66.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap67" href="OEBPS/chapter67.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap68" href="OEBPS/chapter68.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap69" href="OEBPS/chapter69.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap70" href="OEBPS/chapter70.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap71" href="OEBPS/chapter71.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap72" href="OEBPS/chapter72.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap73" href="OEBPS/chapter73.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap74" href="OEBPS/chapter74.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap75" href="OEBPS/chapter75.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap76" href="OEBPS/chapter76.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap77" href="OEBPS/chapter77.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap78" href="OEBPS/chapter78.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap79" href="OEBPS/chapter79.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap80" href="OEBPS/chapter80.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap81" href="OEBPS/chapter81.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap82" href="OEBPS/chapter82.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap83" href="OEBPS/chapter83.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap84" href="OEBPS/chapter84.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap85" href="OEBPS/chapter85.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap86" href="OEBPS/chapter86.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap87" href="OEBPS/chapter87.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap88" href="OEBPS/chapter88.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap89" href="OEBPS/chapter89.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap90" href="OEBPS/chapter90.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap91" href="OEBPS/chapter91.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap92" href="OEBPS/chapter92.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap93" href="OEBPS/chapter93.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap94" href="OEBPS/chapter94.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap95" href="OEBPS/chapter95.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap96" href="OEBPS/chapter96.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap97" href="OEBPS/chapter97.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap98" href="OEBPS/chapter98.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap99" href="OEBPS/chapter99.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap101" href="OEBPS/chapter101.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap102" href="OEBPS/chapter102.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap103" href="OEBPS/chapter103.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap104" href="OEBPS/chapter104.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap105" href="OEBPS/chapter105.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap106" href="OEBPS/chapter106.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap107" href="OEBPS/chapter107.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap108" href="OEBPS/chapter108.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap109" href="OEBPS/chapter109.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap110" href="OEBPS/chapter110.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap111" href="OEBPS/chapter111.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap112" href="OEBPS/chapter112.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap113" href="OEBPS/chapter113.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap114" href="OEBPS/chapter114.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap115" href="OEBPS/chapter115.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap116" href="OEBPS/chapter116.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap117" href="OEBPS/chapter117.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap118" href="OEBPS/chapter118.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap119" href="OEBPS/chapter119.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap120" href="OEBPS/chapter120.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap121" href="OEBPS/chapter121.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap122" href="OEBPS/chapter122.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap123" href="OEBPS/chapter123.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap124" href="OEBPS/chapter124.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap125" href="OEBPS/chapter125.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap126" href="OEBPS/chapter126.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap127" href="OEBPS/chapter127.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap128" href="OEBPS/chapter128.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap129" href="OEBPS/chapter129.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap131" href="OEBPS/chapter131.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap132" href="OEBPS/chapter132.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap133" href="OEBPS/chapter133.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap134" href="OEBPS/chapter134.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap135" href="OEBPS/chapter135.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap136" href="OEBPS/chapter136.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap137" href="OEBPS/chapter137.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap138" href="OEBPS/chapter138.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap139" href="OEBPS/chapter139.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap140" href="OEBPS/chapter140.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap141" href="OEBPS/chapter141.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap142" href="OEBPS/chapter142.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap143" href="OEBPS/chapter143.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap144" href="OEBPS/chapter144.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap145" href="OEBPS/chapter145.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap146" href="OEBPS/chapter146.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap147" href="OEBPS/chapter147.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap148" href="OEBPS/chapter148.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap149" href="OEBPS/chapter149.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap150" href="OEBPS/chapter150.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap151" href="OEBPS/chapter151.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap152" href="OEBPS/chapter152.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap153" href="OEBPS/chapter153.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap154" href="OEBPS/chapter154.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap155" href="OEBPS/chapter155.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap156" href="OEBPS/chapter156.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap157" href="OEBPS/chapter157.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap158" href="OEBPS/chapter158.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap160" href="OEBPS/chapter160.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap161" href="OEBPS/chapter161.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap162" href="OEBPS/chapter162.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap164" href="OEBPS/chapter164.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap165" href="OEBPS/chapter165.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap167" href="OEBPS/chapter167.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chap168" href="OEBPS/chapter168.xhtml" media-type="application/xhtml+xml"/>
+    <item id="img1" href="OEBPS/images/44088e515f9bda806b24924c034907ed.jpg" media-type="image/jpeg"/>
+    <item id="img2" href="OEBPS/images/cd99bca055b9f0ec5146636179022854.jpg" media-type="image/jpeg"/>
+    <item id="img3" href="OEBPS/images/ddb9235a10c87c175a6da3b8ac7a36b7.jpg" media-type="image/jpeg"/>
+    <item id="img4" href="OEBPS/images/1ff48b603e6343241d298cdb0b9b4465.jpg" media-type="image/jpeg"/>
+    <item id="img5" href="OEBPS/images/47a2b1f0806f84a483929d699b69366e.png" media-type="image/png"/>
+    <item id="img6" href="OEBPS/images/4ada988edd08cdc7617f8dee2de58f34.jpg" media-type="image/jpeg"/>
+    <item id="img7" href="OEBPS/images/d1be30828bdba3012fb197fd58d33d18.jpg" media-type="image/jpeg"/>
+    <item id="img8" href="OEBPS/images/0e4bd0d9f98edd7bdd98e18a081e97c2.jpg" media-type="image/jpeg"/>
+    <item id="img9" href="OEBPS/images/bc2be70145fe41f93447238e92364538.jpg" media-type="image/jpeg"/>
+    <item id="img10" href="OEBPS/images/513247a21b6e607df94059fbf2cfcf7d.jpg" media-type="image/jpeg"/>
+    <item id="img11" href="OEBPS/images/0f8e1e0f8496dc2278c5197a19a5a40d.jpg" media-type="image/jpeg"/>
+    <item id="img12" href="OEBPS/images/e92c1bc7f2fca323b2074b5fef9d28b9.jpg" media-type="image/jpeg"/>
+    <item id="img13" href="OEBPS/images/b7a077652c75c46dfe0444fa13e6f65e.jpg" media-type="image/jpeg"/>
+    <item id="img14" href="OEBPS/images/8580d43a22bfbde29d314b46a1da94bc.jpg" media-type="image/jpeg"/>
+    <item id="img15" href="OEBPS/images/da98620378c61959eaca77d13cfcf505.jpg" media-type="image/jpeg"/>
+    <item id="img16" href="OEBPS/images/2ff5ba010d66e2a95213d4ec963c44c5.jpg" media-type="image/jpeg"/>
+    <item id="img17" href="OEBPS/images/637aed47211befd3f1bc094fa22e4b51.jpg" media-type="image/jpeg"/>
+    <item id="img18" href="OEBPS/images/b3d6d6daf3d35b01ecd71637029775dc.jpg" media-type="image/jpeg"/>
+    <item id="img19" href="OEBPS/images/8e2c0f179848983f867a088ef04afa4f.jpg" media-type="image/jpeg"/>
+    <item id="img20" href="OEBPS/images/d19519854b6fae5b50b30f7d74edd6a0.jpg" media-type="image/jpeg"/>
+    <item id="img21" href="OEBPS/images/d2d333218703febb608ecf31afc9021c.jpg" media-type="image/jpeg"/>
+    <item id="img22" href="OEBPS/images/9807277f7a08417308b8b71bb0aef680.jpg" media-type="image/jpeg"/>
+    <item id="img23" href="OEBPS/images/a8359e3bae372e493fe5f748ca9ad3fc.jpg" media-type="image/jpeg"/>
+    <item id="img24" href="OEBPS/images/19dbf80a57725298d69e074231c20ba2.jpg" media-type="image/jpeg"/>
+    <item id="img25" href="OEBPS/images/0a18e7e7adaae6ff046b99de7aaf97ee.jpg" media-type="image/jpeg"/>
+    <item id="img26" href="OEBPS/images/c450d43eef36f9b84a431341248549e7.jpg" media-type="image/jpeg"/>
+    <item id="img27" href="OEBPS/images/7d7200c84037fc8cea0140692badc04b.jpg" media-type="image/jpeg"/>
+    <item id="img28" href="OEBPS/images/6db99a1ca5276e607d59f203af8ed945.jpg" media-type="image/jpeg"/>
+    <item id="img29" href="OEBPS/images/b5f9dc48e06fba1867e286f002da70b6.jpg" media-type="image/jpeg"/>
+    <item id="img30" href="OEBPS/images/392fd53005c76e997f75fa675bf1885e.jpg" media-type="image/jpeg"/>
+    <item id="img31" href="OEBPS/images/8f469e5d5ab29a9efd1830d08684364e.jpg" media-type="image/jpeg"/>
+    <item id="img32" href="OEBPS/images/c8d7e9e3de597108aedc70623c135a2b.jpg" media-type="image/jpeg"/>
+    <item id="img33" href="OEBPS/images/ab44be18e77ed2f6b242da899983aea3.jpg" media-type="image/jpeg"/>
+    <item id="img34" href="OEBPS/images/fe856525261713edf823ae53b7a7774b.jpg" media-type="image/jpeg"/>
+    <item id="img35" href="OEBPS/images/b8502a6ad1ccecb8924eb56256d19e51.jpg" media-type="image/jpeg"/>
+    <item id="img36" href="OEBPS/images/7844158ccb600f8d3403e123f505c367.jpg" media-type="image/jpeg"/>
+    <item id="img37" href="OEBPS/images/5a0e3ba62c903562baabe60c761afceb.jpg" media-type="image/jpeg"/>
+    <item id="img38" href="OEBPS/images/f72cc396c5f37b00e9a714505b7f276c.jpg" media-type="image/jpeg"/>
+    <item id="img39" href="OEBPS/images/eb3917430fb6e2f84e9ae3f070f72096.jpg" media-type="image/jpeg"/>
+    <item id="img40" href="OEBPS/images/894e42b059b26aba1141380e5ca3ea61.jpg" media-type="image/jpeg"/>
+    <item id="img41" href="OEBPS/images/4a613b50aad990bfcf327b0fe4788907.jpg" media-type="image/jpeg"/>
+    <item id="img42" href="OEBPS/images/89af82456c9c80cc948869330e483e4b.jpg" media-type="image/jpeg"/>
+    <item id="img43" href="OEBPS/images/33b758a87bccf59cc837d502a7cc673d.jpg" media-type="image/jpeg"/>
+    <item id="img44" href="OEBPS/images/e827d65614f9cabce36390b509476f7f.jpg" media-type="image/jpeg"/>
+    <item id="img45" href="OEBPS/images/f5d9ee00dac22b11090cccaa5ff1ab62.jpg" media-type="image/jpeg"/>
+    <item id="img46" href="OEBPS/images/4ba580aaec7e981cdbbe6f082e6c9cd3.jpg" media-type="image/jpeg"/>
+    <item id="img47" href="OEBPS/images/3320e72ef05f4ea748abe766b6ef8435.jpg" media-type="image/jpeg"/>
+    <item id="img48" href="OEBPS/images/0fb991c0d2f82dbfc762fe2dcf846e21.jpg" media-type="image/jpeg"/>
+    <item id="img49" href="OEBPS/images/2d8c79e634bc100d06dac3c84dc33896.jpg" media-type="image/jpeg"/>
+    <item id="img50" href="OEBPS/images/d31d3156934d040f95e486ccea400366.jpg" media-type="image/jpeg"/>
+    <item id="img51" href="OEBPS/images/b2a3b16d55af568c78b9e16eec7d95bf.jpg" media-type="image/jpeg"/>
+    <item id="img52" href="OEBPS/images/7d17df9a3a170a684acb7b9e37f1a794.jpg" media-type="image/jpeg"/>
+    <item id="img53" href="OEBPS/images/1359438caf5da0a7f484b1571b846eb4.jpg" media-type="image/jpeg"/>
+    <item id="img54" href="OEBPS/images/a0ce8ec18b3acb50999f5cc0bb6f4e13.jpg" media-type="image/jpeg"/>
+    <item id="img55" href="OEBPS/images/3eec239a03cf91aad719af98a87e605e.jpg" media-type="image/jpeg"/>
+    <item id="img56" href="OEBPS/images/37387d9a1cbf1c8828ab744688e51174.jpg" media-type="image/jpeg"/>
+    <item id="img57" href="OEBPS/images/048537ae1b522e96b9a9053c9c316f03.jpg" media-type="image/jpeg"/>
+    <item id="img58" href="OEBPS/images/2a095cd1b926bf99c60d74e21fc37e39.jpg" media-type="image/jpeg"/>
+    <item id="img59" href="OEBPS/images/b0a660028367dbb004002ff441bad031.jpg" media-type="image/jpeg"/>
+    <item id="img60" href="OEBPS/images/8e445ab495e37e51d65b7a5ec0026e48.jpg" media-type="image/jpeg"/>
+    <item id="img61" href="OEBPS/images/6f18e5a6fc069b183cb7d51aa749f144.jpg" media-type="image/jpeg"/>
+    <item id="img62" href="OEBPS/images/b34a40059589650ccd34ed667ad13273.jpg" media-type="image/jpeg"/>
+    <item id="img63" href="OEBPS/images/cbceb08d173f85c6e17491bb123f46fe.jpg" media-type="image/jpeg"/>
+    <item id="img64" href="OEBPS/images/f2b8cb6c31e1d5a3080edf21d4c44f82.jpg" media-type="image/jpeg"/>
+    <item id="img65" href="OEBPS/images/2c1d25f8e4b1df8569fc4ca0655b928a.jpg" media-type="image/jpeg"/>
+    <item id="img66" href="OEBPS/images/387be1246901fb98c007cbc5c8526650.jpg" media-type="image/jpeg"/>
+    <item id="img67" href="OEBPS/images/4adb01cba6b5521572f0ad794ea308e9.jpg" media-type="image/jpeg"/>
+    <item id="img68" href="OEBPS/images/a916dfc297050a681aab289c1a1f6271.jpg" media-type="image/jpeg"/>
+    <item id="img69" href="OEBPS/images/785ec2d0935171b6a3c33346996354b5.jpg" media-type="image/jpeg"/>
+    <item id="img70" href="OEBPS/images/9e5bf27e8a3b351a411d318d0159ae54.jpg" media-type="image/jpeg"/>
+    <item id="img71" href="OEBPS/images/2910f4540953e9a91608bc65e1c95dac.jpg" media-type="image/jpeg"/>
+    <item id="img72" href="OEBPS/images/87fba1e687fd434fa9081e474a8b64ce.jpg" media-type="image/jpeg"/>
+    <item id="img73" href="OEBPS/images/27f0100082345639e2a409cfd125250f.jpg" media-type="image/jpeg"/>
+    <item id="img74" href="OEBPS/images/bd0099c56bd8d308e0b3cd2e478efef1.jpg" media-type="image/jpeg"/>
+    <item id="img75" href="OEBPS/images/cd2ce452ce89fe95ec3eb9aebf45b321.jpg" media-type="image/jpeg"/>
+    <item id="img76" href="OEBPS/images/9af17eeb7299e2bb4448ee449c83fa3e.jpg" media-type="image/jpeg"/>
+    <item id="img77" href="OEBPS/images/11a41d34fc0d7418d99c5659c8198c95.jpg" media-type="image/jpeg"/>
+    <item id="img78" href="OEBPS/images/75d093f7bac3366bb1decd5ccab6f537.jpg" media-type="image/jpeg"/>
+    <item id="img79" href="OEBPS/images/4ff4f2d902def7274857452f93723fa8.jpg" media-type="image/jpeg"/>
+    <item id="img80" href="OEBPS/images/4e59027b4b5ff23a8640eabfe59da8ce.jpg" media-type="image/jpeg"/>
+    <item id="img81" href="OEBPS/images/41110781cf56a483277e0f832bdd2075.jpg" media-type="image/jpeg"/>
+    <item id="img82" href="OEBPS/images/b6e7bd2d4fad2309655fab47a1cef345.jpg" media-type="image/jpeg"/>
+    <item id="img83" href="OEBPS/images/d6681a7891f0e29a37c83a35d7efb996.jpg" media-type="image/jpeg"/>
+    <item id="img84" href="OEBPS/images/d5a7ab9cb0d8baba23b0dd59bac04bad.jpg" media-type="image/jpeg"/>
+    <item id="img85" href="OEBPS/images/93e08d55b4ac671149bd8cbc2f9ef5a0.jpg" media-type="image/jpeg"/>
+    <item id="img86" href="OEBPS/images/6fe01d0635fd78c499aad3668297a42d.jpg" media-type="image/jpeg"/>
+    <item id="img87" href="OEBPS/images/18b1eb0733d3903f11259e25a5a7e5c8.jpg" media-type="image/jpeg"/>
+    <item id="img88" href="OEBPS/images/0b4d4403cca68a1a9fd22c2e592da004.jpg" media-type="image/jpeg"/>
+    <item id="img89" href="OEBPS/images/e0c789a0f56b5d68c7c31b85376c45b9.jpg" media-type="image/jpeg"/>
+    <item id="img90" href="OEBPS/images/14a452c5f30db7e95dc423b40cb3e5fe.jpg" media-type="image/jpeg"/>
+    <item id="img91" href="OEBPS/images/c29521ba93c5d673fa11bcbd393b33ed.jpg" media-type="image/jpeg"/>
+    <item id="img92" href="OEBPS/images/8b7f3ea17acb1914b38fa3a78d7ff4e0.jpg" media-type="image/jpeg"/>
+    <item id="img93" href="OEBPS/images/bbf3dc40b4501f4da944bc62cd7dbac4.jpg" media-type="image/jpeg"/>
+    <item id="img94" href="OEBPS/images/6a60e40b85dc40a68c8188b5279faea8.jpg" media-type="image/jpeg"/>
+    <item id="img95" href="OEBPS/images/4742cb576a42ddbf80e4fc3e9a5b41fd.jpg" media-type="image/jpeg"/>
+    <item id="img96" href="OEBPS/images/511b828bb6f383ef960c0da677fe841f.jpg" media-type="image/jpeg"/>
+    <item id="img97" href="OEBPS/images/d482338727bfe4c3835a67d5b1fa9c1c.jpg" media-type="image/jpeg"/>
+    <item id="img98" href="OEBPS/images/f6615202a1b8af3af6376f9b90b7afc1.jpg" media-type="image/jpeg"/>
+    <item id="img99" href="OEBPS/images/1262d0d687102192f34bee03b50afb07.jpg" media-type="image/jpeg"/>
+    <item id="img100" href="OEBPS/images/91fea5d1c59887e82b6ba6252abf3c1a.jpg" media-type="image/jpeg"/>
+    <item id="img101" href="OEBPS/images/944f344ba32541ddc900860eb8066c44.jpg" media-type="image/jpeg"/>
+    <item id="img102" href="OEBPS/images/0c871445355513446a5fae6f220eba01.jpg" media-type="image/jpeg"/>
+    <item id="img103" href="OEBPS/images/cb5f90ab6e5b3c9aa0651d7ecf2929ed.jpg" media-type="image/jpeg"/>
+    <item id="img104" href="OEBPS/images/e1b1fcf75972d884e152131407d6e865.jpg" media-type="image/jpeg"/>
+    <item id="img105" href="OEBPS/images/9d5541fe45f0e89298fd1bfae6f6f2fb.jpg" media-type="image/jpeg"/>
+    <item id="img106" href="OEBPS/images/5037948c8dc8934da88fdbf5cb52f744.jpg" media-type="image/jpeg"/>
+    <item id="img107" href="OEBPS/images/2b29c969728ca61ac38c42b4653ac107.jpg" media-type="image/jpeg"/>
+    <item id="img108" href="OEBPS/images/d660b7554232870ee5a3a02d4bb79ae6.jpg" media-type="image/jpeg"/>
+    <item id="img109" href="OEBPS/images/ad3d89d493565078c121e05176a0817c.jpg" media-type="image/jpeg"/>
+    <item id="img110" href="OEBPS/images/3fe11aa9766843d750e2d90d5b23f348.jpg" media-type="image/jpeg"/>
+    <item id="img111" href="OEBPS/images/f4e551058b9504d64867a2db7515a4df.jpg" media-type="image/jpeg"/>
+    <item id="img112" href="OEBPS/images/74dc653bda76eb0dba875d608ffabd60.jpg" media-type="image/jpeg"/>
+    <item id="img113" href="OEBPS/images/f3ded3edc56b00a780a42bb2f4254519.jpg" media-type="image/jpeg"/>
+    <item id="img114" href="OEBPS/images/5e189bb54c76a289e28a37ad44967718.jpg" media-type="image/jpeg"/>
+    <item id="img115" href="OEBPS/images/02802710631e25d8209137653ecc3cd5.jpg" media-type="image/jpeg"/>
+    <item id="img116" href="OEBPS/images/6c30599e14b8de84c313fe9ef90e8ae7.jpg" media-type="image/jpeg"/>
+    <item id="img117" href="OEBPS/images/f40372f85cc97de9bd5daee3cf229964.jpg" media-type="image/jpeg"/>
+    <item id="img118" href="OEBPS/images/ba2eace816ba4fb34e27e91d0dd34b71.png" media-type="image/png"/>
+    <item id="img119" href="OEBPS/images/226969a8a50611932504f6d1e31d5031.png" media-type="image/png"/>
+    <item id="img120" href="OEBPS/images/fe8b1cf119165463c377eda351ab57ab.jpg" media-type="image/jpeg"/>
+    <item id="img121" href="OEBPS/images/427f420051fb160b1a1ec7229508773a.jpg" media-type="image/jpeg"/>
+    <item id="img122" href="OEBPS/images/bf6c8e0d15761118872990e70850ab59.jpg" media-type="image/jpeg"/>
+    <item id="img123" href="OEBPS/images/f1df442b189e4b63ecae093a68e2f9f7.jpg" media-type="image/jpeg"/>
+    <item id="img124" href="OEBPS/images/7eabedce1777b0f03c2dcfa0a7891dff.jpg" media-type="image/jpeg"/>
+    <item id="img125" href="OEBPS/images/6ae222fb98b24c77d16e8a2e6de8d41d.jpg" media-type="image/jpeg"/>
+    <item id="img126" href="OEBPS/images/76aaa9240a0d17c16845e0c361531c38.jpg" media-type="image/jpeg"/>
+    <item id="img127" href="OEBPS/images/538a0f195f96695b33906cff78e7198f.jpg" media-type="image/jpeg"/>
+    <item id="img128" href="OEBPS/images/eb7e86a75154cfb7a15a018c28e7489e.jpg" media-type="image/jpeg"/>
+    <item id="img129" href="OEBPS/images/6916e955c6d5ed3634d0d3b1919b06cb.jpg" media-type="image/jpeg"/>
+    <item id="img130" href="OEBPS/images/70202fb0491961236903eee04b150fe1.jpg" media-type="image/jpeg"/>
+    <item id="img131" href="OEBPS/images/4c6450f1b22833ff63d562bbcaa2ce98.jpg" media-type="image/jpeg"/>
+    <item id="img132" href="OEBPS/images/da265b88a4c9235e7736e405c927d87c.jpg" media-type="image/jpeg"/>
+    <item id="img133" href="OEBPS/images/083cb8a0dfd4907fb69a5411fd8450c5.jpg" media-type="image/jpeg"/>
+    <item id="img134" href="OEBPS/images/e105c7c619b3761e3153c65a94d6e2d0.jpg" media-type="image/jpeg"/>
+    <item id="img135" href="OEBPS/images/8a2ee6cdbbfb358b63e4aebf8f55c196.jpg" media-type="image/jpeg"/>
+    <item id="img136" href="OEBPS/images/00603573040edef71abb68485277c4be.jpg" media-type="image/jpeg"/>
+    <item id="img137" href="OEBPS/images/2822f3529e56cb38f3ee2ff721a34668.jpg" media-type="image/jpeg"/>
+    <item id="img138" href="OEBPS/images/577b2ef316a360ee492cb1dad232a42c.jpg" media-type="image/jpeg"/>
+    <item id="img139" href="OEBPS/images/ca047bc32d3b5262d94be1b0fdfc766a.jpg" media-type="image/jpeg"/>
+    <item id="noteimg" href="OEBPS/images/note.png" media-type="image/png"/>
+    <item id="cover-image" href="OEBPS/cover.svg" media-type="image/svg+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="css" href="style.css" media-type="text/css"/>
+    <item id="cover.xhtml" href="OEBPS/cover.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="chap2"/>
+    <itemref idref="chap3"/>
+    <itemref idref="chap4"/>
+    <itemref idref="chap5"/>
+    <itemref idref="chap6"/>
+    <itemref idref="chap7"/>
+    <itemref idref="chap8"/>
+    <itemref idref="chap9"/>
+    <itemref idref="chap10"/>
+    <itemref idref="chap11"/>
+    <itemref idref="chap12"/>
+    <itemref idref="chap13"/>
+    <itemref idref="chap14"/>
+    <itemref idref="chap15"/>
+    <itemref idref="chap16"/>
+    <itemref idref="chap17"/>
+    <itemref idref="chap18"/>
+    <itemref idref="chap19"/>
+    <itemref idref="chap20"/>
+    <itemref idref="chap21"/>
+    <itemref idref="chap22"/>
+    <itemref idref="chap23"/>
+    <itemref idref="chap24"/>
+    <itemref idref="chap25"/>
+    <itemref idref="chap26"/>
+    <itemref idref="chap27"/>
+    <itemref idref="chap28"/>
+    <itemref idref="chap29"/>
+    <itemref idref="chap30"/>
+    <itemref idref="chap31"/>
+    <itemref idref="chap32"/>
+    <itemref idref="chap33"/>
+    <itemref idref="chap34"/>
+    <itemref idref="chap35"/>
+    <itemref idref="chap36"/>
+    <itemref idref="chap37"/>
+    <itemref idref="chap38"/>
+    <itemref idref="chap39"/>
+    <itemref idref="chap40"/>
+    <itemref idref="chap41"/>
+    <itemref idref="chap42"/>
+    <itemref idref="chap43"/>
+    <itemref idref="chap44"/>
+    <itemref idref="chap45"/>
+    <itemref idref="chap46"/>
+    <itemref idref="chap47"/>
+    <itemref idref="chap48"/>
+    <itemref idref="chap49"/>
+    <itemref idref="chap50"/>
+    <itemref idref="chap51"/>
+    <itemref idref="chap52"/>
+    <itemref idref="chap53"/>
+    <itemref idref="chap54"/>
+    <itemref idref="chap55"/>
+    <itemref idref="chap56"/>
+    <itemref idref="chap57"/>
+    <itemref idref="chap58"/>
+    <itemref idref="chap59"/>
+    <itemref idref="chap60"/>
+    <itemref idref="chap61"/>
+    <itemref idref="chap62"/>
+    <itemref idref="chap63"/>
+    <itemref idref="chap64"/>
+    <itemref idref="chap65"/>
+    <itemref idref="chap66"/>
+    <itemref idref="chap67"/>
+    <itemref idref="chap68"/>
+    <itemref idref="chap69"/>
+    <itemref idref="chap70"/>
+    <itemref idref="chap71"/>
+    <itemref idref="chap72"/>
+    <itemref idref="chap73"/>
+    <itemref idref="chap74"/>
+    <itemref idref="chap75"/>
+    <itemref idref="chap76"/>
+    <itemref idref="chap77"/>
+    <itemref idref="chap78"/>
+    <itemref idref="chap79"/>
+    <itemref idref="chap80"/>
+    <itemref idref="chap81"/>
+    <itemref idref="chap82"/>
+    <itemref idref="chap83"/>
+    <itemref idref="chap84"/>
+    <itemref idref="chap85"/>
+    <itemref idref="chap86"/>
+    <itemref idref="chap87"/>
+    <itemref idref="chap88"/>
+    <itemref idref="chap89"/>
+    <itemref idref="chap90"/>
+    <itemref idref="chap91"/>
+    <itemref idref="chap92"/>
+    <itemref idref="chap93"/>
+    <itemref idref="chap94"/>
+    <itemref idref="chap95"/>
+    <itemref idref="chap96"/>
+    <itemref idref="chap97"/>
+    <itemref idref="chap98"/>
+    <itemref idref="chap99"/>
+    <itemref idref="chap101"/>
+    <itemref idref="chap102"/>
+    <itemref idref="chap103"/>
+    <itemref idref="chap104"/>
+    <itemref idref="chap105"/>
+    <itemref idref="chap106"/>
+    <itemref idref="chap107"/>
+    <itemref idref="chap108"/>
+    <itemref idref="chap109"/>
+    <itemref idref="chap110"/>
+    <itemref idref="chap111"/>
+    <itemref idref="chap112"/>
+    <itemref idref="chap113"/>
+    <itemref idref="chap114"/>
+    <itemref idref="chap115"/>
+    <itemref idref="chap116"/>
+    <itemref idref="chap117"/>
+    <itemref idref="chap118"/>
+    <itemref idref="chap119"/>
+    <itemref idref="chap120"/>
+    <itemref idref="chap121"/>
+    <itemref idref="chap122"/>
+    <itemref idref="chap123"/>
+    <itemref idref="chap124"/>
+    <itemref idref="chap125"/>
+    <itemref idref="chap126"/>
+    <itemref idref="chap127"/>
+    <itemref idref="chap128"/>
+    <itemref idref="chap129"/>
+    <itemref idref="chap131"/>
+    <itemref idref="chap132"/>
+    <itemref idref="chap133"/>
+    <itemref idref="chap134"/>
+    <itemref idref="chap135"/>
+    <itemref idref="chap136"/>
+    <itemref idref="chap137"/>
+    <itemref idref="chap138"/>
+    <itemref idref="chap139"/>
+    <itemref idref="chap140"/>
+    <itemref idref="chap141"/>
+    <itemref idref="chap142"/>
+    <itemref idref="chap143"/>
+    <itemref idref="chap144"/>
+    <itemref idref="chap145"/>
+    <itemref idref="chap146"/>
+    <itemref idref="chap147"/>
+    <itemref idref="chap148"/>
+    <itemref idref="chap149"/>
+    <itemref idref="chap150"/>
+    <itemref idref="chap151"/>
+    <itemref idref="chap152"/>
+    <itemref idref="chap153"/>
+    <itemref idref="chap154"/>
+    <itemref idref="chap155"/>
+    <itemref idref="chap156"/>
+    <itemref idref="chap157"/>
+    <itemref idref="chap158"/>
+    <itemref idref="chap160"/>
+    <itemref idref="chap161"/>
+    <itemref idref="chap162"/>
+    <itemref idref="chap164"/>
+    <itemref idref="chap165"/>
+    <itemref idref="chap167"/>
+    <itemref idref="chap168"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="OEBPS/cover.xhtml"/>
+  </guide>
+</package>

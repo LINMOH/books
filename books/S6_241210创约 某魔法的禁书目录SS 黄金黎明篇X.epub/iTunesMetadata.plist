@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1122304</integer>
+	<key>BKDisplayName</key>
+	<string>[S6_24.12.10]创约 某魔法的禁书目录SS 黄金黎明篇X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586854</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>3F824329FB28435FF3B778D825519AB9</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/S6_24.12.10-Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CFB4AB9DF0AD55FC04242E9CFF60643E</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:1ffc6038-be43-40bc-a2ce-6de06e702c7b</string>
+		<key>unique-id</key>
+		<integer>-8176201631436516297</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>重小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>[S6_24.12.10]创约 某魔法的禁书目录SS 黄金黎明篇X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:34Z</date>
+</dict>
+</plist>

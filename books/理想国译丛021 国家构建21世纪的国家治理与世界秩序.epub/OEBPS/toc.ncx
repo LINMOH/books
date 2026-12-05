@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="3809563869" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛021 · 国家构建：21世纪的国家治理与世界秩序</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#aid-UGI1"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#aid-1T141"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#aid-2RHM1"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#aid-4OIQ1"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>导读 政治秩序中的国家构建——福山国家理论述评</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#a005"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>2005年版序言</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#a008"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>初版序言</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#a009"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第1章 国家缺失</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#a010"/>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>国家角色之争议</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#b001"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>范围与实力</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#b002"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>范围、实力和经济发展</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#b003"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>新传统智慧</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#b004"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>制度的供给</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#b005"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>对制度的需求</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#b006"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>帮倒忙</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#b007"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第2章 弱国家与公共行政黑洞</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#a011"/>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>制度经济学和组织理论</text>
+      </navLabel>
+      <content src="Text/part0018.xhtml#b008"/>
+      </navPoint>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>目标的模糊性</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#b009"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>委托人、代理人和激励机制</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#b010"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>权力下放和自由裁量权</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#b011"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>重新捡起抛弃的轮子</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#b012"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>组织模糊条件下的能力建设：对政策的启示</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#b013"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>第3章 弱国家与国际合法性</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#a012"/>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>新帝国</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#b014"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>侵蚀主权</text>
+      </navLabel>
+      <content src="Text/part0026.xhtml#b015"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>国家构建</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#b016"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+      <navLabel>
+      <text>国际层面上的民主合法性</text>
+      </navLabel>
+      <content src="Text/part0028.xhtml#b017"/>
+      </navPoint>
+      <navPoint id="np_28" playOrder="28">
+      <navLabel>
+      <text>超越民族国家</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#b018"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_29" playOrder="29">
+    <navLabel>
+    <text>第4章 小而强</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#a013"/>
+    </navPoint>
+    <navPoint id="np_30" playOrder="30">
+    <navLabel>
+    <text>BIBLIOGRAPHY</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml#a014"/>
+    </navPoint>
+    <navPoint id="np_31" playOrder="31">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0033.xhtml#aid-VF2I1"/>
+    </navPoint>
+  </navMap>
+</ncx>

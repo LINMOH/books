@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭田志一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>0735C966788E36CD1925AF78E1009ED3</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>package-file-hash</key>
+		<string>8C864A8EAF21FD2F5253DB0A132196F7</string>
+		<key>unique-id</key>
+		<integer>-8320881284836360913</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 4</string>
+	<key>playlistName</key>
+	<string>樱花庄的宠物女孩 4</string>
+	<key>releaseDate</key>
+	<string>2011-05-27</string>
+</dict>
+</plist>

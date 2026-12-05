@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:2d0273dc-e662-43cb-8531-8b6eb533a962</dc:identifier>
+    <dc:title>Re:从零开始的异世界生活</dc:title>
+    <dc:creator opf:role="aut">长月达平</dc:creator>
+    <dc:language>zh-CN</dc:language>
+    <dc:date opf:event="modification">2016-05-02</dc:date>
+    <meta content="0.8.5" name="Sigil version" />
+    <meta name="cover" content="cover.jpg" />
+  </metadata>
+  <manifest>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml" />
+    <item href="Images/image%20%282%29.jpg" id="image__2_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%283%29.jpg" id="image__3_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%284%29.jpg" id="image__4_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%285%29.jpg" id="image__5_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%286%29.jpg" id="image__6_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%287%29.jpg" id="image__7_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%288%29.jpg" id="image__8_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%289%29.jpg" id="image__9_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2810%29.jpg" id="image__10_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2811%29.jpg" id="image__11_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2812%29.jpg" id="image__12_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2813%29.jpg" id="image__13_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2814%29.jpg" id="image__14_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2815%29.jpg" id="image__15_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2816%29.jpg" id="image__16_.jpg" media-type="image/jpeg" />
+    <item href="Images/image%20%2817%29.jpg" id="image__17_.jpg" media-type="image/jpeg" />
+    <item href="Styles/Style0001.css" id="Style0001.css" media-type="text/css" />
+    <item href="Text/Section006.xhtml" id="Section0014.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy02.xhtml" id="cy02.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy04.xhtml" id="Section021.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy06.xhtml" id="Section023.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy08.xhtml" id="Section022.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy10.xhtml" id="Section024.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection09.xhtml" id="Cection09.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Section005.xhtml" id="Section005.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Section004.xhtml" id="Section0026.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection01.xhtml" id="Section012.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection02.xhtml" id="Section0017.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection03.xhtml" id="Section014.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection04.xhtml" id="Section0019.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection05.xhtml" id="Cection05.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection06.xhtml" id="Cection06.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection07.xhtml" id="Cection07.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Cection08.xhtml" id="Cection08.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Section003.xhtml" id="Section003.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy01.xhtml" id="Section007.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy03.xhtml" id="Section008.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy07.xhtml" id="Section010.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy05.xhtml" id="Section009.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cy09.xhtml" id="Section011.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml" />
+    <item href="Images/cover.jpg" id="cover.jpg" media-type="image/jpeg" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" />
+    <itemref idref="Section003.xhtml" />
+    <itemref idref="Section0026.xhtml" />
+    <itemref idref="Section005.xhtml" />
+    <itemref idref="Section0014.xhtml" />
+    <itemref idref="cy02.xhtml" />
+    <itemref idref="Section008.xhtml" />
+    <itemref idref="Section021.xhtml" />
+    <itemref idref="Section009.xhtml" />
+    <itemref idref="Section023.xhtml" />
+    <itemref idref="Section010.xhtml" />
+    <itemref idref="Section022.xhtml" />
+    <itemref idref="Section011.xhtml" />
+    <itemref idref="Section024.xhtml" />
+    <itemref idref="Section012.xhtml" />
+    <itemref idref="Section0017.xhtml" />
+    <itemref idref="Section014.xhtml" />
+    <itemref idref="Section0019.xhtml" />
+    <itemref idref="Cection05.xhtml" />
+    <itemref idref="Cection06.xhtml" />
+    <itemref idref="Cection07.xhtml" />
+    <itemref idref="Cection08.xhtml" />
+    <itemref idref="Cection09.xhtml" />
+    <itemref idref="Section007.xhtml" />
+  </spine>
+  <guide>
+    <reference href="Text/cover.xhtml" title="封面" type="cover" />
+  </guide>
+</package>

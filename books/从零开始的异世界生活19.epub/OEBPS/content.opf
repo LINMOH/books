@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:creator>长月达平</dc:creator>
+    <dc:language>zh-CN</dc:language>
+    <dc:title>从零开始的异世界生活19</dc:title>
+    <meta content="1.3.0" name="Sigil version" />
+    <dc:date opf:event="modification" xmlns:opf="http://www.idpf.org/2007/opf">2020-08-12</dc:date>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:22302cbf-8b1e-499a-9ea3-d83fd6f1f294</dc:identifier>
+    <meta name="cover" content="x001.jpg" />
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="x001.jpg" href="Images/001.jpg" media-type="image/jpeg"/>
+    <item id="x002.jpg" href="Images/002.jpg" media-type="image/jpeg"/>
+    <item id="x003.jpg" href="Images/003.jpg" media-type="image/jpeg"/>
+    <item id="x004.jpg" href="Images/004.jpg" media-type="image/jpeg"/>
+    <item id="x005.jpg" href="Images/005.jpg" media-type="image/jpeg"/>
+    <item id="x006.jpg" href="Images/006.jpg" media-type="image/jpeg"/>
+    <item id="x007.jpg" href="Images/007.jpg" media-type="image/jpeg"/>
+    <item id="x008.jpg" href="Images/008.jpg" media-type="image/jpeg"/>
+    <item id="x009.jpg" href="Images/009.jpg" media-type="image/jpeg"/>
+    <item id="x010.jpg" href="Images/010.jpg" media-type="image/jpeg"/>
+    <item id="x011.jpg" href="Images/011.jpg" media-type="image/jpeg"/>
+    <item id="x012.jpg" href="Images/012.jpg" media-type="image/jpeg"/>
+    <item id="x013.jpg" href="Images/013.jpg" media-type="image/jpeg"/>
+    <item id="x014.jpg" href="Images/014.jpg" media-type="image/jpeg"/>
+    <item id="x015.jpg" href="Images/015.jpg" media-type="image/jpeg"/>
+    <item id="x016.jpg" href="Images/016.jpg" media-type="image/jpeg"/>
+    <item id="x017.jpg" href="Images/017.jpg" media-type="image/jpeg"/>
+    <item id="x018.jpg" href="Images/018.jpg" media-type="image/jpeg"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="info.xhtml" href="Text/info.xhtml" media-type="application/xhtml+xml"/>
+    <item id="intro.xhtml" href="Text/intro.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illus2.xhtml" href="Text/illus2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="saltfish.css" href="Styles/saltfish.css" media-type="text/css"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0006.xhtml" href="Text/Section0006.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0007.xhtml" href="Text/Section0007.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0008.xhtml" href="Text/Section0008.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illus.xhtml" href="Text/illus.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illus1.xhtml" href="Text/illus1.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="info.xhtml"/>
+    <itemref idref="intro.xhtml"/>
+    <itemref idref="illus.xhtml"/>
+    <itemref idref="illus1.xhtml"/>
+    <itemref idref="illus2.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
+    <itemref idref="Section0004.xhtml"/>
+    <itemref idref="Section0005.xhtml"/>
+    <itemref idref="Section0006.xhtml"/>
+    <itemref idref="Section0007.xhtml"/>
+    <itemref idref="Section0008.xhtml"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="Text/cover.xhtml"/>
+  </guide>
+</package>

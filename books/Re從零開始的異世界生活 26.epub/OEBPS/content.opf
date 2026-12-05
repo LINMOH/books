@@ -1,0 +1,92 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="BookId">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>Re：從零開始的異世界生活 26</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="長月達平">長月達平</dc:creator>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</dc:identifier>
+    <dc:publisher>青文出版社</dc:publisher>
+    <dc:date>2022-07-27T16:00:00+00:00</dc:date>
+    <dc:description>&lt;div&gt;
+&lt;p&gt;最差勁的、最棒的、希望的、絕望的、 &lt;/p&gt;
+&lt;p&gt;灼熱心頭的故事就在這裡—— &lt;/p&gt;
+&lt;p&gt;&lt;br&gt;「混帳東西。誰允許你說話了。可別忘了你的命是在這邊……在我的手中。」 &lt;/p&gt;
+&lt;p&gt;菜月・昴體驗了悲傷離別，並攻克了沙海之塔。可是命運卻宛如風暴翻攪，拆散他與同伴。在陌生的地方，昴終於迎來期盼已久的重逢。但是才歡喜一下子，就發現醒過來的少女失去了「記憶」，朝渾身充滿魔女瘴氣的昴投以敵意。與不信任自己而逃跑的少女開始了「鬼捉人」之時，昴在未知森林裡遇見了可疑男子。對方隱藏了自己的長相，卻藏不住桀傲不遜的傲慢態度。 &lt;/p&gt;
+&lt;p&gt;「我希望她笑一個。……僅此而已，我別無所求。」 &lt;/p&gt;
+&lt;p&gt;超人氣網路小說，與未知邂逅的第七章拉開序幕。——來，開啟沒有英雄的戰端吧。&lt;/p&gt;&lt;/div&gt;</dc:description>
+    <dc:subject>黑暗奇幻</dc:subject>
+    <dc:subject>冒险</dc:subject>
+    <dc:subject>异世界</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (6.6.1) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh</dc:language>
+    <dc:identifier opf:scheme="calibre">70521db5-0106-4d00-85e1-5633f8ff3cc7</dc:identifier>
+    <meta name="calibre:title_sort" content="Re：從零開始的異世界生活 26"/>
+    <meta name="calibre:series" content="Re：从零开始的异世界生活"/>
+    <meta name="calibre:series_index" content="26.0"/>
+    <meta name="calibre:author_link_map" content="{&quot;長月達平&quot;: &quot;&quot;}"/>
+    <meta name="cover" content="Cover.jpg"/>
+  </metadata>
+  <manifest>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="title.xhtml" href="Text/title.xhtml" media-type="application/xhtml+xml"/>
+    <item id="introduction.xhtml" href="Text/introduction.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration1.xhtml" href="Text/illustration1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration2.xhtml" href="Text/illustration2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration3.xhtml" href="Text/illustration3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration4.xhtml" href="Text/illustration4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="content-illus.xhtml" href="Text/content-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="prologue.xhtml" href="Text/prologue.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1.xhtml" href="Text/chapter1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2.xhtml" href="Text/chapter2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3.xhtml" href="Text/chapter3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4.xhtml" href="Text/chapter4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter5.xhtml" href="Text/chapter5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="afterword.xhtml" href="Text/afterword.xhtml" media-type="application/xhtml+xml"/>
+    <item id="preview.xhtml" href="Text/preview.xhtml" media-type="application/xhtml+xml"/>
+    <item id="copyright.xhtml" href="Text/copyright.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="style.css" href="Styles/style.css" media-type="text/css"/>
+    <item id="uiWVECJJYMtWSaN9Vmb6Ub7" href="Images/001.jpg" media-type="image/jpeg"/>
+    <item id="uJ2Ou2QFcy5RjFUaoc5hER7" href="Images/002.jpg" media-type="image/jpeg"/>
+    <item id="udqsFVrbtUN5DUbPlZuUdX8" href="Images/003.jpg" media-type="image/jpeg"/>
+    <item id="uFHP6NE5vl4UgAtWs58uveF" href="Images/004.jpg" media-type="image/jpeg"/>
+    <item id="uODOmDuAxwcplBRTQ9QrPLH" href="Images/005.jpg" media-type="image/jpeg"/>
+    <item id="uYFGnv4KBWfiFiUmNgMwHv5" href="Images/006.jpg" media-type="image/jpeg"/>
+    <item id="uF4sVmOUmg2dybAX7SpbXT2" href="Images/007.jpg" media-type="image/jpeg"/>
+    <item id="uTnRiZVXbCWZZXc6fhy7Yh6" href="Images/008.jpg" media-type="image/jpeg"/>
+    <item id="ud7dbJRRqReTCFEVH7KtKxF" href="Images/009.jpg" media-type="image/jpeg"/>
+    <item id="u2LRaXZspelJjAh2Fij8SiC" href="Images/010.jpg" media-type="image/jpeg"/>
+    <item id="uZ22tnNTftfAcjSovMmp6n2" href="Images/011.jpg" media-type="image/jpeg"/>
+    <item id="uErYXNQIh5QuuohWVI8V8kC" href="Images/012.jpg" media-type="image/jpeg"/>
+    <item id="u77pybu9sgNKQlfvI8wgrSD" href="Images/013.jpg" media-type="image/jpeg"/>
+    <item id="uzBkPDfoVbVY3rQxpZyHV99" href="Images/014.jpg" media-type="image/jpeg"/>
+    <item id="ug4E8Odyq5RIAdVCKTzX7u6" href="Images/015.jpg" media-type="image/jpeg"/>
+    <item id="contents.jpg" href="Images/contents.jpg" media-type="image/jpeg"/>
+    <item id="Cover.jpg" href="Images/Cover.jpg" media-type="image/jpeg"/>
+    <item id="preview.jpg" href="Images/preview.jpg" media-type="image/jpeg"/>
+    <item id="zhu.png" href="Images/zhu.png" media-type="image/png"/>
+    <item id="BaskervilleSerial.ttf" href="Fonts/BaskervilleSerial.ttf" media-type="application/x-font-truetype"/>
+    <item id="xinyalanBold.ttf" href="Fonts/H-ShinYaLan_Bold.ttf" media-type="application/x-font-truetype"/>
+    <item id="TsukuMin.ttf" href="Fonts/TsukuMincho.ttf" media-type="application/x-font-truetype"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="introduction.xhtml"/>
+    <itemref idref="illustration1.xhtml"/>
+    <itemref idref="illustration2.xhtml"/>
+    <itemref idref="illustration3.xhtml"/>
+    <itemref idref="illustration4.xhtml"/>
+    <itemref idref="content-illus.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="prologue.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="chapter5.xhtml"/>
+    <itemref idref="afterword.xhtml"/>
+    <itemref idref="preview.xhtml"/>
+    <itemref idref="copyright.xhtml"/>
+  </spine>
+</package>

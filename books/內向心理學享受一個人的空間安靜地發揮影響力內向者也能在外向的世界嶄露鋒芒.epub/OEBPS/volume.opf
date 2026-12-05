@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>內向心理學：享受一個人的空間，安靜地發揮影響力，內向者也能在外向的世界嶄露鋒芒！</dc:title>
+    <dc:creator>瑪蒂．蘭妮（Marti Olsen Laney）</dc:creator>
+    <dc:publisher>漫遊者文化</dc:publisher>
+    <dc:identifier id="BookId">9789864892846</dc:identifier>
+    <dc:language>zh-TW</dc:language>
+    <meta content="0.9.7" name="Sigil version"/>
+    <meta property="dcterms:modified">2018-08-15T11:34:59Z</meta>
+    <meta content="cover.jpg" name="cover"/>
+    <meta content="svg" name="GBSEnhancedElement"/>
+    <meta content="1" name="GBSProcVer"/>
+    <meta content="GoogleEbooks" name="GBSEpubSource"/>
+  </metadata>
+  <manifest>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="Images/cover.jpg" id="cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item href="Images/p104-1.jpg" id="p104-1.jpg" media-type="image/jpeg"/>
+    <item href="Images/p104-2.jpg" id="p104-2.jpg" media-type="image/jpeg"/>
+    <item href="Images/p123.jpg" id="p123.jpg" media-type="image/jpeg"/>
+    <item href="Images/back.png" id="back.png" media-type="image/png"/>
+    <item href="Text/inserted_file_1414817689_001_svg_raster.jpeg" id="inserted_file_1414817689_001_svg_raster" media-type="image/jpeg"/>
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml" properties="svg switch"/>
+    <item href="Text/Frontispiece.xhtml" id="Frontispiece.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Recommendation.xhtml" id="Recommendation.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Preface.xhtml" id="Preface.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Foreword.xhtml" id="Foreword.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Part1.xhtml" id="Part1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch1.xhtml" id="Ch1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/1-1.xhtml" id="x1-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/1-2.xhtml" id="x1-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/1-3.xhtml" id="x1-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/1-4.xhtml" id="x1-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch2.xhtml" id="Ch2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-1.xhtml" id="x2-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-2.xhtml" id="x2-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-3.xhtml" id="x2-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-4.xhtml" id="x2-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-5.xhtml" id="x2-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-6.xhtml" id="x2-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/2-7.xhtml" id="x2-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch3.xhtml" id="Ch3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-1.xhtml" id="x3-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-2.xhtml" id="x3-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-3.xhtml" id="x3-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-4.xhtml" id="x3-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-5.xhtml" id="x3-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-6.xhtml" id="x3-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-7.xhtml" id="x3-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-8.xhtml" id="x3-8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/3-9.xhtml" id="x3-9.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Part2.xhtml" id="Part2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch4.xhtml" id="Ch4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-1.xhtml" id="x4-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-2.xhtml" id="x4-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-3.xhtml" id="x4-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-4.xhtml" id="x4-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-5.xhtml" id="x4-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-6.xhtml" id="x4-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/4-7.xhtml" id="x4-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch5.xhtml" id="Ch5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-1.xhtml" id="x5-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-2.xhtml" id="x5-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-3.xhtml" id="x5-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-4.xhtml" id="x5-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-5.xhtml" id="x5-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-6.xhtml" id="x5-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-7.xhtml" id="x5-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/5-8.xhtml" id="x5-8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch6.xhtml" id="Ch6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-1.xhtml" id="x6-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-2.xhtml" id="x6-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-3.xhtml" id="x6-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-4.xhtml" id="x6-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-5.xhtml" id="x6-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-6.xhtml" id="x6-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-7.xhtml" id="x6-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-8.xhtml" id="x6-8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-9.xhtml" id="x6-9.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-10.xhtml" id="x6-10.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-11.xhtml" id="x6-11.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-12.xhtml" id="x6-12.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/6-13.xhtml" id="x6-13.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch7.xhtml" id="Ch7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-1.xhtml" id="x7-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-2.xhtml" id="x7-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-3.xhtml" id="x7-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-4.xhtml" id="x7-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-5.xhtml" id="x7-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-6.xhtml" id="x7-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-7.xhtml" id="x7-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/7-8.xhtml" id="x7-8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Part3.xhtml" id="Part3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch8.xhtml" id="Ch8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-1.xhtml" id="x8-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-2.xhtml" id="x8-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-3.xhtml" id="x8-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-4.xhtml" id="x8-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-5.xhtml" id="x8-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-6.xhtml" id="x8-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-7.xhtml" id="x8-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-8.xhtml" id="x8-8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/8-9.xhtml" id="x8-9.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch9.xhtml" id="Ch9.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-1.xhtml" id="x9-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-2.xhtml" id="x9-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-3.xhtml" id="x9-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-4.xhtml" id="x9-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-5.xhtml" id="x9-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-6.xhtml" id="x9-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-7.xhtml" id="x9-7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-8.xhtml" id="x9-8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-9.xhtml" id="x9-9.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-10.xhtml" id="x9-10.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-11.xhtml" id="x9-11.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-12.xhtml" id="x9-12.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-13.xhtml" id="x9-13.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-14.xhtml" id="x9-14.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/9-15.xhtml" id="x9-15.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Ch10.xhtml" id="Ch10.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/10-1.xhtml" id="x10-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/10-2.xhtml" id="x10-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/10-3.xhtml" id="x10-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/10-4.xhtml" id="x10-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/10-5.xhtml" id="x10-5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/10-6.xhtml" id="x10-6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Epilogue.xhtml" id="Epilogue.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Copyright.xhtml" id="Copyright.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Styles/sgc-nav.css" id="sgc-nav.css" media-type="text/css"/>
+    <item href="Text/nav.xhtml" id="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="Styles/Style.css" id="Style.css" media-type="text/css"/>
+    <item href="Styles/Copyright.css" id="Copyright.css" media-type="text/css"/>
+    <item href="_page_map_.xml" id="_page_map_" media-type="application/oebps-page-map+xml"/>
+  </manifest>
+  <spine page-map="_page_map_" toc="ncx">
+    <itemref idref="cover.xhtml" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="Frontispiece.xhtml"/>
+    <itemref idref="Recommendation.xhtml"/>
+    <itemref idref="Preface.xhtml"/>
+    <itemref idref="Foreword.xhtml"/>
+    <itemref idref="Part1.xhtml"/>
+    <itemref idref="Ch1.xhtml"/>
+    <itemref idref="x1-1.xhtml"/>
+    <itemref idref="x1-2.xhtml"/>
+    <itemref idref="x1-3.xhtml"/>
+    <itemref idref="x1-4.xhtml"/>
+    <itemref idref="Ch2.xhtml"/>
+    <itemref idref="x2-1.xhtml"/>
+    <itemref idref="x2-2.xhtml"/>
+    <itemref idref="x2-3.xhtml"/>
+    <itemref idref="x2-4.xhtml"/>
+    <itemref idref="x2-5.xhtml"/>
+    <itemref idref="x2-6.xhtml"/>
+    <itemref idref="x2-7.xhtml"/>
+    <itemref idref="Ch3.xhtml"/>
+    <itemref idref="x3-1.xhtml"/>
+    <itemref idref="x3-2.xhtml"/>
+    <itemref idref="x3-3.xhtml"/>
+    <itemref idref="x3-4.xhtml"/>
+    <itemref idref="x3-5.xhtml"/>
+    <itemref idref="x3-6.xhtml"/>
+    <itemref idref="x3-7.xhtml"/>
+    <itemref idref="x3-8.xhtml"/>
+    <itemref idref="x3-9.xhtml"/>
+    <itemref idref="Part2.xhtml"/>
+    <itemref idref="Ch4.xhtml"/>
+    <itemref idref="x4-1.xhtml"/>
+    <itemref idref="x4-2.xhtml"/>
+    <itemref idref="x4-3.xhtml"/>
+    <itemref idref="x4-4.xhtml"/>
+    <itemref idref="x4-5.xhtml"/>
+    <itemref idref="x4-6.xhtml"/>
+    <itemref idref="x4-7.xhtml"/>
+    <itemref idref="Ch5.xhtml"/>
+    <itemref idref="x5-1.xhtml"/>
+    <itemref idref="x5-2.xhtml"/>
+    <itemref idref="x5-3.xhtml"/>
+    <itemref idref="x5-4.xhtml"/>
+    <itemref idref="x5-5.xhtml"/>
+    <itemref idref="x5-6.xhtml"/>
+    <itemref idref="x5-7.xhtml"/>
+    <itemref idref="x5-8.xhtml"/>
+    <itemref idref="Ch6.xhtml"/>
+    <itemref idref="x6-1.xhtml"/>
+    <itemref idref="x6-2.xhtml"/>
+    <itemref idref="x6-3.xhtml"/>
+    <itemref idref="x6-4.xhtml"/>
+    <itemref idref="x6-5.xhtml"/>
+    <itemref idref="x6-6.xhtml"/>
+    <itemref idref="x6-7.xhtml"/>
+    <itemref idref="x6-8.xhtml"/>
+    <itemref idref="x6-9.xhtml"/>
+    <itemref idref="x6-10.xhtml"/>
+    <itemref idref="x6-11.xhtml"/>
+    <itemref idref="x6-12.xhtml"/>
+    <itemref idref="x6-13.xhtml"/>
+    <itemref idref="Ch7.xhtml"/>
+    <itemref idref="x7-1.xhtml"/>
+    <itemref idref="x7-2.xhtml"/>
+    <itemref idref="x7-3.xhtml"/>
+    <itemref idref="x7-4.xhtml"/>
+    <itemref idref="x7-5.xhtml"/>
+    <itemref idref="x7-6.xhtml"/>
+    <itemref idref="x7-7.xhtml"/>
+    <itemref idref="x7-8.xhtml"/>
+    <itemref idref="Part3.xhtml"/>
+    <itemref idref="Ch8.xhtml"/>
+    <itemref idref="x8-1.xhtml"/>
+    <itemref idref="x8-2.xhtml"/>
+    <itemref idref="x8-3.xhtml"/>
+    <itemref idref="x8-4.xhtml"/>
+    <itemref idref="x8-5.xhtml"/>
+    <itemref idref="x8-6.xhtml"/>
+    <itemref idref="x8-7.xhtml"/>
+    <itemref idref="x8-8.xhtml"/>
+    <itemref idref="x8-9.xhtml"/>
+    <itemref idref="Ch9.xhtml"/>
+    <itemref idref="x9-1.xhtml"/>
+    <itemref idref="x9-2.xhtml"/>
+    <itemref idref="x9-3.xhtml"/>
+    <itemref idref="x9-4.xhtml"/>
+    <itemref idref="x9-5.xhtml"/>
+    <itemref idref="x9-6.xhtml"/>
+    <itemref idref="x9-7.xhtml"/>
+    <itemref idref="x9-8.xhtml"/>
+    <itemref idref="x9-9.xhtml"/>
+    <itemref idref="x9-10.xhtml"/>
+    <itemref idref="x9-11.xhtml"/>
+    <itemref idref="x9-12.xhtml"/>
+    <itemref idref="x9-13.xhtml"/>
+    <itemref idref="x9-14.xhtml"/>
+    <itemref idref="x9-15.xhtml"/>
+    <itemref idref="Ch10.xhtml"/>
+    <itemref idref="x10-1.xhtml"/>
+    <itemref idref="x10-2.xhtml"/>
+    <itemref idref="x10-3.xhtml"/>
+    <itemref idref="x10-4.xhtml"/>
+    <itemref idref="x10-5.xhtml"/>
+    <itemref idref="x10-6.xhtml"/>
+    <itemref idref="Epilogue.xhtml"/>
+    <itemref idref="Copyright.xhtml"/>
+  </spine>
+  <guide>
+    <reference href="Text/cover.xhtml" title="Cover" type="cover"/>
+  </guide>
+</package>

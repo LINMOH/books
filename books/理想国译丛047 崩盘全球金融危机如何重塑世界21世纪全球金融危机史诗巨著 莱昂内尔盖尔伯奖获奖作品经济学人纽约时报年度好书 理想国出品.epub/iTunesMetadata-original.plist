@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[英] 亚当·图兹</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8437BEED6E6142AD5988029ECD925A00</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/00064.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>621A5DE2333BFEF008CE9B120A86BE95</string>
+		<key>publisher-unique-id</key>
+		<string>eee5238f-0732-4194-be7e-91fe95ea09cc</string>
+		<key>unique-id</key>
+		<integer>-2770987421224148361</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛047 崩盘：全球金融危机如何重塑世界（21世纪全球金融危机史诗巨著 莱昂内尔•盖尔伯奖获奖作品、《经济学人》《纽约时报》年度好书 理想国出品）</string>
+	<key>playlistName</key>
+	<string>理想国译丛047 崩盘：全球金融危机如何重塑世界（21世纪全球金融危机史诗巨著 莱昂内尔•盖尔伯奖获奖作品、《经济学人》《纽约时报》年度好书 理想国出品）</string>
+	<key>releaseDate</key>
+	<string>2021-06-30T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>未知</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+"http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta content="urn:uuid:4ec91763-7358-11ef-a2d7-cd90df9a23af" name="dtb:uid" />
+        <meta content="0" name="dtb:depth" />
+        <meta content="0" name="dtb:totalPageCount" />
+        <meta content="0" name="dtb:maxPageNumber" />
+    </head>
+    <docTitle>
+        <text>败北女角太多了！</text>
+    </docTitle>
+    <docAuthor>
+        <text>雨森たきび</text>
+    </docAuthor>
+    <navMap>
+        <navPoint id="Cover" playOrder="1">
+            <navLabel>
+                <text>封面</text>
+            </navLabel>
+            <content src="Text/Cover.xhtml" />
+        </navPoint>
+        <navPoint id="chapter0" playOrder="2">
+<navLabel>
+<text>插图</text>
+</navLabel>
+<content src="Text/chapter0.xhtml"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="3">
+<navLabel>
+<text>序</text>
+</navLabel>
+<content src="Text/chapter1.xhtml"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="4">
+<navLabel>
+<text>～第一败～别看我这样，其实很〇〇</text>
+</navLabel>
+<content src="Text/chapter2.xhtml"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="5">
+<navLabel>
+<text>Intermission～诚心祈祷您未来能大展所长</text>
+</navLabel>
+<content src="Text/chapter3.xhtml"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="6">
+<navLabel>
+<text>～第二败～只要多一点温柔</text>
+</navLabel>
+<content src="Text/chapter4.xhtml"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="7">
+<navLabel>
+<text>Intermission～非交往关系</text>
+</navLabel>
+<content src="Text/chapter5.xhtml"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="8">
+<navLabel>
+<text>～第三败～为我的心取个名字</text>
+</navLabel>
+<content src="Text/chapter6.xhtml"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="9">
+<navLabel>
+<text>Intermission～天爱星同学与圣诞夜</text>
+</navLabel>
+<content src="Text/chapter7.xhtml"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="10">
+<navLabel>
+<text>～第四败～十六岁的序章</text>
+</navLabel>
+<content src="Text/chapter8.xhtml"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="11">
+<navLabel>
+<text>尾声 秘密</text>
+</navLabel>
+<content src="Text/chapter9.xhtml"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="12">
+<navLabel>
+<text>后记</text>
+</navLabel>
+<content src="Text/chapter10.xhtml"/>
+</navPoint>
+<navPoint id="chapter11" playOrder="13">
+<navLabel>
+<text>安心的全年龄分级</text>
+</navLabel>
+<content src="Text/chapter11.xhtml"/>
+</navPoint>
+<navPoint id="chapter12" playOrder="14">
+<navLabel>
+<text>特典 需要帮手尽管吩咐</text>
+</navLabel>
+<content src="Text/chapter12.xhtml"/>
+</navPoint>
+<navPoint id="chapter13" playOrder="15">
+<navLabel>
+<text>特典 请勿于店内直接搭话</text>
+</navLabel>
+<content src="Text/chapter13.xhtml"/>
+</navPoint>
+<navPoint id="chapter14" playOrder="16">
+<navLabel>
+<text>特典 四舍五入的年纪</text>
+</navLabel>
+<content src="Text/chapter14.xhtml"/>
+</navPoint>
+<navPoint id="chapter15" playOrder="17">
+<navLabel>
+<text>特典 两人关系家族公认</text>
+</navLabel>
+<content src="Text/chapter15.xhtml"/>
+</navPoint>
+<navPoint id="Credits" playOrder="18">
+<navLabel>
+<text>制作人员</text>
+</navLabel>
+<content src="Text/Credits.xhtml"/>
+</navPoint>
+    </navMap>
+</ncx>

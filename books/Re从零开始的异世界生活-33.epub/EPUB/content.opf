@@ -1,0 +1,78 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id-1">Re：从零开始的异世界生活-33</dc:title>
+    <dc:creator id="id-2">长月达平</dc:creator>
+    <dc:identifier>calibre:15</dc:identifier>
+    <dc:identifier>uuid:59e9c8c3-ba1c-43b3-afb4-d984f5ccf267</dc:identifier>
+    <dc:identifier id="id">Re从零开始的异世界生活 第三十三卷-长月达平</dc:identifier>
+    <dc:language>zh-CN</dc:language>
+    <dc:contributor id="id-3">calibre (7.25.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:date>2024-03-28T16:00:00+00:00</dc:date>
+    <dc:publisher>青文出版社</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#id-1" property="title-type">main</opf:meta>
+    <opf:meta refines="#id-1" property="file-as">Re：从零开始的异世界生活-33</opf:meta>
+    <meta property="dcterms:modified">2025-02-14T08:14:26Z</meta>
+    <meta name="generator" content="Ebook-lib 0.18.1"/>
+    <opf:meta refines="#id-3" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-2" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-2" property="file-as">长月达平</opf:meta>
+  </metadata>
+  <manifest>
+    <item id="id1" href="cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id5" href="cover2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id6" href="illustration1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id7" href="illustration2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id8" href="illustration3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="contents.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item id="id4" href="contents2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="chapter1.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="chapter2.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="chapter3.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="chapter4.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="chapter5.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="interlude.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="postscript.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item id="id10" href="settings.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id9" href="notice.xhtml" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="id2" href="Style0001.css" media-type="text/css"/>
+    <item id="id3" href="contents" media-type="image/jpeg"/>
+    <item id="id11" href="cover" media-type="image/jpeg"/>
+    <item id="id12" href="cover2" media-type="image/jpeg"/>
+    <item href="EPUB/cover.jpg" id="cover" media-type="image/jpeg" properties="cover-image"/>
+    <item id="id13" href="illustration1" media-type="image/jpeg"/>
+    <item id="id14" href="illustration2" media-type="image/jpeg"/>
+    <item id="id15" href="illustration3" media-type="image/jpeg"/>
+    <item href="notice" id="9e56c5dbb569346a61c8cd82e84baba2" media-type="image/png"/>
+    <item id="id16" href="novel2-1" media-type="image/jpeg"/>
+    <item id="id17" href="novel2-2" media-type="image/jpeg"/>
+    <item id="id18" href="novel2-3" media-type="image/jpeg"/>
+    <item id="id19" href="novel4-1" media-type="image/jpeg"/>
+    <item id="id20" href="novel4-2" media-type="image/jpeg"/>
+    <item id="id21" href="novel4-3" media-type="image/jpeg"/>
+    <item id="id22" href="novel5-1" media-type="image/jpeg"/>
+    <item id="id23" href="novel5-2" media-type="image/jpeg"/>
+    <item id="id24" href="novel5-3" media-type="image/jpeg"/>
+    <item id="id25" href="novel5-4" media-type="image/jpeg"/>
+    <item id="id26" href="settings" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="id1"/>
+    <itemref idref="id5"/>
+    <itemref idref="id6"/>
+    <itemref idref="id7"/>
+    <itemref idref="id8"/>
+    <itemref idref="chapter_0"/>
+    <itemref idref="id4"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="id10"/>
+    <itemref idref="id9"/>
+  </spine>
+</package>

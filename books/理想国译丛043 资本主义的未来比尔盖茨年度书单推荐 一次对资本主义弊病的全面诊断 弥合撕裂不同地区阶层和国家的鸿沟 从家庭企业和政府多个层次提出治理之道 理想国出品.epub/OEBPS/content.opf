@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>理想国译丛043 资本主义的未来（比尔·盖茨年度书单推荐 一次对资本主义弊病的全面诊断 弥合撕裂不同地区、阶层和国家的鸿沟 从家庭、企业和政府多个层次提出治理之道 理想国出品）</dc:title>
+<dc:language>zh</dc:language>
+<dc:identifier id="uid">1815210709</dc:identifier>
+<dc:creator>[英]保罗·科利尔</dc:creator>
+<dc:publisher>上海三联书店</dc:publisher>
+<dc:source>calibre:0fcb2125-2b54-447f-b3fd-fb6ec382dc48</dc:source>
+<dc:identifier opf:scheme="ISBN">9787542670724</dc:identifier>
+<dc:date opf:event="publication">2020-06-30 16:00:00+00:00</dc:date>
+<!-- Extra MetaData from RESC
+<meta name="Sigil version" content="0.8.5"/>
+-->
+<meta name="cover" content="x_cover.jpg" />
+<meta name="output encoding" content="utf-8" />
+<meta name="primary-writing-mode" content="horizontal-lr" />
+<!-- BEGIN INFORMATION ONLY 
+<meta name="Cover ThumbNail Image" content="Images/image00162.jpeg" />
+<meta name="Drm Ebookbase Book Id" content="0006015440779" />
+<meta name="ASIN" content="B08CVC4F3G" />
+<meta name="cdeType" content="EBOK" />
+<meta name="MetadataResourceURI" content="kindle:embed:0006" />
+<meta name="Creator-Build-Number" content="0" />
+<meta name="Compression-Upgraded" content="Source-Target:c1-c2 KT_Version:2.9 Build:0000-kdevbld" />
+<meta name="Ownership-Type_(hex)" content="00" />
+<meta name="Content-Language-Tag" content="zh" />
+<meta name="Metadata-Record-Offset" content="4294967295" />
+<meta name="Creator-Build-Tag" content="0721-dedaf5" />
+<meta name="Rental-Expiration-Time" content="0000000000000000" />
+<meta name="CDEContentKey" content="B08CVC4F3G" />
+<meta name="Creator-Major-Version" content="2" />
+<meta name="Updated_Title" content="理想国译丛043 资本主义的未来（比尔·盖茨年度书单推荐 一次对资本主义弊病的全面诊断 弥合撕裂不同地区、阶层和国家的鸿沟 从家庭、企业和政府多个层次提出治理之道 理想国出品）" />
+<meta name="StartOffset" content="4294967295" />
+<meta name="Font-Signature_(hex)" content="0300000010040108100000000000008000200000000000000000000000000000f8bbfdf001f101e901e501e74094409340984099409c409d40a642e042e142e242e348e048e1608b60826081608a0201cc014cef017dbf0150c6037e88037e89037e9a037e86" />
+<meta name="Embedded-Record-Count" content="7" />
+<meta name="Unknown_(407)_(hex)" content="0000000000000000" />
+<meta name="Creator-Minor-Version" content="9" />
+<meta name="HasFakeCover" content="0" />
+<meta name="Text-to-Speech-Disabled" content="0" />
+<meta name="Clipping-Limit" content="100" />
+<meta name="sample" content="0" />
+<meta name="547 (hex)" content="496e4d656d6f7279" />
+<meta name="Watermark_(hex)" content="6174763a6b696e3a323a6e35625a4157576c3742704278454b4437586c646f7231464136423166452f6d61726b597a664843662b496a785967417379422b30792b5266627530376a3677305474685569372b755743416f6e643852527a39497046552f5a5a7963482b3051583043716e4a4d49667843444f74616a79394f7a4a4b5138546749456a70526831552b39326253563673466244725950636273485a6f527538615a2b3759477a366e5964427a3133654f6467786d623034477a566b314a555a6531326531793a61307861493247346e4b5a43754c366c786858582b63357a5936383d" />
+<meta name="override-kindle-fonts" content="false" />
+<meta name="Tamper-Proof-Keys_(hex)" content="01000000d000000001940000000191000000019500000001960000000197" />
+<meta name="Unknown_(403)_(hex)" content="01" />
+<meta name="Creator-Software" content="201" />
+<meta name="Amazon_Creator_Info" content="dtc" />
+<meta name="Container_Id" content="4cZs" />
+END INFORMATION ONLY -->
+</metadata>
+<manifest>
+<item id="x_cover.xhtml" media-type="application/xhtml+xml" href="Text/cover_page.xhtml" />
+<item id="x_logo.xhtml" media-type="application/xhtml+xml" href="Text/part0000.xhtml" />
+<item id="x_shumingye.xhtml" media-type="application/xhtml+xml" href="Text/part0001.xhtml" />
+<item id="x_copyright.xhtml" media-type="application/xhtml+xml" href="Text/part0002.xhtml" />
+<item id="x_contents.xhtml" media-type="application/xhtml+xml" href="Text/part0003.xhtml" />
+<item id="x_preface1.xhtml" media-type="application/xhtml+xml" href="Text/part0004.xhtml" />
+<item id="x_preface2.xhtml" media-type="application/xhtml+xml" href="Text/part0005.xhtml" />
+<item id="x_preface3.xhtml" media-type="application/xhtml+xml" href="Text/part0006.xhtml" />
+<item id="x_chapter01.xhtml" media-type="application/xhtml+xml" href="Text/part0007.xhtml" />
+<item id="x_chapter02.xhtml" media-type="application/xhtml+xml" href="Text/part0008.xhtml" />
+<item id="x_chapter03.xhtml" media-type="application/xhtml+xml" href="Text/part0009.xhtml" />
+<item id="x_chapter04.xhtml" media-type="application/xhtml+xml" href="Text/part0010.xhtml" />
+<item id="x_chapter05.xhtml" media-type="application/xhtml+xml" href="Text/part0011.xhtml" />
+<item id="x_chapter06.xhtml" media-type="application/xhtml+xml" href="Text/part0012.xhtml" />
+<item id="x_chapter07.xhtml" media-type="application/xhtml+xml" href="Text/part0013.xhtml" />
+<item id="x_chapter08.xhtml" media-type="application/xhtml+xml" href="Text/part0014.xhtml" />
+<item id="x_chapter09.xhtml" media-type="application/xhtml+xml" href="Text/part0015.xhtml" />
+<item id="x_chapter10.xhtml" media-type="application/xhtml+xml" href="Text/part0016.xhtml" />
+<item id="x_chapter11.xhtml" media-type="application/xhtml+xml" href="Text/part0017.xhtml" />
+<item id="x_chapter12.xhtml" media-type="application/xhtml+xml" href="Text/part0018.xhtml" />
+<item id="x_chapter13.xhtml" media-type="application/xhtml+xml" href="Text/part0019.xhtml" />
+<item id="x_xuanchuanye.xhtml" media-type="application/xhtml+xml" href="Text/part0020.xhtml" />
+<item id="x_fengdi.xhtml" media-type="application/xhtml+xml" href="Text/part0021.xhtml" />
+<item id="item23" media-type="text/css" href="Styles/style0001.css" />
+<item id="item24" media-type="image/jpeg" href="Images/image00156.jpeg" />
+<item id="item25" media-type="image/jpeg" href="Images/image00157.jpeg" />
+<item id="item26" media-type="image/jpeg" href="Images/image00158.jpeg" />
+<item id="item27" media-type="image/jpeg" href="Images/image00159.jpeg" />
+<item id="x_cover.jpg" media-type="image/jpeg" href="Images/cover00160.jpeg" />
+<item id="ncx" media-type="application/x-dtbncx+xml" href="toc.ncx" />
+</manifest>
+<spine toc="ncx">
+<itemref idref="x_cover.xhtml" linear="no"/>
+<itemref idref="x_logo.xhtml"/>
+<itemref idref="x_shumingye.xhtml"/>
+<itemref idref="x_copyright.xhtml"/>
+<itemref idref="x_contents.xhtml"/>
+<itemref idref="x_preface1.xhtml"/>
+<itemref idref="x_preface2.xhtml"/>
+<itemref idref="x_preface3.xhtml"/>
+<itemref idref="x_chapter01.xhtml"/>
+<itemref idref="x_chapter02.xhtml"/>
+<itemref idref="x_chapter03.xhtml"/>
+<itemref idref="x_chapter04.xhtml"/>
+<itemref idref="x_chapter05.xhtml"/>
+<itemref idref="x_chapter06.xhtml"/>
+<itemref idref="x_chapter07.xhtml"/>
+<itemref idref="x_chapter08.xhtml"/>
+<itemref idref="x_chapter09.xhtml"/>
+<itemref idref="x_chapter10.xhtml"/>
+<itemref idref="x_chapter11.xhtml"/>
+<itemref idref="x_chapter12.xhtml"/>
+<itemref idref="x_chapter13.xhtml"/>
+<itemref idref="x_xuanchuanye.xhtml"/>
+<itemref idref="x_fengdi.xhtml"/>
+</spine>
+<tours>
+</tours>
+<guide>
+<reference type="toc" title="contents" href="Text/part0003.xhtml" />
+<reference type="cover" title="Cover" href="Text/cover_page.xhtml" />
+</guide>
+</package>

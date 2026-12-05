@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>战争、枪炮与选票(理想国译丛22 )（讨论“选票”与权力、族群政治和暴力冲突的关联）</dc:title>
+<dc:language>en</dc:language>
+<dc:identifier id="uid">0</dc:identifier>
+<dc:creator>[英]保罗•科利尔</dc:creator>
+<dc:publisher>南京大学出版社</dc:publisher>
+<dc:date opf:event="publication">2017-12-01</dc:date>
+<meta name="cover" content="cover_img" />
+<meta name="output encoding" content="utf-8" />
+<!-- BEGIN INFORMATION ONLY 
+<meta name="Cover ThumbNail Image" content="Images/image00119.jpeg" />
+<meta name="ASIN" content="B07893TWQ3" />
+<meta name="HasFakeCover" content="0" />
+<meta name="16777218 (hex)" content="556c74696d617465" />
+<meta name="Updated_Title" content="战争、枪炮与选票(理想国译丛22 )（讨论“选票”与权力、族群政治和暴力冲突的关联）" />
+<meta name="cdeType" content="EBOK" />
+<meta name="16777217 (hex)" content="65436f72652076302e392e382e363932205b20687474703a2f2f7777772e657075626f722e636f6d2f65636f72652e68746d6c205d" />
+<meta name="Content-Language-Tag" content="zh" />
+<meta name="16777220 (hex)" content="687474703a2f2f7777772e657075626f722e636f6d" />
+<meta name="MetadataResourceURI" content="kindle:embed:0001" />
+<meta name="16777219 (hex)" content="457075626f72" />
+END INFORMATION ONLY -->
+</metadata>
+<manifest>
+<item id="item0" media-type="application/xhtml+xml" href="Text/cover_page.xhtml" />
+<item id="item1" media-type="application/xhtml+xml" href="Text/part0000.xhtml" />
+<item id="item2" media-type="application/xhtml+xml" href="Text/part0001.xhtml" />
+<item id="item3" media-type="application/xhtml+xml" href="Text/part0002.xhtml" />
+<item id="item4" media-type="application/xhtml+xml" href="Text/part0003.xhtml" />
+<item id="item5" media-type="application/xhtml+xml" href="Text/part0004.xhtml" />
+<item id="item6" media-type="application/xhtml+xml" href="Text/part0005.xhtml" />
+<item id="item7" media-type="application/xhtml+xml" href="Text/part0006.xhtml" />
+<item id="item8" media-type="application/xhtml+xml" href="Text/part0007.xhtml" />
+<item id="item9" media-type="application/xhtml+xml" href="Text/part0008.xhtml" />
+<item id="item10" media-type="application/xhtml+xml" href="Text/part0009.xhtml" />
+<item id="item11" media-type="application/xhtml+xml" href="Text/part0010.xhtml" />
+<item id="item12" media-type="application/xhtml+xml" href="Text/part0011.xhtml" />
+<item id="item13" media-type="application/xhtml+xml" href="Text/part0012.xhtml" />
+<item id="item14" media-type="application/xhtml+xml" href="Text/part0013.xhtml" />
+<item id="item15" media-type="application/xhtml+xml" href="Text/part0014.xhtml" />
+<item id="item16" media-type="application/xhtml+xml" href="Text/part0015.xhtml" />
+<item id="item17" media-type="application/xhtml+xml" href="Text/part0016.xhtml" />
+<item id="item18" media-type="application/xhtml+xml" href="Text/part0017.xhtml" />
+<item id="item19" media-type="application/xhtml+xml" href="Text/part0018.xhtml" />
+<item id="item20" media-type="application/xhtml+xml" href="Text/part0019.xhtml" />
+<item id="item21" media-type="application/xhtml+xml" href="Text/part0020.xhtml" />
+<item id="item22" media-type="application/xhtml+xml" href="Text/part0021.xhtml" />
+<item id="item23" media-type="application/xhtml+xml" href="Text/part0022.xhtml" />
+<item id="item24" media-type="application/xhtml+xml" href="Text/part0023.xhtml" />
+<item id="item25" media-type="application/xhtml+xml" href="Text/part0024.xhtml" />
+<item id="item26" media-type="application/xhtml+xml" href="Text/part0025.xhtml" />
+<item id="item27" media-type="text/css" href="Styles/style0001.css" />
+<item id="cover_img" media-type="image/jpeg" href="Images/cover00118.jpeg" />
+<item id="item29" media-type="image/jpeg" href="Images/image00120.jpeg" />
+<item id="item30" media-type="image/jpeg" href="Images/image00121.jpeg" />
+<item id="item31" media-type="image/jpeg" href="Images/image00122.jpeg" />
+<item id="item32" media-type="image/jpeg" href="Images/image00123.jpeg" />
+<item id="item33" media-type="image/jpeg" href="Images/image00124.jpeg" />
+<item id="item34" media-type="image/jpeg" href="Images/image00125.jpeg" />
+<item id="ncx" media-type="application/x-dtbncx+xml" href="toc.ncx" />
+</manifest>
+<spine toc="ncx">
+<itemref idref="item0" linear="no"/>
+<itemref idref="item1"/>
+<itemref idref="item2"/>
+<itemref idref="item3"/>
+<itemref idref="item4"/>
+<itemref idref="item5"/>
+<itemref idref="item6"/>
+<itemref idref="item7"/>
+<itemref idref="item8"/>
+<itemref idref="item9"/>
+<itemref idref="item10"/>
+<itemref idref="item11"/>
+<itemref idref="item12"/>
+<itemref idref="item13"/>
+<itemref idref="item14"/>
+<itemref idref="item15"/>
+<itemref idref="item16"/>
+<itemref idref="item17"/>
+<itemref idref="item18"/>
+<itemref idref="item19"/>
+<itemref idref="item20"/>
+<itemref idref="item21"/>
+<itemref idref="item22"/>
+<itemref idref="item23"/>
+<itemref idref="item24"/>
+<itemref idref="item25"/>
+<itemref idref="item26"/>
+</spine>
+<tours>
+</tours>
+<guide>
+<reference type="toc" title="目录" href="Text/part0006.xhtml#aid-71" />
+<reference type="cover" title="Cover" href="Text/cover_page.xhtml" />
+</guide>
+</package>

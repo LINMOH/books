@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1114112</integer>
+	<key>BKDisplayName</key>
+	<string>绕远路的雏偶 - 米泽穗信</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586876</integer>
+	<key>artistName</key>
+	<string>米泽穗信</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8BD385FDEE49646C1077D78F6DBF64A4</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>D9F2C953F23C9744A24C30A221C5A1F9</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「冰菓」事件之后，差点废社的古籍研究社终于步上正轨——
+和谜团共同度过的一年四季中，四人的内心都起了某种变化……
+节能少年奉太郎依然劳碌，被好奇宝宝千反田牵着鼻子走；
+里志始终对自己的心意采取保留态度，继续着和摩耶花难以说清的关系。
+自动演奏的钢琴、神龙见首不见尾的「女郎蜘蛛社」、
+温泉乡的上吊人影、消失的情人节巧克力、千反田生气之谜、
+以及在重头戏传统祭典「真人雏偶祭」中，一场匪夷所思的意外……
+从炎炎夏日一直到樱花盛开，古籍研究社四位社员持续迎击人生与谜团！
+
+古籍研究社闪闪发光、青春无敌的成长轨迹——
+这次，灰黑色的人生可有转变成玫瑰色的机会？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>绕远路的雏偶</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:56Z</date>
+</dict>
+</plist>

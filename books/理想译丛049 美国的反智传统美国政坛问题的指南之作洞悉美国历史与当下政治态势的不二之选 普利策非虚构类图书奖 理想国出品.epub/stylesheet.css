@@ -1,0 +1,250 @@
+.calibre {
+    display: block;
+    font-size: 1em;
+    line-height: 1.618em;
+    padding-left: 0;
+    padding-right: 0;
+    text-align: justify;
+    margin: 0 5pt
+    }
+.calibre1 {
+    color: gray;
+    display: block;
+    height: 2px;
+    border: currentColor inset 1px;
+    margin: 0.5em auto
+    }
+.calibre2 {
+    display: block
+    }
+.calibre3 {
+    display: block;
+    font-size: 1em;
+    line-height: 1.618em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre4 {
+    color: #00C
+    }
+.calibre5 {
+    display: block;
+    text-indent: 2em;
+    margin: 0
+    }
+.heiti {
+    font-family: "MYing Hei S", Hei, "黑体"
+    }
+.kindle-cn-bodycontent-div-alone {
+    display: block;
+    margin-bottom: 1em;
+    margin-top: 1em;
+    text-align: center;
+    width: 100%
+    }
+.kindle-cn-bodycontent-image-alone {
+    height: auto;
+    width: 100%
+    }
+.kindle-cn-bold {
+    font-weight: bold
+    }
+.kindle-cn-copyright-text {
+    display: block;
+    line-height: 1.618em;
+    text-indent: 2em;
+    margin: 0
+    }
+.kindle-cn-copyright-text1 {
+    display: block;
+    line-height: 1.618em;
+    text-indent: 0;
+    margin: 0
+    }
+.kindle-cn-copyright-text2 {
+    display: block;
+    text-indent: 2em;
+    margin: 0 0 1em
+    }
+.kindle-cn-heading {
+    display: block;
+    font-size: 1.375em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: left;
+    margin: 5% 0 20%
+    }
+.kindle-cn-heading1 {
+    display: block;
+    font-size: 1.125em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: right;
+    margin: 30% 20% 1.6em auto
+    }
+.kindle-cn-heading1-l {
+    display: block;
+    font-size: 1.125em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 5% 0 0
+    }
+.kindle-cn-heading1-l1 {
+    display: block;
+    font-size: 1.375em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0.6em 0 0
+    }
+.kindle-cn-heading1-l2 {
+    display: block;
+    font-size: 1.375em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 5% 0 20%
+    }
+.kindle-cn-heading2 {
+    display: block;
+    font-size: 1.5em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: right;
+    margin: 0.67em 20% 0.67em 0
+    }
+.kindle-cn-heading2-l {
+    display: block;
+    font-size: 1.375em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0.6em 0 20%
+    }
+.kindle-cn-heading3 {
+    display: block;
+    font-size: 1.125em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 1.5em 0 1.2em
+    }
+.kindle-cn-heading4-c {
+    display: block;
+    font-size: 1.125em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 1.5em 0 1.2em
+    }
+.kindle-cn-inline-image {
+    height: 1.5em;
+    vertical-align: middle;
+    width: auto
+    }
+.kindle-cn-italic {
+    font-style: italic
+    }
+.kindle-cn-kai {
+    display: block;
+    font-family: STKai, "MKai PRC", Kai, "楷体";
+    text-indent: 2em;
+    margin: 0
+    }
+.kindle-cn-kai-first {
+    display: block;
+    font-family: STKai, "MKai PRC", Kai, "楷体";
+    text-indent: 2em;
+    margin: 1em 0 0 2em
+    }
+.kindle-cn-kai-last {
+    display: block;
+    font-family: STKai, "MKai PRC", Kai, "楷体";
+    text-indent: 2em;
+    margin: 0 0 1em 2em
+    }
+.kindle-cn-kai-only {
+    display: block;
+    font-family: STKai, "MKai PRC", Kai, "楷体";
+    text-indent: 2em;
+    margin: 1em 0 1em 2em
+    }
+.kindle-cn-kai-only1 {
+    display: block;
+    font-family: STKai, "MKai PRC", Kai, "楷体";
+    text-indent: 0;
+    margin: 1em 0 1em 2em
+    }
+.kindle-cn-kai-w {
+    display: block;
+    font-family: STKai, "MKai PRC", Kai, "楷体";
+    text-indent: 2em;
+    margin: 0 0 0 2em
+    }
+.kindle-cn-para-center {
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    text-indent: 0;
+    margin: 0
+    }
+.kindle-cn-para-center1 {
+    display: block;
+    font-weight: bold;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0 2em
+    }
+.kindle-cn-para-no-indent {
+    display: block;
+    text-indent: 0;
+    margin: 2em 0 20%
+    }
+.kindle-cn-para-no-indent-b {
+    display: block;
+    font-family: "MYing Hei S", Hei, "黑体";
+    text-indent: 0;
+    margin: 0 0 1em
+    }
+.kindle-cn-para-no-indent-b1 {
+    display: block;
+    font-family: "MYing Hei S", Hei, "黑体";
+    text-indent: 0;
+    margin: 10% 0 1em
+    }
+.kindle-cn-para-no-indent1 {
+    display: block;
+    text-indent: 0;
+    margin: 0
+    }
+.kindle-cn-para-right {
+    display: block;
+    text-align: right;
+    text-indent: 2em;
+    margin: 0
+    }
+.kindle-cn-toc-level {
+    display: block;
+    margin-left: 0
+    }
+.kindle-cn-toc-level1 {
+    display: block;
+    margin-left: 2em
+    }
+.kindle-cn-toc-title {
+    display: block;
+    font-size: 1.5em;
+    font-weight: bold;
+    letter-spacing: 1em;
+    line-height: 1.2;
+    margin-bottom: 0.5em;
+    text-align: center;
+    border-bottom: #000 dotted 1.5px
+    }
+.math-super {
+    font-size: 0.75em;
+    vertical-align: super
+    }
+.soujin {
+    display: block;
+    padding-left: 2.5em;
+    text-indent: -2.2em;
+    margin: 0
+    }

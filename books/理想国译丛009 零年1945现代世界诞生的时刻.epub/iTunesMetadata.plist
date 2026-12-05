@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2531328</integer>
+	<key>BKDisplayName</key>
+	<string>零年-[荷]伊恩·布鲁玛</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586831</integer>
+	<key>artistName</key>
+	<string>[荷]伊恩·布鲁玛(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>91F3E060ECF3C133E654494B550317D4</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00273.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>3F42653C2957134FF5C175FA021D3DCB</string>
+		<key>publisher-unique-id</key>
+		<string>457144882</string>
+		<key>unique-id</key>
+		<integer>1056083606786173276</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛009 · 零年：1945现代世界诞生的时刻</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:11Z</date>
+</dict>
+</plist>

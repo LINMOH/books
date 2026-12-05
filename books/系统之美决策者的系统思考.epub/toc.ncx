@@ -1,0 +1,471 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="3dbeca8e-a145-4714-96f6-b57f056e16ab" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (1.48.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>系统之美——决策者的系统思考</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="1">
+      <navLabel>
+        <text>前言</text>
+      </navLabel>
+      <content src="index_split_006.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="2">
+      <navLabel>
+        <text>引言 系统多棱镜</text>
+      </navLabel>
+      <content src="index_split_007.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="3">
+      <navLabel>
+        <text>无处不在的系统</text>
+      </navLabel>
+      <content src="index_split_008.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="4">
+      <navLabel>
+        <text>重塑系统，发现更大的世界</text>
+      </navLabel>
+      <content src="index_split_009.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="5">
+      <navLabel>
+        <text>找到属于你的系统之美</text>
+      </navLabel>
+      <content src="index_split_010.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="6">
+      <navLabel>
+        <text>第一部分 系统的结构和行为</text>
+      </navLabel>
+      <content src="index_split_011.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="7">
+      <navLabel>
+        <text>第1章 系统之基础</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos60904"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="8">
+      <navLabel>
+        <text>总体大于部分之和</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos61323"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_9" playOrder="9">
+      <navLabel>
+        <text>从关注要素到透视游戏规则</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos65174"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="10">
+      <navLabel>
+        <text>理解系统行为的动态性</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos78392"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_11" playOrder="11">
+      <navLabel>
+        <text>反馈：系统是如何运作的</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos96071"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_12" playOrder="12">
+      <navLabel>
+        <text>自动洄游的鱼：调节回路</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos100627"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_13" playOrder="13">
+      <navLabel>
+        <text>脱缰的野马：增强回路</text>
+      </navLabel>
+      <content src="index_split_011.html#filepos108763"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_14" playOrder="14">
+      <navLabel>
+        <text>第2章 系统大观园</text>
+      </navLabel>
+      <content src="index_split_012.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_15" playOrder="15">
+      <navLabel>
+        <text>单存量系统</text>
+      </navLabel>
+      <content src="index_split_012.html#filepos121013"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_16" playOrder="16">
+      <navLabel>
+        <text>双存量系统</text>
+      </navLabel>
+      <content src="index_split_012.html#filepos167435"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="17">
+      <navLabel>
+        <text>第二部分 系统思考与我们</text>
+      </navLabel>
+      <content src="index_split_013.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_18" playOrder="18">
+      <navLabel>
+        <text>第3章 系统之美：系统的3大特征</text>
+      </navLabel>
+      <content src="index_split_013.html#filepos194962"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_19" playOrder="19">
+      <navLabel>
+        <text>适应力</text>
+      </navLabel>
+      <content src="index_split_013.html#filepos196922"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_20" playOrder="20">
+      <navLabel>
+        <text>自组织</text>
+      </navLabel>
+      <content src="index_split_013.html#filepos205862"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_21" playOrder="21">
+      <navLabel>
+        <text>层次性</text>
+      </navLabel>
+      <content src="index_split_013.html#filepos212837"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_22" playOrder="22">
+      <navLabel>
+        <text>第4章 系统之奇：系统的6大障碍</text>
+      </navLabel>
+      <content src="index_split_014.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_23" playOrder="23">
+      <navLabel>
+        <text>别被表象所迷惑</text>
+      </navLabel>
+      <content src="index_split_014.html#filepos227890"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_24" playOrder="24">
+      <navLabel>
+        <text>在非线性的世界里，不要用线性的思维模式</text>
+      </navLabel>
+      <content src="index_split_014.html#filepos237273"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_25" playOrder="25">
+      <navLabel>
+        <text>恰当地划定边界</text>
+      </navLabel>
+      <content src="index_split_014.html#filepos248042"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_26" playOrder="26">
+      <navLabel>
+        <text>看清各种限制因素</text>
+      </navLabel>
+      <content src="index_split_014.html#filepos261223"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_27" playOrder="27">
+      <navLabel>
+        <text>无所不在的时间延迟</text>
+      </navLabel>
+      <content src="index_split_014.html#filepos270962"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_28" playOrder="28">
+      <navLabel>
+        <text>有限理性</text>
+      </navLabel>
+      <content src="index_split_014.html#filepos276275"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_29" playOrder="29">
+      <navLabel>
+        <text>第5章 系统之危与机：系统的8大陷阱与对策</text>
+      </navLabel>
+      <content src="index_split_015.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_30" playOrder="30">
+      <navLabel>
+        <text>政策阻力：治标不治本</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos294179"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_31" playOrder="31">
+      <navLabel>
+        <text>公地悲剧</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos306371"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_32" playOrder="32">
+      <navLabel>
+        <text>目标侵蚀</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos319532"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_33" playOrder="33">
+      <navLabel>
+        <text>竞争升级</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos325726"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_34" playOrder="34">
+      <navLabel>
+        <text>富者愈富：竞争排斥</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos333995"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_35" playOrder="35">
+      <navLabel>
+        <text>转嫁负担：上瘾</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos344825"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_36" playOrder="36">
+      <navLabel>
+        <text>规避规则</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos359161"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_37" playOrder="37">
+      <navLabel>
+        <text>目标错位</text>
+      </navLabel>
+      <content src="index_split_015.html#filepos364410"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_38" playOrder="38">
+      <navLabel>
+        <text>第三部分 改变系统</text>
+      </navLabel>
+      <content src="index_split_016.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_39" playOrder="39">
+      <navLabel>
+        <text>第6章 系统之杠杆点：系统的12大变革方式</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos376212"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_40" playOrder="40">
+      <navLabel>
+        <text>12.数字：包括各种常数和参数</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos382742"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_41" playOrder="41">
+      <navLabel>
+        <text>11.缓冲器：比流量力量更大、更稳定的存量</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos388688"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_42" playOrder="42">
+      <navLabel>
+        <text>10.存量—流量结构：实体系统及其交叉节点</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos390861"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_43" playOrder="43">
+      <navLabel>
+        <text>9.时间延迟：系统对变化做出反应的速度</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos393266"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_44" playOrder="44">
+      <navLabel>
+        <text>8.调节回路：试图修正外界影响的反馈力量</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos397358"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_45" playOrder="45">
+      <navLabel>
+        <text>7.增强回路：驱动收益增长的反馈力量</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos403862"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_46" playOrder="46">
+      <navLabel>
+        <text>6.信息流：谁能获得信息的结构</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos408184"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_47" playOrder="47">
+      <navLabel>
+        <text>5.系统规则：激励、惩罚和限制条件</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos411616"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_48" playOrder="48">
+      <navLabel>
+        <text>4.自组织：系统结构增加、变化或进化的力量</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos414355"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_49" playOrder="49">
+      <navLabel>
+        <text>3.目标：系统的目的或功能</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos420275"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_50" playOrder="50">
+      <navLabel>
+        <text>2.社会范式：决定系统之所以为系统的心智模式</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos424649"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_51" playOrder="51">
+      <navLabel>
+        <text>1.超越范式</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos429902"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_52" playOrder="52">
+      <navLabel>
+        <text>进入谦卑的“空”</text>
+      </navLabel>
+      <content src="index_split_016.html#filepos432097"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_53" playOrder="53">
+      <navLabel>
+        <text>第7章 与系统共舞：系统的15大生存法则</text>
+      </navLabel>
+      <content src="index_split_017.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_54" playOrder="54">
+      <navLabel>
+        <text>跟上系统的节拍</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos443403"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_55" playOrder="55">
+      <navLabel>
+        <text>把你的心智模式展现在阳光下</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos447057"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_56" playOrder="56">
+      <navLabel>
+        <text>相信、尊重并分享信息</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos449883"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_57" playOrder="57">
+      <navLabel>
+        <text>谨慎地使用语言，并用系统的概念去丰富语言</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos452617"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_58" playOrder="58">
+      <navLabel>
+        <text>关注重要的，而不只是容易衡量的</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos457143"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_59" playOrder="59">
+      <navLabel>
+        <text>为反馈系统制定带有反馈功能的政策</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos460847"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_60" playOrder="60">
+      <navLabel>
+        <text>追求整体利益</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos464295"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_61" playOrder="61">
+      <navLabel>
+        <text>聆听系统的智慧</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos465009"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_62" playOrder="62">
+      <navLabel>
+        <text>界定系统的职责</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos466549"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_63" playOrder="63">
+      <navLabel>
+        <text>保持谦逊，做一名学习者</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos470493"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_64" playOrder="64">
+      <navLabel>
+        <text>庆祝复杂性</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos473524"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_65" playOrder="65">
+      <navLabel>
+        <text>扩展时间的范围</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos475626"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_66" playOrder="66">
+      <navLabel>
+        <text>打破各种清规戒律</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos478345"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_67" playOrder="67">
+      <navLabel>
+        <text>扩大关切的范围</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos479772"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_68" playOrder="68">
+      <navLabel>
+        <text>不要降低“善”的标准</text>
+      </navLabel>
+      <content src="index_split_017.html#filepos481189"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_69" playOrder="69">
+      <navLabel>
+        <text>附录</text>
+      </navLabel>
+      <content src="index_split_018.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_70" playOrder="70">
+      <navLabel>
+        <text>系统术语表</text>
+      </navLabel>
+      <content src="index_split_018.html#filepos484282"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_71" playOrder="71">
+      <navLabel>
+        <text>系统原理概要</text>
+      </navLabel>
+      <content src="index_split_019.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_72" playOrder="72">
+      <navLabel>
+        <text>常见的系统陷阱与对策</text>
+      </navLabel>
+      <content src="index_split_020.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_73" playOrder="73">
+      <navLabel>
+        <text>采取干预措施的杠杆点</text>
+      </navLabel>
+      <content src="index_split_021.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_74" playOrder="74">
+      <navLabel>
+        <text>系统世界的生存法则</text>
+      </navLabel>
+      <content src="index_split_022.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_75" playOrder="75">
+      <navLabel>
+        <text>模型公式</text>
+      </navLabel>
+      <content src="index_split_023.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_76" playOrder="76">
+      <navLabel>
+        <text>译者后记</text>
+      </navLabel>
+      <content src="index_split_024.html"/>
+    </navPoint>
+  </navMap>
+</ncx>

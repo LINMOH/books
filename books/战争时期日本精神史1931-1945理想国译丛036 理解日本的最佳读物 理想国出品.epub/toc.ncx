@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="a7543298-e7a5-47bb-966c-c343dd79a7be" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (2.40.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>战争时期日本精神史：1931-1945（理想国译丛036 理解日本的最佳读物 理想国出品）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html#2RHM0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html#3Q280-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>导读 异端之必要</text>
+      </navLabel>
+      <content src="text/part0005.html#4OIQ0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>一 向1931年至1945年的日本趋近</text>
+      </navLabel>
+      <content src="text/part0006.html#5N3C0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>二 关于转向</text>
+      </navLabel>
+      <content src="text/part0007.html#6LJU0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="6">
+      <navLabel>
+        <text>三 锁国</text>
+      </navLabel>
+      <content src="text/part0008.html#7K4G0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>四 关于国体</text>
+      </navLabel>
+      <content src="text/part0009.html#8IL20-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_9" playOrder="8">
+      <navLabel>
+        <text>五 大亚细亚</text>
+      </navLabel>
+      <content src="text/part0010.html#9H5K0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="9">
+      <navLabel>
+        <text>六 非转向的形式</text>
+      </navLabel>
+      <content src="text/part0011.html#AFM60-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_11" playOrder="10">
+      <navLabel>
+        <text>七 日本之中的朝鲜</text>
+      </navLabel>
+      <content src="text/part0012.html#BE6O0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_12" playOrder="11">
+      <navLabel>
+        <text>八 以“非斯大林化”为目标</text>
+      </navLabel>
+      <content src="text/part0013.html#CCNA0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_13" playOrder="12">
+      <navLabel>
+        <text>九 玉碎的思想</text>
+      </navLabel>
+      <content src="text/part0014.html#DB7S0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_14" playOrder="13">
+      <navLabel>
+        <text>十 战争时期的日常生活</text>
+      </navLabel>
+      <content src="text/part0015.html#E9OE0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_15" playOrder="14">
+      <navLabel>
+        <text>十一 原子弹的牺牲者</text>
+      </navLabel>
+      <content src="text/part0016.html#F8900-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_16" playOrder="15">
+      <navLabel>
+        <text>十二 战争的终结</text>
+      </navLabel>
+      <content src="text/part0017.html#G6PI0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="16">
+      <navLabel>
+        <text>十三 回顾</text>
+      </navLabel>
+      <content src="text/part0018.html#H5A40-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_18" playOrder="17">
+      <navLabel>
+        <text>后记</text>
+      </navLabel>
+      <content src="text/part0019.html#I3QM0-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_19" playOrder="18">
+      <navLabel>
+        <text>参考书目</text>
+      </navLabel>
+      <content src="text/part0020.html#J2B80-5e5307ac943548ad8c6d9d1e649509a0"/>
+    </navPoint>
+  </navMap>
+</ncx>

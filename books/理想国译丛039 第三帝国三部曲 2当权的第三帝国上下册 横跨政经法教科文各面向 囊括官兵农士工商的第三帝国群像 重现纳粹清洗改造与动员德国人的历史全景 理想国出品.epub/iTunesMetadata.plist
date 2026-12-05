@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>10031104</integer>
+	<key>BKDisplayName</key>
+	<string>当权的第三帝国-[英]理查德·埃文斯</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586825</integer>
+	<key>artistName</key>
+	<string>理查德·J.埃文斯</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8E87B667F0E45DC7F76B95519BC02AB2</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00719.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CE38BB60B209B139351A72C0CE721124</string>
+		<key>publisher-unique-id</key>
+		<string>3180700823</string>
+		<key>unique-id</key>
+		<integer>-7683986841913099206</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛039 第三帝国三部曲 2：当权的第三帝国（上下册 横跨政经法教科文各面向 囊括官兵农士工商的第三帝国群像 重现纳粹清洗、改造与动员德国人的历史全景 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:05Z</date>
+</dict>
+</plist>

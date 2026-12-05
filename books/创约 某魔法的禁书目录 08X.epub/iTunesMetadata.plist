@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>8028160</integer>
+	<key>BKDisplayName</key>
+	<string>创约 某魔法的禁书目录 08X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586850</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F0108B1B8D853A7B4362C69931BF5566</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/GT08_Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>AC4C6A287D03A1F344979EF0A92E31C4</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:2cd10607-830c-47bf-83d0-6ff239440264</string>
+		<key>unique-id</key>
+		<integer>855729171956490708</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;学园都市、「桥架结社」、亚雷斯塔。在众多超常的敌人面前，上条将如何行动？！&lt;/p&gt;
+&lt;p&gt;由于稀里糊涂地包庇起了「恶意的化身」——原本身为敌人的安娜，上条不出所料地陷入了前所未有的危机之中。拦在他面前的，是三个极为强大的「威胁」。&lt;/p&gt;
+&lt;p&gt;「桥架结社」的对超绝者专攻刺客——姆特·底比斯。新任统括理事长——</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 08X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:30Z</date>
+</dict>
+</plist>

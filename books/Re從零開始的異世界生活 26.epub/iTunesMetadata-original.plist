@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>長月達平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>16DE3A843141846C4F7AE3C3E1DC5F3D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F226C080CDABEF76A0C7887D8E5C2D89</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>黑暗奇幻</string>
+	<key>itemName</key>
+	<string>Re：從零開始的異世界生活 26</string>
+	<key>playlistName</key>
+	<string>Re：從零開始的異世界生活 26</string>
+	<key>releaseDate</key>
+	<string>2022-07-27T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>長月達平</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

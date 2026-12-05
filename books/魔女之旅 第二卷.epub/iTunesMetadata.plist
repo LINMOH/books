@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5304320</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第二卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586840</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>2F2DAE1A604444AD6D5061040052E39B</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/104434.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0995E390CF144EB68FFA510E900FAF5D</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:d2dd36bf-e44b-11ef-b3d4-9bdebba2b081</string>
+		<key>unique-id</key>
+		<integer>-1079093152738289771</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「…… 接下来会是什么国家呢？」
+
+某个地方有个魔女，她的名字是伊蕾娜。
+身为旅人，她旅行了很久很久。
+寻求最强武器的村民们、逃离婚礼的公主、穿着怪异的男人、烦恼的服装设计师、雪国中的可怜少女、寻找父亲遗产的赌徒、无法说谎国度的国王、制作危险炸弹的技师、流浪的猎人们、魅惑众生的猫神大人……
+造访各式各样的国家，她一再与形形色色的人们相遇、离别，以及在意料之外时与故人重逢。
+为了崭新的离别与邂逅，魔女之旅仍会继续下去。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第二卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:20Z</date>
+</dict>
+</plist>

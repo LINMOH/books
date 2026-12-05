@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7262208</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女孩 6 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586871</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F0083ABBE0D7BFE4DB0C3F0B7CC3A344</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>C0E9DDF3D3516DD26FF117D44FB5CC66</string>
+		<key>unique-id</key>
+		<integer>-4545858309561684526</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>本年度将拆除樱花庄——无法认同理事会决议的我们这些住宿生，决定在校内举办撤回决议的联署活动。在这期间，我们得知宿舍将拆除的真正原因出在真白身上。只要真白离开宿舍，樱花庄就得以幸存。但是，怎么可能这么做!?
+相对于拼了命联署的我们，龙之介则表示绝对不可能成功而不肯帮忙。而我的游戏企划最终评审，以及七海的甄试结果也终于要发表了。还有即将到来的毕业典礼，我们究竟能不能以笑容欢送美咲学姐和仁学长呢——!?
+由变态、天才与凡人所交织出的青春学园恋爱喜剧，即将掀起波澜万丈的第6集</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 6</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:51Z</date>
+</dict>
+</plist>

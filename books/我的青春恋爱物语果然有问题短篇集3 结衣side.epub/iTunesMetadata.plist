@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5185536</integer>
+	<key>BKDisplayName</key>
+	<string>我的青春恋爱物语果然有问题。短篇集3 结衣side - 渡航</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586844</integer>
+	<key>artistName</key>
+	<string>渡航</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>C56323BB3AAA19B4CEC65265A1689461</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>1DC756DE1A8DA65D23AF007E467EC654</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:63adf839-bed4-41a5-9b05-76f5defd5688</string>
+		<key>unique-id</key>
+		<integer>-2172867762560643609</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>我的青春恋爱物语果然有问题。短篇集3 结衣side</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:24Z</date>
+</dict>
+</plist>

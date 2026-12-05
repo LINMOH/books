@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="1071744802" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>奥斯曼帝国的衰亡：一战中东，1914—1920</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>导读 作为“圣战”的第一次世界大战</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#a006"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>地图列表</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#a010"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>专有名词</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#a011"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>前言</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#a012"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第一章 一场革命，三次战争：1908—1913年</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#a013"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第二章 一战前的和平</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#a014"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第三章 全球动员参战</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#a015"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第四章 揭幕战：巴士拉、亚丁、埃及与地中海东部</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#a016"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第五章 发动圣战：奥斯曼帝国在高加索与西奈的战役</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#a017"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第六章 突袭达达尼尔海峡</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#a018"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第七章 亚美尼亚大屠杀</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#a019"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第八章 奥斯曼军在加里波利的胜利</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#a020"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第九章 入侵美索不达米亚</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#a021"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第十章 库特之围</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#a022"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>第十一章 阿拉伯起义</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#a023"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>第十二章 失势：巴格达、西奈半岛与耶路撒冷的陷落</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#a024"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>第十三章 从停战到停战</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#a025"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>小结 奥斯曼帝国的毁灭</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#a026"/>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#a027"/>
+    </navPoint>
+    <navPoint id="np_24" playOrder="24">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0027.xhtml#a028"/>
+    </navPoint>
+    <navPoint id="np_25" playOrder="25">
+    <navLabel>
+    <text>照片出处</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml#a029"/>
+    </navPoint>
+    <navPoint id="np_26" playOrder="26">
+    <navLabel>
+    <text>理想国译丛</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml"/>
+    </navPoint>
+    <navPoint id="np_27" playOrder="27">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

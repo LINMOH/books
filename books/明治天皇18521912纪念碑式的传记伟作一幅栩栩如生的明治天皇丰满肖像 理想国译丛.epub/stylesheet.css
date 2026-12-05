@@ -1,0 +1,128 @@
+.block {
+    display: block;
+    font-size: 1em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em 2em
+    }
+.calibre {
+    display: block;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    display: block;
+    font-size: 1em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }
+.calibre2 {
+    display: block
+    }
+.calibre3 {
+    display: block;
+    line-height: 1.2
+    }
+.calibre4 {
+    font-weight: bold
+    }
+.calibre5 {
+    display: block;
+    list-style-type: disc;
+    margin-bottom: 1em;
+    margin-right: 0;
+    margin-top: 1em
+    }
+.calibre6 {
+    display: list-item
+    }
+.calibre7 {
+    display: block;
+    font-size: 1.83333em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: left;
+    margin: 2em 0 2em 0%
+    }
+.calibre8 {
+    font-size: 0.75em;
+    line-height: normal;
+    vertical-align: super
+    }
+.calibre9 {
+    color: gray;
+    display: block;
+    height: 2px;
+    margin: 0.5em auto;
+    border: currentColor inset 1px
+    }
+.calibre10 {
+    font-style: italic
+    }
+.center {
+    display: block;
+    font-size: 1em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0% 1em
+    }
+.fontsize {
+    font-size: 0.70588em
+    }
+.fontsize1 {
+    font-size: 0.75em
+    }
+.fontsize2 {
+    font-size: 0.77273em;
+    line-height: 1.2
+    }
+.front {
+    display: block;
+    font-size: 1.41667em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2em 0 1em 0%
+    }
+.i {
+    display: block;
+    width: 80%;
+    margin: 2em auto
+    }
+.i1 {
+    height: auto;
+    width: 100%;
+    margin: auto
+    }
+.imgl {
+    display: block;
+    font-size: 0.75em;
+    font-weight: bold;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0 1em
+    }
+.imz {
+    height: 96%;
+    text-align: center;
+    width: auto
+    }
+.inline {
+    height: 1.5em;
+    vertical-align: top;
+    width: auto
+    }
+.left {
+    display: block;
+    font-size: 0.75em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0% 1em 2em
+    }
+.note {
+    display: block;
+    font-size: 0.58333em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }

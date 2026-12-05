@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN" "http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta name="dtb:uid" content="9781786892683"/>
+<meta name="dtb:depth" content="1"/>
+<meta name="dtb:totalPageCount" content="309"/>
+<meta name="dtb:maxPageNumber" content="309"/>
+</head>
+<docTitle>
+<text>Notes on a Nervous Planet</text>
+</docTitle>
+<navMap>
+<navPoint id="D1" playOrder="1"><navLabel><text>Cover</text></navLabel><content src="000_Cover.xhtml"/></navPoint>
+<navPoint id="D2" playOrder="2"><navLabel><text>Title Page</text></navLabel><content src="003_Title.xhtml"/></navPoint>
+<navPoint id="D3" playOrder="3"><navLabel><text>Copyright</text></navLabel><content src="004_Copy.xhtml"/></navPoint>
+<navPoint id="D4" playOrder="4"><navLabel><text>Dedication</text></navLabel><content src="005_Dedi.xhtml"/></navPoint>
+<navPoint id="D5" playOrder="5"><navLabel><text>Contents</text></navLabel><content src="006_Contents.xhtml"/></navPoint>
+<navPoint id="D6" playOrder="6"><navLabel><text>1. A stressed-out mind in a stressed-out world</text></navLabel><content src="008_Part_01.xhtml"/></navPoint>
+<navPoint id="D7" playOrder="7"><navLabel><text>2. The big picture</text></navLabel><content src="024_Part_02.xhtml"/></navPoint>
+<navPoint id="D8" playOrder="8"><navLabel><text>3. A feeling is not your face</text></navLabel><content src="031_Part_03.xhtml"/></navPoint>
+<navPoint id="D9" playOrder="9"><navLabel><text>4. Notes on time</text></navLabel><content src="036_Part_04.xhtml"/></navPoint>
+<navPoint id="D10" playOrder="10"><navLabel><text>5. Life overload</text></navLabel><content src="042_Part_05.xhtml"/></navPoint>
+<navPoint id="D11" playOrder="11"><navLabel><text>6. Internet anxieties</text></navLabel><content src="047_Part_06.xhtml"/></navPoint>
+<navPoint id="D12" playOrder="12"><navLabel><text>7. Shock of the news</text></navLabel><content src="063_Part_07.xhtml"/></navPoint>
+<navPoint id="D13" playOrder="13"><navLabel><text>8. A small section on sleep</text></navLabel><content src="069_Part_08.xhtml"/></navPoint>
+<navPoint id="D14" playOrder="14"><navLabel><text>9. Priorities</text></navLabel><content src="072_Part_09.xhtml"/></navPoint>
+<navPoint id="D15" playOrder="15"><navLabel><text>10. Phone fears</text></navLabel><content src="076_Part_10.xhtml"/></navPoint>
+<navPoint id="D16" playOrder="16"><navLabel><text>11. The detective of despair</text></navLabel><content src="082_Part_11.xhtml"/></navPoint>
+<navPoint id="D17" playOrder="17"><navLabel><text>12. The thinking body</text></navLabel><content src="092_Part_12.xhtml"/></navPoint>
+<navPoint id="D18" playOrder="18"><navLabel><text>13. The end of reality</text></navLabel><content src="097_Part_13.xhtml"/></navPoint>
+<navPoint id="D19" playOrder="19"><navLabel><text>14. Wanting</text></navLabel><content src="102_Part_14.xhtml"/></navPoint>
+<navPoint id="D20" playOrder="20"><navLabel><text>15. Two lists about work</text></navLabel><content src="111_Part_15.xhtml"/></navPoint>
+<navPoint id="D21" playOrder="21"><navLabel><text>16. Shaping the future</text></navLabel><content src="114_Part_16.xhtml"/></navPoint>
+<navPoint id="D22" playOrder="22"><navLabel><text>17. The song of you</text></navLabel><content src="119_Part_17.xhtml"/></navPoint>
+<navPoint id="D23" playOrder="23"><navLabel><text>18. Everything you are is enough</text></navLabel><content src="130_Part_18.xhtml"/></navPoint>
+<navPoint id="D24" playOrder="24"><navLabel><text>People I&#x2019;d like to thank</text></navLabel><content src="138_Chapter_113.xhtml"/></navPoint>
+<navPoint id="D25" playOrder="25"><navLabel><text>Also by Matt Haig</text></navLabel><content src="002_Also.xhtml"/></navPoint>
+</navMap>
+</ncx>

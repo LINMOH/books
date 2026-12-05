@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F6EDC161D79623B3BF7526C5CD7599AB</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C3CF724BC6B05A338604499CBFD965FD</string>
+		<key>publisher-unique-id</key>
+		<string>48724004-f894-4c7e-a29c-5bfb9d8cd881</string>
+		<key>unique-id</key>
+		<integer>5288593304200264153</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活05</string>
+	<key>playlistName</key>
+	<string>Re：从零开始的异世界生活05</string>
+	<key>releaseDate</key>
+	<string>0101-01-01T00:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>长月达平</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

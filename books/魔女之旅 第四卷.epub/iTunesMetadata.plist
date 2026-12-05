@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3796992</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第四卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586842</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>9121581671259D1CB0FD78253A06E0CE</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/111654.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>FB74AEBAFDF0E905722E8EECC47D2A4C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:7d885391-e44c-11ef-af0e-f9ab727e887b</string>
+		<key>unique-id</key>
+		<integer>1715161261306925657</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「我也不会忘记你们。」
+
+某个地方有个正在旅行魔女，她的名字是伊蕾娜。
+她为了寻求前所未见的景色、偶然间的邂逅而不断旅行。
+这次她遇见的是笨手笨脚的女间谍、与黑发少女的回忆、吃下毒苹果的女人、名侦探、美食家与读书家、自称美少女考古学家、水乡泽国的魔法师、飞龙、冰封城镇的怪物、「蔷薇魔女」。
+还有，每当陷入沉睡便会失去所有记忆的神秘少女「艾姆妮西亚」。
+伊蕾娜将与这位少女同行前往「某个国家」。
+「等哭完了，就再继续旅行吧？」
+唯一的线索是艾姆妮西亚的日记。
+这段两人之旅的终焉究竟有着什么？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第四卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:22Z</date>
+</dict>
+</plist>

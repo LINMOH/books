@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[英]劳伦斯·里斯(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>828242E28CB19E060E0B6658EA7D044D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00224.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CFA2138EC2CED147D3AE194D0D2A4CBE</string>
+		<key>publisher-unique-id</key>
+		<string>2037648460</string>
+		<key>unique-id</key>
+		<integer>-1698657788719138202</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛017 · 奥斯维辛：一部历史</string>
+	<key>playlistName</key>
+	<string>理想国译丛017 · 奥斯维辛：一部历史</string>
+	<key>releaseDate</key>
+	<string>2016-09-12T16:00:00+00:00</string>
+</dict>
+</plist>

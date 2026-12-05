@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>827392</integer>
+	<key>BKDisplayName</key>
+	<string>战争、枪炮与选票-[英] 保罗·科利尔</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586828</integer>
+	<key>artistName</key>
+	<string>[英]保罗•科利尔</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>719682D37F42E93B2CEA0F968B11C26B</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00118.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>5A9D5F3868F9F488A22C6E2AE74021CB</string>
+		<key>publisher-unique-id</key>
+		<string>0</string>
+		<key>unique-id</key>
+		<integer>-3473083983811222033</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>战争、枪炮与选票(理想国译丛22 )（讨论“选票”与权力、族群政治和暴力冲突的关联）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:08Z</date>
+</dict>
+</plist>

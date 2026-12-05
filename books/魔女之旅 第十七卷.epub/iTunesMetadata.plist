@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2846720</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十七卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586841</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>D6D50AF4EED4D6BBCC9E8DF90750520C</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/164941.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>67EF38CCAABD8F373BB87F9DB208D2D7</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:86a1311a-e450-11ef-bd53-5fd35c134e1e</string>
+		<key>unique-id</key>
+		<integer>-161146039197695555</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「我觉得你很可疑，我说得对不对？」
+
+某个地方有一名魔女，她的名字叫做伊蕾娜。
+这次她难得停留在一座都市。
+在那里，伊蕾娜邂逅的人们有──
+喜欢灵异事件又怕生的少女、在幽灵宅邸遭到目击的神秘美女、高级餐厅的老板与特色太强烈的客人们、自称「魔法少女」横冲直撞的元气少女、刚出道成为歌手的淑女，以及剥夺他人记忆为非作歹的「胧之魔女」。
+伊蕾娜将挑战一连串事件，解开不可思议城市的谜团。
+电视动画好评播放中！旅行魔女笔下相遇与离别的故事。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十七卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:21Z</date>
+</dict>
+</plist>

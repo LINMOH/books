@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3698688</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 05X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586856</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1D39EB593D7485601E50453A1403A41D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>D56C649024E43E84645E320DA8040367</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:6576569f-1b68-4e88-b17b-4fb50aa91c10</string>
+		<key>unique-id</key>
+		<integer>-4231259258068491665</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;8月31日的学园都市。御坂美琴、</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 05X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:36Z</date>
+</dict>
+</plist>

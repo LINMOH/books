@@ -1,0 +1,62 @@
+@charset "UTF-8";
+
+/*Global Setting*/
+
+/*CSS Reset*/
+
+*{
+   margin:0;    
+   padding:0;   
+   border:onone;  
+}
+
+ul,ol{
+   list-style:none; 
+}
+
+a {
+   text-decoration:none; 
+}
+
+.zwa1{
+text-indent:2em;
+line-height:1.3em; 
+}
+
+.fm01{
+color:#000;
+text-shadow:0px 0px 5px #fff;
+margin-left:5px;
+}
+
+.fm02{
+border-radius:370px;
+text-align:center;
+width:350px;
+height:350px;
+border:#000 solid ;
+moz-box-shadow:0px 0px 5px #fff; -webkit-box-shadow:0px 0px 5px #fff; 
+}
+
+.ml01{
+font-weight:bold; 
+Max-Width:24em; 
+Margin:0 auto;
+}
+
+.c01{
+Max-Width:40em; 
+Margin:0 auto;
+font-weight:bolder;
+}
+.cover{
+	margin: 0em;
+	padding: 0em;
+	text-indent: 0em;
+	text-align: center;
+}
+.coverborder{
+	border-style: none;
+	border-color: #716F71;
+	border-width: 1px;
+}

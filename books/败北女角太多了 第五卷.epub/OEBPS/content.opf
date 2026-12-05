@@ -1,0 +1,93 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id">败北女角太多了！ 第五卷</dc:title>
+    <dc:creator id="id-2">雨森たきび</dc:creator>
+    <dc:identifier>calibre:19</dc:identifier>
+    <dc:identifier>uuid:8d7ccdc7-995a-481d-9d31-55ddf29dd682</dc:identifier>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:a533dade-7358-11ef-a1af-af0fb86b048e</dc:identifier>
+    <dc:source>https://www.wenku8.net/book/3057.htm</dc:source>
+    <dc:language>zh</dc:language>
+    <dc:contributor id="id-1">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:description>情人节即将到来。佳树要赠送手工巧克力的对象──竟然不是哥哥！？怎么会这样，还以为佳树一定…… 我为此心慌意乱，但文艺社成员个个冷漠以对。「你妹妹有喜欢的人了吧。」「一、一定是有男人了。」…… 这几个家伙，根本不明白事情多么严重。佳树才国二而已。本命巧克力什么的还太早了。采用烧盐的提议，我要潜入桃园国中调查──咦？我要变装成国中生吗？万一被佳树发现的话…… 呃，她大概会很高兴吧…… 超人气确定败北恋爱喜剧第 5 弹。兄控妹 × 妹控兄的明日究竟何在！？</dc:description>
+    <dc:publisher>小学馆</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#id" property="title-type">main</opf:meta>
+    <opf:meta refines="#id" property="file-as">败北女角太多了！ 第五卷</opf:meta>
+    <meta name="cover" content="imgCover.jpg"/>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-2" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-2" property="file-as">雨森たきび</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-3">败北女角太多了！</opf:meta>
+    <opf:meta refines="#id-3" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-3" property="group-position">5</opf:meta>
+  </metadata>
+  <manifest>
+    <item href="Text/Cover.xhtml" id="Cover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter0.xhtml" id="chapter0.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter1.xhtml" id="chapter1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter2.xhtml" id="chapter2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter3.xhtml" id="chapter3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter4.xhtml" id="chapter4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter5.xhtml" id="chapter5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter6.xhtml" id="chapter6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter7.xhtml" id="chapter7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter8.xhtml" id="chapter8.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter9.xhtml" id="chapter9.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter10.xhtml" id="chapter10.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter11.xhtml" id="chapter11.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter12.xhtml" id="chapter12.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter13.xhtml" id="chapter13.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter14.xhtml" id="chapter14.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter15.xhtml" id="chapter15.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter16.xhtml" id="chapter16.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter17.xhtml" id="chapter17.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Credits.xhtml" id="Credits.xhtml" media-type="application/xhtml+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncxuks" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/178577.jpg" id="img178577.jpg" media-type="image/jpeg"/>
+    <item href="Images/178578.jpg" id="img178578.jpg" media-type="image/jpeg"/>
+    <item href="Images/178579.jpg" id="img178579.jpg" media-type="image/jpeg"/>
+    <item href="Images/178580.jpg" id="img178580.jpg" media-type="image/jpeg"/>
+    <item href="Images/178581.jpg" id="img178581.jpg" media-type="image/jpeg"/>
+    <item href="Images/178582.jpg" id="img178582.jpg" media-type="image/jpeg"/>
+    <item href="Images/178583.jpg" id="img178583.jpg" media-type="image/jpeg"/>
+    <item href="Images/178584.jpg" id="img178584.jpg" media-type="image/jpeg"/>
+    <item href="Images/178585.jpg" id="img178585.jpg" media-type="image/jpeg"/>
+    <item href="Images/178586.jpg" id="img178586.jpg" media-type="image/jpeg"/>
+    <item href="Images/178587.jpg" id="img178587.jpg" media-type="image/jpeg"/>
+    <item href="Images/178588.jpg" id="img178588.jpg" media-type="image/jpeg"/>
+    <item href="Images/178589.jpg" id="img178589.jpg" media-type="image/jpeg"/>
+    <item href="Images/178590.jpg" id="img178590.jpg" media-type="image/jpeg"/>
+    <item href="Images/178591.jpg" id="img178591.jpg" media-type="image/jpeg"/>
+    <item href="Images/178592.jpg" id="img178592.jpg" media-type="image/jpeg"/>
+    <item href="Images/178593.jpg" id="img178593.jpg" media-type="image/jpeg"/>
+    <item href="Images/178594.jpg" id="img178594.jpg" media-type="image/jpeg"/>
+    <item href="Images/178595.jpg" id="img178595.jpg" media-type="image/jpeg"/>
+    <item href="Images/178596.jpg" id="img178596.jpg" media-type="image/jpeg"/>
+    <item href="Images/178597.jpg" id="img178597.jpg" media-type="image/jpeg"/>
+    <item href="Images/Cover.jpg" id="imgCover.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncxuks">
+    <itemref idref="Cover.xhtml"/>
+    <itemref idref="chapter0.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="chapter5.xhtml"/>
+    <itemref idref="chapter6.xhtml"/>
+    <itemref idref="chapter7.xhtml"/>
+    <itemref idref="chapter8.xhtml"/>
+    <itemref idref="chapter9.xhtml"/>
+    <itemref idref="chapter10.xhtml"/>
+    <itemref idref="chapter11.xhtml"/>
+    <itemref idref="chapter12.xhtml"/>
+    <itemref idref="chapter13.xhtml"/>
+    <itemref idref="chapter14.xhtml"/>
+    <itemref idref="chapter15.xhtml"/>
+    <itemref idref="chapter16.xhtml"/>
+    <itemref idref="chapter17.xhtml"/>
+    <itemref idref="Credits.xhtml"/>
+  </spine>
+</package>

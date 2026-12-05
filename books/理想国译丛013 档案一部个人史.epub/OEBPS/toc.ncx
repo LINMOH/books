@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta content="1431526504" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛013 · 档案：一部个人史</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>导读 出卖作为一种美德/梁文道</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#3Q281-ba8e26cf39784ac5a81deafac66a34a6"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>前言 罗密欧？</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#toc_id_3"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>第一章 序言报告</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#toc_id_4"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>第二章 驰赴柏林</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#toc_id_5"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>第三章 跨越围墙</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#9H5K1-ba8e26cf39784ac5a81deafac66a34a6"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第四章 IM“指导教授”？</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#toc_id_8"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第五章 IMV“米夏拉”</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#toc_id_9"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第六章 IM“舒尔特”</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#toc_id_10"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第七章 IMB“史密斯</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#toc_id_11"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第八章 IM“R太太”</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#toc_id_12"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第九章 波澜壮阔在波兰</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#toc_id_13"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第十章 禁止入境黑名单</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#toc_id_14"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第十一章 浮士德群像</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#toc_id_15"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第十二章 冷战终结</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#toc_id_16"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第十三章 档案效应</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#toc_id_17"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第十四章 英伦谍影</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#toc_id_18"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第十五章 档案封存</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#toc_id_19"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>修订后记</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#toc_id_20"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#MSDG1-ba8e26cf39784ac5a81deafac66a34a6"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#NQU21-ba8e26cf39784ac5a81deafac66a34a6"/>
+    </navPoint>
+  </navMap>
+</ncx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>周岭</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>193821F77D1808F5FC77CB49947EA426</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>A061F9B6CEB9E747BCC0BDF7FAF42E6D</string>
+		<key>publisher-unique-id</key>
+		<string>ca9ce2d1-15e3-4aeb-af92-a952c28a3f4e</string>
+		<key>unique-id</key>
+		<integer>2854703326283089985</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>认知觉醒：开启自我改变的原动力（当你认知觉醒，何惧焦虑迷茫！畅销书《反本能》作者卫蓝激赏力荐！）</string>
+	<key>playlistName</key>
+	<string>认知觉醒：开启自我改变的原动力（当你认知觉醒，何惧焦虑迷茫！畅销书《反本能》作者卫蓝激赏力荐！）</string>
+	<key>releaseDate</key>
+	<string>2020-08-31T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>周岭</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

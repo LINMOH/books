@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BD91BCB7B1602CB84FF0E21E0FA3D7FC</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>B7098BEA8F82484ADFB5EEE5C04E9EFB</string>
+		<key>unique-id</key>
+		<integer>-5257517250432055222</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 5</string>
+	<key>playlistName</key>
+	<string>樱花庄的宠物女孩 5</string>
+	<key>releaseDate</key>
+	<string>2011-12-04T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>鸭志田一</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

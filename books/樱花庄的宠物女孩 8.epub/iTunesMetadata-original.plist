@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>497D1F56A0296E4B3312D28BD6C766F8</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>B06C734DD91917EA7B0C0EC4440301B2</string>
+		<key>unique-id</key>
+		<integer>-5734081447357507606</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 8</string>
+	<key>playlistName</key>
+	<string>樱花庄的宠物女孩 8</string>
+	<key>releaseDate</key>
+	<string>2012-12-15T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>鸭志田一</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

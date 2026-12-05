@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>11358208</integer>
+	<key>BKDisplayName</key>
+	<string>果然我的青春恋爱喜剧搞错了。 4 - 渡航</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586847</integer>
+	<key>artistName</key>
+	<string>渡航</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>C4C3D0CE6664B447559A3F96C2971C78</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>7ADBFD56FA598ABA6E8792D91A00B698</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>果然我的青春恋爱喜剧搞错了。 4</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:27Z</date>
+</dict>
+</plist>

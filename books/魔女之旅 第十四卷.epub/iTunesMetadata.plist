@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2916352</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十四卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586842</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>0CEBE1CF914F8D80E020F5252F154701</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/147248.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8FD66159561E0B5C841DF9AF2226B674</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5afc7947-e44f-11ef-ba3f-87a826d517cc</string>
+		<key>unique-id</key>
+		<integer>-2570060976146865041</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「毕竟魔法师也是普通的人类。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+受到某本故事书的启发，她成为了旅人巡游世界。
+而她在这次的旅途中将会遇见……
+聚集在「旅人餐馆」中喜欢八卦的大人们、年轻的「星尘魔女」与她的师父、「演员之国」的居民、于自荒废复原的国家守护治安的「断罪者」女子、追查凶残杀人犯的懦弱「保安局」职员、创造了不眠之国的天才发明家「湖畔魔女」。
+伊蕾娜波澜壮阔的旅行将会继续下去。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十四卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:22Z</date>
+</dict>
+</plist>

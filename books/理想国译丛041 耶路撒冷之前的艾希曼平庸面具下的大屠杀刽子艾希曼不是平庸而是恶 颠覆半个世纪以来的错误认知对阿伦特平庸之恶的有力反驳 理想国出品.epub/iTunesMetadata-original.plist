@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[德]贝蒂娜·施汤内特</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>DA2281340B416D54599F78F2B75134E6</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00487.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>D9940387EFABDDDE3FF2D049360C2019</string>
+		<key>publisher-unique-id</key>
+		<string>3821369648</string>
+		<key>unique-id</key>
+		<integer>-5731372860145253670</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛041 耶路撒冷之前的艾希曼：平庸面具下的大屠杀刽子（艾希曼不是平庸，而是恶 颠覆半个世纪以来的错误认知，对阿伦特“平庸之恶”的有力反驳 理想国出品）</string>
+	<key>playlistName</key>
+	<string>理想国译丛041 耶路撒冷之前的艾希曼：平庸面具下的大屠杀刽子（艾希曼不是平庸，而是恶 颠覆半个世纪以来的错误认知，对阿伦特“平庸之恶”的有力反驳 理想国出品）</string>
+	<key>releaseDate</key>
+	<string>2020-03-31 16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>周全</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

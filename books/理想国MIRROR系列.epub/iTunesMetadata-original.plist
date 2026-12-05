@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>曼德拉</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>329B6D36E86518AA83EF301A99957781</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover09434.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>3388737A6FA6123F2439DAB201A2DC42</string>
+		<key>publisher-unique-id</key>
+		<string>2826160006</string>
+		<key>unique-id</key>
+		<integer>6061468570147972127</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国MIRROR系列</string>
+	<key>playlistName</key>
+	<string>理想国MIRROR系列</string>
+	<key>releaseDate</key>
+	<string>2019-11-05</string>
+</dict>
+</plist>

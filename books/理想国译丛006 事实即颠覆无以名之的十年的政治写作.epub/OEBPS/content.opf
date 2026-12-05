@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>理想国译丛006 · 事实即颠覆：无以名之的十年的政治写作</dc:title>
+<dc:language>zh</dc:language>
+<dc:identifier id="uid">242493888</dc:identifier>
+<dc:creator>[英]蒂莫西·加顿艾什(著)</dc:creator>
+<dc:contributor>calibre (3.26.0) [https://calibre-ebook.com]</dc:contributor>
+<dc:publisher>广西师范大学出版社</dc:publisher>
+<dc:source>calibre:3772208f-e019-4a36-a835-e874c67e36af</dc:source>
+<dc:date opf:event="publication">2014-08-31T16:00:00+00:00</dc:date>
+<meta name="cover" content="cover_img" />
+<meta name="output encoding" content="utf-8" />
+<meta name="primary-writing-mode" content="horizontal-lr" />
+<!-- BEGIN INFORMATION ONLY 
+<meta name="Cover ThumbNail Image" content="Images/image00223.jpeg" />
+<meta name="ASIN" content="3772208f-e019-4a36-a835-e874c67e36af" />
+<meta name="HasFakeCover" content="0" />
+<meta name="Updated_Title" content="理想国译丛006 · 事实即颠覆：无以名之的十年的政治写作" />
+<meta name="Creator-Major-Version" content="2" />
+<meta name="Embedded-Record-Count" content="0" />
+<meta name="cdeType" content="EBOK" />
+<meta name="Metadata-Record-Offset" content="0" />
+<meta name="Content-Language-Tag" content="zh" />
+<meta name="Creator-Build-Tag" content="0730-890adc2" />
+<meta name="StartOffset" content="43548" />
+<meta name="StartOffset" content="52093" />
+<meta name="Creator-Build-Number" content="0" />
+<meta name="Creator-Software" content="200" />
+<meta name="Creator-Minor-Version" content="9" />
+<meta name="MetadataResourceURI" content="kindle:embed:0001" />
+END INFORMATION ONLY -->
+</metadata>
+<manifest>
+<item id="item0" media-type="application/xhtml+xml" href="Text/cover_page.xhtml" />
+<item id="item1" media-type="application/xhtml+xml" href="Text/part0000.xhtml" />
+<item id="item2" media-type="application/xhtml+xml" href="Text/part0001.xhtml" />
+<item id="item3" media-type="application/xhtml+xml" href="Text/part0002.xhtml" />
+<item id="item4" media-type="application/xhtml+xml" href="Text/part0003.xhtml" />
+<item id="item5" media-type="application/xhtml+xml" href="Text/part0004.xhtml" />
+<item id="item6" media-type="application/xhtml+xml" href="Text/part0005.xhtml" />
+<item id="item7" media-type="application/xhtml+xml" href="Text/part0006.xhtml" />
+<item id="item8" media-type="application/xhtml+xml" href="Text/part0007.xhtml" />
+<item id="item9" media-type="application/xhtml+xml" href="Text/part0008.xhtml" />
+<item id="item10" media-type="application/xhtml+xml" href="Text/part0009.xhtml" />
+<item id="item11" media-type="application/xhtml+xml" href="Text/part0010.xhtml" />
+<item id="item12" media-type="application/xhtml+xml" href="Text/part0011.xhtml" />
+<item id="item13" media-type="application/xhtml+xml" href="Text/part0012.xhtml" />
+<item id="item14" media-type="application/xhtml+xml" href="Text/part0013.xhtml" />
+<item id="item15" media-type="application/xhtml+xml" href="Text/part0014.xhtml" />
+<item id="item16" media-type="application/xhtml+xml" href="Text/part0015.xhtml" />
+<item id="item17" media-type="application/xhtml+xml" href="Text/part0016.xhtml" />
+<item id="item18" media-type="application/xhtml+xml" href="Text/part0017.xhtml" />
+<item id="item19" media-type="application/xhtml+xml" href="Text/part0018.xhtml" />
+<item id="item20" media-type="application/xhtml+xml" href="Text/part0019.xhtml" />
+<item id="item21" media-type="application/xhtml+xml" href="Text/part0020.xhtml" />
+<item id="item22" media-type="application/xhtml+xml" href="Text/part0021.xhtml" />
+<item id="item23" media-type="application/xhtml+xml" href="Text/part0022.xhtml" />
+<item id="item24" media-type="application/xhtml+xml" href="Text/part0023.xhtml" />
+<item id="item25" media-type="application/xhtml+xml" href="Text/part0024.xhtml" />
+<item id="item26" media-type="application/xhtml+xml" href="Text/part0025.xhtml" />
+<item id="item27" media-type="application/xhtml+xml" href="Text/part0026.xhtml" />
+<item id="item28" media-type="application/xhtml+xml" href="Text/part0027.xhtml" />
+<item id="item29" media-type="application/xhtml+xml" href="Text/part0028.xhtml" />
+<item id="item30" media-type="application/xhtml+xml" href="Text/part0029.xhtml" />
+<item id="item31" media-type="application/xhtml+xml" href="Text/part0030.xhtml" />
+<item id="item32" media-type="application/xhtml+xml" href="Text/part0031.xhtml" />
+<item id="item33" media-type="application/xhtml+xml" href="Text/part0032.xhtml" />
+<item id="item34" media-type="application/xhtml+xml" href="Text/part0033.xhtml" />
+<item id="item35" media-type="application/xhtml+xml" href="Text/part0034.xhtml" />
+<item id="item36" media-type="application/xhtml+xml" href="Text/part0035.xhtml" />
+<item id="item37" media-type="application/xhtml+xml" href="Text/part0036.xhtml" />
+<item id="item38" media-type="application/xhtml+xml" href="Text/part0037.xhtml" />
+<item id="item39" media-type="application/xhtml+xml" href="Text/part0038.xhtml" />
+<item id="item40" media-type="application/xhtml+xml" href="Text/part0039.xhtml" />
+<item id="item41" media-type="application/xhtml+xml" href="Text/part0040.xhtml" />
+<item id="item42" media-type="application/xhtml+xml" href="Text/part0041.xhtml" />
+<item id="item43" media-type="application/xhtml+xml" href="Text/part0042.xhtml" />
+<item id="item44" media-type="application/xhtml+xml" href="Text/part0043.xhtml" />
+<item id="item45" media-type="application/xhtml+xml" href="Text/part0044.xhtml" />
+<item id="item46" media-type="application/xhtml+xml" href="Text/part0045.xhtml" />
+<item id="item47" media-type="application/xhtml+xml" href="Text/part0046.xhtml" />
+<item id="item48" media-type="application/xhtml+xml" href="Text/part0047.xhtml" />
+<item id="item49" media-type="application/xhtml+xml" href="Text/part0048.xhtml" />
+<item id="item50" media-type="application/xhtml+xml" href="Text/part0049.xhtml" />
+<item id="item51" media-type="application/xhtml+xml" href="Text/part0050.xhtml" />
+<item id="item52" media-type="application/xhtml+xml" href="Text/part0051.xhtml" />
+<item id="item53" media-type="application/xhtml+xml" href="Text/part0052.xhtml" />
+<item id="item54" media-type="application/xhtml+xml" href="Text/part0053.xhtml" />
+<item id="item55" media-type="application/xhtml+xml" href="Text/part0054.xhtml" />
+<item id="item56" media-type="application/xhtml+xml" href="Text/part0055.xhtml" />
+<item id="item57" media-type="application/xhtml+xml" href="Text/part0056.xhtml" />
+<item id="item58" media-type="application/xhtml+xml" href="Text/part0057.xhtml" />
+<item id="item59" media-type="application/xhtml+xml" href="Text/part0058.xhtml" />
+<item id="item60" media-type="application/xhtml+xml" href="Text/part0059.xhtml" />
+<item id="item61" media-type="application/xhtml+xml" href="Text/part0060.xhtml" />
+<item id="item62" media-type="application/xhtml+xml" href="Text/part0061.xhtml" />
+<item id="item63" media-type="application/xhtml+xml" href="Text/part0062.xhtml" />
+<item id="item64" media-type="application/xhtml+xml" href="Text/part0063.xhtml" />
+<item id="item65" media-type="application/xhtml+xml" href="Text/part0064.xhtml" />
+<item id="item66" media-type="application/xhtml+xml" href="Text/part0065.xhtml" />
+<item id="item67" media-type="application/xhtml+xml" href="Text/part0066.xhtml" />
+<item id="item68" media-type="application/xhtml+xml" href="Text/part0067.xhtml" />
+<item id="item69" media-type="text/css" href="Styles/style0001.css" />
+<item id="item70" media-type="text/css" href="Styles/style0002.css" />
+<item id="cover_img" media-type="image/jpeg" href="Images/cover00222.jpeg" />
+<item id="item72" media-type="image/jpeg" href="Images/image00224.jpeg" />
+<item id="item73" media-type="image/jpeg" href="Images/image00225.jpeg" />
+<item id="item74" media-type="image/jpeg" href="Images/image00226.jpeg" />
+<item id="item75" media-type="image/jpeg" href="Images/image00227.jpeg" />
+<item id="item76" media-type="image/jpeg" href="Images/image00228.jpeg" />
+<item id="item77" media-type="image/jpeg" href="Images/image00229.jpeg" />
+<item id="item78" media-type="image/jpeg" href="Images/image00230.jpeg" />
+<item id="item79" media-type="image/jpeg" href="Images/image00231.jpeg" />
+<item id="item80" media-type="image/jpeg" href="Images/image00232.jpeg" />
+<item id="item81" media-type="image/jpeg" href="Images/image00233.jpeg" />
+<item id="item82" media-type="image/jpeg" href="Images/image00234.jpeg" />
+<item id="item83" media-type="image/jpeg" href="Images/image00235.jpeg" />
+<item id="ncx" media-type="application/x-dtbncx+xml" href="toc.ncx" />
+</manifest>
+<spine toc="ncx">
+<itemref idref="item0" linear="no"/>
+<itemref idref="item1"/>
+<itemref idref="item2"/>
+<itemref idref="item3"/>
+<itemref idref="item4"/>
+<itemref idref="item5"/>
+<itemref idref="item6"/>
+<itemref idref="item7"/>
+<itemref idref="item8"/>
+<itemref idref="item9"/>
+<itemref idref="item10"/>
+<itemref idref="item11"/>
+<itemref idref="item12"/>
+<itemref idref="item13"/>
+<itemref idref="item14"/>
+<itemref idref="item15"/>
+<itemref idref="item16"/>
+<itemref idref="item17"/>
+<itemref idref="item18"/>
+<itemref idref="item19"/>
+<itemref idref="item20"/>
+<itemref idref="item21"/>
+<itemref idref="item22"/>
+<itemref idref="item23"/>
+<itemref idref="item24"/>
+<itemref idref="item25"/>
+<itemref idref="item26"/>
+<itemref idref="item27"/>
+<itemref idref="item28"/>
+<itemref idref="item29"/>
+<itemref idref="item30"/>
+<itemref idref="item31"/>
+<itemref idref="item32"/>
+<itemref idref="item33"/>
+<itemref idref="item34"/>
+<itemref idref="item35"/>
+<itemref idref="item36"/>
+<itemref idref="item37"/>
+<itemref idref="item38"/>
+<itemref idref="item39"/>
+<itemref idref="item40"/>
+<itemref idref="item41"/>
+<itemref idref="item42"/>
+<itemref idref="item43"/>
+<itemref idref="item44"/>
+<itemref idref="item45"/>
+<itemref idref="item46"/>
+<itemref idref="item47"/>
+<itemref idref="item48"/>
+<itemref idref="item49"/>
+<itemref idref="item50"/>
+<itemref idref="item51"/>
+<itemref idref="item52"/>
+<itemref idref="item53"/>
+<itemref idref="item54"/>
+<itemref idref="item55"/>
+<itemref idref="item56"/>
+<itemref idref="item57"/>
+<itemref idref="item58"/>
+<itemref idref="item59"/>
+<itemref idref="item60"/>
+<itemref idref="item61"/>
+<itemref idref="item62"/>
+<itemref idref="item63"/>
+<itemref idref="item64"/>
+<itemref idref="item65"/>
+<itemref idref="item66"/>
+<itemref idref="item67"/>
+<itemref idref="item68"/>
+</spine>
+<tours>
+</tours>
+<guide>
+<reference type="text" title="start" href="Text/part0010.xhtml#aid-9H5K1" />
+<reference type="toc" title="目录" href="Text/part0007.xhtml#6LJU1-0412a46af3044f7ea408a6dac7e48ae6" />
+<reference type="cover" title="Cover" href="Text/cover_page.xhtml" />
+</guide>
+</package>

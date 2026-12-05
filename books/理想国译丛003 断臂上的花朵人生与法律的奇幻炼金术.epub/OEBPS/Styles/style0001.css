@@ -1,0 +1,94 @@
+@page {
+    margin-bottom: 5pt;
+    margin-top: 5pt
+    }
+@font-face {
+    font-family: "宋体";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "方正书宋_GBK";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "方正宋三_GBK";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "HySong2+FZsong+Ga";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "FangSong+Ga";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "汉仪中宋简 regular";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "方正书宋简体";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "方正兰亭纤黑_GBK";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "方正准雅宋_GBK";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "方正楷体_GBK";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "微软雅黑";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "汉仪书宋二简 regular";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "楷体+times";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "Adobe 宋体 Std L";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }
+@font-face {
+    font-family: "Times New Roman";
+    font-style: normal;
+    font-weight: normal;
+    src: url(styles/styles/XXXXXXXXXXXXXXXX)
+    }

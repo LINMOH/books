@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+"http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta content="urn:uuid:3227d60a-e44e-11ef-8db2-9384e559386d" name="dtb:uid" />
+        <meta content="0" name="dtb:depth" />
+        <meta content="0" name="dtb:totalPageCount" />
+        <meta content="0" name="dtb:maxPageNumber" />
+    </head>
+    <docTitle>
+        <text>魔女之旅</text>
+    </docTitle>
+    <docAuthor>
+        <text>白石定規</text>
+    </docAuthor>
+    <navMap>
+        <navPoint id="Cover" playOrder="1">
+            <navLabel>
+                <text>封面</text>
+            </navLabel>
+            <content src="Text/Cover.xhtml" />
+        </navPoint>
+        <navPoint id="chapter0" playOrder="2">
+<navLabel>
+<text>插图</text>
+</navLabel>
+<content src="Text/chapter0.xhtml"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="3">
+<navLabel>
+<text>第一章 旅行航路：书中的故事</text>
+</navLabel>
+<content src="Text/chapter1.xhtml"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="4">
+<navLabel>
+<text>第二章 向往恋爱的美人鱼</text>
+</navLabel>
+<content src="Text/chapter2.xhtml"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="5">
+<navLabel>
+<text>第三章 保存回忆的文字之国</text>
+</navLabel>
+<content src="Text/chapter3.xhtml"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="6">
+<navLabel>
+<text>第四章 魔女审判</text>
+</navLabel>
+<content src="Text/chapter4.xhtml"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="7">
+<navLabel>
+<text>第五章 魔法师们的天空</text>
+</navLabel>
+<content src="Text/chapter5.xhtml"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="8">
+<navLabel>
+<text>第六章 旅行航路：孤独的书本</text>
+</navLabel>
+<content src="Text/chapter6.xhtml"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="9">
+<navLabel>
+<text>第七章 旅行航路：灯塔之中</text>
+</navLabel>
+<content src="Text/chapter7.xhtml"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="10">
+<navLabel>
+<text>第八章 旅行航路：昏暗夜空中升起的火光</text>
+</navLabel>
+<content src="Text/chapter8.xhtml"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="11">
+<navLabel>
+<text>后记</text>
+</navLabel>
+<content src="Text/chapter9.xhtml"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="12">
+<navLabel>
+<text>虎之穴短篇：在胜负的世界一切皆为平等</text>
+</navLabel>
+<content src="Text/chapter10.xhtml"/>
+</navPoint>
+<navPoint id="chapter11" playOrder="13">
+<navLabel>
+<text>蜜瓜短篇：诅咒之箱</text>
+</navLabel>
+<content src="Text/chapter11.xhtml"/>
+</navPoint>
+<navPoint id="Credits" playOrder="14">
+<navLabel>
+<text>制作人员</text>
+</navLabel>
+<content src="Text/Credits.xhtml"/>
+</navPoint>
+    </navMap>
+</ncx>

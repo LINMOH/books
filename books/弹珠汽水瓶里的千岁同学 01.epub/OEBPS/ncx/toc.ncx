@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="urn:uuid:e5cc98c8-b7d6-40b2-8f6d-fc11beee32a8" />
+    <meta name="dtb:depth" content="1" />
+    <meta name="dtb:totalPageCount" content="0" />
+    <meta name="dtb:maxPageNumber" content="0" />
+  </head>
+<docTitle>
+  <text>弹珠汽水瓶里的千岁同学 01</text>
+</docTitle>
+<navMap>
+  <navPoint id="navPoint1">
+    <navLabel>
+      <text>封面</text>
+    </navLabel>
+    <content src="../Text/cover.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint2">
+    <navLabel>
+      <text>制作信息</text>
+    </navLabel>
+    <content src="../Text/message.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint3">
+    <navLabel>
+      <text>简介</text>
+    </navLabel>
+    <content src="../Text/summary.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint4">
+    <navLabel>
+      <text>彩插</text>
+    </navLabel>
+    <content src="../Text/illu1.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint5">
+    <navLabel>
+      <text>目录</text>
+    </navLabel>
+    <content src="../Text/nav.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint6">
+    <navLabel>
+      <text>序章 千岁同学顺遂的和平世界</text>
+    </navLabel>
+    <content src="../Text/chapter-0.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint7">
+    <navLabel>
+      <text>一章 讨人厌的现充在校园横行</text>
+    </navLabel>
+    <content src="../Text/chapter-1.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint8">
+    <navLabel>
+      <text>二章 房间里的健太同学</text>
+    </navLabel>
+    <content src="../Text/chapter-2.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint9">
+    <navLabel>
+      <text>三章 来相互理解吧</text>
+    </navLabel>
+    <content src="../Text/chapter-3.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint10">
+    <navLabel>
+      <text>四章 枪打出头鸟？</text>
+    </navLabel>
+    <content src="../Text/chapter-4.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint11">
+    <navLabel>
+      <text>五章 汽水瓶底的弹珠月亮</text>
+    </navLabel>
+    <content src="../Text/chapter-5.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint12">
+    <navLabel>
+      <text>终章 续•千歳同学顺遂的和平世界</text>
+    </navLabel>
+    <content src="../Text/chapter-6.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint13">
+    <navLabel>
+      <text>后记</text>
+    </navLabel>
+    <content src="../Text/chapter-7.xhtml" />
+  </navPoint>
+</navMap>
+</ncx>

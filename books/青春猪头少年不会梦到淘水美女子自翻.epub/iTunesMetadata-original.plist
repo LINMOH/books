@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E21FAE9F2F48EB9EB022928E70400FAE</string>
+		<key>cover-image-path</key>
+		<string>item/image/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>03116F5398DFDA4574A0DC4C0AAA13C6</string>
+		<key>publisher-unique-id</key>
+		<string>
+   04916404A21419000000
+  </string>
+		<key>unique-id</key>
+		<integer>-1676507437570399467</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到淘水美女子（自翻）</string>
+	<key>playlistName</key>
+	<string>青春猪头少年不会梦到淘水美女子（自翻）</string>
+</dict>
+</plist>

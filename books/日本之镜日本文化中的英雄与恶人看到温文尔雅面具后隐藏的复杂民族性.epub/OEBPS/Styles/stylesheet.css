@@ -1,0 +1,203 @@
+.bodytext {
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }
+.bodytext-right {
+    display: block;
+    font-family: "楷体";
+    text-align: right;
+    margin: 1em 0
+    }
+.calibre {
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    display: block;
+    margin: 1em 0
+    }
+.calibre2 {
+    display: block
+    }
+.calibre3 {
+    font-family: "黑体";
+    font-weight: normal
+    }
+.calibre4 {
+    display: block;
+    line-height: 1.2
+    }
+.calibre5 {
+    text-decoration: none
+    }
+.calibre6 {
+    color: #0468bb;
+    display: block;
+    font-family: "黑体";
+    font-size: 1.5em;
+    font-weight: normal;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2.5em 0
+    }
+.calibre7 {
+    font-size: 0.75em;
+    line-height: 1.2;
+    vertical-align: super
+    }
+.calibre8 {
+    clear: both;
+    color: gray;
+    display: block;
+    height: 2px;
+    border: currentColor inset 1px;
+    margin: 0.5em auto
+    }
+.calibre9 {
+    font-size: 1em;
+    line-height: 1.2;
+    text-indent: 2em
+    }
+.center {
+    display: block;
+    font-family: "黑体";
+    font-size: 1em;
+    line-height: 1.2;
+    margin-botom: 1em;
+    margin-bottom: 1em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 1em;
+    text-align: center
+    }
+.contents-chapter {
+    display: block;
+    font-weight: bold;
+    margin-left: 0.5em
+    }
+.contents-title {
+    border-bottom-style: dotted;
+    border-bottom-width: 1.5px;
+    border-left-style: none;
+    border-left-width: 1.5px;
+    border-right-style: none;
+    border-right-width: 1.5px;
+    border-top-style: none;
+    border-top-width: 1.5px;
+    color: #0468bb;
+    display: block;
+    duokan-text-indent: 0;
+    font-family: "黑体";
+    font-size: 1.5em;
+    font-weight: normal;
+    line-height: 1.2;
+    text-align: left;
+    text-indent: 0;
+    margin: 1em 0
+    }
+.copyright-bodytext {
+    display: block;
+    font-size: 1em;
+    line-height: 1.2;
+    text-indent: 0;
+    margin: 0.5em 0 1em
+    }
+.copyrightpage-title {
+    border-bottom-style: dotted;
+    border-bottom-width: 1.5px;
+    border-left-style: none;
+    border-left-width: 1.5px;
+    border-right-style: none;
+    border-right-width: 1.5px;
+    border-top-style: none;
+    border-top-width: 1.5px;
+    display: block;
+    font-family: "黑体";
+    font-size: 1.125em;
+    font-weight: normal;
+    line-height: 1.2;
+    text-align: left;
+    margin: 1em 0
+    }
+.duokan-western {
+    line-height: 1.2
+    }
+.fontsize {
+    display: block;
+    font-size: 0.75em;
+    margin: 1em 0
+    }
+.fontsize1 {
+    font-size: 0.75em
+    }
+.front {
+    display: block;
+    font-family: "黑体";
+    font-size: 1em;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2em 0 1em
+    }
+.front1 {
+    display: block;
+    font-family: "黑体";
+    font-size: 1.5em;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2em 0 1em
+    }
+.image-wuzhu {
+    height: auto;
+    width: 100%
+    }
+.img-center {
+    display: block;
+    text-align: center;
+    padding: 0;
+    margin: 0
+    }
+.img-height {
+    height: 100%;
+    width: auto
+    }
+.jiacu {
+    color: #0468bb;
+    font-weight: bold
+    }
+.notecontent {
+    display: block;
+    font-family: "楷体";
+    font-size: 0.75em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 1em 0
+    }
+.tuzhu-center {
+    color: #0468bb;
+    display: block;
+    font-family: "楷体";
+    font-size: 0.75em;
+    font-weight: bold;
+    text-align: center;
+    margin: 1em 0
+    }
+.yinwen {
+    display: block;
+    font-family: "仿宋";
+    text-indent: 2em;
+    margin: 0
+    }
+.zhong {
+    display: block;
+    width: 80%;
+    margin: 1em auto
+    }

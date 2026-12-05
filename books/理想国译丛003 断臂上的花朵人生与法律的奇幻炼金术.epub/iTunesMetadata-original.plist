@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[南非]奥比·萨克斯(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7F989EF5B67F4B30BAA8741BD2CD31E4</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00125.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>56312E73892A7BD1872B147D5E4081A5</string>
+		<key>publisher-unique-id</key>
+		<string>47328418</string>
+		<key>unique-id</key>
+		<integer>4847329018150435741</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛003 · 断臂上的花朵：人生与法律的奇幻炼金术</string>
+	<key>playlistName</key>
+	<string>理想国译丛003 · 断臂上的花朵：人生与法律的奇幻炼金术</string>
+	<key>releaseDate</key>
+	<string>2014-09-12T16:00:00+00:00</string>
+</dict>
+</plist>

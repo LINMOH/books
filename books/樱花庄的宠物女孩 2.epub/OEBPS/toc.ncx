@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+   "http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta name="dtb:uid" content="33336e69-f659-4e60-b9b8-394fe6ef433d"/>
+        <meta name="dtb:depth" content="1"/>
+        <meta name="dtb:totalPageCount" content="0"/>
+        <meta name="dtb:maxPageNumber" content="0"/>
+    </head>
+    <docTitle>
+        <text>樱花庄的宠物女孩2</text>
+    </docTitle>
+    <navMap>
+        <navPoint id="navPoint-1" playOrder="1">
+            <navLabel>
+                <text>樱花庄的宠物女孩2</text>
+            </navLabel>
+            <content src="Text/Coverpage.xhtml"/>
+        </navPoint>
+        <navPoint id="navPoint-2" playOrder="2">
+            <navLabel>
+                <text>Staff</text>
+            </navLabel>
+            <content src="Text/Staff.xhtml"/>
+        </navPoint>
+        <navPoint id="navPoint-3" playOrder="3">
+            <navLabel>
+                <text>简介</text>
+            </navLabel>
+            <content src="Text/intro.xhtml"/>
+        </navPoint>
+        <navPoint id="navPoint-4" playOrder="4">
+            <navLabel>
+                <text>彩插</text>
+            </navLabel>
+            <content src="Text/colored-pic.xhtml"/>
+        </navPoint>
+        <navPoint id="navPoint-5" playOrder="5">
+            <navLabel>
+                <text>CONTENTS</text>
+            </navLabel>
+            <content src="Text/contents.xhtml"/>
+        </navPoint>
+        <navPoint id="navPoint-6" playOrder="6">
+            <navLabel>
+                <text>序</text>
+            </navLabel>
+            <content src="Text/chapter00.xhtml"/>
+        </navPoint>
+        <navPoint id="navPoint-7" playOrder="7">
+            <navLabel>
+                <text>说到夏天 当然是山与海？</text>
+            </navLabel>
+            <content src="Text/chapter01.xhtml#heading_id_3"/>
+        </navPoint>
+        <navPoint id="navPoint-8" playOrder="8">
+            <navLabel>
+                <text>掀起轩然大波吧</text>
+            </navLabel>
+            <content src="Text/chapter02.xhtml#heading_id_3"/>
+        </navPoint>
+        <navPoint id="navPoint-9" playOrder="9">
+            <navLabel>
+                <text>现在只有现在 所以才叫做现在</text>
+            </navLabel>
+            <content src="Text/chapter03.xhtml#heading_id_3"/>
+        </navPoint>
+        <navPoint id="navPoint-10" playOrder="10">
+            <navLabel>
+                <text>来放个超大烟火吧</text>
+            </navLabel>
+            <content src="Text/chapter04.xhtml#heading_id_3"/>
+        </navPoint>
+        <navPoint id="navPoint-11" playOrder="11">
+            <navLabel>
+                <text>后记</text>
+            </navLabel>
+            <content src="Text/afterword.xhtml"/>
+        </navPoint>
+    </navMap>
+</ncx>

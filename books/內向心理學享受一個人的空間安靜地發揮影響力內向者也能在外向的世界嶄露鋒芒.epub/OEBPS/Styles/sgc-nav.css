@@ -1,0 +1,9 @@
+nav#landmarks {
+  display: none;
+}
+nav#page-list {
+  display: none;
+}
+ol {
+  list-style-type: none;
+}

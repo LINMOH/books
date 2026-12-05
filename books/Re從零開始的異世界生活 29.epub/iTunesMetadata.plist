@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>8253440</integer>
+	<key>BKDisplayName</key>
+	<string>Re：从零开始的异世界生活-29</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>804791850</integer>
+	<key>artistName</key>
+	<string>長月達平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>556533A8798368C89185B220C3E4B248</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0B740F74280A854756269C17A1CB455E</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p&gt;「這傢伙，露伊是……『暴食』大罪司教。」 &lt;/p&gt;
+&lt;p&gt;為了拉攏「九神將」夜鳴・魅時雨，前往魔都卡歐斯弗萊姆的菜月・昴遭遇到前未有的狀況。面對「幼兒化」這樣的危機，策劃了這異變的敵人提議用「捉迷藏」決勝負，地點就是整個都市。在新開始的「死亡」螺旋中，拖著變短的手腳和焦躁感不斷奔走的昴，終於觸及帶在身旁的女童——露伊的身份。那意味著要和不可原諒的「大罪」正面對峙—— &lt;/p&gt;
+&lt;p&gt;「不想死的話，就不要離開我。我也不想讓妳死。……現在啦。」 &lt;/p&gt;
+&lt;p&gt;超人氣網路小說，純真與退化的第二十九幕。——能讓我奮起的，是與大家的羈絆，以及妳的聲音。&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>黑暗奇幻</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>Re：從零開始的異世界生活 29</string>
+	<key>updateDate</key>
+	<date>2026-07-03T17:17:30Z</date>
+</dict>
+</plist>

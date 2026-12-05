@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+  <head>
+    <title>附录 3 为什么不做爱了：从博弈论开始的分析</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="../stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="../page_styles.css" rel="stylesheet" type="text/css"/>
+</head>
+  <body class="calibre">
+<h2 id="b064" class="calibre10">零和博弈</h2>
+<p class="calibre2">在“胜者通吃”的博弈中，收益表的每个格子中都存在一个赢家和一个输家。在下面的例子中，两位玩家同时移动桌子上的扑克牌，结果如表F3—8所示。</p>
+<p class="img">表F3—8 玩家收益</p>
+<p class="center"><img alt="" src="../images/00042.jpeg" class="calibre1"/></p>
+<p class="calibre2">这种博弈不存在纯策略纳什均衡——双方都不可能同时获得最大收益。但是，我们现在来看混合策略均衡。双方基于特定的概率做出选择。（我们再次假设博弈有很多轮。）他用抛硬币的方法决定向上还是向下。结果是，他随机选择每个选项的概率都是50%。所以她向左的期望收益就是：</p>
+<p class="center">EP<sub class="calibre13">左</sub>=（0.5）（-3）+（0.5）（1）=-1</p>
+<p class="calibre2">向右，她的期望收益为：</p>
+<p class="center">EP<sub class="calibre13">右</sub>=（0.5）（2）+（0.5）（0）=1</p>
+<p class="calibre2">所以，如果他掷出无偏硬币来决定向上还是向下，她就应该采取向右的纯策略，因为这样的期望收益大于向左的。既然他知道这些，就不会用掷硬币的方法随机选择了。</p>
+<p class="calibre2">就像我们看到的这样，博弈论的分析让我们可以用代数的方法计算怎样才能得到理想的纳什均衡。我们又找到了博弈者在对手采取纯策略时的无差别点。他向上的概率变成了我们需要求解的未知数σ<sub class="calibre13">上</sub>。如果他向上的概率是σ<sub class="calibre13">上</sub>，我们就知道他向下的概率必然是（1-σ<sub class="calibre13">上</sub>）。所以我们可以计算出另一位玩家（“她”）的期望收益：</p>
+<p class="center">EP<sub class="calibre13">左</sub>=（σ<sub class="calibre13">上</sub>）（-3）+（1-σ<sub class="calibre13">上</sub>）（1）=-4σ<sub class="calibre13">上</sub>+1</p>
+<p class="center">EP<sub class="calibre13">右</sub>=（σ<sub class="calibre13">上</sub>）（2）+（1-σ<sub class="calibre13">上</sub>）（0）=2σ<sub class="calibre13">上</sub></p>
+<p class="calibre2">我们现在要设EP<sub class="calibre13">左</sub>=EP<sub class="calibre13">右</sub>来找到让她可以不在乎他作何选择的σ<sub class="calibre13">上</sub>。得出等式：</p>
+<p class="center">EP<sub class="calibre13">左</sub>=EP<sub class="calibre13">右</sub></p>
+<p class="center">-4σ<sub class="calibre13">上</sub>+1=2σ<sub class="calibre13">上</sub></p>
+<p class="center">1=6σ<sub class="calibre13">上</sub></p>
+<p class="center">σ<sub class="calibre13">上</sub>=1/6</p>
+<p class="calibre2">总结，如果他向上的概率是1/6，向下的概率是5/6，她无论怎样选择都可以达到同样的期望收益。他采用这种混合策略时，她向左还是向右都不会得到更高的分数。</p>
+<p class="calibre2">现在让我们跳过这些来从她的角度看他的收益。为了能让他在她的混合策略面前随意选择，她向左的概率是σ<sub class="calibre13">左</sub>，向右的概率是（1-σ<sub class="calibre13">左</sub>）。我们从他的期望收益开始：</p>
+<p class="center">EP<sub class="calibre13">上</sub>=（σ<sub class="calibre13">左</sub>）（3）+（1-σ<sub class="calibre13">左</sub>）（-2）=5σ<sub class="calibre13">左</sub>-2</p>
+<p class="center">EP<sub class="calibre13">下</sub>=（σ<sub class="calibre13">左</sub>）（-1）+（1-σ<sub class="calibre13">左</sub>）（0）=-σ<sub class="calibre13">左</sub></p>
+<p class="calibre2">接着，我们用这个等式找到他达到无差别点时的概率σ<sub class="calibre13">左</sub>：</p>
+<p class="center">EP<sub class="calibre13">上</sub>=EP<sub class="calibre13">下</sub></p>
+<p class="center">5σ<sub class="calibre13">左</sub>-2=-σ<sub class="calibre13">左</sub></p>
+<p class="center">6σ<sub class="calibre13">左</sub>=2</p>
+<p class="center">σ<sub class="calibre13">左</sub>=1/3</p>
+<p class="calibre2">我们发现如果她向左的概率是1/3，向右的概率是2/3，那么她的混合条件策略选择对他没有影响。</p>
+<p class="calibre2">当我们把他们双方的混合策略联系起来，就得到了这个博弈的混合策略纳什均衡。所以即使没有纯策略纳什均衡，博弈中也可以有混合策略纳什均衡。</p>
+<p class="calibre2">这种混合策略也会影响婚恋关系。婚恋关系中的行为也是频繁且有一定概率的交易。即使当纯策略博弈不能解决时，博弈中也可以有纳什均衡，这真是个好消息。这样我们就可以把它应用到婚恋关系中，判断是接受还是拒绝做爱的邀请。</p>
+</body>
+</html>

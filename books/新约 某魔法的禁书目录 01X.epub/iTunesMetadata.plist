@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6586368</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 01X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586853</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>AC128FED7EB3267D4693C38D45E80214</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>257FE6CF351EACEDC75E00265231A4FD</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:38478633-1bf9-4268-bf3b-6fc04664cdec</string>
+		<key>unique-id</key>
+		<integer>-5884403694911397409</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;没有上条当麻的世界。他用生命所守护的，各种各样的人们的各种各样的安宁日常。&lt;/p&gt;
+&lt;p&gt;罗马正教的暗部「神之右席」最后一人，火从俄罗斯引发的第三次世界大战，在上条当麻的活跃下得以终结。他本人也随之消失。&lt;/p&gt;
+&lt;p&gt;这里是一个没有上条当麻的世界。&lt;/p&gt;
+&lt;p&gt;魔术侧正在进行重组和改善，信徒们迎来了安息的日子。在科学侧总本山学园都市中，最强超能力者·</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 01X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:33Z</date>
+</dict>
+</plist>

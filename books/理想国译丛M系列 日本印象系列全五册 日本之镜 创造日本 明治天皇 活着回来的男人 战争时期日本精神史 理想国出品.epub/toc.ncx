@@ -1,0 +1,1221 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="bf1b1329-4dc0-4063-9ddc-79de9a414bac" name="dtb:uid"/>
+    <meta content="4" name="dtb:depth"/>
+    <meta content="calibre (4.20.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>理想国译丛M系列 日本印象系列（全五册） （日本之镜 创造日本 明治天皇 活着回来的男人 战争时期日本精神史 理想国出品）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="1">
+      <navLabel>
+        <text>总目录</text>
+      </navLabel>
+      <content src="text/part0000.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="2">
+      <navLabel>
+        <text>日本之镜：日本文化中的英雄与恶人</text>
+      </navLabel>
+      <content src="text/part0001.html"/>
+      <navPoint class="chapter" id="num_3" playOrder="3">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0002.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_4" playOrder="4">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0004.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_5" playOrder="5">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0005.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_6" playOrder="6">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="text/part0006.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_7" playOrder="7">
+        <navLabel>
+          <text>导读 日本：有容乃大的“亚”文化与社会</text>
+        </navLabel>
+        <content src="text/part0007.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_8" playOrder="8">
+        <navLabel>
+          <text>新版序言</text>
+        </navLabel>
+        <content src="text/part0008.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_9" playOrder="9">
+        <navLabel>
+          <text>初版序言</text>
+        </navLabel>
+        <content src="text/part0009.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_10" playOrder="10">
+        <navLabel>
+          <text>第一章 神之镜</text>
+        </navLabel>
+        <content src="text/part0010.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_11" playOrder="11">
+        <navLabel>
+          <text>第二章 永恒的母亲</text>
+        </navLabel>
+        <content src="text/part0011.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_12" playOrder="12">
+        <navLabel>
+          <text>第三章 神圣的婚姻</text>
+        </navLabel>
+        <content src="text/part0012.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_13" playOrder="13">
+        <navLabel>
+          <text>第四章 恶女</text>
+        </navLabel>
+        <content src="text/part0013.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_14" playOrder="14">
+        <navLabel>
+          <text>第五章 活的艺术品</text>
+        </navLabel>
+        <content src="text/part0014.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_15" playOrder="15">
+        <navLabel>
+          <text>第六章 卖身的艺术</text>
+        </navLabel>
+        <content src="text/part0015.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_16" playOrder="16">
+        <navLabel>
+          <text>第七章 第三种性别</text>
+        </navLabel>
+        <content src="text/part0016.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_17" playOrder="17">
+        <navLabel>
+          <text>第八章 硬派</text>
+        </navLabel>
+        <content src="text/part0017.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_18" playOrder="18">
+        <navLabel>
+          <text>第九章 忠心的家臣</text>
+        </navLabel>
+        <content src="text/part0018.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_19" playOrder="19">
+        <navLabel>
+          <text>第十章 黑帮和虚无主义者</text>
+        </navLabel>
+        <content src="text/part0019.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_20" playOrder="20">
+        <navLabel>
+          <text>第十一章 取笑父亲</text>
+        </navLabel>
+        <content src="text/part0020.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_21" playOrder="21">
+        <navLabel>
+          <text>第十二章 漂泊的灵魂</text>
+        </navLabel>
+        <content src="text/part0021.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_22" playOrder="22">
+        <navLabel>
+          <text>第十三章 结语：一个温文尔雅的民族</text>
+        </navLabel>
+        <content src="text/part0022.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_23" playOrder="23">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="text/part0023.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_24" playOrder="24">
+        <navLabel>
+          <text>索引</text>
+        </navLabel>
+        <content src="text/part0024.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_25" playOrder="25">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0025.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_26" playOrder="26">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0026.html"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_27" playOrder="27">
+      <navLabel>
+        <text>创造日本：1853—1964</text>
+      </navLabel>
+      <content src="text/part0027.html"/>
+      <navPoint class="chapter" id="num_28" playOrder="28">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0028.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_29" playOrder="29">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0030.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_30" playOrder="30">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0031.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_31" playOrder="31">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="text/part0032.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_32" playOrder="32">
+        <navLabel>
+          <text>导读 作为方法的日本</text>
+        </navLabel>
+        <content src="text/part0033.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_33" playOrder="33">
+        <navLabel>
+          <text>序言 东京奥运会</text>
+        </navLabel>
+        <content src="text/part0034.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_34" playOrder="34">
+        <navLabel>
+          <text>第一章 黑船来袭</text>
+        </navLabel>
+        <content src="text/part0035.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_35" playOrder="35">
+        <navLabel>
+          <text>第二章 文明开化</text>
+        </navLabel>
+        <content src="text/part0036.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_36" playOrder="36">
+        <navLabel>
+          <text>第三章 色情的、猎奇的、无意义的</text>
+        </navLabel>
+        <content src="text/part0037.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_37" playOrder="37">
+        <navLabel>
+          <text>第四章 “啊，我们的满洲”</text>
+        </navLabel>
+        <content src="text/part0038.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_38" playOrder="38">
+        <navLabel>
+          <text>第五章 与西方开战</text>
+        </navLabel>
+        <content src="text/part0039.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_39" playOrder="39">
+        <navLabel>
+          <text>第六章 东京布基伍基</text>
+        </navLabel>
+        <content src="text/part0040.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_40" playOrder="40">
+        <navLabel>
+          <text>第七章 1955年之散记</text>
+        </navLabel>
+        <content src="text/part0041.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_41" playOrder="41">
+        <navLabel>
+          <text>跋 战后时期的终结</text>
+        </navLabel>
+        <content src="text/part0042.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_42" playOrder="42">
+        <navLabel>
+          <text>专有名词词汇表</text>
+        </navLabel>
+        <content src="text/part0043.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_43" playOrder="43">
+        <navLabel>
+          <text>引用文献</text>
+        </navLabel>
+        <content src="text/part0044.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_44" playOrder="44">
+        <navLabel>
+          <text>索引</text>
+        </navLabel>
+        <content src="text/part0045.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_45" playOrder="45">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0046.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_46" playOrder="46">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0047.html"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_47" playOrder="47">
+      <navLabel>
+        <text>明治天皇：1852—1912</text>
+      </navLabel>
+      <content src="text/part0048.html"/>
+      <navPoint class="chapter" id="num_48" playOrder="48">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0049_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_49" playOrder="49">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0051.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_50" playOrder="50">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0052.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_51" playOrder="51">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="text/part0053.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_52" playOrder="52">
+        <navLabel>
+          <text>序章</text>
+        </navLabel>
+        <content src="text/part0055.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_53" playOrder="53">
+        <navLabel>
+          <text>第一章 孝明天皇</text>
+        </navLabel>
+        <content src="text/part0056.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_54" playOrder="54">
+        <navLabel>
+          <text>第二章 祐宫出生</text>
+        </navLabel>
+        <content src="text/part0057.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_55" playOrder="55">
+        <navLabel>
+          <text>第三章 开国难避</text>
+        </navLabel>
+        <content src="text/part0058.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_56" playOrder="56">
+        <navLabel>
+          <text>第四章 下田条约</text>
+        </navLabel>
+        <content src="text/part0059.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_57" playOrder="57">
+        <navLabel>
+          <text>第五章 安政大狱</text>
+        </navLabel>
+        <content src="text/part0060.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_58" playOrder="58">
+        <navLabel>
+          <text>第六章 赐名睦仁</text>
+        </navLabel>
+        <content src="text/part0061.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_59" playOrder="59">
+        <navLabel>
+          <text>第七章 和宫下嫁</text>
+        </navLabel>
+        <content src="text/part0062.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_60" playOrder="60">
+        <navLabel>
+          <text>第八章 “征夷大将军”</text>
+        </navLabel>
+        <content src="text/part0063.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_61" playOrder="61">
+        <navLabel>
+          <text>第九章 蛤御门之变</text>
+        </navLabel>
+        <content src="text/part0064.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_62" playOrder="62">
+        <navLabel>
+          <text>第十章 家茂去世</text>
+        </navLabel>
+        <content src="text/part0065.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_63" playOrder="63">
+        <navLabel>
+          <text>第十一章 孝明驾崩</text>
+        </navLabel>
+        <content src="text/part0066.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_64" playOrder="64">
+        <navLabel>
+          <text>第十二章 美子皇后</text>
+        </navLabel>
+        <content src="text/part0067.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_65" playOrder="65">
+        <navLabel>
+          <text>第十三章 末代将军</text>
+        </navLabel>
+        <content src="text/part0068.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_66" playOrder="66">
+        <navLabel>
+          <text>第十四章 将军遁走</text>
+        </navLabel>
+        <content src="text/part0069.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_67" playOrder="67">
+        <navLabel>
+          <text>第十五章 接见公使</text>
+        </navLabel>
+        <content src="text/part0070_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_68" playOrder="68">
+        <navLabel>
+          <text>第十六章 五条誓文</text>
+        </navLabel>
+        <content src="text/part0071.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_69" playOrder="69">
+        <navLabel>
+          <text>第十七章 亲王叛乱</text>
+        </navLabel>
+        <content src="text/part0072.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_70" playOrder="70">
+        <navLabel>
+          <text>第十八章 东都江户</text>
+        </navLabel>
+        <content src="text/part0073.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_71" playOrder="71">
+        <navLabel>
+          <text>第十九章 刚、毅、木、讷，近仁</text>
+        </navLabel>
+        <content src="text/part0074.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_72" playOrder="72">
+        <navLabel>
+          <text>第二十章 英国公爵来访</text>
+        </navLabel>
+        <content src="text/part0075.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_73" playOrder="73">
+        <navLabel>
+          <text>第二十一章 帝师元田永孚</text>
+        </navLabel>
+        <content src="text/part0076.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_74" playOrder="74">
+        <navLabel>
+          <text>第二十二章 废藩置县</text>
+        </navLabel>
+        <content src="text/part0077.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_75" playOrder="75">
+        <navLabel>
+          <text>第二十三章 初次巡幸</text>
+        </navLabel>
+        <content src="text/part0078.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_76" playOrder="76">
+        <navLabel>
+          <text>第二十四章 “征韩”论争</text>
+        </navLabel>
+        <content src="text/part0079.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_77" playOrder="77">
+        <navLabel>
+          <text>第二十五章 江藤新平之死</text>
+        </navLabel>
+        <content src="text/part0080.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_78" playOrder="78">
+        <navLabel>
+          <text>第二十六章 早蕨之局</text>
+        </navLabel>
+        <content src="text/part0081.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_79" playOrder="79">
+        <navLabel>
+          <text>第二十七章 西南战争</text>
+        </navLabel>
+        <content src="text/part0082.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_80" playOrder="80">
+        <navLabel>
+          <text>第二十八章 功臣？叛臣？</text>
+        </navLabel>
+        <content src="text/part0083.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_81" playOrder="81">
+        <navLabel>
+          <text>第二十九章 大久保遇刺</text>
+        </navLabel>
+        <content src="text/part0084.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_82" playOrder="82">
+        <navLabel>
+          <text>第三十章 吞并琉球</text>
+        </navLabel>
+        <content src="text/part0085.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_83" playOrder="83">
+        <navLabel>
+          <text>第三十一章 格兰特到访</text>
+        </navLabel>
+        <content src="text/part0086.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_84" playOrder="84">
+        <navLabel>
+          <text>第三十二章 教育改革</text>
+        </navLabel>
+        <content src="text/part0087.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_85" playOrder="85">
+        <navLabel>
+          <text>第三十三章 筹备宪法</text>
+        </navLabel>
+        <content src="text/part0088.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_86" playOrder="86">
+        <navLabel>
+          <text>第三十四章 卡拉卡瓦访日</text>
+        </navLabel>
+        <content src="text/part0089.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_87" playOrder="87">
+        <navLabel>
+          <text>第三十五章 自由民权</text>
+        </navLabel>
+        <content src="text/part0090.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_88" playOrder="88">
+        <navLabel>
+          <text>第三十六章 济物浦条约</text>
+        </navLabel>
+        <content src="text/part0091.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_89" playOrder="89">
+        <navLabel>
+          <text>第三十七章 岩仓逝世</text>
+        </navLabel>
+        <content src="text/part0092.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_90" playOrder="90">
+        <navLabel>
+          <text>第三十八章 江户的舞会</text>
+        </navLabel>
+        <content src="text/part0093.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_91" playOrder="91">
+        <navLabel>
+          <text>第三十九章 太子嘉仁</text>
+        </navLabel>
+        <content src="text/part0094.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_92" playOrder="92">
+        <navLabel>
+          <text>第四十章 帝国宪法</text>
+        </navLabel>
+        <content src="text/part0095_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_93" playOrder="93">
+        <navLabel>
+          <text>第四十一章 修学习业</text>
+        </navLabel>
+        <content src="text/part0096.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_94" playOrder="94">
+        <navLabel>
+          <text>第四十二章 大津事件</text>
+        </navLabel>
+        <content src="text/part0097.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_95" playOrder="95">
+        <navLabel>
+          <text>第四十三章 条约改正</text>
+        </navLabel>
+        <content src="text/part0098.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_96" playOrder="96">
+        <navLabel>
+          <text>第四十四章 对清宣战</text>
+        </navLabel>
+        <content src="text/part0099.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_97" playOrder="97">
+        <navLabel>
+          <text>第四十五章 旅顺屠杀</text>
+        </navLabel>
+        <content src="text/part0100_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_98" playOrder="98">
+        <navLabel>
+          <text>第四十六章 马关条约</text>
+        </navLabel>
+        <content src="text/part0101.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_99" playOrder="99">
+        <navLabel>
+          <text>第四十七章 暗杀闵妃</text>
+        </navLabel>
+        <content src="text/part0102_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_100" playOrder="100">
+        <navLabel>
+          <text>第四十八章 英照皇太后</text>
+        </navLabel>
+        <content src="text/part0103.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_101" playOrder="101">
+        <navLabel>
+          <text>第四十九章 藩阀终焉</text>
+        </navLabel>
+        <content src="text/part0104.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_102" playOrder="102">
+        <navLabel>
+          <text>第五十章 义和团运动</text>
+        </navLabel>
+        <content src="text/part0105.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_103" playOrder="103">
+        <navLabel>
+          <text>第五十一章 英日同盟</text>
+        </navLabel>
+        <content src="text/part0106.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_104" playOrder="104">
+        <navLabel>
+          <text>第五十二章 祸机暗藏</text>
+        </navLabel>
+        <content src="text/part0107.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_105" playOrder="105">
+        <navLabel>
+          <text>第五十三章 战前交涉</text>
+        </navLabel>
+        <content src="text/part0108.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_106" playOrder="106">
+        <navLabel>
+          <text>第五十四章 “发现敌船”</text>
+        </navLabel>
+        <content src="text/part0109.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_107" playOrder="107">
+        <navLabel>
+          <text>第五十五章 日俄谈判</text>
+        </navLabel>
+        <content src="text/part0110.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_108" playOrder="108">
+        <navLabel>
+          <text>第五十六章 高宗抵抗</text>
+        </navLabel>
+        <content src="text/part0111.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_109" playOrder="109">
+        <navLabel>
+          <text>第五十七章 庆子去世</text>
+        </navLabel>
+        <content src="text/part0112.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_110" playOrder="110">
+        <navLabel>
+          <text>第五十八章 伊藤遇刺</text>
+        </navLabel>
+        <content src="text/part0113_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_111" playOrder="111">
+        <navLabel>
+          <text>第五十九章 吞并韩国</text>
+        </navLabel>
+        <content src="text/part0114.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_112" playOrder="112">
+        <navLabel>
+          <text>第六十章 “大逆”阴谋</text>
+        </navLabel>
+        <content src="text/part0115.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_113" playOrder="113">
+        <navLabel>
+          <text>第六十一章 天皇驾崩</text>
+        </navLabel>
+        <content src="text/part0116.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_114" playOrder="114">
+        <navLabel>
+          <text>第六十二章 乃木徇死</text>
+        </navLabel>
+        <content src="text/part0117.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_115" playOrder="115">
+        <navLabel>
+          <text>终章</text>
+        </navLabel>
+        <content src="text/part0118.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_116" playOrder="116">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0119.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_117" playOrder="117">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0120.html"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_118" playOrder="118">
+      <navLabel>
+        <text>活着回来的男人：一个普通日本兵的二战及战后生命史</text>
+      </navLabel>
+      <content src="text/part0121.html"/>
+      <navPoint class="chapter" id="num_119" playOrder="119">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0122_split_000.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_120" playOrder="120">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0124.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_121" playOrder="121">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0125.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_122" playOrder="122">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="text/part0126.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_123" playOrder="123">
+        <navLabel>
+          <text>导读 一个普通人的常识</text>
+        </navLabel>
+        <content src="text/part0129.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_124" playOrder="124">
+        <navLabel>
+          <text>国际版序</text>
+        </navLabel>
+        <content src="text/part0130.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_125" playOrder="125">
+        <navLabel>
+          <text>第一章 入伍之前</text>
+        </navLabel>
+        <content src="text/part0131.html"/>
+        <navPoint class="chapter" id="num_126" playOrder="126">
+          <navLabel>
+            <text>一、从北海道到东京</text>
+          </navLabel>
+          <content src="text/part0132_split_000.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_127" playOrder="127">
+          <navLabel>
+            <text>二、谦二的小学记忆</text>
+          </navLabel>
+          <content src="text/part0132_split_000.html#c002"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_128" playOrder="128">
+          <navLabel>
+            <text>三、升学时代来临</text>
+          </navLabel>
+          <content src="text/part0132_split_002.html#c003"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_129" playOrder="129">
+          <navLabel>
+            <text>四、走向统制经济与爱国教育</text>
+          </navLabel>
+          <content src="text/part0132_split_002.html#c004"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_130" playOrder="130">
+          <navLabel>
+            <text>五、战时就职</text>
+          </navLabel>
+          <content src="text/part0132_split_002.html#c005"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_131" playOrder="131">
+          <navLabel>
+            <text>六、我出发了</text>
+          </navLabel>
+          <content src="text/part0132_split_002.html#c006"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_132" playOrder="132">
+        <navLabel>
+          <text>第二章 前往战俘营</text>
+        </navLabel>
+        <content src="text/part0133.html"/>
+        <navPoint class="chapter" id="num_133" playOrder="133">
+          <navLabel>
+            <text>一、那种事我办得到吗？</text>
+          </navLabel>
+          <content src="text/part0134.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_134" playOrder="134">
+          <navLabel>
+            <text>二、没跟着原部队走是我的幸运</text>
+          </navLabel>
+          <content src="text/part0134.html#c008"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_135" playOrder="135">
+          <navLabel>
+            <text>三、赤塔流放地</text>
+          </navLabel>
+          <content src="text/part0134.html#c009"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_136" playOrder="136">
+        <navLabel>
+          <text>第三章 西伯利亚</text>
+        </navLabel>
+        <content src="text/part0135.html"/>
+        <navPoint class="chapter" id="num_137" playOrder="137">
+          <navLabel>
+            <text>一、每个人的生存能力不一样</text>
+          </navLabel>
+          <content src="text/part0136.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_138" playOrder="138">
+          <navLabel>
+            <text>二、国家应负起的责任</text>
+          </navLabel>
+          <content src="text/part0136.html#c011"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_139" playOrder="139">
+          <navLabel>
+            <text>三、饭盒是活命的基础</text>
+          </navLabel>
+          <content src="text/part0136.html#c012"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_140" playOrder="140">
+          <navLabel>
+            <text>四、对某位青年的追忆</text>
+          </navLabel>
+          <content src="text/part0136.html#c013"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_141" playOrder="141">
+        <navLabel>
+          <text>第四章 民主运动</text>
+        </navLabel>
+        <content src="text/part0137.html"/>
+        <navPoint class="chapter" id="num_142" playOrder="142">
+          <navLabel>
+            <text>一、不同的管理体制</text>
+          </navLabel>
+          <content src="text/part0138.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_143" playOrder="143">
+          <navLabel>
+            <text>二、《日本新闻》与壁报新闻</text>
+          </navLabel>
+          <content src="text/part0138.html#c015"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_144" playOrder="144">
+          <navLabel>
+            <text>三、气氛改变了</text>
+          </navLabel>
+          <content src="text/part0138.html#c016"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_145" playOrder="145">
+          <navLabel>
+            <text>四、检举反动分子</text>
+          </navLabel>
+          <content src="text/part0138.html#c017"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_146" playOrder="146">
+          <navLabel>
+            <text>五、归国竟然就是这么回事吗？</text>
+          </navLabel>
+          <content src="text/part0138.html#c018"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_147" playOrder="147">
+        <navLabel>
+          <text>第五章 辗转的生活</text>
+        </navLabel>
+        <content src="text/part0139.html"/>
+        <navPoint class="chapter" id="num_148" playOrder="148">
+          <navLabel>
+            <text>一、西伯利亚归国者的处境</text>
+          </navLabel>
+          <content src="text/part0140.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_149" playOrder="149">
+          <navLabel>
+            <text>二、滚石般的日子</text>
+          </navLabel>
+          <content src="text/part0140.html#c020"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_150" playOrder="150">
+          <navLabel>
+            <text>三、无论如何都希望能知道真相</text>
+          </navLabel>
+          <content src="text/part0140.html#c021"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_151" playOrder="151">
+        <navLabel>
+          <text>第六章 结核病疗养所</text>
+        </navLabel>
+        <content src="text/part0141.html"/>
+        <navPoint class="chapter" id="num_152" playOrder="152">
+          <navLabel>
+            <text>一、失去一半的肺叶</text>
+          </navLabel>
+          <content src="text/part0142.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_153" playOrder="153">
+          <navLabel>
+            <text>二、最难熬的时期</text>
+          </navLabel>
+          <content src="text/part0142.html#c023"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_154" playOrder="154">
+          <navLabel>
+            <text>三、无能为力的小市民</text>
+          </navLabel>
+          <content src="text/part0142.html#c024"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_155" playOrder="155">
+        <navLabel>
+          <text>第七章 经济高速增长</text>
+        </navLabel>
+        <content src="text/part0143.html"/>
+        <navPoint class="chapter" id="num_156" playOrder="156">
+          <navLabel>
+            <text>一、下层的下层</text>
+          </navLabel>
+          <content src="text/part0144.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_157" playOrder="157">
+          <navLabel>
+            <text>二、最重要的是判断谁有权限</text>
+          </navLabel>
+          <content src="text/part0144.html#c026"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_158" playOrder="158">
+          <navLabel>
+            <text>三、当时就是可以卖出这些商品的时代</text>
+          </navLabel>
+          <content src="text/part0144.html#c027"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_159" playOrder="159">
+          <navLabel>
+            <text>四、搬入都营住宅</text>
+          </navLabel>
+          <content src="text/part0144.html#c028"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_160" playOrder="160">
+          <navLabel>
+            <text>五、结婚生子</text>
+          </navLabel>
+          <content src="text/part0144.html#c029"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_161" playOrder="161">
+          <navLabel>
+            <text>六、自立门户</text>
+          </navLabel>
+          <content src="text/part0144.html#c030"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_162" playOrder="162">
+        <navLabel>
+          <text>第八章 战争的记忆</text>
+        </navLabel>
+        <content src="text/part0145.html"/>
+        <navPoint class="chapter" id="num_163" playOrder="163">
+          <navLabel>
+            <text>一、“一亿总中流”的社会想象</text>
+          </navLabel>
+          <content src="text/part0146.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_164" playOrder="164">
+          <navLabel>
+            <text>二、安定还是停滞？</text>
+          </navLabel>
+          <content src="text/part0146.html#c032"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_165" playOrder="165">
+          <navLabel>
+            <text>三、是战争我就讨厌</text>
+          </navLabel>
+          <content src="text/part0146.html#c033"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_166" playOrder="166">
+        <navLabel>
+          <text>第九章 战后赔偿审判</text>
+        </navLabel>
+        <content src="text/part0147.html"/>
+        <navPoint class="chapter" id="num_167" playOrder="167">
+          <navLabel>
+            <text>一、社会性活动时代</text>
+          </navLabel>
+          <content src="text/part0148.html"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_168" playOrder="168">
+          <navLabel>
+            <text>二、非战兵士之会</text>
+          </navLabel>
+          <content src="text/part0148.html#c035"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_169" playOrder="169">
+          <navLabel>
+            <text>三、重访赤塔</text>
+          </navLabel>
+          <content src="text/part0148.html#c036"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_170" playOrder="170">
+          <navLabel>
+            <text>四、只抚慰、不赔偿</text>
+          </navLabel>
+          <content src="text/part0148.html#c037"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_171" playOrder="171">
+          <navLabel>
+            <text>五、殖民地征兵问题</text>
+          </navLabel>
+          <content src="text/part0148.html#c038"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_172" playOrder="172">
+          <navLabel>
+            <text>六、我完全不在意别人的评价</text>
+          </navLabel>
+          <content src="text/part0148.html#c039"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_173" playOrder="173">
+          <navLabel>
+            <text>七、国民的良心</text>
+          </navLabel>
+          <content src="text/part0148.html#c040"/>
+        </navPoint>
+        <navPoint class="chapter" id="num_174" playOrder="174">
+          <navLabel>
+            <text>八、只要还有希望，人就能活下去</text>
+          </navLabel>
+          <content src="text/part0148.html#c041"/>
+        </navPoint>
+      </navPoint>
+      <navPoint class="chapter" id="num_175" playOrder="175">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="text/part0149.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_176" playOrder="176">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="text/part0150.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_177" playOrder="177">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0151.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_178" playOrder="178">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0152.html"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_179" playOrder="179">
+      <navLabel>
+        <text>战争时期日本精神史：1931—1945</text>
+      </navLabel>
+      <content src="text/part0153.html"/>
+      <navPoint class="chapter" id="num_180" playOrder="180">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0154.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_181" playOrder="181">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0156.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_182" playOrder="182">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0157.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_183" playOrder="183">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="text/part0158.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_184" playOrder="184">
+        <navLabel>
+          <text>导读 异端之必要</text>
+        </navLabel>
+        <content src="text/part0159.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_185" playOrder="185">
+        <navLabel>
+          <text>一 向1931年至1945年的日本趋近</text>
+        </navLabel>
+        <content src="text/part0160.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_186" playOrder="186">
+        <navLabel>
+          <text>二 关于转向</text>
+        </navLabel>
+        <content src="text/part0161.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_187" playOrder="187">
+        <navLabel>
+          <text>三 锁国</text>
+        </navLabel>
+        <content src="text/part0162.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_188" playOrder="188">
+        <navLabel>
+          <text>四 关于国体</text>
+        </navLabel>
+        <content src="text/part0163.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_189" playOrder="189">
+        <navLabel>
+          <text>五 大亚细亚</text>
+        </navLabel>
+        <content src="text/part0164.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_190" playOrder="190">
+        <navLabel>
+          <text>六 非转向的形式</text>
+        </navLabel>
+        <content src="text/part0165.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_191" playOrder="191">
+        <navLabel>
+          <text>七 日本之中的朝鲜</text>
+        </navLabel>
+        <content src="text/part0166.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_192" playOrder="192">
+        <navLabel>
+          <text>八 以“非斯大林化”为目标</text>
+        </navLabel>
+        <content src="text/part0167.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_193" playOrder="193">
+        <navLabel>
+          <text>九 玉碎的思想</text>
+        </navLabel>
+        <content src="text/part0168.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_194" playOrder="194">
+        <navLabel>
+          <text>十 战争时期的日常生活</text>
+        </navLabel>
+        <content src="text/part0169.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_195" playOrder="195">
+        <navLabel>
+          <text>十一 原子弹的牺牲者</text>
+        </navLabel>
+        <content src="text/part0170.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_196" playOrder="196">
+        <navLabel>
+          <text>十二 战争的终结</text>
+        </navLabel>
+        <content src="text/part0171.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_197" playOrder="197">
+        <navLabel>
+          <text>十三 回顾</text>
+        </navLabel>
+        <content src="text/part0172.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_198" playOrder="198">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="text/part0173.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_199" playOrder="199">
+        <navLabel>
+          <text>参考书目</text>
+        </navLabel>
+        <content src="text/part0174.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_200" playOrder="200">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0175.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_201" playOrder="201">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0176.html"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

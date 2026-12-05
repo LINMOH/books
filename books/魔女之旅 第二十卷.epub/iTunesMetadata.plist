@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3026944</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第二十卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586840</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1C0C27129A3FF10D5AC2E296E2574333</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/184169.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>2D20ED516C73546871F48A84F7823A7C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:3c20a36d-e451-11ef-9784-49d5cffdc38f</string>
+		<key>unique-id</key>
+		<integer>-7222133975952441503</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「你只要旅行一定也会明白。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+她独自一人踏上漫长的旅行。
+这次她遇见的人们有──
+狩猎魔物当作食材的流浪厨师、不睦的山之国士兵与海之国士兵、没有自信却心地善良的女性、住在古怪建筑物中的青年、退休的知名算命师和热情的粉丝们，以及为了认识人类而旅行的奇妙生物……
+时而战斗时而引导，旅行魔女编织出「离别」的故事。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第二十卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:20Z</date>
+</dict>
+</plist>

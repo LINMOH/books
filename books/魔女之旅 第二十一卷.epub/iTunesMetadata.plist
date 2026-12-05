@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5136384</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第二十一卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586843</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>2DB74AB142B839A76BBA936E69981B6E</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/190699.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0155C60316223DDDB9C2705BE5660C04</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:92b22bbd-e451-11ef-855d-cf8fca2fd48f</string>
+		<key>unique-id</key>
+		<integer>571274763380107239</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「要不要去约会？」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+她自在随兴地享受独自一人的旅行。
+这次她邂逅的人们有──
+和本人一模一样？到不自然，乐善好施的伊莲娜、
+为了保护故乡，讨伐领主魔物的姐弟二人、
+在沙漠挖掘遗迹的青年与他的青梅竹马、
+陶醉于自身大义的「解放联盟」、
+追求完美「森林小径」的男性与魔女们，
+还有与伊蕾娜交往的命定之人……
+在被奇特习俗与困难事件耍弄的同时重复相遇与离别。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第二十一卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:23Z</date>
+</dict>
+</plist>

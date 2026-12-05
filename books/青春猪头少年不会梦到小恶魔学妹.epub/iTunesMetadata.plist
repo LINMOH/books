@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7319552</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到小恶魔学妹 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586866</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>3086FA4CB33DCB41DA10D030E6EC9645</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>6F2F096BC030A4900743329C4A4146D7</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>和重回演艺圈的麻衣学姊正式交往，咲太乐不可支。然而隔天早上醒来，时间却回到交往之前！？咲太推测原因在于「思春期症候群」。在这个时候，曾经互踢屁股的学妹朋绘出现在咲太面前，她正为了躲避好友心仪的学长向她表白而四处逃。在这样的状况下，咲太与朋绘阴错阳差而被旁人误以为正在交往，而且朋绘没放过这个机会，拜托咲太当她的「假男友」。
+麻……麻衣小姐，这是误会～～！咲太内心的吶喊也徒劳无功，「假情侣关系」就此开始！？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到小恶魔学妹</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:46Z</date>
+</dict>
+</plist>

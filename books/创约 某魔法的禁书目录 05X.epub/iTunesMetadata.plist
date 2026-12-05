@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7581696</integer>
+	<key>BKDisplayName</key>
+	<string>创约 某魔法的禁书目录 05X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586853</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>97768649AA9F22C2D3F5684DB84E2867</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/GT05_Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>77A4349DAAB51ABFDAB85C381EABE7F7</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:e4dc0c5c-da51-4f08-a0c7-29e3af8cc92a</string>
+		<key>unique-id</key>
+		<integer>7087281241459996154</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;「是谁啊……？」 「少女是爱丽丝，喜欢老师的说。」&lt;/p&gt;
+&lt;p&gt;寒假，年末的学园都市。&lt;/p&gt;
+&lt;p&gt;某天早晨，上条当麻一觉醒来，却不知为何在同一床被子里发现了一位名为爱丽丝的谜之金发少女？！但是，现在可不能被这种情况牵着鼻子走！在「手铐行动」作战当中暗部遭受了扫荡，搭载着其生还者的特别列车突然发生了冲撞事故，凶恶的囚犯们因此逃上了街头。&lt;/p&gt;
+&lt;p&gt;战斗激化，「暗部」的恐怖显露而出。但是毫不知情的上条他们，却偏偏向凶恶至极的花露妖宴伸出了援手？&lt;/p&gt;
+&lt;p&gt;和上条并肩作战的「暗部」，稍稍有些不同以往。当超级老好人上条当麻（+谜之少女爱丽丝）与极致的黑暗交汇之时，故事就从此开始——！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 05X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:33Z</date>
+</dict>
+</plist>

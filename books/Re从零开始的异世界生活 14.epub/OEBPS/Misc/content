@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:b7beadc5-fbe9-46cb-90a3-2c500a6355a0</dc:identifier>
+    <meta content="0.7.1" name="Sigil version" />
+    <dc:date opf:event="modification">2018-10-09</dc:date>
+  </metadata>
+  <manifest>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml" />
+    <item href="Text/%E7%AC%AC%E5%85%AD%E7%AB%A0%20%E5%B0%86%E8%B0%8E%E8%A8%80%E5%8C%96%E4%B8%BA%E7%A5%88%E6%84%BF.xhtml" id="第六章_将谎言化为祈愿.xhtml" media-type="application/xhtml+xml" />
+    <item href="Images/800020_1_20170920171001.jpg" id="x800020_1_20170920171001.jpg" media-type="image/jpeg" />
+    <item href="Images/27.jpg" id="x27.jpg" media-type="image/jpeg" />
+    <item href="Images/26.jpg" id="x26.jpg" media-type="image/jpeg" />
+    <item href="Images/25.jpg" id="x25.jpg" media-type="image/jpeg" />
+    <item href="Images/24.jpg" id="x24.jpg" media-type="image/jpeg" />
+    <item href="Images/23.jpg" id="x23.jpg" media-type="image/jpeg" />
+    <item href="Images/22.jpg" id="x22.jpg" media-type="image/jpeg" />
+    <item href="Images/21.jpg" id="x21.jpg" media-type="image/jpeg" />
+    <item href="Images/20.jpg" id="x20.jpg" media-type="image/jpeg" />
+    <item href="Images/19.jpg" id="x19.jpg" media-type="image/jpeg" />
+    <item href="Images/18.jpg" id="x18.jpg" media-type="image/jpeg" />
+    <item href="Images/17.jpg" id="x17.jpg" media-type="image/jpeg" />
+    <item href="Images/16.jpg" id="x16.jpg" media-type="image/jpeg" />
+    <item href="Images/15.jpg" id="x15.jpg" media-type="image/jpeg" />
+    <item href="Images/14.jpg" id="x14.jpg" media-type="image/jpeg" />
+    <item href="Images/13.jpg" id="x13.jpg" media-type="image/jpeg" />
+    <item href="Images/12.jpg" id="x12.jpg" media-type="image/jpeg" />
+    <item href="Text/Font.xhtml" id="Font.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/Section0001.xhtml" id="Section0001.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/%E7%AC%AC%E4%B8%80%E7%AB%A0%E3%80%8E%E2%94%80%E2%94%80%E8%AE%B0%E5%BF%86%E7%9A%84%E6%97%85%E9%80%94%E3%80%8F.xhtml" id="第一章___记忆的旅途_.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/%E7%AC%AC%E4%BA%8C%E7%AB%A0%E3%80%8E%E5%9C%A3%E5%9F%9F%E7%9A%84%E5%BC%80%E5%A7%8B%E4%B8%8E%E5%B4%A9%E5%9D%8F%E7%9A%84%E5%BC%80%E7%AB%AF%E3%80%8F.xhtml" id="第二章_圣域的开始与崩坏的开端_.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/%E7%AC%AC%E4%B8%89%E7%AB%A0%E3%80%8E%E5%B9%B3%E5%AE%B6%E6%98%9F%E5%BE%AE%E7%AC%91%E4%B9%8B%E6%97%A5%E3%80%8F.xhtml" id="第三章_平家星微笑之日_.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/%E7%AC%AC%E5%9B%9B%E7%AB%A0%20%E8%89%BE%E9%87%8C%E5%A5%A5%E5%B0%94%E5%A4%A7%E6%A3%AE%E6%9E%97%E7%9A%84%E6%B0%B8%E4%B9%85%E5%86%BB%E5%9C%9F.xhtml" id="第四章_艾里奥尔大森林的永久冻土.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/%E7%AC%AC%E4%BA%94%E7%AB%A0%20%E6%9F%93%E7%BA%A2%E5%8F%8C%E5%94%87.xhtml" id="第五章_染红双唇.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/%E6%8F%92%E5%9C%96.xhtml" id="插圖.xhtml" media-type="application/xhtml+xml" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="Font.xhtml" />
+    <itemref idref="插圖.xhtml" />
+    <itemref idref="Section0001.xhtml" />
+    <itemref idref="第一章___记忆的旅途_.xhtml" />
+    <itemref idref="第二章_圣域的开始与崩坏的开端_.xhtml" />
+    <itemref idref="第三章_平家星微笑之日_.xhtml" />
+    <itemref idref="第四章_艾里奥尔大森林的永久冻土.xhtml" />
+    <itemref idref="第五章_染红双唇.xhtml" />
+    <itemref idref="第六章_将谎言化为祈愿.xhtml" />
+  </spine>
+  <guide />
+</package>

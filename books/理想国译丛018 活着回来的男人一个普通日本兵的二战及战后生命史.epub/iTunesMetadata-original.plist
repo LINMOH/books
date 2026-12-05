@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[日]小熊英二(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>383639692C586DD6643239745428CF48</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00177.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>AF241EBD58E95140299BDC8E34A7F02A</string>
+		<key>publisher-unique-id</key>
+		<string>4284512151</string>
+		<key>unique-id</key>
+		<integer>-5660961194465952627</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛018 · 活着回来的男人：一个普通日本兵的二战及战后生命史</string>
+	<key>playlistName</key>
+	<string>理想国译丛018 · 活着回来的男人：一个普通日本兵的二战及战后生命史</string>
+	<key>releaseDate</key>
+	<string>2017-01-11T16:00:00+00:00</string>
+</dict>
+</plist>

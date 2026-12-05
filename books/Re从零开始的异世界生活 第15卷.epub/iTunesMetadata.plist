@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>10661888</integer>
+	<key>BKDisplayName</key>
+	<string>Re：从零开始的异世界生活-15</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>804791856</integer>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>B246A6E0D16710D696682770B5156361</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Re_Zero_Volume_15_0.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>2A9C041051C5701126BAC003C97B4491</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:57026ad0-b1b2-442a-abc6-5542ef1ef22f</string>
+		<key>unique-id</key>
+		<integer>7944912657836004132</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活 第15卷</string>
+	<key>updateDate</key>
+	<date>2026-07-03T17:17:36Z</date>
+</dict>
+</plist>

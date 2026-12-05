@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="3707301981" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛038 第三帝国三部曲 1：第三帝国的到来（上下册 一部关于希特勒和纳粹德国伟大的鸿篇巨制 一部研究二战德国的经典之作 理想国出品）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#aid-1T141"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#aid-2RHM1"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#aid-3Q281"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>图片列表</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-6LJU1"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>地图与图表目录</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#aid-7K4G1"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>序言</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#aid-8IL21"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一章 历史遗产</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-9H5K1"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第一节 德意志的独特性</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#sigil_toc_id_7"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第二节 宣扬仇恨</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#aid-AFM61"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第三节 1914年的精神</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#aid-BE6O1"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第四节 陷入混乱</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#aid-CCNA1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第二章 民主之殇</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#aid-DB7S1"/>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第一节 魏玛的弱点</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#sigil_toc_id_8"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第二节 大通胀</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#aid-E9OE1"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第三节 文化战争</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#aid-F8901"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第四节 适者与不适者</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#aid-G6PI1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第三章 纳粹主义的兴起</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#aid-H5A41"/>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>第一节 波希米亚式革命者</text>
+      </navLabel>
+      <content src="Text/part0018.xhtml#sigil_toc_id_9"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第二节 啤酒馆暴动</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#aid-I3QM1"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第三节 卷土重来</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#aid-J2B81"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>第四节 使命感的来源</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#aid-K0RQ1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>第四章 通往权力之路</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#aid-KVCC1"/>
+      <navPoint id="np_23" playOrder="23">
+      <navLabel>
+      <text>第一节 大萧条</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#sigil_toc_id_10"/>
+      </navPoint>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第二节 民主制度的危机</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#aid-LTSU1"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>第三节 暴力的胜利</text>
+      </navLabel>
+      <content src="Text/part0024.xhtml#aid-MSDG1"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>第四节 致命的决策</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#aid-NQU21"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_27" playOrder="27">
+    <navLabel>
+    <text>第五章 建立第三帝国</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#aid-OPEK1"/>
+      <navPoint id="np_28" playOrder="28">
+      <navLabel>
+      <text>第一节 恐怖开始了</text>
+      </navLabel>
+      <content src="Text/part0026.xhtml#sigil_toc_id_11"/>
+      </navPoint>
+      <navPoint id="np_29" playOrder="29">
+      <navLabel>
+      <text>第二节 国会纵火案</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#aid-PNV61"/>
+      </navPoint>
+      <navPoint id="np_30" playOrder="30">
+      <navLabel>
+      <text>第三节 民主政体被摧毁</text>
+      </navLabel>
+      <content src="Text/part0028.xhtml#aid-QMFO1"/>
+      </navPoint>
+      <navPoint id="np_31" playOrder="31">
+      <navLabel>
+      <text>第四节 德国的一体化进程</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#aid-RL0A1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>第六章 希特勒的文化革命</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#aid-SJGS1"/>
+      <navPoint id="np_33" playOrder="33">
+      <navLabel>
+      <text>第一节 不和谐音符</text>
+      </navLabel>
+      <content src="Text/part0030.xhtml#sigil_toc_id_12"/>
+      </navPoint>
+      <navPoint id="np_34" playOrder="34">
+      <navLabel>
+      <text>第二节 艺术的净化</text>
+      </navLabel>
+      <content src="Text/part0031.xhtml#aid-TI1E1"/>
+      </navPoint>
+      <navPoint id="np_35" playOrder="35">
+      <navLabel>
+      <text>第三节 “打倒非日耳曼精神”</text>
+      </navLabel>
+      <content src="Text/part0032.xhtml#aid-UGI01"/>
+      </navPoint>
+      <navPoint id="np_36" playOrder="36">
+      <navLabel>
+      <text>第四节 一场“摧毁旧秩序的革命”？</text>
+      </navLabel>
+      <content src="Text/part0033.xhtml#aid-VF2I1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_37" playOrder="37">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0034.xhtml#aid-10DJ41"/>
+    </navPoint>
+    <navPoint id="np_38" playOrder="38">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0035.xhtml#aid-11C3M1"/>
+    </navPoint>
+  </navMap>
+</ncx>

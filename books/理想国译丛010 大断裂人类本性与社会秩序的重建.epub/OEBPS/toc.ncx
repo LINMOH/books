@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="1834336830" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛010 · 大断裂：人类本性与社会秩序的重建</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#filepos363"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#filepos2611"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#filepos3415"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 西方的危机？</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#filepos5696"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#8IL21-228c7df2df33476e8e2c58576f46f013"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#filepos15682"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一部分 大断裂</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#AFM61-228c7df2df33476e8e2c58576f46f013"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第1章 也算“导言”</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#filepos19531"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第2章 犯罪、家庭和信任：怎么了</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#filepos86566"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第3章 关于原因的一般看法</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#filepos200663"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第4章 人口、经济与文化方面的原因</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#filepos247537"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第5章 女性的特殊作用</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#filepos299133"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第6章 大断裂的后果</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#filepos354107"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第7章 大断裂不可避免吗</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#filepos398198"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第二部分 论道德的谱系</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#K0RQ1-228c7df2df33476e8e2c58576f46f013"/>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第8章 规范从何而来</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#filepos431488"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第9章 人类本性与社会秩序</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#filepos462528"/>
+      </navPoint>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>第10章 合作的起源</text>
+      </navLabel>
+      <content src="Text/part0024.xhtml#filepos503176"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第11章 自我组织</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#filepos560857"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第12章 技术、网络与社会资本</text>
+      </navLabel>
+      <content src="Text/part0026.xhtml#filepos583123"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>第13章 自发性的局限和等级制的必然</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#filepos631673"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>第14章 超越“76号洞穴”</text>
+      </navLabel>
+      <content src="Text/part0028.xhtml#filepos684321"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>第三部分 大重建</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml#RL0A1-228c7df2df33476e8e2c58576f46f013"/>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第15章 资本主义将会耗尽社会资本吗</text>
+      </navLabel>
+      <content src="Text/part0030.xhtml#filepos725559"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>第16章 过去、现在与未来的重建</text>
+      </navLabel>
+      <content src="Text/part0031.xhtml#filepos764821"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_26" playOrder="26">
+    <navLabel>
+    <text>附录 附加材料及其来源</text>
+    </navLabel>
+    <content src="Text/part0034.xhtml#filepos814836"/>
+    </navPoint>
+    <navPoint id="np_27" playOrder="27">
+    <navLabel>
+    <text>理想国译丛</text>
+    </navLabel>
+    <content src="Text/part0043.xhtml#filepos839744"/>
+    </navPoint>
+    <navPoint id="np_28" playOrder="28">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0045.xhtml#1AT9A1-228c7df2df33476e8e2c58576f46f013"/>
+    </navPoint>
+  </navMap>
+</ncx>

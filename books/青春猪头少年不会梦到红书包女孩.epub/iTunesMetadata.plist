@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5337088</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到红书包女孩 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586867</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>03875EAB7169DE3F30782881BEF0E6E4</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8B04CC06A41EA68CAA74F531632996E0</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>进入三月，第三学期也剩下一个月。麻衣的毕业典礼这一天终于来临。
+「叔叔，你是谁？」
+咲太在七里滨海岸等待麻衣时，酷似童星时代的麻衣的小学生出现在他面前？
+另一方面，花枫事件之后就分开住的咲太父亲来电……
+「你妈妈说，她想见花枫一面。」
+无法接受花枫发生的事件而长年住院的母亲传达「想见她一面」的心愿……
+家人的羁绊，新思春期症候群的征兆——剧情急转直下的青春猪头少年系列第九弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到红书包女孩</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:47Z</date>
+</dict>
+</plist>

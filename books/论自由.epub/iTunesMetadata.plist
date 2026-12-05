@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>540672</integer>
+	<key>BKDisplayName</key>
+	<string>论自由 (约翰·穆勒 [约翰·穆勒]) (z-library.sk, 1lib.sk, z-lib.sk)</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>814121048</integer>
+	<key>artistName</key>
+	<string>约翰·穆勒</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7D0B8F3AD5549310622C9052E717A32A</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>04D20C320E845F3FC89817E932B1B053</string>
+		<key>publisher-unique-id</key>
+		<string>b791b9af-b4b0-497f-8338-cc71e9f7f42a</string>
+		<key>unique-id</key>
+		<integer>-8010452125258572328</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>论自由</string>
+	<key>updateDate</key>
+	<date>2026-10-19T16:44:08Z</date>
+</dict>
+</plist>

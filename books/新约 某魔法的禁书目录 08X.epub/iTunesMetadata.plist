@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5087232</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 08X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586863</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>49BA4CB2FF6241DD67AA87C44096E7B9</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>AE34CF5B778892C20C5F022385314A08</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:79f3ecfb-df86-4c7e-939f-5afc1ef14874</string>
+		<key>unique-id</key>
+		<integer>4456849119169176463</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;立于「格雷姆林」顶点的「魔神」欧提努斯，终于行动了。&lt;/p&gt;
+&lt;p&gt;在暗中操控的全世界「格雷姆林」。这个科学与魔法融合的组织所引发的各种「威胁」——在夏威夷的恐怖活动、在巴格吉城的「实验」、以及夺取学园都市沉睡中的「不死存在」——背后都有其原因。&lt;/p&gt;
+&lt;p&gt;「冈格尼尔」。&lt;/p&gt;
+&lt;p&gt;为了阻止魔神欧提努斯最终目标神枪的制造，「本应成为魔神的男人」欧雷尔斯伪装成雷神托尔，潜入「格雷姆林」的大本营·船之墓场，并开始调查。&lt;/p&gt;
+&lt;p&gt;世界崩溃的倒计时已近在眼前。&lt;/p&gt;
+&lt;p&gt;另一方面，上条当麻早上醒来时发现，蕾薇妮雅（幼小少女）和蕾莎（色气少女）也和他睡在一条被子里。&lt;/p&gt;
+&lt;p&gt;嗯果然是这样啊！&lt;/p&gt;
+&lt;p&gt;即使世界危机迫近，上条先生也是如此呢！&lt;/p&gt;
+&lt;p&gt;第8卷登场！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 08X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:43Z</date>
+</dict>
+</plist>

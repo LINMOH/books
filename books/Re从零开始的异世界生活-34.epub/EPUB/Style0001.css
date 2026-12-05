@@ -1,0 +1,63 @@
+/*全局*/
+body {
+  max-width: 50em;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* 如果需要让图片居中显示，可以添加 margin */
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.5em;
+  text-align: center;
+  margin: 1em 0 1em;
+}
+h2 {
+  font-size: 1.2em;
+  text-align: center;
+  margin: 2.5em 0 1.5em;
+}
+.end {
+  text-align: right;
+}
+/*制作信息*/
+.info p {
+  font-size: 1em;
+  margin: 0 0 0;
+}
+/*彩页*/
+.illus p {
+  text-indent: 2em;
+}
+.tour {
+  font-weight: bold;
+}
+.meili {
+  color: #4cb535;
+}
+.kentauros {
+  color: #e5933f;
+}
+/*目录*/
+.chapter {
+  text-align: center;
+  line-height: 1.5em;
+  margin: 0 0 0;
+}
+.name {
+  text-align: center;
+  line-height: 1.5em;
+  margin: 0 0 0.5em;
+}
+.colorco {
+  color: #000;
+}
+.styleco {
+  text-decoration: none;
+}
+/*正文*/
+.article p {
+  text-indent: 2em;
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4091904</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到娇怜看家妹 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586866</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>14A5254C4700056186E5F8C303FE8129</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>41687C7AF847D3DDB82A2F54B8128F61</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>期中考将近的这天，咲太一大早就在烦恼。初恋对象翔子写信表示「想见面」，而且咲太没能将这件事告诉麻衣小姐。预料又有一番风波悄悄接近两人！？
+——才刚这么想，接着是最喜欢待在家里的妹妹枫突然宣布「我要上学」的重大决定！
+遭受霸凌而走不出家门的枫立下这个伟大的目标。咲太决心全面协助，麻衣小姐也愿意尽一份心力。但是枫这两年未曾好好走到户外，通往目标的这条路颇为坎坷——
+最喜欢窝在家里的妹妹即将为了哥哥而告别看家生活！青春猪头少年系列第五弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到娇怜看家妹</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:46Z</date>
+</dict>
+</plist>

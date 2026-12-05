@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ncx version="2005-1" xml:lang="zho" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <meta content="42ea9038-3fdd-4f84-9398-d6a6d084e346" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (4.3.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>两次世界大战的战争记忆（理想国译丛战争主题套装共5册）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>奥斯曼帝国的衰亡：一战中东，1914—1920</text>
+      </navLabel>
+      <content src="Text/part0001_split_000.html#UGI0-1fd1635415324aa9bb8901c8b3a1ed0c"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>奥斯维辛：一部历史</text>
+      </navLabel>
+      <content src="Text/part0034_split_000.html#10DJ40-1fd1635415324aa9bb8901c8b3a1ed0c"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>零年：1945——现代世界诞生的时刻</text>
+      </navLabel>
+      <content src="Text/part0061_split_000.html#1Q5IA0-1fd1635415324aa9bb8901c8b3a1ed0c"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>活着回来的男人 : 一个普通日本兵的二战及战后生命史</text>
+      </navLabel>
+      <content src="Text/part0111_split_000.html#39REE0-1fd1635415324aa9bb8901c8b3a1ed0c"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>罪孽的报应：德国和日本的战争记忆</text>
+      </navLabel>
+      <content src="Text/part0143_split_000.html#48C0E0-1fd1635415324aa9bb8901c8b3a1ed0c"/>
+    </navPoint>
+  </navMap>
+</ncx>

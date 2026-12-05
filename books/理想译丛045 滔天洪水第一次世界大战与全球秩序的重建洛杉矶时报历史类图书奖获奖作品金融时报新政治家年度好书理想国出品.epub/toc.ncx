@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="f887d2d7-1f08-400d-8ec0-871bd396d4ff" name="dtb:uid"/>
+    <meta content="3" name="dtb:depth"/>
+    <meta content="calibre (4.20.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>理想译丛045 滔天洪水：第一次世界大战与全球秩序的重建（《洛杉矶时报》历史类图书奖获奖作品，《金融时报》《新政治家》年度好书。理想国出品）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>扉页</text>
+      </navLabel>
+      <content src="text/part0000.html#0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>版权页</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html#2RHM0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html#3Q280-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>插图列表</text>
+      </navLabel>
+      <content src="text/part0008.html#7K4G0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>图表列表</text>
+      </navLabel>
+      <content src="text/part0009.html#8IL20-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="6">
+      <navLabel>
+        <text>前言 滔天洪水：世界秩序的重建</text>
+      </navLabel>
+      <content src="text/part0010.html#9H5K0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>第一部分 欧亚危机</text>
+      </navLabel>
+      <content src="text/part0011.html#AFM60-a3b513ca7a8d4c07b462322213fd2722"/>
+      <navPoint class="chapter" id="num_9" playOrder="8">
+        <navLabel>
+          <text>第一章 处于平衡状态的战争</text>
+        </navLabel>
+        <content src="text/part0012.html#BE6O0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_10" playOrder="9">
+        <navLabel>
+          <text>第二章 没有胜利者的和平</text>
+        </navLabel>
+        <content src="text/part0013.html#CCNA0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_11" playOrder="10">
+        <navLabel>
+          <text>第三章 俄国民主被战争埋葬</text>
+        </navLabel>
+        <content src="text/part0014.html#DB7S0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_12" playOrder="11">
+        <navLabel>
+          <text>第四章 中国进入战火中的世界</text>
+        </navLabel>
+        <content src="text/part0015.html#E9OE0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_13" playOrder="12">
+        <navLabel>
+          <text>第五章 《布列斯特—立陶夫斯克条约》</text>
+        </navLabel>
+        <content src="text/part0016.html#F8900-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_14" playOrder="13">
+        <navLabel>
+          <text>第六章 达成一种苛刻的和平</text>
+        </navLabel>
+        <content src="text/part0017.html#G6PI0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_15" playOrder="14">
+        <navLabel>
+          <text>第七章 世界分崩离析</text>
+        </navLabel>
+        <content src="text/part0018.html#H5A40-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_16" playOrder="15">
+        <navLabel>
+          <text>第八章 干涉行动</text>
+        </navLabel>
+        <content src="text/part0019.html#I3QM0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="16">
+      <navLabel>
+        <text>第二部分 赢得民主的胜利</text>
+      </navLabel>
+      <content src="text/part0020.html#J2B80-a3b513ca7a8d4c07b462322213fd2722"/>
+      <navPoint class="chapter" id="num_18" playOrder="17">
+        <navLabel>
+          <text>第九章 加强协约国</text>
+        </navLabel>
+        <content src="text/part0021.html#K0RQ0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_19" playOrder="18">
+        <navLabel>
+          <text>第十章 民主的军工厂</text>
+        </navLabel>
+        <content src="text/part0022.html#KVCC0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_20" playOrder="19">
+        <navLabel>
+          <text>第十一章 停战：实现威尔逊的设想</text>
+        </navLabel>
+        <content src="text/part0023.html#LTSU0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_21" playOrder="20">
+        <navLabel>
+          <text>第十二章 压力下的民主</text>
+        </navLabel>
+        <content src="text/part0024.html#MSDG0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_22" playOrder="21">
+      <navLabel>
+        <text>第三部分 未完成的和平</text>
+      </navLabel>
+      <content src="text/part0025.html#NQU20-a3b513ca7a8d4c07b462322213fd2722"/>
+      <navPoint class="chapter" id="num_23" playOrder="22">
+        <navLabel>
+          <text>第十三章 东拼西凑的世界秩序</text>
+        </navLabel>
+        <content src="text/part0026.html#OPEK0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_24" playOrder="23">
+        <navLabel>
+          <text>第十四章 “和约的真相”</text>
+        </navLabel>
+        <content src="text/part0027.html#PNV60-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_25" playOrder="24">
+        <navLabel>
+          <text>第十五章 赔偿</text>
+        </navLabel>
+        <content src="text/part0028.html#QMFO0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_26" playOrder="25">
+        <navLabel>
+          <text>第十六章 欧洲的屈服</text>
+        </navLabel>
+        <content src="text/part0029.html#RL0A0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_27" playOrder="26">
+        <navLabel>
+          <text>第十七章 亚洲的屈服</text>
+        </navLabel>
+        <content src="text/part0030.html#SJGS0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_28" playOrder="27">
+        <navLabel>
+          <text>第十八章 威尔逊主义的惨败</text>
+        </navLabel>
+        <content src="text/part0031.html#TI1E0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_29" playOrder="28">
+      <navLabel>
+        <text>第四部分 寻找新秩序</text>
+      </navLabel>
+      <content src="text/part0032.html#UGI00-a3b513ca7a8d4c07b462322213fd2722"/>
+      <navPoint class="chapter" id="num_30" playOrder="29">
+        <navLabel>
+          <text>第十九章 严重的通货紧缩</text>
+        </navLabel>
+        <content src="text/part0033.html#VF2I0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_31" playOrder="30">
+        <navLabel>
+          <text>第二十章 帝国的危机</text>
+        </navLabel>
+        <content src="text/part0034.html#10DJ40-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_32" playOrder="31">
+        <navLabel>
+          <text>第二十一章 华盛顿会议</text>
+        </navLabel>
+        <content src="text/part0035.html#11C3M0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_33" playOrder="32">
+        <navLabel>
+          <text>第二十二章 再造共产主义</text>
+        </navLabel>
+        <content src="text/part0036.html#12AK80-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_34" playOrder="33">
+        <navLabel>
+          <text>第二十三章 热那亚：英国霸权的失败</text>
+        </navLabel>
+        <content src="text/part0037.html#1394Q0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_35" playOrder="34">
+        <navLabel>
+          <text>第二十四章 悬崖边上的欧洲</text>
+        </navLabel>
+        <content src="text/part0038.html#147LC0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_36" playOrder="35">
+        <navLabel>
+          <text>第二十五章 战争与和平的新政治</text>
+        </navLabel>
+        <content src="text/part0039.html#1565U0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_37" playOrder="36">
+        <navLabel>
+          <text>第二十六章 大萧条</text>
+        </navLabel>
+        <content src="text/part0040.html#164MG0-a3b513ca7a8d4c07b462322213fd2722"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_38" playOrder="37">
+      <navLabel>
+        <text>结论 加大赌注</text>
+      </navLabel>
+      <content src="text/part0041.html#173720-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_39" playOrder="38">
+      <navLabel>
+        <text>注释</text>
+      </navLabel>
+      <content src="text/part0042_split_000.html#181NK0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_40" playOrder="39">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0043.html#190860-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_41" playOrder="40">
+      <navLabel>
+        <text>译后记</text>
+      </navLabel>
+      <content src="text/part0044.html#19UOO0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_42" playOrder="41">
+      <navLabel>
+        <text>理想国·imaginist</text>
+      </navLabel>
+      <content src="text/part0047.html#1CQAE0-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_43" playOrder="42">
+      <navLabel>
+        <text>封底</text>
+      </navLabel>
+      <content src="text/part0048.html#1DOR00-a3b513ca7a8d4c07b462322213fd2722"/>
+    </navPoint>
+  </navMap>
+</ncx>

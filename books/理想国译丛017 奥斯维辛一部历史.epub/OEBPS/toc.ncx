@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="2037648460" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛017 · 奥斯维辛：一部历史</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#filepos374"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#filepos2593"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#filepos3406"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 集中营：一个牲人和兽人的世界</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#filepos5032"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#7K4G1-85754eaa383a4dbda28a25772536ecbc"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>序言</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#filepos55070"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一章 意想不到的开端</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#filepos90683"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第二章 服从命令与自主行动</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#filepos234684"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第三章 死亡工厂</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#filepos360050"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第四章 腐败</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#filepos492761"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第五章 疯狂的杀戮</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#filepos619110"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第六章 解放与报复</text>
+    </navLabel>
+    <content src="Text/part0037.xhtml#filepos729298"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0039.xhtml#filepos837419"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>图片出处说明</text>
+    </navLabel>
+    <content src="Text/part0040.xhtml#filepos843467"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>理想国译丛</text>
+    </navLabel>
+    <content src="Text/part0041.xhtml#filepos844800"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0043.xhtml#190861-85754eaa383a4dbda28a25772536ecbc"/>
+    </navPoint>
+  </navMap>
+</ncx>

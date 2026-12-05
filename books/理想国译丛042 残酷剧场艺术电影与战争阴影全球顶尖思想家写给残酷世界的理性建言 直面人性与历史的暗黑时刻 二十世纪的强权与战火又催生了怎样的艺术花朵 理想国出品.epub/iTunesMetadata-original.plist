@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[荷]伊恩·布鲁玛</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>0EA0AA22D4D185D5646AF6A090C882FF</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00239.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>4CBA4750D1360CB0F52F9411AE291D96</string>
+		<key>publisher-unique-id</key>
+		<string>4165608861</string>
+		<key>unique-id</key>
+		<integer>248957065019712941</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛042 残酷剧场：艺术、电影与战争阴影（“全球顶尖思想家”写给残酷世界的理性建言 直面人性与历史的暗黑时刻 二十世纪的强权与战火又催生了怎样的艺术花朵？ 理想国出品）</string>
+	<key>playlistName</key>
+	<string>理想国译丛042 残酷剧场：艺术、电影与战争阴影（“全球顶尖思想家”写给残酷世界的理性建言 直面人性与历史的暗黑时刻 二十世纪的强权与战火又催生了怎样的艺术花朵？ 理想国出品）</string>
+	<key>releaseDate</key>
+	<string>2020-06-30 16:00:00+00:00</string>
+</dict>
+</plist>

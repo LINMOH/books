@@ -1,0 +1,850 @@
+.calibre {
+    display: block;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    height: 697px;
+    text-align: center;
+    width: 480px
+    }
+.calibre2 {
+    line-height: 1.2
+    }
+.calibre3 {
+    display: block
+    }
+.calibre4 {
+    height: auto;
+    text-align: center;
+    width: auto
+    }
+.calibre5 {
+    display: block
+    }
+.calibre6 {
+    display: block;
+    line-height: 1.2
+    }
+.calibre7 {
+    height: 40px;
+    text-align: center;
+    width: 39px
+    }
+.calibre8 {
+    height: 56px;
+    text-align: center;
+    width: 496px
+    }
+.calibre9 {
+    height: 77px;
+    text-align: center;
+    width: 328px
+    }
+.calibre10 {
+    height: 267px;
+    text-align: center;
+    width: 408px
+    }
+.calibre11 {
+    height: 161px;
+    text-align: center;
+    width: 408px
+    }
+.calibre12 {
+    height: 175px;
+    text-align: center;
+    width: 408px
+    }
+.calibre13 {
+    height: 281px;
+    text-align: center;
+    width: 408px
+    }
+.calibre14 {
+    height: 236px;
+    text-align: center;
+    width: 408px
+    }
+.calibre15 {
+    height: 219px;
+    text-align: center;
+    width: 408px
+    }
+.calibre16 {
+    height: 303px;
+    text-align: center;
+    width: 408px
+    }
+.calibre17 {
+    height: 233px;
+    text-align: center;
+    width: 408px
+    }
+.calibre18 {
+    height: 296px;
+    text-align: center;
+    width: 408px
+    }
+.calibre19 {
+    height: 249px;
+    text-align: center;
+    width: 408px
+    }
+.calibre20 {
+    height: 176px;
+    text-align: center;
+    width: 408px
+    }
+.calibre21 {
+    height: 194px;
+    text-align: center;
+    width: 408px
+    }
+.calibre22 {
+    height: 257px;
+    text-align: center;
+    width: 408px
+    }
+.calibre23 {
+    height: 295px;
+    text-align: center;
+    width: 408px
+    }
+.calibre24 {
+    height: 225px;
+    text-align: center;
+    width: 408px
+    }
+.calibre25 {
+    height: 155px;
+    text-align: center;
+    width: 408px
+    }
+.calibre26 {
+    height: 252px;
+    text-align: center;
+    width: 408px
+    }
+.calibre27 {
+    height: auto;
+    text-align: center;
+    width: 408px
+    }
+.calibre28 {
+    height: 451px;
+    text-align: center;
+    width: 328px
+    }
+.h {
+    display: block;
+    font-size: 1.29167em;
+    font-weight: normal;
+    line-height: 1.2;
+    page-break-after: avoid;
+    text-align: right;
+    text-indent: 0;
+    margin: 0.63em 0 1.5em
+    }
+.h1 {
+    display: block;
+    font-size: 1.66667em;
+    font-weight: normal;
+    line-height: 1.2;
+    page-break-after: avoid;
+    text-align: right;
+    text-indent: 0;
+    margin: 1.1em 0 3.4em
+    }
+.h2 {
+    display: block;
+    font-size: 2em;
+    font-weight: normal;
+    line-height: 1.2;
+    page-break-after: avoid;
+    text-align: right;
+    text-indent: 0;
+    margin: 1.3em 0 0
+    }
+.h3 {
+    display: block;
+    font-size: 2em;
+    font-weight: normal;
+    line-height: 1.2;
+    page-break-after: avoid;
+    text-align: right;
+    text-indent: 0;
+    margin: 1.3em 0 0
+    }
+.p {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 12em 0 0
+    }
+.p0a {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 2.3em 0 2em
+    }
+.p1 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 1em
+    }
+.p2 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0.8em 0 0
+    }
+.p3 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0 7.2em
+    }
+.p4 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 1.4em;
+    margin: 0 0 0 9em
+    }
+.p5 {
+    display: block;
+    line-height: 120%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0
+    }
+.p6 {
+    color: #667;
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    vertical-align: baseline;
+    margin: 2em 0
+    }
+.p7 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 1.1em 0 0
+    }
+.p8 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: right;
+    text-indent: 0;
+    margin: 0
+    }
+.p9 {
+    display: block;
+    line-height: 120%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: right;
+    text-indent: 0;
+    margin: 0
+    }
+.p10 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 1.4em;
+    margin: 0
+    }
+.p11 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0.5em
+    }
+.p12 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0
+    }
+.p13 {
+    display: block;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.6em 0 0.6em 0.2em;
+    padding: 0
+    }
+.p14 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 1.4em;
+    margin: 0
+    }
+.p14a {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -1em;
+    margin: 1em 0 0 1em
+    }
+.p14a1 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -1em;
+    margin: 0 0 1em 1em
+    }
+.p14a2a {
+    display: block;
+    padding-left: 1.3em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -0.8em;
+    margin: 0 0 1em 1em
+    }
+.p14a2b {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -0.8em;
+    margin: 1em 0 1em 1em
+    }
+.p14amid {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -1em;
+    margin: 0 0 0 1em
+    }
+.p14amid1 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -1em;
+    margin: 0.5em 0 0.5em 1em
+    }
+.p15 {
+    display: block;
+    line-height: 120%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0
+    }
+.p16 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 4.2em 0 1.4em
+    }
+.p17 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0.5em 1.4em
+    }
+.p17a {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 1em 0
+    }
+.p18 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0 1.4em
+    }
+.p19 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 1.4em;
+    margin: 0 1.4em
+    }
+.p20 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0 1.6em
+    }
+.p21 {
+    display: block;
+    line-height: 120%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: -1.2em;
+    margin: 0 5em 6px 6.5em
+    }
+.p22 {
+    display: block;
+    line-height: 120%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 1.4em 8px 4.5em
+    }
+.p23 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 1.4em 0 0
+    }
+.p24 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: -1.4em;
+    margin: 0 1.4em
+    }
+.p24a {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0 0 1.4em
+    }
+.p24ab {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0 1em 1.4em
+    }
+.p25 {
+    display: block;
+    line-height: 130%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.6em 0 1.8em
+    }
+.p26 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.6em 0 1.8em
+    }
+.p26a {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 1.4em;
+    margin: 1em 1.4em 0
+    }
+.p26ab {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 1.4em;
+    margin: 0.2em 1.4em 0.5em
+    }
+.p27 {
+    display: block;
+    line-height: 120%;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.45em 1em 0.45em 1.8em
+    }
+.p28 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.45em 0
+    }
+.p29 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0
+    }
+.p30 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 1.4em 5em
+    }
+.p31 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 1em 0 0
+    }
+.p32 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: -0.9em;
+    margin: 0 0.9em 0 1.8em
+    }
+.p33 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0 0
+    }
+.p34 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0
+    }
+.p35 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 1.4em;
+    margin: 0.6em 0
+    }
+.p36 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 3px 0
+    }
+.p37 {
+    margin-bottom: 3px;
+    margin-top: 3px;
+    text-indent: 0
+    }
+.p38 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 2em 0
+    }
+.p39 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0 0
+    }
+.p40 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: -1.8em;
+    margin: 0 0 0 1.8em
+    }
+.p41 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 1.4em;
+    margin: 0.6em 0 0
+    }
+.p42 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0 0 0 4.7em
+    }
+.p43 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: -1.8em;
+    margin: 0 0 0 4em
+    }
+.p44 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 1.4em 0 0
+    }
+.p45 {
+    display: block;
+    font-weight: bold;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0 2.5em
+    }
+.p46 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0 0 0 3.5em
+    }
+.p47 {
+    display: block;
+    line-height: 1.2;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0
+    }
+.pullquote1a {
+    display: block;
+    font-style: italic;
+    font-weight: bold;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 25px 0 25px 1em
+    }
+.t {
+    color: blue;
+    line-height: 1.2;
+    text-decoration: underline
+    }
+.t1 {
+    font-style: italic;
+    line-height: 1.2
+    }
+.t2 {
+    font-weight: bold;
+    line-height: 1.2
+    }
+.t3 {
+    line-height: 120%
+    }
+.t4 {
+    font-style: italic
+    }
+.t5 {
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    line-height: 120%
+    }
+.t6 {
+    font-weight: normal;
+    line-height: 1.2
+    }
+.t7 {
+    vertical-align: super
+    }
+.t8 {
+    letter-spacing: 0.05em;
+    line-height: 120%
+    }
+.t9 {
+    font-style: italic;
+    font-weight: bold
+    }
+.t10 {
+    letter-spacing: -0.005em
+    }
+.t11 {
+    letter-spacing: -0.01em
+    }
+.t12 {
+    font-weight: bold
+    }
+.t13 {
+    font-weight: bold;
+    letter-spacing: -0.01em
+    }
+.t14 {
+    font-weight: bold;
+    vertical-align: -0.48em
+    }
+.t15 {
+    font-weight: bold;
+    letter-spacing: -0.005em
+    }
+.t16 {
+    font-style: italic;
+    letter-spacing: -0.005em
+    }
+.t17 {
+    letter-spacing: -0.016em
+    }
+.t18 {
+    font-style: italic;
+    letter-spacing: -0.01em
+    }
+.t19 {
+    vertical-align: 0.5em
+    }
+.t20 {
+    letter-spacing: -0.015em
+    }
+.t21 {
+    letter-spacing: -0.019em
+    }
+.t22 {
+    letter-spacing: -0.0094em
+    }
+.t23 {
+    vertical-align: central
+    }
+.t24 {
+    font-size: 1em;
+    font-weight: bold
+    }
+.t25 {
+    letter-spacing: -0.02em
+    }
+.t26 {
+    font-weight: bold;
+    letter-spacing: -0.015em
+    }
+.t27 {
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.2
+    }
+.t28 {
+    letter-spacing: -0.011em;
+    line-height: 1.2
+    }
+.t29 {
+    color: blue;
+    letter-spacing: -0.011em;
+    line-height: 1.2;
+    text-decoration: underline
+    }
+.t30 {
+    letter-spacing: -0.022em;
+    line-height: 1.2
+    }
+.t31 {
+    color: blue;
+    letter-spacing: -0.022em;
+    line-height: 1.2;
+    text-decoration: underline
+    }
+.t32 {
+    letter-spacing: -0.017em;
+    line-height: 1.2
+    }
+.t33 {
+    color: blue;
+    letter-spacing: -0.017em;
+    line-height: 1.2;
+    text-decoration: underline
+    }
+.t34 {
+    letter-spacing: -0.0056em;
+    line-height: 1.2
+    }
+.t35 {
+    color: blue;
+    letter-spacing: -0.0056em;
+    line-height: 1.2;
+    text-decoration: underline
+    }
+.t36 {
+    line-height: 1.2;
+    vertical-align: super
+    }
+.t37 {
+    letter-spacing: -0.005em;
+    line-height: 1.2
+    }
+.wingding {
+    text-align: center
+    }
+.wingding1 {
+    display: block;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    text-align: center;
+    text-indent: 1.4em;
+    margin: 0
+    }

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5488640</integer>
+	<key>BKDisplayName</key>
+	<string>败北女角太多了！第八卷 - 雨森たきび</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586869</integer>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>670C6C865E741A34DB45E70E5C0F1A71</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/3/3057/163698/201694.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>6C3ACA04669ECDDA5C07DD37D0657179</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:4e1ffb36-7ea2-4ebd-a364-bf463e913706</string>
+		<key>unique-id</key>
+		<integer>7989501653265943062</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>平常担任班上背景人物的我──温水和彦，偶然目击人气女同学八奈见杏菜被男生甩掉的失恋现场。
+「他明明说过要娶我当新娘，这不过分吗？」
+「那是多久前的事了？」
+「大概四、五岁吧。」
+那不算数吧？
+以此为契机，田径队的烧盐柠檬、文艺社的小鞠知花等洋溢著败北感的女生接连登场──？
+「温水，女生可以分成两大类。如果不是青梅竹马，就是狐狸精。」
+「原来如此，真豪爽的分类法。」
+……但愿这些因为败北而闪耀的少女们都能幸福。被败北女角──败女所环绕的谜样青春，在此揭幕！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>败北女角太多了！第八卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:49Z</date>
+</dict>
+</plist>

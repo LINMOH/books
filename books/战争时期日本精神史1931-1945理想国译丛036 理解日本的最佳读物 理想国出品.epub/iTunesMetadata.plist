@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>843776</integer>
+	<key>BKDisplayName</key>
+	<string>战争时期日本精神史-[日]鹤见俊辅</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586839</integer>
+	<key>artistName</key>
+	<string>鹤见俊辅</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E4026D4D2C1587A3CC04D97901C34475</string>
+		<key>cover-image-path</key>
+		<string>images/00006.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>91C461658DD9488659B632CC5DDAD8A8</string>
+		<key>publisher-unique-id</key>
+		<string>a7543298-e7a5-47bb-966c-c343dd79a7be</string>
+		<key>unique-id</key>
+		<integer>2691226970113119059</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>战争时期日本精神史：1931-1945（理想国译丛036 理解日本的最佳读物 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:19Z</date>
+</dict>
+</plist>

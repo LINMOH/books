@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[美]卡蒂·马顿(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F267A9445F9D84C62568F9DFEF186329</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00170.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>4E05B54EF50FDE310ED0778373B9144C</string>
+		<key>publisher-unique-id</key>
+		<string>109530002</string>
+		<key>unique-id</key>
+		<integer>8417631292343497978</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛014 · 布达佩斯往事：冷战时期一个东欧家庭的秘密档案</string>
+	<key>playlistName</key>
+	<string>理想国译丛014 · 布达佩斯往事：冷战时期一个东欧家庭的秘密档案</string>
+	<key>releaseDate</key>
+	<string>2016-01-02T00:00:00+00:00</string>
+</dict>
+</plist>

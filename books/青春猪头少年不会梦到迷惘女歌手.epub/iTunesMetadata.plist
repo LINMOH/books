@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4403200</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到迷惘女歌手 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586867</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F395D84630A7FEC1DAAE8F12C8832D0B</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>25851E6709725B3D6F850288DAE07828</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>忘不了的高中生活也宣告结束，咲太等人升上大学，
+过着崭新又平稳的生活，进入初秋的某一天——
+「刚才那个人真的是卯月吗？」
+偶像团体「甜蜜子弹」的队长卯月感觉怪怪的，总是少根筋的她居然会看周遭的气氛……？
+咲太感觉事有蹊跷，但是其他学生都没察觉她的变化。
+这是碰上了未知的思春期症候群？还是——？
+在新场所与新的人邂逅，咲太等人的思春期还没结束。
+宣告全新的剧情展开，众所期待的青春猪头少年系列第十弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到迷惘女歌手</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:47Z</date>
+</dict>
+</plist>

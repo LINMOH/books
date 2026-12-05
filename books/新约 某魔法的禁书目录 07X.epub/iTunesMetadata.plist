@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5484544</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 07X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586855</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F0F596848091F4D69C4F2B04176C2FD2</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>58B8A64F1485C6C33EEB2C57E8A98957</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:f8af2ea4-a787-46b9-919a-8ca2d2aff59c</string>
+		<key>unique-id</key>
+		<integer>9056624150837385661</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;上条的下一个「使命」是潜入覆盖常盘台中学的大小姐区域的「学舍之园」进行调查？！&lt;/p&gt;
+&lt;p&gt;上条当麻从「黑暗的密室」醒来。将他送到那里的是土御门元春。潜入学园都市的敌对魔法师似乎正在利用灵装来毁灭学园。&lt;/p&gt;
+&lt;p&gt;身负了阻止大规模术式发动「使命」的上条，在剩下几小时内成功从「黑暗的密室」逃脱！！&lt;/p&gt;
+&lt;p&gt;——然而，眼前展开的是名门女校的更衣室……&lt;/p&gt;
+&lt;p&gt;被贴上变态标签，被女学生们追赶，他拼命进行着灵装探索。&lt;/p&gt;
+&lt;p&gt;连御坂美琴也发现了他，正当他以为终于走投无路之时……「幸运」地有人伸出了援助之手。&lt;/p&gt;
+&lt;p&gt;常盘台中学，第五名超能力者「</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 07X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:35Z</date>
+</dict>
+</plist>

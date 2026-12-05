@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+  <metadata xmlns:dcterms="http://purl.org/dc/terms/" xmlns:opf="http://www.idpf.org/2007/opf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
+    <dc:identifier opf:scheme="ISBN">9787542667649</dc:identifier>
+    <dc:identifier opf:scheme="MOBI-ASIN">643a0b98-5820-45a3-bcc6-69413b333705</dc:identifier>
+    <dc:identifier id="uuid_id" opf:scheme="uuid">6fa32013-014f-467f-a928-36e0b6d03584</dc:identifier>
+    <dc:contributor opf:role="bkp">calibre (2.40.0) [http://calibre-ebook.com]</dc:contributor>
+    <dc:title>印尼Etc：众神遗落的珍珠（一部深刻隽永且充满趣味的旅游纪实 《华尔街日报》年度好书 理想国出品）</dc:title>
+    <meta name="calibre:timestamp" content="2019-11-25T14:21:02.956000+00:00"/>
+    <dc:date>2019-11-04T16:00:00+00:00</dc:date>
+    <meta name="cover" content="cover"/>
+    <dc:publisher>上海三联书店</dc:publisher>
+    <dc:creator opf:file-as="未知" opf:role="aut">伊丽莎白·皮萨尼</dc:creator>
+    <dc:language>zh</dc:language>
+  </metadata>
+  <manifest>
+    <item href="images/00014.jpeg" id="cover" media-type="image/jpeg"/>
+    <item href="images/00001.jpeg" id="id1" media-type="image/jpeg"/>
+    <item href="images/00002.jpeg" id="id2" media-type="image/jpeg"/>
+    <item href="images/00003.jpeg" id="id3" media-type="image/jpeg"/>
+    <item href="images/00004.jpeg" id="id4" media-type="image/jpeg"/>
+    <item href="images/00005.jpeg" id="id5" media-type="image/jpeg"/>
+    <item href="images/00006.jpeg" id="id6" media-type="image/jpeg"/>
+    <item href="images/00007.jpeg" id="id7" media-type="image/jpeg"/>
+    <item href="images/00008.jpeg" id="id8" media-type="image/jpeg"/>
+    <item href="images/00009.jpeg" id="id9" media-type="image/jpeg"/>
+    <item href="images/00010.jpeg" id="id10" media-type="image/jpeg"/>
+    <item href="images/00011.jpeg" id="id11" media-type="image/jpeg"/>
+    <item href="images/00013.jpeg" id="id12" media-type="image/jpeg"/>
+    <item href="images/00016.jpeg" id="id15" media-type="image/jpeg"/>
+    <item href="images/00017.jpeg" id="id16" media-type="image/jpeg"/>
+    <item href="images/00018.jpeg" id="id17" media-type="image/jpeg"/>
+    <item href="images/00019.jpeg" id="id18" media-type="image/jpeg"/>
+    <item href="page_styles.css" id="page_css" media-type="text/css"/>
+    <item href="stylesheet.css" id="css" media-type="text/css"/>
+    <item href="text/part0000.html" id="id20" media-type="application/xhtml+xml"/>
+    <item href="text/part0001.html" id="id21" media-type="application/xhtml+xml"/>
+    <item href="text/part0002.html" id="id22" media-type="application/xhtml+xml"/>
+    <item href="text/part0003.html" id="id23" media-type="application/xhtml+xml"/>
+    <item href="text/part0004.html" id="id24" media-type="application/xhtml+xml"/>
+    <item href="text/part0005.html" id="id25" media-type="application/xhtml+xml"/>
+    <item href="text/part0006.html" id="id26" media-type="application/xhtml+xml"/>
+    <item href="text/part0007.html" id="id27" media-type="application/xhtml+xml"/>
+    <item href="text/part0008.html" id="id28" media-type="application/xhtml+xml"/>
+    <item href="text/part0009.html" id="id29" media-type="application/xhtml+xml"/>
+    <item href="text/part0010.html" id="id30" media-type="application/xhtml+xml"/>
+    <item href="text/part0011.html" id="id31" media-type="application/xhtml+xml"/>
+    <item href="text/part0012.html" id="id32" media-type="application/xhtml+xml"/>
+    <item href="text/part0013.html" id="id33" media-type="application/xhtml+xml"/>
+    <item href="text/part0014.html" id="id34" media-type="application/xhtml+xml"/>
+    <item href="text/part0015.html" id="id35" media-type="application/xhtml+xml"/>
+    <item href="text/part0016.html" id="id36" media-type="application/xhtml+xml"/>
+    <item href="text/part0017.html" id="id37" media-type="application/xhtml+xml"/>
+    <item href="text/part0018.html" id="id38" media-type="application/xhtml+xml"/>
+    <item href="titlepage.xhtml" id="titlepage" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="titlepage"/>
+    <itemref idref="id20"/>
+    <itemref idref="id21"/>
+    <itemref idref="id22"/>
+    <itemref idref="id23"/>
+    <itemref idref="id24"/>
+    <itemref idref="id25"/>
+    <itemref idref="id26"/>
+    <itemref idref="id27"/>
+    <itemref idref="id28"/>
+    <itemref idref="id29"/>
+    <itemref idref="id30"/>
+    <itemref idref="id31"/>
+    <itemref idref="id32"/>
+    <itemref idref="id33"/>
+    <itemref idref="id34"/>
+    <itemref idref="id35"/>
+    <itemref idref="id36"/>
+    <itemref idref="id37"/>
+    <itemref idref="id38"/>
+  </spine>
+  <guide>
+    <reference href="titlepage.xhtml" title="Cover" type="cover"/>
+  </guide>
+</package>

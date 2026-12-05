@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1515520</integer>
+	<key>BKDisplayName</key>
+	<string>资本之都-[英]拉纳·达斯古普塔</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586826</integer>
+	<key>artistName</key>
+	<string>[英]拉纳·达斯古普塔</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7CB776FBEE473239F238315093BEECFC</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C1E92924184CBC7D672C07715A02C365</string>
+		<key>publisher-unique-id</key>
+		<string>e0535d70-614d-45d2-af6d-274cbeada5ab</string>
+		<key>unique-id</key>
+		<integer>-6364972893568188206</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>资本之都：21世纪德里的美好与野蛮（许多人一夜致富，更多人在自己的家园成为难民）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:06Z</date>
+</dict>
+</plist>

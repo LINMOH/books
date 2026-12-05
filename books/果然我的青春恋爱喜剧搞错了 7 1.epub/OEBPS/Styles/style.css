@@ -1,0 +1,692 @@
+/*默认文本样式*/
+body{
+	padding: 0%;
+	margin-top: 0%;
+	margin-bottom: 0%;
+	margin-left: 1%;
+	margin-right: 1%;
+	line-height: 130%;
+	text-align: justify;
+}
+h1{
+	font-size: 1.65em;
+	line-height: 120%;
+	text-align: center;
+	font-weight: bold;
+	margin-top: 0.1em;
+	margin-bottom: 0.4em;
+}
+h2{
+	font-size: 1.25em;
+	line-height: 120%;
+	text-align: center;
+	font-weight: bold;
+	margin-top: 0.3em;
+	margin-bottom: 0.5em;
+}
+h3{
+	font-size: 0.95em;
+	line-height: 120%;
+	text-align: center;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+}
+h4{
+	font-size: 1.4em;
+	text-align: center;
+	line-height: 1.2em;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 1em;
+	margin-bottom: 1.5em;
+}
+div{
+	margin: 0px;
+	padding: 0px;
+	text-align: justify;
+}
+p{
+	text-indent: 2em;
+	display: block;
+	line-height: 1.3em;
+	margin-top: 0.4em;
+	margin-bottom: 0.4em;
+}
+
+/*图片相关*/
+.illus{
+	text-indent: 0em;
+	text-align: center;
+}
+.cover{
+	margin: 0em;
+	padding: 0em;
+	text-indent: 0em;
+	text-align: center;
+}
+.coverborder{
+	border-style: none solid none solid;
+	border-color: #000000;
+	border-width: 1px;
+}
+
+
+/*默认格式相关样式*/
+.right{
+	text-indent: 0em;
+	text-align: right;
+}
+.left{
+	text-indent: 0em;
+	text-align: left;
+}
+.center{
+	text-indent: 0em;
+    text-align: center;
+}
+.zin{
+    text-indent: 0em;
+}
+.bold{
+    font-weight: bold;
+}
+.stress{
+	font-weight: bold;
+	font-size: 1.1em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+}
+.author{
+	font-size: 1.2em;
+	text-align: right;
+	font-weight: bold;
+	font-style: italic;
+	margin-right: 1em;
+}
+.dash-break{
+	word-break: break-all;
+	word-wrap: break-word;
+}
+.no-d{
+	text-decoration: none;
+}
+.message{
+	text-indent: 0em;
+	line-height: 1.2em;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+}
+.meg{
+	font-size: 1.3em;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+.biaoti1 {
+    font-size: 1.3em;
+    margin-left: 5%;
+    font-weight: bold;
+}
+.biaoti2 {
+    font-size: 0.9em;
+    text-align: center;
+    text-indent: 0em;
+    font-weight: bold;
+}
+
+
+/*文字大小*/
+
+.em04{
+    font-size: 0.4em;
+}
+.em05{
+    font-size: 0.5em;
+}
+.em06{
+    font-size: 0.6em;
+}
+.em07{
+    font-size: 0.7em;
+}
+.em08{
+    font-size: 0.8em;
+}
+.em09{
+    font-size: 0.9em;
+}
+.em11{
+    font-size: 1.1em;
+}
+.em12{
+    font-size: 1.2em;
+}
+.em125{
+    font-size: 1.25em;
+}
+.em13{
+    font-size: 1.3em;
+}
+.em14{
+    font-size: 1.4em;
+}
+.em15{
+    font-size: 1.5em;
+}
+.em16{
+    font-size: 1.6em;
+}
+.em17{
+    font-size: 1.7em;
+}
+.em18{
+    font-size: 1.8em;
+}
+.em19{
+    font-size: 1.9em;
+}
+.em20{
+    font-size: 2em;
+}
+.em21{
+    font-size: 2.1em;
+}
+.em22{
+    font-size: 2.2em;
+}
+.em23{
+    font-size: 2.3em;
+}
+.em24{
+    font-size: 2.4em;
+}
+.em25{
+    font-size: 2.5em;
+}
+.em26{
+    font-size: 2.6em;
+}
+.em27{
+    font-size: 2.7em;
+}
+.em28{
+    font-size: 2.8em;
+}
+.em29{
+    font-size: 2.9em;
+}
+.em30{
+    font-size: 3em;
+}
+
+
+/*默认目录样式*/
+.contents {
+	text-indent: 0.4em;
+	text-align: left;
+	border-bottom:dotted 1.5px #000;
+	padding-bottom:0.2em;
+}
+.mulu {
+	text-indent: 0em;
+	text-align: left;
+    padding: 0.3em;
+	margin:1em 0.7em;
+}
+
+.back{
+background-image: url(../Images/contents.jpg);
+background-repeat:no-repeat;
+background-position:top center;
+background-size:cover;
+}
+
+
+/*图片允许放大*/
+
+/*
+html代码：
+
+<div class="duokan-image-single illus"><img alt="图片名" src="../Images/图片名.jpg" /></div>
+*/
+
+
+
+/*默认注释样式*/
+
+.footnote {
+    height: 1.2em!important;
+    width: auto;
+    border:0;
+}
+.duokan-footnote {
+    height: 1.2em!important;
+    width: auto;
+    border: 0;
+}
+.duokan-footnote-item {
+    text-indent: 0em;
+    font-family: "DK-SONGTI";
+    text-shadow: 0em 0em 0.1em #000000;
+    font-size: 0.9em;
+    text-align: left;
+}
+sup {
+    font-size: 0.75em;
+    line-height: 1.2;
+    vertical-align: super!important;
+}
+/*
+html代码：
+
+<a class="duokan-footnote no-d" epub:type="noteref" href="#n1" id="A_1"><sup><img alt="note" class="footnote" src="../Images/note.png" /></sup></a>
+
+
+    <aside epub:type="footnote" id="n1">
+      <ol class="duokan-footnote-content">
+        <li class="duokan-footnote-item" id="n1" value="1">注：此处填写注释内容</li>
+      </ol>
+    </aside>
+
+代码说明：
+1. 请将「href="n1"」「id="n1"」「value="1"」这三段代码中的数字改为该注释的顺序
+例：第3个注释的该段代码为「href="n3"」「id="n3"」「value="3"」
+2. 「注：」根据不同情况可以改为其它文字，例如译者名
+
+
+ibook专用
+<a class="duokan-footnote no-d" epub:type="noteref" href="#n1" id="A_1"><sup>【注】</sup></a>
+
+*/
+
+
+@font-face {
+    font-family: "title";
+    src: url(../Fonts/title.ttf);
+}
+.title{
+    font-family: title;
+}
+
+@font-face {
+    font-family: "tt1";
+	src: url(../Fonts/tt1.ttf);
+}
+.tt1{
+    font-family: tt1;
+}
+@font-face {
+    font-family: "tt2";
+    src:url("../Fonts/tt2.ttf");
+}
+.tt2{
+    font-family: tt2;
+}
+@font-face {
+    font-family: "tt3";
+    src:url("../Fonts/tt3.ttf");
+}
+.tt3{
+    font-family: tt3;
+}
+@font-face {
+    font-family: "illus1";
+    src:url("../Fonts/illus1.ttf");
+}
+.illus1{
+    font-family: illus1;
+}
+@font-face {
+    font-family: "illus-name";
+    src:url("../Fonts/illus-name.ttf");
+}
+.illus-name{
+    font-family: illus-name;
+}
+@font-face {
+    font-family: "illus-char";
+    src:url("../Fonts/illus-char.ttf");
+}
+.illus-char{
+    font-family: illus-char;
+}
+@font-face {
+    font-family: "cont1";
+    src:url("../Fonts/cont1.ttf");
+}
+.cont1{
+    font-family: cont1;
+}
+@font-face {
+    font-family: "cont2";
+    src:url("../Fonts/cont2.ttf");
+}
+.cont2{
+    font-family: cont2;
+}
+@font-face {
+    font-family: "diary";
+    src:url("../Fonts/diary.ttf");
+}
+.diary{
+    font-family: diary;
+}
+@font-face {
+    font-family: "fzhp";
+    src:url("../Fonts/fzhp.ttf");
+}
+.zt2{
+    font-family: fzhp;
+}
+@font-face {
+    font-family: "yui";
+    src:url("../Fonts/yui.ttf");
+}
+.yui{
+    font-family: yui;
+}
+@font-face {
+    font-family: "char1";
+    src:url("../Fonts/char1.ttf");
+}
+.char1{
+    font-family: char1;
+}
+@font-face {
+    font-family: "set2";
+    src:url("../Fonts/set2.ttf");
+}
+.set2{
+    font-family: set2;
+}
+
+
+
+/*
+目录粗体：腾祥嘉丽超粗圆简，超圆体
+简介：方正超粗黑
+*/
+
+/*关于 Summary */
+
+.s-hr1{
+	margin: 1.0em -3em 4px -3em;
+}
+.s-hr2{
+	margin: 0 -3em 0.8em -3em;
+}
+.summary {
+	margin: 0;
+	padding: 0;
+	margin-bottom: 0em;
+	text-align: center;
+	text-indent: 0em;
+}
+.renwu {
+	margin-bottom:-0.6em;
+	text-align: center;
+	font-size: 1.4em;
+}
+
+
+/*以下填写自定义css样式*/
+
+.fr{
+	float:right;
+}
+.fl{
+	float:left;
+}
+.vt{
+	vertical-align: top;
+}
+.vb{
+	vertical-align: bottom;
+}
+.vm{
+	vertical-align: middle;
+}
+.bs{
+	border-spacing:0;
+}
+.bc{
+	border-collapse: collapse;
+}
+.lh{
+	line-height:1em;
+}
+.pius1 {
+	line-height: 1.1em;
+	font-weight: bold;
+	margin: 2em 0 2em 0em;
+}
+.rotate1 {  
+   -webkit-transform: rotate(-4deg);
+   transform: rotate(-4deg);    
+}
+.tit_co1 {  
+	text-shadow:0px 2px 5px #fff;	
+}
+.t-box1{
+    border:5px solid black;
+    border-style:none solid solid none;
+    border-radius:100%;
+    width:11em;
+    height:11em;
+    padding:1em;
+    background-color:white;
+}
+.t-box2{
+    border:solid 5px #000;
+	border-style:solid none solid solid;
+    border-radius:100%;
+    width:3.5em;
+    height:3.5em;
+    padding:5px;
+    background-color:white;
+}
+.t-box3{
+	background-color:#fff;
+	color:#FF0000;
+	width:1em;
+	height:1em;
+	padding:3px;
+	border-radius:100%;
+	border:solid 1.5px #000;
+	margin:-1.7em 2.3em 0 auto;
+}
+.tco1{
+	color:#FF0000;
+}
+.sum-co1{
+    color:#0072E3;
+    text-shadow:1px 1px 2px #000000;
+}
+.do1{
+	border-top: dotted 3px #0072E3;
+	line-height: 1em;
+	margin: -0.1em 0 -1em 0;
+}
+.ibox1{
+	width:7.5em;
+	border-left:solid 16px #E25A98;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox2{
+	width:7.5em;
+	border-left:solid 16px #6CD6F3;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox3{
+	width:7em;
+	border-left:solid 16px #8B71A0;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ill-box1{
+	background-color:#FA5134;
+	color:#fff;
+	padding:2px 2px 4px 2px;
+}
+.con-box1{
+	color:#fff;
+	background-color:#B1CC02;
+	padding:1px;
+	border-radius:5px;
+	width:1.9em;
+}
+.con-box2{
+	color:#fff;
+	background-color:#FCB100;
+	padding:6px 1px 10px 1px;
+	border-radius:5px;
+	width:1.9em;
+}
+.con-box3{
+	color:#fff;
+	background-color:#FCB100;
+	padding:1px;
+	border-radius:5px;
+	width:1.9em;
+}
+.con-box4{
+	color:#fff;
+	background-color:#B1CC02;
+	padding:6px 1px 10px 1px;
+	border-radius:5px;
+	width:1.9em;
+}
+.set-box1{
+	background-color:#fff;
+	border:solid 1px #E4E4E4;
+	box-shadow:2px 3px 3px #A3A3A3;
+	margin:3% auto 0 auto;
+	padding:1em;
+	width:24em;
+}
+.set-box2{
+	border:solid 1.5px #000;
+	width:25em;
+	margin:auto;
+}
+.set-line1{
+	border-bottom:solid 1px #989898;
+}
+.set-line2{
+	border-right:double 4px #989898;
+}
+.sbox1{
+	background-color:#fff;
+	border-radius:100px;
+	padding:18px 6px 6px 6px;
+	border:solid 5px #000;	
+	font-family: tt3;
+	font-size:1.5em;
+}
+.sbox2{
+	background-color:#fff;
+	border-radius:100px;
+	padding:11px 2px;
+	border:solid 5px #000;	
+	font-size:1.5em;
+}
+.scr{
+	border:solid 1px #000;
+	border-radius:100px;
+	padding:1px 3px;
+}
+.sline1{
+	border-top:solid 1px #A9A9A9;
+}
+.sline2{
+	border-left:solid 2px #000;
+}
+.sline3{
+	border-top:solid 2px #000;
+}
+.mail-box1{
+	background-color:#fff;
+	padding:3px 5px 5px 5px;
+	box-shadow:2px 2px 3px #919191;
+	border:solid 4px #000;
+	border-radius:15px;
+	width:10em;
+}
+.car-box1{
+	background-color:#fff;
+	border-radius:20px;
+	padding:8px 10px;
+	border:solid 2px #000;
+	box-shadow:2px 2px 3px #919191;
+}
+.co7{
+	color:#FCE337;
+}
+.co8{
+	color:#B1CC02;
+}
+.co9{
+	color:#FCB100;
+}
+.co10{
+	font-size: 1.8em;
+	font-weight: bold;
+    color:rgb(255,255,255);
+    background-color:#D23719;
+	padding:2px 0.5em;
+}
+.co11{
+    color: #000000;
+}
+.yui-box1{
+	background-color:#5C5C5C;
+	color:#fff;
+	padding:6px 3px 0px 3px;
+	width:8em;
+	border-radius:0 10px 0 0;
+	border:solid 1px #5C5C5C;
+	box-shadow:2px 2px 3px #B7B7B7;
+}
+.yui-box1-1{
+	padding:6px 3px 0px 3px;
+}
+.yui-box2{
+	border:solid 2px #000;
+	background-color:#fff;
+	width:15em;
+	padding:0px;
+}
+.yui-box3{
+	background-color:#C3C3C3;
+	border:solid 1px #C3C3C3;
+	box-shadow:2px 2px 3px #5C5C5C;
+	padding:3px;
+	width:14em;
+	margin:5px auto;
+}
+.yui-line1{
+	border-bottom:double 5px #B8B8B8;
+}
+.yui-line2{
+	border-right:solid 1px #B8B8B8;
+}
+.yui-line3{
+	border-bottom:solid 1px #B8B8B8;
+}
+.yui-line4{
+	border-top:solid 1px #B8B8B8;
+}
+.yui-co1{
+	background-color:#595959;
+}

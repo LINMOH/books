@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4042752</integer>
+	<key>BKDisplayName</key>
+	<string>莉莉艾尔与祈祷之国 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586857</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BB602CF750088C3C212E1C13B9106DAD</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/118523.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0F9EA0E7F366684D933FA4DA8FE35D93</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:2fbcdd5d-e44d-11ef-b8cb-e729a9beebc4</string>
+		<key>unique-id</key>
+		<integer>7694441621764912454</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>该本属于《魔女之旅》的番外。
+为了拯救崩坏的国家，莉莉艾尔停下了祈祷。
+「这部轻小说真厉害！2017」（宝岛社刊）的单行本・小说部中，GA 的小说话题作『魔女之旅』的正篇续集开始发售了！
+白石定规（着）与 あずーる（插画）的合作再售！
+这是一篇温馨又快乐，但同时又有些悲伤的温馨喜剧。
+「果然这就是个危险的工作！」
+麦克米利亚在空腹在街时被迷一样的少女莉莉艾尔援助，在她手下工作──
+「最近没有解咒，有些欲求不满，右手痒痒的。就让我摸一下吧？」
+她是解除被称为诅咒的麻烦祈祷的「戒祈屋」的主人。
+破坏赌场的灰之魔女、绅士怪盗、面具少女、恋慕的梦魔、寻找前公主的私生子。作为戒祈之屋的助手，麦克米利亚终于又重新开始了四处奔走的日子！？
+「在这个即将迎来终结的国家，莉莉艾尔与戒祈之屋今天也照常开张。」
+在这篇少女们的故事里所讲述的是：一个正在灭亡的国家，在不可思议的大教堂的影响下，少女们愉快地支持着国家。而这样的日常，便构成了这不凡的国家──领域之都。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>莉莉艾尔与祈祷之国</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:37Z</date>
+</dict>
+</plist>

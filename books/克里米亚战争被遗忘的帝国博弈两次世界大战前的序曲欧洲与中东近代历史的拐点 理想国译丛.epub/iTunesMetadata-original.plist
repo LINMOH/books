@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[英]奥兰多·费吉斯</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1F9CC638CB93E26EB5C1117E1E3B3C17</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>9FD7F21E18F0D1B32ACE448B7195530D</string>
+		<key>publisher-unique-id</key>
+		<string>24d52e46-933b-41fe-98f7-b2bd9addeaa4</string>
+		<key>unique-id</key>
+		<integer>537772730794638135</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>克里米亚战争：被遗忘的帝国博弈（两次世界大战前的序曲，欧洲与中东近代历史的拐点） (理想国译丛)</string>
+	<key>playlistName</key>
+	<string>克里米亚战争：被遗忘的帝国博弈（两次世界大战前的序曲，欧洲与中东近代历史的拐点） (理想国译丛)</string>
+	<key>releaseDate</key>
+	<string>2018-11-09T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>[英]奥兰多·费吉斯</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

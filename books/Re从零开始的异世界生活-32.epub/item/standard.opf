@@ -1,0 +1,125 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title id="title">Re：从零开始的异世界生活-32</dc:title>
+    <dc:creator id="id">作者：長月達平</dc:creator>
+    <dc:creator id="id-1">插畫：大塚真一郎</dc:creator>
+    <dc:creator id="id-2">譯者：黃盈琪</dc:creator>
+    <dc:identifier id="bw-ecode">urn:uuid:3df0f412-a5e5-4c76-8122-6784fdaa30e7</dc:identifier>
+    <dc:language>zh-TW</dc:language>
+    <dc:contributor id="id-3">calibre (7.25.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:date>2023-11-25T00:00:00+00:00</dc:date>
+    <dc:publisher>青文出版社股份有限公司</dc:publisher>
+    <dc:identifier>calibre:10</dc:identifier>
+    <dc:identifier>uuid:a32c2690-114a-40d4-8059-56048a731b41</dc:identifier>
+    <meta refines="#title" property="title-type">main</meta>
+    <meta refines="#title" property="file-as">Re：从零开始的异世界生活-32</meta>
+    <!-- 作品名 -->
+    <!-- 著者名 -->
+    <!-- 出版社名 -->
+    <!-- 出版日期 -->
+    <!-- 言語 -->
+    <!-- ファイルid -->
+    <!-- 更新日 -->
+    <meta property="dcterms:modified">2025-02-13T10:26:57Z</meta>
+    <!-- Fixed-Layout Documents指定 -->
+    <meta property="rendition:layout">reflowable</meta>
+    <meta property="rendition:spread">auto</meta>
+    <meta property="rendition:orientation">auto</meta>
+    <!-- etc. -->
+    <meta property="ebpaj:guide-version">1.1.2</meta>
+    <meta property="kadokawa:version">1.0.1</meta>
+    <meta property="kadokawa:shoten-reflow">2.1.1</meta>
+    <meta property="ibooks:specified-fonts">true</meta>
+    <meta property="ibooks:binding">true</meta>
+    <meta name="cover" content="cover"/>
+    <meta refines="#id-3" property="role" scheme="marc:relators">bkp</meta>
+    <meta refines="#id" property="role" scheme="marc:relators">aut</meta>
+    <meta refines="#id" property="file-as">作者：長月達平</meta>
+    <meta refines="#id-1" property="role" scheme="marc:relators">aut</meta>
+    <meta refines="#id-1" property="file-as">插畫：大塚真一郎</meta>
+    <meta refines="#id-2" property="role" scheme="marc:relators">aut</meta>
+    <meta refines="#id-2" property="file-as">譯者：黃盈琪</meta>
+  </metadata>
+  <manifest>
+    <!-- navigation -->
+    <item media-type="application/xhtml+xml" id="toc" href="navigation-documents.xhtml" properties="nav"/>
+    <!-- style -->
+    <item media-type="text/css" id="fixed-layout-jp" href="style/fixed-layout-jp.css"/>
+    <item media-type="text/css" id="book-style" href="style/book-style.css"/>
+    <item media-type="text/css" id="style-reset" href="style/style-reset.css"/>
+    <item media-type="text/css" id="style-standard" href="style/style-standard.css"/>
+    <item media-type="text/css" id="style-advance" href="style/style-advance.css"/>
+    <item media-type="text/css" id="style-check" href="style/style-check.css"/>
+    <item media-type="text/css" id="style-bc-kadokawa" href="style/style-bc-kadokawa.css"/>
+    <!-- image -->
+    <item media-type="image/jpeg" id="cover" href="image/cover.jpg" properties="cover-image"/>
+    <item media-type="image/jpeg" id="kuchie-001" href="image/kuchie-001.jpg"/>
+    <item media-type="image/jpeg" id="kuchie-002" href="image/kuchie-002.jpg"/>
+    <item media-type="image/jpeg" id="kuchie-003" href="image/kuchie-003.jpg"/>
+    <item media-type="image/jpeg" id="kuchie-004" href="image/kuchie-004.jpg"/>
+    <item media-type="image/jpeg" id="kuchie-005" href="image/kuchie-005.jpg"/>
+    <item media-type="image/jpeg" id="kuchie-006" href="image/kuchie-006.jpg"/>
+    <item media-type="image/jpeg" id="p000" href="image/p-titlepage.jpg"/>
+    <item media-type="image/jpeg" id="p001" href="image/lest.jpg"/>
+    <item media-type="image/jpeg" id="p002" href="image/kkk_sashi01.jpg"/>
+    <item media-type="image/jpeg" id="p003" href="image/kkk_sashi02.jpg"/>
+    <item media-type="image/jpeg" id="p004" href="image/kkk_sashi03.jpg"/>
+    <item media-type="image/jpeg" id="p005" href="image/kkk_sashi04.jpg"/>
+    <item media-type="image/jpeg" id="p006" href="image/kkk_sashi05.jpg"/>
+    <item media-type="image/jpeg" id="p007" href="image/kkk_sashi06.jpg"/>
+    <item media-type="image/jpeg" id="p008" href="image/kkk_sashi07.jpg"/>
+    <item media-type="image/jpeg" id="p009" href="image/kkk_sashi08.jpg"/>
+    <item media-type="image/jpeg" id="p010" href="image/kkk_sashi09.jpg"/>
+    <item media-type="image/jpeg" id="p011" href="image/kkk_sashi10.jpg"/>
+    <item media-type="image/jpeg" id="p999" href="image/p-colophon.jpg"/>
+    <!-- xhtml -->
+    <item media-type="application/xhtml+xml" id="p-cover" href="xhtml/p-cover.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-fmatter-001" href="xhtml/p-fmatter-001.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-fmatter-002" href="xhtml/p-fmatter-002.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-fmatter-003" href="xhtml/p-fmatter-003.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-fmatter-004" href="xhtml/p-fmatter-004.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-fmatter-005" href="xhtml/p-fmatter-005.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-titlepage" href="xhtml/p-titlepage.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-toc-001" href="xhtml/p-toc-001.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-001" href="xhtml/p-001.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-002" href="xhtml/p-002.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-003" href="xhtml/p-003.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-004" href="xhtml/p-004.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-005" href="xhtml/p-005.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-006" href="xhtml/p-006.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-007" href="xhtml/p-007.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-008" href="xhtml/p-008.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-009" href="xhtml/p-009.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-010" href="xhtml/p-010.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-011" href="xhtml/p-011.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-012" href="xhtml/p-012.xhtml"/>
+    <item media-type="application/xhtml+xml" id="p-fmatter-006" href="xhtml/p-fmatter-006.xhtml" properties="svg"/>
+    <item media-type="application/xhtml+xml" id="p-colophon" href="xhtml/p-colophon.xhtml" properties="svg"/>
+    <item id="toc.ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="js-kobo.js" href="../js/kobo.js" media-type="application/javascript"/>
+  </manifest>
+  <spine page-progression-direction="ltr">
+    <itemref linear="yes" idref="p-cover" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref linear="yes" idref="p-fmatter-001" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref linear="yes" idref="p-fmatter-002" properties="rendition:layout-pre-paginated rendition:spread-none access:scroll-both access:orientation-portrait"/>
+    <itemref linear="yes" idref="p-fmatter-003" properties="rendition:layout-pre-paginated rendition:spread-none access:scroll-both access:orientation-portrait"/>
+    <itemref linear="yes" idref="p-fmatter-004" properties="rendition:layout-pre-paginated rendition:spread-none access:scroll-both access:orientation-portrait"/>
+    <itemref linear="yes" idref="p-fmatter-005" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref linear="yes" idref="p-titlepage" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref linear="yes" idref="p-toc-001" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-001" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-002" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-003" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-004" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-005" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-006" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-007" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-008" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-009" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-010" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-011" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-012" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-fmatter-006" properties="rendition:layout-pre-paginated rendition:spread-none access:scroll-both access:orientation-portrait"/>
+    <itemref linear="yes" idref="p-colophon" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+  </spine>
+</package>

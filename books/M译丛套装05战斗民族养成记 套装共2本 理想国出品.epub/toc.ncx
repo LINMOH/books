@@ -1,0 +1,303 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta name="dtb:uid" content="500a5e78-eace-4e80-b427-efa3a5bb5c0e"/>
+    <meta name="dtb:depth" content="3"/>
+    <meta name="dtb:generator" content="calibre (5.16.0)"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+  </head>
+  <docTitle>
+    <text>M译丛套装05：战斗民族养成记 （套装共2本 理想国出品）</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="num_1" playOrder="0" class="chapter">
+      <navLabel>
+        <text>封面</text>
+      </navLabel>
+      <content src="text/part0000.html#0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_2" playOrder="1" class="chapter">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0001.html#UGI0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_3" playOrder="2" class="chapter">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_4" playOrder="3" class="chapter">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0005.html#4OIQ0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_5" playOrder="4" class="chapter">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0006.html#5N3C0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_6" playOrder="5" class="chapter">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0007.html#6LJU0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_7" playOrder="6" class="chapter">
+      <navLabel>
+        <text>地图列表</text>
+      </navLabel>
+      <content src="text/part0010.html#9H5K0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_8" playOrder="7" class="chapter">
+      <navLabel>
+        <text>日期及专有名词说明</text>
+      </navLabel>
+      <content src="text/part0011.html#AFM60-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_9" playOrder="8" class="chapter">
+      <navLabel>
+        <text>序言</text>
+      </navLabel>
+      <content src="text/part0012.html#BE6O0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_10" playOrder="9" class="chapter">
+      <navLabel>
+        <text>第一章 宗教战争</text>
+      </navLabel>
+      <content src="text/part0013.html#CCNA0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_11" playOrder="10" class="chapter">
+      <navLabel>
+        <text>第二章 东方问题</text>
+      </navLabel>
+      <content src="text/part0014.html#DB7S0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_12" playOrder="11" class="chapter">
+      <navLabel>
+        <text>第三章 俄国威胁</text>
+      </navLabel>
+      <content src="text/part0015.html#E9OE0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_13" playOrder="12" class="chapter">
+      <navLabel>
+        <text>第四章 欧洲和平的终结</text>
+      </navLabel>
+      <content src="text/part0016.html#F8900-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_14" playOrder="13" class="chapter">
+      <navLabel>
+        <text>第五章 虚张声势</text>
+      </navLabel>
+      <content src="text/part0017.html#G6PI0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_15" playOrder="14" class="chapter">
+      <navLabel>
+        <text>第六章 土耳其人首尝胜果</text>
+      </navLabel>
+      <content src="text/part0018.html#H5A40-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_16" playOrder="15" class="chapter">
+      <navLabel>
+        <text>第七章 阿尔马</text>
+      </navLabel>
+      <content src="text/part0019.html#I3QM0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_17" playOrder="16" class="chapter">
+      <navLabel>
+        <text>第八章 秋天的塞瓦斯托波尔</text>
+      </navLabel>
+      <content src="text/part0020.html#J2B80-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_18" playOrder="17" class="chapter">
+      <navLabel>
+        <text>第九章 一月将军和二月将军</text>
+      </navLabel>
+      <content src="text/part0021.html#K0RQ0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_19" playOrder="18" class="chapter">
+      <navLabel>
+        <text>第十章 炮灰</text>
+      </navLabel>
+      <content src="text/part0022.html#KVCC0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_20" playOrder="19" class="chapter">
+      <navLabel>
+        <text>第十一章 塞瓦斯托波尔的陷落</text>
+      </navLabel>
+      <content src="text/part0023.html#LTSU0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_21" playOrder="20" class="chapter">
+      <navLabel>
+        <text>第十二章 巴黎与新秩序</text>
+      </navLabel>
+      <content src="text/part0024.html#MSDG0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_22" playOrder="21" class="chapter">
+      <navLabel>
+        <text>结语 有关克里米亚战争的神话与记忆</text>
+      </navLabel>
+      <content src="text/part0025.html#NQU20-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_23" playOrder="22" class="chapter">
+      <navLabel>
+        <text>缩略语说明</text>
+      </navLabel>
+      <content src="text/part0026.html#OPEK0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_24" playOrder="23" class="chapter">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0027.html#PNV60-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_25" playOrder="24" class="chapter">
+      <navLabel>
+        <text>参考文献</text>
+      </navLabel>
+      <content src="text/part0028.html#QMFO0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_26" playOrder="25" class="chapter">
+      <navLabel>
+        <text>译后记</text>
+      </navLabel>
+      <content src="text/part0029_split_000.html#RL0A0-9c06901f348842df8e666495b3ae4a8d"/>
+    </navPoint>
+    <navPoint id="num_27" playOrder="26" class="chapter">
+      <navLabel>
+        <text>娜塔莎之舞：俄罗斯文化史</text>
+      </navLabel>
+      <content src="text/part0032.html#UGI00-9c06901f348842df8e666495b3ae4a8d"/>
+      <navPoint id="num_28" playOrder="27" class="chapter">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="text/part0035.html#11C3M0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_29" playOrder="28" class="chapter">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0036.html#12AK80-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_30" playOrder="29" class="chapter">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="text/part0037.html#1394Q0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_31" playOrder="30" class="chapter">
+        <navLabel>
+          <text>导读 “娜塔莎起舞”与俄罗斯文化之婆娑丽影</text>
+        </navLabel>
+        <content src="text/part0038.html#147LC0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_32" playOrder="31" class="chapter">
+        <navLabel>
+          <text>关于本书地图及文本的说明</text>
+        </navLabel>
+        <content src="text/part0040.html#164MG0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_33" playOrder="32" class="chapter">
+        <navLabel>
+          <text>导言</text>
+        </navLabel>
+        <content src="text/part0041.html#173720-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_34" playOrder="33" class="chapter">
+        <navLabel>
+          <text>第一章 欧化的俄罗斯</text>
+        </navLabel>
+        <content src="text/part0042.html#181NK0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_35" playOrder="34" class="chapter">
+        <navLabel>
+          <text>第二章 1812年的孩子</text>
+        </navLabel>
+        <content src="text/part0043.html#190860-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_36" playOrder="35" class="chapter">
+        <navLabel>
+          <text>第三章 莫斯科！莫斯科！</text>
+        </navLabel>
+        <content src="text/part0044.html#19UOO0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_37" playOrder="36" class="chapter">
+        <navLabel>
+          <text>第四章 与农民结合</text>
+        </navLabel>
+        <content src="text/part0045.html#1AT9A0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_38" playOrder="37" class="chapter">
+        <navLabel>
+          <text>第五章 寻找俄罗斯灵魂</text>
+        </navLabel>
+        <content src="text/part0046.html#1BRPS0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_39" playOrder="38" class="chapter">
+        <navLabel>
+          <text>第六章 成吉思汗的后裔</text>
+        </navLabel>
+        <content src="text/part0047.html#1CQAE0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_40" playOrder="39" class="chapter">
+        <navLabel>
+          <text>第七章 透过苏维埃看俄罗斯</text>
+        </navLabel>
+        <content src="text/part0048.html#1DOR00-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_41" playOrder="40" class="chapter">
+        <navLabel>
+          <text>第八章 俄罗斯在海外</text>
+        </navLabel>
+        <content src="text/part0049.html#1ENBI0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_42" playOrder="41" class="chapter">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="text/part0050.html#1FLS40-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_43" playOrder="42" class="chapter">
+        <navLabel>
+          <text>术语表</text>
+        </navLabel>
+        <content src="text/part0051.html#1GKCM0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_44" playOrder="43" class="chapter">
+        <navLabel>
+          <text>大事年表</text>
+        </navLabel>
+        <content src="text/part0052.html#1HIT80-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_45" playOrder="44" class="chapter">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="text/part0053.html#1IHDQ0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_46" playOrder="45" class="chapter">
+        <navLabel>
+          <text>版权许可</text>
+        </navLabel>
+        <content src="text/part0054.html#1JFUC0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_47" playOrder="46" class="chapter">
+        <navLabel>
+          <text>延伸阅读</text>
+        </navLabel>
+        <content src="text/part0055.html#1KEEU0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+      <navPoint id="num_48" playOrder="47" class="chapter">
+        <navLabel>
+          <text>译名对照表</text>
+        </navLabel>
+        <content src="text/part0056.html#1LCVG0-9c06901f348842df8e666495b3ae4a8d"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

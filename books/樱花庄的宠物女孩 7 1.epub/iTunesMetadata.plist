@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4747264</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女孩 7 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586871</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>10AE23D771A5E88C17452DD8E9E5D045</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>B54E02D466739449E2C7CEE3E172DE53</string>
+		<key>unique-id</key>
+		<integer>-5382361393385991095</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>不知为何，一早醒来的我眼前竟是妹妹的内裤……话说，为什麽优子会在这里!?
+由惊愕开始的新学期，个性古怪的新生接二连三出现在我面前。烦恼的我又面临更多的难题。
+为了美咲学姊的动画声优甄选，我开始陪七海练习剧本，
+扮演有告白场面的恋人角色，因此与七海之间的气氛变得怪怪的。
+而且，察觉这一点的真白还宣言：「我要画空太！」
+由变态丶天才与凡人所交织出的青春学园恋爱喜剧，全新发展的第7集！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 7</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:51Z</date>
+</dict>
+</plist>

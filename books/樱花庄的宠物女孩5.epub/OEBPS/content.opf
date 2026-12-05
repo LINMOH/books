@@ -1,0 +1,75 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>樱花庄的宠物女孩 5.5</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="鸭志田一">鸭志田一</dc:creator>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</dc:identifier>
+    <dc:rights>轻之国度ePub制作组</dc:rights>
+    <dc:description>真白没穿内裤!?描写空太含泪努力避免真白曝光「神田空太的一天」；离开美咲、度过大学生活——仁的决心与水高三年级生的恋爱故事「三鹰仁迈向成人的阶梯」；七海邀请空太一起看舞台剧之前的故事「青山七海少女的圣诞节」；还有描写空太第一天来到樱花在的「住了就是好地方的樱花庄？」 除了刊载《电击文库MAGAZINE》的4篇短篇故事之外，还收录了补完本篇第4集的未公开短篇「另一个圣诞夜」——美咲围着浴巾痛苦的那晚，与仁之间到底发生了什么事——由变态、天才与凡人所交织出的青春学园恋爱喜剧，短篇集登场！</dc:description>
+    <dc:source>http://www.sosg.net</dc:source>
+    <dc:publisher>yyacgn</dc:publisher>
+    <dc:date>2012-06-09T16:00:00+00:00</dc:date>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh</dc:language>
+    <dc:identifier opf:scheme="calibre">9cb7faa2-01f3-4b8e-8111-7c839a952fa5</dc:identifier>
+    <meta content="0.5.3" name="Sigil version"/>
+    <meta name="cover" content="cover.jpg"/>
+    <meta name="calibre:title_sort" content="樱花庄的宠物女孩 5.5"/>
+    <meta name="calibre:series" content="樱花庄的宠物女孩"/>
+    <meta name="calibre:series_index" content="5.5"/>
+  </metadata>
+  <manifest>
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/summary.xhtml" id="summary.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/message.xhtml" id="message.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illustrations.xhtml" id="illustrations.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/prologue.xhtml" id="prologue.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/contents.xhtml" id="contents.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter01.xhtml" id="chapter01.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter02.xhtml" id="chapter02.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter03.xhtml" id="chapter03.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter04.xhtml" id="chapter04.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter05.xhtml" id="chapter05.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/postscript.xhtml" id="postscript.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/backcover.xhtml" id="backcover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/03.jpg" id="x03.jpg" media-type="image/jpeg"/>
+    <item href="Images/04.jpg" id="x04.jpg" media-type="image/jpeg"/>
+    <item href="Images/05.jpg" id="x05.jpg" media-type="image/jpeg"/>
+    <item href="Images/06.jpg" id="x06.jpg" media-type="image/jpeg"/>
+    <item href="Images/07.jpg" id="x07.jpg" media-type="image/jpeg"/>
+    <item href="Images/08_1.jpg" id="x08_1.jpg" media-type="image/jpeg"/>
+    <item href="Images/08_2.jpg" id="x08_2.jpg" media-type="image/jpeg"/>
+    <item href="Images/11.jpg" id="x11.jpg" media-type="image/jpeg"/>
+    <item href="Images/12.jpg" id="x12.jpg" media-type="image/jpeg"/>
+    <item href="Images/13.jpg" id="x13.jpg" media-type="image/jpeg"/>
+    <item href="Images/14.jpg" id="x14.jpg" media-type="image/jpeg"/>
+    <item href="Images/15.jpg" id="x15.jpg" media-type="image/jpeg"/>
+    <item href="Images/16.jpg" id="x16.jpg" media-type="image/jpeg"/>
+    <item href="Images/17.jpg" id="x17.jpg" media-type="image/jpeg"/>
+    <item href="Images/author.jpg" id="author.jpg" media-type="image/jpeg"/>
+    <item href="Images/backcover.jpg" id="backcover.jpg" media-type="image/jpeg"/>
+    <item href="Images/contents.png" id="contents.png" media-type="image/png"/>
+    <item href="Images/cover.jpg" id="cover.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="summary.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="illustrations.xhtml"/>
+    <itemref idref="prologue.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="chapter01.xhtml"/>
+    <itemref idref="chapter02.xhtml"/>
+    <itemref idref="chapter03.xhtml"/>
+    <itemref idref="chapter04.xhtml"/>
+    <itemref idref="chapter05.xhtml"/>
+    <itemref idref="postscript.xhtml"/>
+    <itemref idref="backcover.xhtml"/>
+  </spine>
+  <guide>
+    <reference href="Text/cover.xhtml" title="Cover" type="cover"/>
+  </guide>
+</package>

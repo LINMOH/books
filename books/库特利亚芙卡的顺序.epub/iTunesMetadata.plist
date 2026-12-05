@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2199552</integer>
+	<key>BKDisplayName</key>
+	<string>库特利亚芙卡的顺序 - 米泽穗信</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586876</integer>
+	<key>artistName</key>
+	<string>米泽穗信</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>B399497D6044A559A4CA8FFD32FBCC68</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F93DDC6750A469D3778D668C2FD11B7D</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>神山高中最引以为傲的文化祭终于要开始了。古籍研究社当然也不落人后，准备推出新的一期《冰菓》；没想到摩耶花一时失误，让原本只需要30本的社刊，一口气印了200本。这下该如何是好？
+
+正当众人抱头苦思解决之道时，热闹的文化祭上居然发生了奇怪的连续窃盗事件？！
+围棋棋子、塔罗牌、水枪——犯人的企图究竟是什么？
+
+那么要是解决这个事件，古籍研究社的知名度就能大为提升，也就能卖出社刊了！
+——这个想法令众人雀跃不已，「节能少年」奉太郎再度被推上火线，他能顺利找出谜底，同时卖掉所有社刊吗？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>库特利亚芙卡的顺序</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:56Z</date>
+</dict>
+</plist>

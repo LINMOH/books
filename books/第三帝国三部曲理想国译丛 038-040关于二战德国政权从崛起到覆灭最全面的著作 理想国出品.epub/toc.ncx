@@ -1,0 +1,849 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta name="dtb:uid" content="874c2039-f6cf-49b3-a75b-31d6ee67e177"/>
+    <meta name="dtb:depth" content="4"/>
+    <meta name="dtb:generator" content="calibre (5.16.0)"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+  </head>
+  <docTitle>
+    <text>第三帝国三部曲（理想国译丛 038-040）【关于二战德国政权从崛起到覆灭最全面的著作 理想国出品】</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="num_1" playOrder="0" class="chapter">
+      <navLabel>
+        <text>总目录</text>
+      </navLabel>
+      <content src="text/part0000.html#0-4777205dbfa543c9ad1aec17223b5191"/>
+    </navPoint>
+    <navPoint id="num_2" playOrder="1" class="chapter">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0001.html#UGI0-4777205dbfa543c9ad1aec17223b5191"/>
+    </navPoint>
+    <navPoint id="num_3" playOrder="2" class="chapter">
+      <navLabel>
+        <text>第三帝国的到来</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-4777205dbfa543c9ad1aec17223b5191"/>
+      <navPoint id="num_4" playOrder="3" class="chapter">
+        <navLabel>
+          <text>封面</text>
+        </navLabel>
+        <content src="text/part0002.html#1T140-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_5" playOrder="4" class="chapter">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0003.html#2RHM0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_6" playOrder="5" class="chapter">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0005.html#4OIQ0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_7" playOrder="6" class="chapter">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0006.html#5N3C0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_8" playOrder="7" class="chapter">
+        <navLabel>
+          <text>图片列表</text>
+        </navLabel>
+        <content src="text/part0010.html#9H5K0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_9" playOrder="8" class="chapter">
+        <navLabel>
+          <text>地图与图表目录</text>
+        </navLabel>
+        <content src="text/part0011.html#AFM60-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_10" playOrder="9" class="chapter">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="text/part0012.html#BE6O0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_11" playOrder="10" class="chapter">
+        <navLabel>
+          <text>第一章 历史遗产</text>
+        </navLabel>
+        <content src="text/part0013.html#CCNA0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_12" playOrder="11" class="chapter">
+          <navLabel>
+            <text>第一节 德意志的独特性</text>
+          </navLabel>
+          <content src="text/part0014.html#DB7S0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_13" playOrder="12" class="chapter">
+          <navLabel>
+            <text>第二节 宣扬仇恨</text>
+          </navLabel>
+          <content src="text/part0015.html#E9OE0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_14" playOrder="13" class="chapter">
+          <navLabel>
+            <text>第三节 1914年的精神</text>
+          </navLabel>
+          <content src="text/part0016.html#F8900-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_15" playOrder="14" class="chapter">
+          <navLabel>
+            <text>第四节 陷入混乱</text>
+          </navLabel>
+          <content src="text/part0017.html#G6PI0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_16" playOrder="15" class="chapter">
+        <navLabel>
+          <text>第二章 民主之殇</text>
+        </navLabel>
+        <content src="text/part0018.html#H5A40-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_17" playOrder="16" class="chapter">
+          <navLabel>
+            <text>第一节 魏玛的弱点</text>
+          </navLabel>
+          <content src="text/part0019.html#I3QM0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_18" playOrder="17" class="chapter">
+          <navLabel>
+            <text>第二节 大通胀</text>
+          </navLabel>
+          <content src="text/part0020.html#J2B80-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_19" playOrder="18" class="chapter">
+          <navLabel>
+            <text>第三节 文化战争</text>
+          </navLabel>
+          <content src="text/part0021.html#K0RQ0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_20" playOrder="19" class="chapter">
+          <navLabel>
+            <text>第四节 适者与不适者</text>
+          </navLabel>
+          <content src="text/part0022.html#KVCC0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_21" playOrder="20" class="chapter">
+        <navLabel>
+          <text>第三章 纳粹主义的兴起</text>
+        </navLabel>
+        <content src="text/part0023.html#LTSU0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_22" playOrder="21" class="chapter">
+          <navLabel>
+            <text>第一节 波希米亚式革命者</text>
+          </navLabel>
+          <content src="text/part0024.html#MSDG0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_23" playOrder="22" class="chapter">
+          <navLabel>
+            <text>第二节 啤酒馆暴动</text>
+          </navLabel>
+          <content src="text/part0025.html#NQU20-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_24" playOrder="23" class="chapter">
+          <navLabel>
+            <text>第三节 卷土重来</text>
+          </navLabel>
+          <content src="text/part0026.html#OPEK0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_25" playOrder="24" class="chapter">
+          <navLabel>
+            <text>第四节 使命感的来源</text>
+          </navLabel>
+          <content src="text/part0027.html#PNV60-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_26" playOrder="25" class="chapter">
+        <navLabel>
+          <text>第四章 通往权力之路</text>
+        </navLabel>
+        <content src="text/part0028.html#QMFO0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_27" playOrder="26" class="chapter">
+          <navLabel>
+            <text>第一节 大萧条</text>
+          </navLabel>
+          <content src="text/part0029.html#RL0A0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_28" playOrder="27" class="chapter">
+          <navLabel>
+            <text>第二节 民主制度的危机</text>
+          </navLabel>
+          <content src="text/part0030.html#SJGS0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_29" playOrder="28" class="chapter">
+          <navLabel>
+            <text>第三节 暴力的胜利</text>
+          </navLabel>
+          <content src="text/part0031.html#TI1E0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_30" playOrder="29" class="chapter">
+          <navLabel>
+            <text>第四节 致命的决策</text>
+          </navLabel>
+          <content src="text/part0032.html#UGI00-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_31" playOrder="30" class="chapter">
+        <navLabel>
+          <text>第五章 建立第三帝国</text>
+        </navLabel>
+        <content src="text/part0034.html#10DJ40-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_32" playOrder="31" class="chapter">
+          <navLabel>
+            <text>第一节 恐怖开始了</text>
+          </navLabel>
+          <content src="text/part0035.html#11C3M0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_33" playOrder="32" class="chapter">
+          <navLabel>
+            <text>第二节 国会纵火案</text>
+          </navLabel>
+          <content src="text/part0036.html#12AK80-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_34" playOrder="33" class="chapter">
+          <navLabel>
+            <text>第三节 民主政体被摧毁</text>
+          </navLabel>
+          <content src="text/part0037.html#1394Q0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_35" playOrder="34" class="chapter">
+          <navLabel>
+            <text>第四节 德国的一体化进程</text>
+          </navLabel>
+          <content src="text/part0038.html#147LC0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_36" playOrder="35" class="chapter">
+        <navLabel>
+          <text>第六章 希特勒的文化革命</text>
+        </navLabel>
+        <content src="text/part0039.html#1565U0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_37" playOrder="36" class="chapter">
+          <navLabel>
+            <text>第一节 不和谐音符</text>
+          </navLabel>
+          <content src="text/part0040.html#164MG0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_38" playOrder="37" class="chapter">
+          <navLabel>
+            <text>第二节 艺术的净化</text>
+          </navLabel>
+          <content src="text/part0041.html#173720-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_39" playOrder="38" class="chapter">
+          <navLabel>
+            <text>第三节 “打倒非日耳曼精神”</text>
+          </navLabel>
+          <content src="text/part0042.html#181NK0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_40" playOrder="39" class="chapter">
+          <navLabel>
+            <text>第四节 一场“摧毁旧秩序的革命”？</text>
+          </navLabel>
+          <content src="text/part0043.html#190860-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_41" playOrder="40" class="chapter">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="text/part0044_split_000.html#19UOO0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_42" playOrder="41" class="chapter">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="text/part0045.html#1AT9A0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_43" playOrder="42" class="chapter">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0047.html#1CQAE0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_44" playOrder="43" class="chapter">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0048.html#1DOR00-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="num_45" playOrder="44" class="chapter">
+      <navLabel>
+        <text>当权的第三帝国</text>
+      </navLabel>
+      <content src="text/part0049.html#1ENBI0-4777205dbfa543c9ad1aec17223b5191"/>
+      <navPoint id="num_46" playOrder="45" class="chapter">
+        <navLabel>
+          <text>封面</text>
+        </navLabel>
+        <content src="text/part0049.html#1ENBI0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_47" playOrder="46" class="chapter">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0050.html#1FLS40-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_48" playOrder="47" class="chapter">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0052.html#1HIT80-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_49" playOrder="48" class="chapter">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0053.html#1IHDQ0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_50" playOrder="49" class="chapter">
+        <navLabel>
+          <text>图片列表与版权信息</text>
+        </navLabel>
+        <content src="text/part0057.html#1MBG20-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_51" playOrder="50" class="chapter">
+        <navLabel>
+          <text>地图目录</text>
+        </navLabel>
+        <content src="text/part0058.html#1NA0K0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_52" playOrder="51" class="chapter">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="text/part0059.html#1O8H60-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_53" playOrder="52" class="chapter">
+        <navLabel>
+          <text>序幕</text>
+        </navLabel>
+        <content src="text/part0060.html#1P71O0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_54" playOrder="53" class="chapter">
+        <navLabel>
+          <text>第一章 警察国家</text>
+        </navLabel>
+        <content src="text/part0061.html#1Q5IA0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_55" playOrder="54" class="chapter">
+          <navLabel>
+            <text>第一节 “长刀之夜”</text>
+          </navLabel>
+          <content src="text/part0062.html#1R42S0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_56" playOrder="55" class="chapter">
+          <navLabel>
+            <text>第二节 镇压和反抗</text>
+          </navLabel>
+          <content src="text/part0063.html#1S2JE0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_57" playOrder="56" class="chapter">
+          <navLabel>
+            <text>第三节 “人民公敌”</text>
+          </navLabel>
+          <content src="text/part0064.html#1T1400-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_58" playOrder="57" class="chapter">
+          <navLabel>
+            <text>第四节 恐怖手腕</text>
+          </navLabel>
+          <content src="text/part0065.html#1TVKI0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_59" playOrder="58" class="chapter">
+        <navLabel>
+          <text>第二章 精神动员</text>
+        </navLabel>
+        <content src="text/part0066.html#1UU540-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_60" playOrder="59" class="chapter">
+          <navLabel>
+            <text>第一节 启蒙人民</text>
+          </navLabel>
+          <content src="text/part0067.html#1VSLM0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_61" playOrder="60" class="chapter">
+          <navLabel>
+            <text>第二节 为德国而写作</text>
+          </navLabel>
+          <content src="text/part0068.html#20R680-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_62" playOrder="61" class="chapter">
+          <navLabel>
+            <text>第三节 视角问题</text>
+          </navLabel>
+          <content src="text/part0069.html#21PMQ0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_63" playOrder="62" class="chapter">
+          <navLabel>
+            <text>第四节 从不协到协和</text>
+          </navLabel>
+          <content src="text/part0070.html#22O7C0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_64" playOrder="63" class="chapter">
+        <navLabel>
+          <text>第三章 灵魂改造</text>
+        </navLabel>
+        <content src="text/part0071.html#23MNU0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_65" playOrder="64" class="chapter">
+          <navLabel>
+            <text>第一节 信仰问题</text>
+          </navLabel>
+          <content src="text/part0072.html#24L8G0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_66" playOrder="65" class="chapter">
+          <navLabel>
+            <text>第二节 天主教徒和异教徒</text>
+          </navLabel>
+          <content src="text/part0073.html#25JP20-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_67" playOrder="66" class="chapter">
+          <navLabel>
+            <text>第三节 青年就是未来</text>
+          </navLabel>
+          <content src="text/part0074.html#26I9K0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_68" playOrder="67" class="chapter">
+          <navLabel>
+            <text>第四节 “反智斗争”</text>
+          </navLabel>
+          <content src="text/part0075.html#27GQ60-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_69" playOrder="68" class="chapter">
+        <navLabel>
+          <text>第四章 繁荣和掠夺</text>
+        </navLabel>
+        <content src="text/part0076.html#28FAO0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_70" playOrder="69" class="chapter">
+          <navLabel>
+            <text>第一节 “战胜失业”</text>
+          </navLabel>
+          <content src="text/part0077.html#29DRA0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_71" playOrder="70" class="chapter">
+          <navLabel>
+            <text>第二节 商业、政治和战争</text>
+          </navLabel>
+          <content src="text/part0078.html#2ACBS0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_72" playOrder="71" class="chapter">
+          <navLabel>
+            <text>第三节 经济的雅利安化</text>
+          </navLabel>
+          <content src="text/part0079.html#2BASE0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_73" playOrder="72" class="chapter">
+          <navLabel>
+            <text>第四节 分赃</text>
+          </navLabel>
+          <content src="text/part0080.html#2C9D00-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_74" playOrder="73" class="chapter">
+        <navLabel>
+          <text>第五章 建立人民共同体</text>
+        </navLabel>
+        <content src="text/part0082.html#2E6E40-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_75" playOrder="74" class="chapter">
+          <navLabel>
+            <text>第一节 血与土</text>
+          </navLabel>
+          <content src="text/part0083.html#2F4UM0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_76" playOrder="75" class="chapter">
+          <navLabel>
+            <text>第二节 中产阶级的命运</text>
+          </navLabel>
+          <content src="text/part0084.html#2G3F80-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_77" playOrder="76" class="chapter">
+          <navLabel>
+            <text>第三节 驯服无产阶级</text>
+          </navLabel>
+          <content src="text/part0085.html#2H1VQ0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_78" playOrder="77" class="chapter">
+          <navLabel>
+            <text>第四节 承诺与现实</text>
+          </navLabel>
+          <content src="text/part0086.html#2I0GC0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_79" playOrder="78" class="chapter">
+        <navLabel>
+          <text>第六章 走向种族乌托邦</text>
+        </navLabel>
+        <content src="text/part0087.html#2IV0U0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_80" playOrder="79" class="chapter">
+          <navLabel>
+            <text>第一节 以科学精神的名义</text>
+          </navLabel>
+          <content src="text/part0088.html#2JTHG0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_81" playOrder="80" class="chapter">
+          <navLabel>
+            <text>第二节 纽伦堡法案</text>
+          </navLabel>
+          <content src="text/part0089.html#2KS220-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_82" playOrder="81" class="chapter">
+          <navLabel>
+            <text>第三节 “犹太人必须滚出欧洲”</text>
+          </navLabel>
+          <content src="text/part0090.html#2LQIK0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_83" playOrder="82" class="chapter">
+          <navLabel>
+            <text>第四节 碎玻璃之夜</text>
+          </navLabel>
+          <content src="text/part0091.html#2MP360-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_84" playOrder="83" class="chapter">
+        <navLabel>
+          <text>第七章 通向战争之路</text>
+        </navLabel>
+        <content src="text/part0092.html#2NNJO0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_85" playOrder="84" class="chapter">
+          <navLabel>
+            <text>第一节 从弱小到强大</text>
+          </navLabel>
+          <content src="text/part0093.html#2OM4A0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_86" playOrder="85" class="chapter">
+          <navLabel>
+            <text>第二节 建立大德意志</text>
+          </navLabel>
+          <content src="text/part0094.html#2PKKS0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_87" playOrder="86" class="chapter">
+          <navLabel>
+            <text>第三节 强取捷克斯洛伐克</text>
+          </navLabel>
+          <content src="text/part0095.html#2QJ5E0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_88" playOrder="87" class="chapter">
+          <navLabel>
+            <text>第四节 进军东方</text>
+          </navLabel>
+          <content src="text/part0096.html#2RHM00-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_89" playOrder="88" class="chapter">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="text/part0097_split_000.html#2SG6I0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_90" playOrder="89" class="chapter">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="text/part0098_split_000.html#2TEN40-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_91" playOrder="90" class="chapter">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0100.html#2VBO80-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_92" playOrder="91" class="chapter">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0101.html#30A8Q0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="num_93" playOrder="92" class="chapter">
+      <navLabel>
+        <text>战时的第三帝国</text>
+      </navLabel>
+      <content src="text/part0102.html#318PC0-4777205dbfa543c9ad1aec17223b5191"/>
+      <navPoint id="num_94" playOrder="93" class="chapter">
+        <navLabel>
+          <text>封面</text>
+        </navLabel>
+        <content src="text/part0102.html#318PC0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_95" playOrder="94" class="chapter">
+        <navLabel>
+          <text>扉页</text>
+        </navLabel>
+        <content src="text/part0103.html#3279U0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_96" playOrder="95" class="chapter">
+        <navLabel>
+          <text>版权页</text>
+        </navLabel>
+        <content src="text/part0105.html#344B20-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_97" playOrder="96" class="chapter">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="text/part0106.html#352RK0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_98" playOrder="97" class="chapter">
+        <navLabel>
+          <text>插图列表</text>
+        </navLabel>
+        <content src="text/part0110.html#38STS0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_99" playOrder="98" class="chapter">
+        <navLabel>
+          <text>地图目录</text>
+        </navLabel>
+        <content src="text/part0111.html#39REE0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_100" playOrder="99" class="chapter">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="text/part0112.html#3APV00-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_101" playOrder="100" class="chapter">
+        <navLabel>
+          <text>第一章 披着人皮的野兽</text>
+        </navLabel>
+        <content src="text/part0113.html#3BOFI0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_102" playOrder="101" class="chapter">
+          <navLabel>
+            <text>第一节 闪电战制胜</text>
+          </navLabel>
+          <content src="text/part0114.html#3CN040-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_103" playOrder="102" class="chapter">
+          <navLabel>
+            <text>第二节 新的种族秩序</text>
+          </navLabel>
+          <content src="text/part0115.html#3DLGM0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_104" playOrder="103" class="chapter">
+          <navLabel>
+            <text>第三节 “恐怖的暴民”</text>
+          </navLabel>
+          <content src="text/part0116.html#3EK180-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_105" playOrder="104" class="chapter">
+          <navLabel>
+            <text>第四节 “不配活着”</text>
+          </navLabel>
+          <content src="text/part0117.html#3FIHQ0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_106" playOrder="105" class="chapter">
+        <navLabel>
+          <text>第二章 战争的命运</text>
+        </navLabel>
+        <content src="text/part0118.html#3GH2C0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_107" playOrder="106" class="chapter">
+          <navLabel>
+            <text>第一节 “上天的安排”</text>
+          </navLabel>
+          <content src="text/part0119.html#3HFIU0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_108" playOrder="107" class="chapter">
+          <navLabel>
+            <text>第二节 “病态的野心”</text>
+          </navLabel>
+          <content src="text/part0120.html#3IE3G0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_109" playOrder="108" class="chapter">
+          <navLabel>
+            <text>第三节 巴巴罗萨行动</text>
+          </navLabel>
+          <content src="text/part0121.html#3JCK20-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_110" playOrder="109" class="chapter">
+          <navLabel>
+            <text>第四节 沿着拿破仑的足迹</text>
+          </navLabel>
+          <content src="text/part0122.html#3KB4K0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_111" playOrder="110" class="chapter">
+        <navLabel>
+          <text>第三章 “最终解决方案”</text>
+        </navLabel>
+        <content src="text/part0123.html#3L9L60-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_112" playOrder="111" class="chapter">
+          <navLabel>
+            <text>第一节 “毫无怜悯”</text>
+          </navLabel>
+          <content src="text/part0124.html#3M85O0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_113" playOrder="112" class="chapter">
+          <navLabel>
+            <text>第二节 发动种族灭绝</text>
+          </navLabel>
+          <content src="text/part0125.html#3N6MA0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_114" playOrder="113" class="chapter">
+          <navLabel>
+            <text>第三节 万湖会议</text>
+          </navLabel>
+          <content src="text/part0126.html#3O56S0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_115" playOrder="114" class="chapter">
+          <navLabel>
+            <text>第四节 “待宰羔羊”</text>
+          </navLabel>
+          <content src="text/part0127.html#3P3NE0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_116" playOrder="115" class="chapter">
+        <navLabel>
+          <text>第四章 新秩序</text>
+        </navLabel>
+        <content src="text/part0128.html#3Q2800-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_117" playOrder="116" class="chapter">
+          <navLabel>
+            <text>第一节 战争命脉</text>
+          </navLabel>
+          <content src="text/part0129.html#3R0OI0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_118" playOrder="117" class="chapter">
+          <navLabel>
+            <text>第二节 “命如草芥”</text>
+          </navLabel>
+          <content src="text/part0130.html#3RV940-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_119" playOrder="118" class="chapter">
+          <navLabel>
+            <text>第三节 臣服于纳粹政权</text>
+          </navLabel>
+          <content src="text/part0131.html#3STPM0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_120" playOrder="119" class="chapter">
+          <navLabel>
+            <text>第四节 总体战</text>
+          </navLabel>
+          <content src="text/part0132.html#3TSA80-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_121" playOrder="120" class="chapter">
+        <navLabel>
+          <text>第五章 “终结的开端”</text>
+        </navLabel>
+        <content src="text/part0133.html#3UQQQ0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_122" playOrder="121" class="chapter">
+          <navLabel>
+            <text>第一节 硝烟弥漫的德国</text>
+          </navLabel>
+          <content src="text/part0134.html#3VPBC0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_123" playOrder="122" class="chapter">
+          <navLabel>
+            <text>第二节 漫长的撤退</text>
+          </navLabel>
+          <content src="text/part0135.html#40NRU0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_124" playOrder="123" class="chapter">
+          <navLabel>
+            <text>第三节 “厄运降临”</text>
+          </navLabel>
+          <content src="text/part0136.html#41MCG0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_125" playOrder="124" class="chapter">
+          <navLabel>
+            <text>第四节 新的“挣扎时期”</text>
+          </navLabel>
+          <content src="text/part0137.html#42KT20-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_126" playOrder="125" class="chapter">
+        <navLabel>
+          <text>第六章 德国的道德体系</text>
+        </navLabel>
+        <content src="text/part0138.html#43JDK0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_127" playOrder="126" class="chapter">
+          <navLabel>
+            <text>第一节 恐惧与内疚</text>
+          </navLabel>
+          <content src="text/part0139.html#44HU60-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_128" playOrder="127" class="chapter">
+          <navLabel>
+            <text>第二节 毁灭的文化</text>
+          </navLabel>
+          <content src="text/part0140.html#45GEO0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_129" playOrder="128" class="chapter">
+          <navLabel>
+            <text>第三节 致命的科学</text>
+          </navLabel>
+          <content src="text/part0141.html#46EVA0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_130" playOrder="129" class="chapter">
+          <navLabel>
+            <text>第四节 抵抗</text>
+          </navLabel>
+          <content src="text/part0142.html#47DFS0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_131" playOrder="130" class="chapter">
+        <navLabel>
+          <text>第七章 倾覆</text>
+        </navLabel>
+        <content src="text/part0143.html#48C0E0-4777205dbfa543c9ad1aec17223b5191"/>
+        <navPoint id="num_132" playOrder="131" class="chapter">
+          <navLabel>
+            <text>第一节 “最后的希望”</text>
+          </navLabel>
+          <content src="text/part0144.html#49AH00-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_133" playOrder="132" class="chapter">
+          <navLabel>
+            <text>第二节 “与全世界同归于尽”</text>
+          </navLabel>
+          <content src="text/part0145.html#4A91I0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_134" playOrder="133" class="chapter">
+          <navLabel>
+            <text>第三节 最后的战败</text>
+          </navLabel>
+          <content src="text/part0146.html#4B7I40-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+        <navPoint id="num_135" playOrder="134" class="chapter">
+          <navLabel>
+            <text>第四节 余波</text>
+          </navLabel>
+          <content src="text/part0147.html#4C62M0-4777205dbfa543c9ad1aec17223b5191"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="num_136" playOrder="135" class="chapter">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="text/part0148_split_000.html#4D4J80-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_137" playOrder="136" class="chapter">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="text/part0149.html#4E33Q0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_138" playOrder="137" class="chapter">
+        <navLabel>
+          <text>理想国·imaginist</text>
+        </navLabel>
+        <content src="text/part0151.html#4G04U0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+      <navPoint id="num_139" playOrder="138" class="chapter">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="text/part0152.html#4GULG0-4777205dbfa543c9ad1aec17223b5191"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

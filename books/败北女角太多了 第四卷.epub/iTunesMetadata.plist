@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4022272</integer>
+	<key>BKDisplayName</key>
+	<string>败北女角太多了！ 第四卷 - 雨森たきび</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586868</integer>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>88EB7140DCA81F2A3400C9FB380EE7CE</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>3FA1AE7DA288E126A333B7F6C82F5992</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:4ec91763-7358-11ef-a2d7-cd90df9a23af</string>
+		<key>unique-id</key>
+		<integer>9077030874660114310</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>月之木学姐的真人题材 BL 本，被学生会没收了！
+天爱星同学气势汹汹，声称要召开教职员会议，这样下去文艺社即将遭遇危机。就在这时，志喜屋学姐对我们伸出援手──？
+「要不要…… 攻陷…… 天爱星？」「啥！？」手段先不提，看来只能由我这个新社长去夺回了。虽然八奈见特别叮咛我不准偷跑，志喜屋学姐好像也另有其他目的──
+渐入佳境的超人气确定败北恋爱喜剧，第 4 弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>败北女角太多了！ 第四卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:48Z</date>
+</dict>
+</plist>

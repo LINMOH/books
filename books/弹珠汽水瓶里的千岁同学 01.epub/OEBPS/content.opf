@@ -1,0 +1,118 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="BookId">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title id="id">弹珠汽水瓶里的千岁同学 01</dc:title>
+    <dc:creator id="id-2">裕梦</dc:creator>
+    <dc:source>轻之国度</dc:source>
+    <dc:rights>epub制作：且听风雨</dc:rights>
+    <dc:identifier>calibre:25</dc:identifier>
+    <dc:identifier>uuid:d5e23e29-3659-4c59-af50-03efcbef5415</dc:identifier>
+    <dc:identifier id="BookId">urn:uuid:e5cc98c8-b7d6-40b2-8f6d-fc11beee32a8</dc:identifier>
+    <dc:language>zh-CN</dc:language>
+    <dc:contributor id="id-1">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:description>「五班的千岁朔是乱玩女人的渣男」──就算在学校匿名网站备受攻击，依然君临藤志高中阶级制度顶层的现充，千岁朔。他身边总是围绕着外表内在都很优秀的一群朋友，像是公主气场满点的正宫位‧柊夕湖、努力的后天型现充‧内田优空，以及活力十足的篮球社主将‧青海阳……朔和朋友们在新班级里的快乐日子才开始没多久，便有人拜托朔帮助一位把自己关在家里的学生。本书是他的现充后宫传，还是──？宣告新时代来临的「现充视角」青春爱情故事，在此堂堂开幕！！</dc:description>
+    <dc:subject>轻小说</dc:subject>
+    <meta refines="#id" property="title-type">main</meta>
+    <meta refines="#id" property="file-as">弹珠汽水瓶里的千岁同学 01</meta>
+    <meta property="dcterms:modified">2020-07-24T22:06:27Z</meta>
+    <meta name="Sigil version" content="1.0.0"/>
+    <meta name="cover" content="x2f77d72d-bb86-4c91-9cd0-519aa318bc0b"/>
+    <meta refines="#id-1" property="role" scheme="marc:relators">bkp</meta>
+    <meta refines="#id-2" property="role" scheme="marc:relators">aut</meta>
+    <meta refines="#id-2" property="file-as">裕梦</meta>
+    <meta property="belongs-to-collection" id="id-3">弹珠汽水瓶里的千岁同学</meta>
+    <meta refines="#id-3" property="collection-type">series</meta>
+    <meta refines="#id-3" property="group-position">1</meta>
+  </metadata>
+  <manifest>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PVC-cover.xhtml" href="Text/PVC-cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="title.xhtml" href="Text/title.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="summary.xhtml" href="Text/summary.xhtml" media-type="application/xhtml+xml"/>
+    <item id="author.xhtml" href="Text/author.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu1.xhtml" href="Text/illu1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu2.xhtml" href="Text/illu2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu3.xhtml" href="Text/illu3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu4.xhtml" href="Text/illu4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu5.xhtml" href="Text/illu5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu6.xhtml" href="Text/illu6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="character.xhtml" href="Text/character.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-0.xhtml" href="Text/chapter-0.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-1.xhtml" href="Text/chapter-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-2.xhtml" href="Text/chapter-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-3.xhtml" href="Text/chapter-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-4.xhtml" href="Text/chapter-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-5.xhtml" href="Text/chapter-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-6.xhtml" href="Text/chapter-6.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-7.xhtml" href="Text/chapter-7.xhtml" media-type="application/xhtml+xml"/>
+    <item id="bookmark-1.xhtml" href="Text/bookmark-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="bookmark-2.xhtml" href="Text/bookmark-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PVC-backcover.xhtml" href="Text/PVC-backcover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="backcover.xhtml" href="Text/backcover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="ncx/toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="style.css" href="Styles/style.css" media-type="text/css"/>
+    <item id="x01.jpg" href="Images/01.jpg" media-type="image/jpeg"/>
+    <item id="x02.jpg" href="Images/02.jpg" media-type="image/jpeg"/>
+    <item id="x03.jpg" href="Images/03.jpg" media-type="image/jpeg"/>
+    <item id="x04.jpg" href="Images/04.jpg" media-type="image/jpeg"/>
+    <item id="x05.jpg" href="Images/05.jpg" media-type="image/jpeg"/>
+    <item id="x06.jpg" href="Images/06.jpg" media-type="image/jpeg"/>
+    <item id="x07.jpg" href="Images/07.jpg" media-type="image/jpeg"/>
+    <item id="x08.jpg" href="Images/08.jpg" media-type="image/jpeg"/>
+    <item id="x09.jpg" href="Images/09.jpg" media-type="image/jpeg"/>
+    <item id="x10.jpg" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="backcover.jpg" href="Images/backcover.jpg" media-type="image/jpeg"/>
+    <item id="bookmark1.jpg" href="Images/bookmark1.jpg" media-type="image/jpeg"/>
+    <item id="bookmark2.jpg" href="Images/bookmark2.jpg" media-type="image/jpeg"/>
+    <item id="character.jpg" href="Images/character.jpg" media-type="image/jpeg"/>
+    <item id="co1.jpg" href="Images/co1.jpg" media-type="image/jpeg"/>
+    <item id="co2.jpg" href="Images/co2.jpg" media-type="image/jpeg"/>
+    <item id="co3.jpg" href="Images/co3.jpg" media-type="image/jpeg"/>
+    <item id="co4.jpg" href="Images/co4.jpg" media-type="image/jpeg"/>
+    <item id="co5.jpg" href="Images/co5.jpg" media-type="image/jpeg"/>
+    <item id="co6.jpg" href="Images/co6.jpg" media-type="image/jpeg"/>
+    <item id="contents.jpg" href="Images/contents.jpg" media-type="image/jpeg"/>
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="x2f77d72d-bb86-4c91-9cd0-519aa318bc0b" href="Images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="note.png" href="Images/note.png" media-type="image/png"/>
+    <item id="PVC-backcover.jpg" href="Images/PVC-backcover.jpg" media-type="image/jpeg"/>
+    <item id="PVC-cover.jpg" href="Images/PVC-cover.jpg" media-type="image/jpeg"/>
+    <item id="titlefont.ttf" href="Fonts/titlefont.ttf" media-type="font/ttf"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="PVC-cover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="summary.xhtml"/>
+    <itemref idref="author.xhtml"/>
+    <itemref idref="illu1.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu2.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu3.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu4.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu5.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu6.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="contents.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="nav.xhtml"/>
+    <itemref idref="character.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="chapter-0.xhtml"/>
+    <itemref idref="chapter-1.xhtml"/>
+    <itemref idref="chapter-2.xhtml"/>
+    <itemref idref="chapter-3.xhtml"/>
+    <itemref idref="chapter-4.xhtml"/>
+    <itemref idref="chapter-5.xhtml"/>
+    <itemref idref="chapter-6.xhtml"/>
+    <itemref idref="chapter-7.xhtml"/>
+    <itemref idref="bookmark-1.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="bookmark-2.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="PVC-backcover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="backcover.xhtml" properties="duokan-page-fullscreen"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="Text/cover.xhtml"/>
+    <reference type="title-page" title="標題頁" href="Text/title.xhtml"/>
+    <reference type="toc" title="目錄" href="Text/nav.xhtml"/>
+  </guide>
+</package>

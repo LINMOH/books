@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>9220096</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 04X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586861</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>50D583E9D5909EDBC6A1B7F89820B971</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8B1D43B5E55C3D00B52AB5A40CC22290</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:2e0e6056-dd1a-43db-99d3-4b61148ad084</string>
+		<key>unique-id</key>
+		<integer>4098303673298999377</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;破坏一切「木原」一族与粉碎万物的「格雷姆林」。两者的激烈冲突，开始了。&lt;/p&gt;
+&lt;p&gt;──『11月13日起，我们反学园都市科学守护者二七社将在东欧的巴格吉城举办格斗大会「天择者」』──&lt;/p&gt;
+&lt;p&gt;这个公告是开始。&lt;/p&gt;
+&lt;p&gt;以第三次世界大战为契机，反学园都市势力在各地探索各种抵抗运动。在这场「天择者」异种格斗大会中，通过淘汰赛制以证明「超能力所无法比拟的『异能』」。这无疑是从根本上摧毁学园都市的身份认同。&lt;/p&gt;
+&lt;p&gt;借助魔法与科学融合组织「格雷姆林」的力量，其阴谋得以推进。&lt;/p&gt;
+&lt;p&gt;而且，&lt;/p&gt;
+&lt;p&gt;学园都市不会允许这一切发生。 &lt;/p&gt;
+&lt;p&gt;这是仅有三位「木原」和三位「格雷姆林」的事情。绝不仅止于此，这是最糟糕的骚乱。&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 04X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:41Z</date>
+</dict>
+</plist>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+"http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta content="urn:uuid:3368b7c3-7357-11ef-b37c-7b1b37bf6472" name="dtb:uid" />
+        <meta content="0" name="dtb:depth" />
+        <meta content="0" name="dtb:totalPageCount" />
+        <meta content="0" name="dtb:maxPageNumber" />
+    </head>
+    <docTitle>
+        <text>败北女角太多了！</text>
+    </docTitle>
+    <docAuthor>
+        <text>雨森たきび</text>
+    </docAuthor>
+    <navMap>
+        <navPoint id="Cover" playOrder="1">
+            <navLabel>
+                <text>封面</text>
+            </navLabel>
+            <content src="Text/Cover.xhtml" />
+        </navPoint>
+        <navPoint id="chapter0" playOrder="2">
+<navLabel>
+<text>插图</text>
+</navLabel>
+<content src="Text/chapter0.xhtml"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="3">
+<navLabel>
+<text>序</text>
+</navLabel>
+<content src="Text/chapter1.xhtml"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="4">
+<navLabel>
+<text>～第一败～专业青梅竹马 八奈见杏菜的惨烈败相</text>
+</navLabel>
+<content src="Text/chapter2.xhtml"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="5">
+<navLabel>
+<text>Intermission 不，其实是个肚子饿了也不哭不闹的乖宝宝</text>
+</navLabel>
+<content src="Text/chapter3.xhtml"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="6">
+<navLabel>
+<text>～第二败～为你献上注定的败北 烧盐柠檬</text>
+</navLabel>
+<content src="Text/chapter4.xhtml"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="7">
+<navLabel>
+<text>Intermission 那种郁闷是什么，让老师来教・教・你</text>
+</navLabel>
+<content src="Text/chapter5.xhtml"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="8">
+<navLabel>
+<text>～第三败～未战先输 小鞠知花的撤退战</text>
+</navLabel>
+<content src="Text/chapter6.xhtml"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="9">
+<navLabel>
+<text>Intermission 不用回头也知道总是近在身边</text>
+</navLabel>
+<content src="Text/chapter7.xhtml"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="10">
+<navLabel>
+<text>～第四败～当你凝望败北女角，败北女角也同样凝望着你</text>
+</navLabel>
+<content src="Text/chapter8.xhtml"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="11">
+<navLabel>
+<text>后记</text>
+</navLabel>
+<content src="Text/chapter9.xhtml"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="12">
+<navLabel>
+<text>特典 Intermission 故乡在甜点屋</text>
+</navLabel>
+<content src="Text/chapter10.xhtml"/>
+</navPoint>
+<navPoint id="chapter11" playOrder="13">
+<navLabel>
+<text>特典 Intermission 第一轮审查开始</text>
+</navLabel>
+<content src="Text/chapter11.xhtml"/>
+</navPoint>
+<navPoint id="chapter12" playOrder="14">
+<navLabel>
+<text>特典 Intermission 少女会议的 B to E</text>
+</navLabel>
+<content src="Text/chapter12.xhtml"/>
+</navPoint>
+<navPoint id="chapter13" playOrder="15">
+<navLabel>
+<text>特典 Intermission 泳装少女的插曲</text>
+</navLabel>
+<content src="Text/chapter13.xhtml"/>
+</navPoint>
+<navPoint id="chapter14" playOrder="16">
+<navLabel>
+<text>小剧场</text>
+</navLabel>
+<content src="Text/chapter14.xhtml"/>
+</navPoint>
+<navPoint id="chapter15" playOrder="17">
+<navLabel>
+<text>BW 特典 Intermission 好奇心会杀死男高中生</text>
+</navLabel>
+<content src="Text/chapter15.xhtml"/>
+</navPoint>
+<navPoint id="chapter16" playOrder="18">
+<navLabel>
+<text>蜜瓜特典 Intermission 比食欲更加重要的东西</text>
+</navLabel>
+<content src="Text/chapter16.xhtml"/>
+</navPoint>
+<navPoint id="Credits" playOrder="19">
+<navLabel>
+<text>制作人员</text>
+</navLabel>
+<content src="Text/Credits.xhtml"/>
+</navPoint>
+    </navMap>
+</ncx>

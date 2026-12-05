@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6762496</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 10X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586857</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>74E40CD95657A0F47FF0511510FF24C3</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>5ADC764E7FAEEB4FE757CB6678BDC898</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:3f3251a4-a61c-4e28-ad63-63135c1cab89</string>
+		<key>unique-id</key>
+		<integer>6584480392325168512</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;史上最恶的敌人，变成了最应守护的存在，而史上最强的伙伴，则成为了最大的障壁。&lt;/p&gt;
+&lt;p&gt;为了拯救魔神欧提努斯，上条当麻与全世界为敌。&lt;/p&gt;
+&lt;p&gt;曾经可靠的盟友，顶尖的掌权者、超能力者和魔法师们，全部作为「强敌」向上条袭来。&lt;/p&gt;
+&lt;p&gt;这是上条人生中生存概率最低、最绝望的一次战斗。&lt;/p&gt;
+&lt;p&gt;……也就是说，上条回到的世界，仿佛与「那个地狱」一模一样。&lt;/p&gt;
+&lt;p&gt;但他不会屈服。因为这一次他不是一个人。&lt;/p&gt;
+&lt;p&gt;拯救欧提努斯的方法，就是「魔神欧提努斯的无力化」。&lt;/p&gt;
+&lt;p&gt;要将魔神变回人类，需要从丹麦古城中的「密米尔之泉」取出魔神的另一只眼睛。&lt;/p&gt;
+&lt;p&gt;好了，目标已经确定。&lt;/p&gt;
+&lt;p&gt;上条开始战斗。仅仅是为了守护那个少女的生命和笑容。&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 10X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:37Z</date>
+</dict>
+</plist>

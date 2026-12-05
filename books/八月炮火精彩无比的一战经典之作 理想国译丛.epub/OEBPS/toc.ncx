@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="217269940" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>八月炮火（精彩无比的一战经典之作） (理想国译丛)</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#1T141-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#2RHM1-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#3Q281-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 “我是个作家，只是以历史为题材而已”</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#5N3C1-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>自序</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#6LJU1-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>作者的话</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#7K4G1-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>引子 葬礼</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#8IL21-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第一部分 计划</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#9H5K1-881101c1c930454ab62cb0a4abbcceac"/>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第1章 “让右翼末梢袖拂海峡”</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#sigil_toc_id_1"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第2章 色当的阴影</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#AFM61-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第3章 “只需英国大兵一人……”</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#BE6O1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第4章 俄国压路机</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#CCNA1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第二部分 爆发</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#DB7S1-881101c1c930454ab62cb0a4abbcceac"/>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第5章 8月1日：柏林</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#E9OE1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第6章 8月1日：巴黎和伦敦</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#F8901-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第7章 布鲁塞尔：德国的最后通牒</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#G6PI1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第8章 “叶落之前凯旋”</text>
+      </navLabel>
+      <content src="Text/part0018.xhtml#H5A41-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第三部分 激战</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#I3QM1-881101c1c930454ab62cb0a4abbcceac"/>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第9章 “当时在逃的敌舰‘格本’号”</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#sigil_toc_id_2"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第10章 列日和阿尔萨斯</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#J2B81-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>第11章 英国远征军开往大陆</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#K0RQ1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>第12章 桑布尔河和默兹河</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#KVCC1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_23" playOrder="23">
+      <navLabel>
+      <text>第13章 在洛林、阿登、沙勒鲁瓦、蒙斯等地的溃退</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#LTSU1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第14章 “哥萨克来啦！”</text>
+      </navLabel>
+      <content src="Text/part0024.xhtml#MSDG1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>第15章 坦嫩贝格战役</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#NQU21-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>第16章 火烧卢万</text>
+      </navLabel>
+      <content src="Text/part0026.xhtml#OPEK1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+      <navLabel>
+      <text>第17章 大海、封锁、强大的中立国</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#PNV61-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_28" playOrder="28">
+      <navLabel>
+      <text>第18章 撤退</text>
+      </navLabel>
+      <content src="Text/part0028.xhtml#QMFO1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_29" playOrder="29">
+      <navLabel>
+      <text>第19章 巴黎是前线</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#RL0A1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_30" playOrder="30">
+      <navLabel>
+      <text>第20章 冯·克卢克的转向</text>
+      </navLabel>
+      <content src="Text/part0030.xhtml#SJGS1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+      <navPoint id="np_31" playOrder="31">
+      <navLabel>
+      <text>第21章 “先生们，让我们在马恩河战斗吧”</text>
+      </navLabel>
+      <content src="Text/part0031.xhtml#TI1E1-881101c1c930454ab62cb0a4abbcceac"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>后记</text>
+    </navLabel>
+    <content src="Text/part0032.xhtml#UGI01-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>资料来源</text>
+    </navLabel>
+    <content src="Text/part0033.xhtml#VF2I1-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_34" playOrder="34">
+    <navLabel>
+    <text>译名对照表</text>
+    </navLabel>
+    <content src="Text/part0034.xhtml#10DJ41-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+    <navPoint id="np_35" playOrder="35">
+    <navLabel>
+    <text>译者说明</text>
+    </navLabel>
+    <content src="Text/part0035.xhtml#11C3M1-881101c1c930454ab62cb0a4abbcceac"/>
+    </navPoint>
+  </navMap>
+</ncx>

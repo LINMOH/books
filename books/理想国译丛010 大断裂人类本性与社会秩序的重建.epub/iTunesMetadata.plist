@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3874816</integer>
+	<key>BKDisplayName</key>
+	<string>大断裂-[美]弗朗西斯·福山</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586835</integer>
+	<key>artistName</key>
+	<string>[美]弗朗西斯·福山(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>74D143338E199991C07AD68CDFB356E3</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00262.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>83CB0E648D1B9CBAB947BC6DB3CD47F3</string>
+		<key>publisher-unique-id</key>
+		<string>1834336830</string>
+		<key>unique-id</key>
+		<integer>6659548865093825415</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛010 · 大断裂：人类本性与社会秩序的重建</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:15Z</date>
+</dict>
+</plist>

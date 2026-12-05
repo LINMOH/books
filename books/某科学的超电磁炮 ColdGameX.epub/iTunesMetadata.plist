@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2424832</integer>
+	<key>BKDisplayName</key>
+	<string>某科学的超电磁炮 ColdGameX - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586861</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>88DDEEC0676AE8D95C35825069205261</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>EF3422541F5C2EC62D49BDEEE5917DDF</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:41894a94-68dd-4faa-9fe6-507e32ecad0d</string>
+		<key>unique-id</key>
+		<integer>6858854124852456574</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p&gt;正社会参观着警备中心的佐天泪子和初春饰利。而佐天刚好用手机拍的照片却照到了疑似凶恶事件的犯人……&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某科学的超电磁炮 ColdGameX</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:41Z</date>
+</dict>
+</plist>

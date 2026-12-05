@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>成田良悟</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>98A56D76E8D2E155E6E4F0BC6B4E4CB3</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8596CECC1DA30D80B64750D61BF7FCF1</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:7d6fb36d-ddad-458b-984b-ba0fbdd530f1</string>
+		<key>unique-id</key>
+		<integer>3139270346830087869</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>某自动贩卖机的存在证明X</string>
+	<key>playlistName</key>
+	<string>某自动贩卖机的存在证明X</string>
+</dict>
+</plist>

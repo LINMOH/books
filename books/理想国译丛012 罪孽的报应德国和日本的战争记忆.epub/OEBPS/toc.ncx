@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="2042607931" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛012 · 罪孽的报应：德国和日本的战争记忆</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>导读 国家以什么理由来记忆</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>前言</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>序：敌人们</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第一部分</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#7K4G1-7afa02d7b9464bddb2e956f33b768309"/>
+      <navPoint id="np_7" playOrder="7">
+      <navLabel>
+      <text>第一章 反对西方之战</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第二章 废墟中的浪漫</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#calibre_pb_0"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第二部分</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#AFM61-7afa02d7b9464bddb2e956f33b768309"/>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第三章 奥斯维辛</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第四章 广岛</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第五章 南京</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#calibre_pb_0"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第三部分</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#E9OE1-7afa02d7b9464bddb2e956f33b768309"/>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第六章 历史站上审判席</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第七章 教科书风波</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第八章 纪念堂、博物馆和纪念碑</text>
+      </navLabel>
+      <content src="Text/part0018.xhtml#calibre_pb_0"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第四部分</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#I3QM1-7afa02d7b9464bddb2e956f33b768309"/>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>第九章 一个正常国家</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第十章 两座普通小城</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#calibre_pb_0"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第十一章 告别废墟</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#calibre_pb_0"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>鸣谢</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#calibre_pb_0"/>
+    </navPoint>
+  </navMap>
+</ncx>

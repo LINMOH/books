@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head><meta name="dtb:uid" content="9786263629400"/></head>
+    <docTitle><text>Re:從零開始的異世界生活-32</text></docTitle>
+    <navMap>
+        <navPoint>
+            <navLabel><text>書封</text></navLabel>
+            <content src="xhtml/p-cover.xhtml"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>目錄</text></navLabel>
+            <content src="xhtml/p-toc-001.xhtml"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>序章 『於帝都邂逅』</text></navLabel>
+            <content src="xhtml/p-001.xhtml#mokuji-0001"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第一章 『命運的惡作劇』</text></navLabel>
+            <content src="xhtml/p-002.xhtml#mokuji-0002"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>幕間 『女傑與小丑』</text></navLabel>
+            <content src="xhtml/p-003.xhtml#mokuji-0003"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第二章 『愛麗絲與荊棘之王』</text></navLabel>
+            <content src="xhtml/p-004.xhtml#mokuji-0004"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第三章 『友人』</text></navLabel>
+            <content src="xhtml/p-005.xhtml#mokuji-0005"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第四章 『五個頂點』</text></navLabel>
+            <content src="xhtml/p-006.xhtml#mokuji-0006"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第五章 『突破口』</text></navLabel>
+            <content src="xhtml/p-007.xhtml#mokuji-0007"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第六章 『卡夫馬‧依魯魯庫斯』</text></navLabel>
+            <content src="xhtml/p-008.xhtml#mokuji-0008"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第七章 『頂點決戰』</text></navLabel>
+            <content src="xhtml/p-009.xhtml#mokuji-0009"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第八章 『頂點楚歌』</text></navLabel>
+            <content src="xhtml/p-010.xhtml#mokuji-0010"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>第九章 『以深愛描寫』</text></navLabel>
+            <content src="xhtml/p-011.xhtml#mokuji-0011"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>後記</text></navLabel>
+            <content src="xhtml/p-012.xhtml#mokuji-0012"/>
+        </navPoint>
+        <navPoint>
+            <navLabel><text>版權頁</text></navLabel>
+            <content src="xhtml/p-colophon.xhtml"/>
+        </navPoint>
+    </navMap>
+</ncx>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1478656</integer>
+	<key>BKDisplayName</key>
+	<string>没有宽恕就没有未来-[南非]德斯蒙德•图图</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586828</integer>
+	<key>artistName</key>
+	<string>[南非]德斯蒙德•图图(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>3C7C18294BD9FD1972E72EEC2A18C855</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00142.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>320EB42742E302B6950AC7C95F658B40</string>
+		<key>publisher-unique-id</key>
+		<string>761159783</string>
+		<key>unique-id</key>
+		<integer>-4728410479857536662</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛001 · 没有宽恕就没有未来</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:08Z</date>
+</dict>
+</plist>

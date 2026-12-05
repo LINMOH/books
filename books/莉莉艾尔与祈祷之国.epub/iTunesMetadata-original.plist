@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BB602CF750088C3C212E1C13B9106DAD</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/118523.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0F9EA0E7F366684D933FA4DA8FE35D93</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:2fbcdd5d-e44d-11ef-b8cb-e729a9beebc4</string>
+		<key>unique-id</key>
+		<integer>7694441621764912454</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>莉莉艾尔与祈祷之国</string>
+	<key>playlistName</key>
+	<string>莉莉艾尔与祈祷之国</string>
+</dict>
+</plist>

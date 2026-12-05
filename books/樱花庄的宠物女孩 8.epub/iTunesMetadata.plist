@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>14454784</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女孩 8 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586871</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>497D1F56A0296E4B3312D28BD6C766F8</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>B06C734DD91917EA7B0C0EC4440301B2</string>
+		<key>unique-id</key>
+		<integer>-5734081447357507606</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>有人在欢笑的时候，一定有人在哭泣。
+
+有实现了的愿望，也有没实现的愿望。
+
+有传达到了的思念，也有传达不到的思念。
+
+无论夏日的甲子园、高考、甄选还是企划竞标，都是这样。
+
+然后，在春季的末尾，明白了恋爱也是这样的。
+
+被她们教会了这一点……。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 8</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:51Z</date>
+</dict>
+</plist>

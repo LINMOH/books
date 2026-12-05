@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>10858496</integer>
+	<key>BKDisplayName</key>
+	<string>战时的第三帝国-[英]理查德·J.埃文斯</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586827</integer>
+	<key>artistName</key>
+	<string>[英]理查德·J.埃文斯(Richard J. Evans)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>C25BF8E6B96FC09C7740AB4652EC8CDB</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F413287476A625C706B37184EE13F345</string>
+		<key>publisher-unique-id</key>
+		<string>4b7af576-3706-4e29-9112-05524a29e17d</string>
+		<key>unique-id</key>
+		<integer>7773138341228690203</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛040 第三帝国三部曲 3：战时的第三帝国</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:07Z</date>
+</dict>
+</plist>

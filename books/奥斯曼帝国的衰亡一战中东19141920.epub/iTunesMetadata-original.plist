@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>著者：[英] 尤金·罗根
+译者：王阳阳</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>CF8DCC2870A7912330278238B725182D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00357.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>A02E2F9A488D3DC0BD52CDCFE2425310</string>
+		<key>publisher-unique-id</key>
+		<string>1071744802</string>
+		<key>unique-id</key>
+		<integer>-5585879140956905012</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>奥斯曼帝国的衰亡：一战中东，1914—1920</string>
+	<key>playlistName</key>
+	<string>奥斯曼帝国的衰亡：一战中东，1914—1920</string>
+	<key>releaseDate</key>
+	<string>2017-02-13</string>
+</dict>
+</plist>

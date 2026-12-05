@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1212416</integer>
+	<key>BKDisplayName</key>
+	<string>迟来的羽翼 - 米泽穗信</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586875</integer>
+	<key>artistName</key>
+	<string>米泽穗信</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>5444AC96C27FDDE2F5D4F71F6F871D53</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>FA4A28C14D5D76E1B372B15A776F93CB</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>节能少年交过女朋友？千反田在重要活动搞失踪？
+摩耶花舍弃社团伙伴！里志思索毕业后的未来……
+少年少女不再单纯，站在「成人世界」前的灰色地带，
+他们如何面对这片不知是荒漠抑或大海的未来？
+
+「时间不断前行，我们一直盯着箱底，
+却忘了在外头流动的时光。
+说起来，校园时代只是变成大人前的『漫长假期』而已。
+总会有一个人，来为我们结束这段假期。
+而如今，我的假期已经结束了。」
+
+即使给了一对双翼，我也不知如何飞翔，
+因为……不曾有人告诉过我自由的方法。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>迟来的羽翼</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:55Z</date>
+</dict>
+</plist>

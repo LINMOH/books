@@ -1,0 +1,60 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="BookId">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id">败北女角太多了！第八卷</dc:title>
+    <dc:creator id="id-2">雨森たきび</dc:creator>
+    <dc:identifier>calibre:15</dc:identifier>
+    <dc:identifier>uuid:676ed82f-2a21-4cfc-adb3-cd1c94de78e5</dc:identifier>
+    <dc:identifier id="BookId">urn:uuid:4e1ffb36-7ea2-4ebd-a364-bf463e913706</dc:identifier>
+    <dc:language>zh-CN</dc:language>
+    <dc:contributor id="id-1">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:description>平常担任班上背景人物的我──温水和彦，偶然目击人气女同学八奈见杏菜被男生甩掉的失恋现场。
+「他明明说过要娶我当新娘，这不过分吗？」
+「那是多久前的事了？」
+「大概四、五岁吧。」
+那不算数吧？
+以此为契机，田径队的烧盐柠檬、文艺社的小鞠知花等洋溢著败北感的女生接连登场──？
+「温水，女生可以分成两大类。如果不是青梅竹马，就是狐狸精。」
+「原来如此，真豪爽的分类法。」
+……但愿这些因为败北而闪耀的少女们都能幸福。被败北女角──败女所环绕的谜样青春，在此揭幕！</dc:description>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#id" property="title-type">main</opf:meta>
+    <opf:meta refines="#id" property="file-as">败北女角太多了！第八卷</opf:meta>
+    <meta property="dcterms:modified">2025-05-18T17:31:33Z</meta>
+    <!--第一张插图做封面-->
+    <meta name="cover" content="Img_0_1"/>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-2" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-2" property="file-as">雨森たきび</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-3">败北女角太多了！</opf:meta>
+    <opf:meta refines="#id-3" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-3" property="group-position">8</opf:meta>
+  </metadata>
+  <manifest>
+    <item id="nav_xhtml_id" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="Volume_0" href="Text/Volume_0.xhtml" media-type="application/xhtml+xml"/>
+    <item id="default_css_id" href="Styles/default.css" media-type="text/css"/>
+    <item id="Img_0_1" href="Images/3/3057/163698/201694.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_2" href="Images/3/3057/163698/201695.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_3" href="Images/3/3057/163698/201696.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_4" href="Images/3/3057/163698/201697.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_5" href="Images/3/3057/163698/201698.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_6" href="Images/3/3057/163698/201699.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_7" href="Images/3/3057/163698/201700.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_8" href="Images/3/3057/163698/201701.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_9" href="Images/3/3057/163698/201702.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_10" href="Images/3/3057/163698/201703.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_11" href="Images/3/3057/163698/201704.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_12" href="Images/3/3057/163698/201705.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_13" href="Images/3/3057/163698/201706.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_14" href="Images/3/3057/163698/201707.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_15" href="Images/3/3057/163698/201708.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_16" href="Images/3/3057/163698/201709.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_17" href="Images/3/3057/163698/201710.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_18" href="Images/3/3057/163698/201711.jpg" media-type="image/jpeg"/>
+    <item id="Img_0_19" href="Images/3/3057/163698/201712.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine>
+    <itemref idref="nav_xhtml_id" linear="no"/>
+    <itemref idref="Volume_0"/>
+  </spine>
+</package>

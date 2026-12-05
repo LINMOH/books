@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>77A58D151FE674F3BC4DE99D09424F6D</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>510A0B236D39707E502217BBDDD74C0C</string>
+		<key>unique-id</key>
+		<integer>5839492113623511166</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 BD温泉短篇</string>
+	<key>playlistName</key>
+	<string>樱花庄的宠物女孩 BD温泉短篇</string>
+	<key>releaseDate</key>
+	<string>2013-08-23T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>鸭志田一</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

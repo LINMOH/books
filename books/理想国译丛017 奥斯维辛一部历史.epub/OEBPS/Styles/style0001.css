@@ -1,0 +1,294 @@
+.bold {
+    font-weight: bold
+    }
+.calibre {
+    display: block;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    text-align: justify;
+    margin: 0 5pt
+    }
+.calibre_ {
+    display: block;
+    text-align: center;
+    text-indent: 0;
+    margin: 8pt 0 0
+    }
+.calibre_1 {
+    height: 614px;
+    vertical-align: baseline;
+    width: 409px
+    }
+.calibre_2 {
+    display: block;
+    text-align: center;
+    text-indent: 0;
+    margin: 1em 0 0
+    }
+.calibre_3 {
+    display: block;
+    text-align: center;
+    text-indent: 0;
+    margin: 3em 0 0
+    }
+.calibre_4 {
+    display: block;
+    text-align: left;
+    text-indent: 0;
+    margin: 1em 0 0 2em
+    }
+.calibre_5 {
+    display: block;
+    text-align: left;
+    text-indent: 0;
+    margin: 12pt 0 0 2em
+    }
+.calibre_6 {
+    display: block;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 1em 0 0
+    }
+.calibre_7 {
+    display: block;
+    text-align: justify;
+    text-indent: 0;
+    margin: 0
+    }
+.calibre_8 {
+    display: block;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 8pt 0 0
+    }
+.calibre_9 {
+    display: block;
+    text-align: center;
+    text-indent: 0;
+    margin: 2em 0 0
+    }
+.calibre_10 {
+    display: block;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 2em 0 0
+    }
+.calibre_11 {
+    display: block;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 1em 0 0 2em
+    }
+.calibre_12 {
+    display: block;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 12pt 0 0
+    }
+.calibre_13 {
+    display: block;
+    height: 1em
+    }
+.calibre_14 {
+    display: block;
+    list-style-type: disc;
+    text-align: justify;
+    text-indent: 0;
+    margin: 1em 0
+    }
+.calibre_15 {
+    display: list-item;
+    margin-top: 0;
+    text-align: justify;
+    text-indent: 0
+    }
+.calibre_16 {
+    display: block;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 3em 0 0
+    }
+.calibre_17 {
+    height: 688px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_18 {
+    display: block;
+    text-align: left;
+    text-indent: 0;
+    margin: 7pt 0 0
+    }
+.calibre_19 {
+    height: 394px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_20 {
+    height: 463px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_21 {
+    height: 303px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_22 {
+    height: 602px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_23 {
+    height: 279px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_24 {
+    height: 338px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_25 {
+    height: 284px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_26 {
+    height: 302px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_27 {
+    height: 320px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_28 {
+    height: 174px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_29 {
+    height: 481px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_30 {
+    height: 548px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_31 {
+    height: 309px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_32 {
+    height: 326px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_33 {
+    height: 312px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_34 {
+    height: 316px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_35 {
+    height: 669px;
+    vertical-align: baseline;
+    width: 420px
+    }
+.calibre_36 {
+    display: block;
+    text-align: left;
+    text-indent: 0;
+    margin: 1em 0 0
+    }
+.calibre_37 {
+    height: 614px;
+    vertical-align: baseline;
+    width: 425px
+    }
+.calibre_38 {
+    height: 614px;
+    vertical-align: baseline;
+    width: 406px
+    }
+.calibre_39 {
+    display: block;
+    text-align: justify;
+    text-indent: -19pt;
+    margin: 1em 0 0 19pt
+    }
+.calibre_40 {
+    display: block;
+    text-align: justify;
+    text-indent: -19pt;
+    margin: 0 0 0 19pt
+    }
+.calibre_41 {
+    display: block;
+    text-indent: -19pt;
+    margin: 1em 0 0 19pt
+    }
+.calibre_42 {
+    display: block;
+    text-indent: -19pt;
+    margin: 0 0 0 19pt
+    }
+.calibre1 {
+    font-size: 1.41667em;
+    line-height: 1.2
+    }
+.calibre2 {
+    font-size: 0.41667em
+    }
+.calibre3 {
+    display: block;
+    height: 1em;
+    margin: 0;
+    border: currentColor none 0
+    }
+.calibre4 {
+    display: block
+    }
+.calibre5 {
+    font-size: 1.83333em;
+    line-height: 1.2
+    }
+.calibre6 {
+    font-size: 0.75em;
+    line-height: normal;
+    vertical-align: super
+    }
+.calibre7 {
+    font-size: 0.77778em
+    }
+.calibre8 {
+    font-size: 0.71429em
+    }
+.calibre9 {
+    font-size: 1.125em;
+    line-height: 1.2
+    }
+.calibre10 {
+    color: gray;
+    display: block;
+    height: 2px;
+    margin: 0.5em auto;
+    border: currentColor inset 1px
+    }
+.italic {
+    font-style: italic
+    }
+.mbp_pagebreak {
+    display: block;
+    margin: 0
+    }

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2957312</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第八卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586840</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>80A2E22322E24286718663B076EE1E8B</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/119128.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>96BB25C8AFB153E23B26AF565EAE1A78</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:d1169e1c-e44d-11ef-87f0-f10c371e5698</string>
+		<key>unique-id</key>
+		<integer>7960552319767134820</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「这一定是很漫长很漫长的报恩。」
+
+某个地方有一名魔女，她的名字叫伊蕾娜。
+历经相遇与离别，心怀与重要之人再次相逢的愿望，她率性地享受着一个人的旅行。
+这次她将遇见不老不死的魔法师、双胞胎姐妹、炭之魔女、擅长裁缝的假魔女、讨厌咖啡的女间谍、前正统骑士姐妹、在咖啡厅工作的猫族少女们。
+以及和黑发少女命运紧密相连，穿越时空的邂逅……
+伊蕾娜和少女的相遇将会为这个世界带来何种影响？
+扫帚星划过夜空之时，少女们将遭遇有点悲伤的奇迹。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第八卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:20Z</date>
+</dict>
+</plist>

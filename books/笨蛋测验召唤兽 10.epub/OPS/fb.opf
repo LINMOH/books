@@ -1,0 +1,70 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="PrimaryID">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>笨蛋，测验，召唤兽 10</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="井上坚二">井上坚二</dc:creator>
+    <dc:publisher>yyacgn</dc:publisher>
+    <dc:description>明久他们所在的F班终于迎来了与A班的再次交锋。为了一雪前耻，更是为了在A班教室大屏幕上观看秘藏的DVD（仅对一部分相关人员），F班这边可谓是精力十足，不过上次被迫陷入苦战的A班这次则从一开场就火力全开！试召战争上午就立刻进入了激烈战局。
+就在战局正酣之时，3年级的学生主席突然造访了F班，留下一句句谜之言语……。『美型统统给我滚回家！』（动物园的各位）最终2年级最强班级的宝座将归于谁手呢！？请欣赏风云突变的第10卷！！</dc:description>
+    <dc:coverage/>
+    <dc:source>http://www.lightnovel.cn</dc:source>
+    <dc:date>2012-02-16T16:00:00+00:00</dc:date>
+    <dc:rights>轻之国度</dc:rights>
+    <dc:contributor/>
+    <dc:type>[type]</dc:type>
+    <dc:format/>
+    <dc:relation/>
+    <dc:builder>epubBuilder</dc:builder>
+    <dc:builder_version>3.3.02.15</dc:builder_version>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">6b6cae9a-9008-40de-bf50-7e5e322af237</dc:identifier>
+    <meta name="cover" content="cover-image"/>
+    <meta name="calibre:title_sort" content="笨蛋，测验，召唤兽 10"/>
+    <meta name="calibre:series" content="笨蛋、测验、召唤兽"/>
+    <meta name="calibre:series_index" content="1.0"/>
+  </metadata>
+  <manifest>
+    <!-- Content Documents -->
+    <item id="main-css" href="css/main.css" media-type="text/css"/>
+    <item id="coverpage" href="coverpage.html" media-type="application/xhtml+xml"/>
+    <item id="chapter2" href="chapter2.html" media-type="application/xhtml+xml"/>
+    <item id="chapter4" href="chapter4.html" media-type="application/xhtml+xml"/>
+    <item id="chapter3" href="chapter3.html" media-type="application/xhtml+xml"/>
+    <item id="chapter1" href="chapter1.html" media-type="application/xhtml+xml"/>
+    <item id="chapter5" href="chapter5.html" media-type="application/xhtml+xml"/>
+    <item id="chapter6" href="chapter6.html" media-type="application/xhtml+xml"/>
+    <item id="chapter7" href="chapter7.html" media-type="application/xhtml+xml"/>
+    <item id="chapter8" href="chapter8.html" media-type="application/xhtml+xml"/>
+    <item id="chapter9" href="chapter9.html" media-type="application/xhtml+xml"/>
+    <item id="chapter10" href="chapter10.html" media-type="application/xhtml+xml"/>
+    <item id="chapter11" href="chapter11.html" media-type="application/xhtml+xml"/>
+    <item id="chapter13" href="chapter13.html" media-type="application/xhtml+xml"/>
+    <item id="chapter12" href="chapter12.html" media-type="application/xhtml+xml"/>
+    <item id="chapter14" href="chapter14.html" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="fb.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="css" href="css/main.css" media-type="text/css"/>
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="coverpage" linear="yes"/>
+    <itemref idref="chapter2" linear="yes"/>
+    <itemref idref="chapter4" linear="yes"/>
+    <itemref idref="chapter3" linear="yes"/>
+    <itemref idref="chapter1" linear="yes"/>
+    <itemref idref="chapter5" linear="yes"/>
+    <itemref idref="chapter6" linear="yes"/>
+    <itemref idref="chapter7" linear="yes"/>
+    <itemref idref="chapter8" linear="yes"/>
+    <itemref idref="chapter9" linear="yes"/>
+    <itemref idref="chapter10" linear="yes"/>
+    <itemref idref="chapter11" linear="yes"/>
+    <itemref idref="chapter13" linear="yes"/>
+    <itemref idref="chapter12" linear="yes"/>
+    <itemref idref="chapter14" linear="yes"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="coverpage.html"/>
+  </guide>
+</package>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4636672</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 11X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586861</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>399822009358DBCB9881A8856DA5CE72</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F33E4B67F0BD04FA48F62ECC6F770897</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:5e0cf24c-aa35-4a9d-8c73-1cc3d332e11b</string>
+		<key>unique-id</key>
+		<integer>3161468546237670206</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;期待已久的最新刊中，新女主角食蜂操祈登场！&lt;/p&gt;
+&lt;p&gt;「说起来，我第一次遇到『那个人』也是在那个交叉口吧。」&lt;/p&gt;
+&lt;p&gt;食蜂操祈第一次与上条当麻相遇，是在掌握许多魔道书的白色修女从魔法世界逃出，从天而降之前的，很久以前的故事。&lt;/p&gt;
+&lt;p&gt;至今，食蜂操祈仍然记得与那个刺猬头少年之间的回忆。&lt;/p&gt;
+&lt;p&gt;最开始，她以为是新人搭讪。&lt;/p&gt;
+&lt;p&gt;期间，被看到了泳装。&lt;/p&gt;
+&lt;p&gt;期间，用挎包打了他的头。&lt;/p&gt;
+&lt;p&gt;期间，体验了间接接吻。&lt;/p&gt;
+&lt;p&gt;最后——&lt;/p&gt;
+&lt;p&gt;被拯救了生命。&lt;/p&gt;
+&lt;p&gt;那是她人生中数一数二的「幸福时光」。精神系最强能力者「</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 11X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:41Z</date>
+</dict>
+</plist>

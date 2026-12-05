@@ -1,0 +1,29 @@
+/*系统字体样式*/
+@font-face { font-family: "TS-Default"; src: local("微软雅黑"), local("STYuan"), local("DK-HEITI"); }
+@font-face { font-family: "TS-Special"; src: url("../Fonts/special.ttf") format("truetype"), local("DK-SYMBOL"); }
+.f-sp { font-family: TS-Special, sans-serif; }
+@font-face { font-family: "TS-HeiTi"; src: src: local("微软雅黑"), local("黑体"), local("Heiti"), local("Heiti SC"), local("STHeiti"), local("DK-HEITI"); }
+.f-ht { font-family: TS-HeiTi, TS-Special, sans-serif; }
+@font-face { font-family: "TS-YuanTi"; src: local("圆体"), local("Yuanti"), local("Yuanti SC"), local("幼圆"), local("YouYuan"), local("STYuan"), local("DK-HEITI"); }
+.f-yt { font-family: TS-YuanTi, TS-Special, sans-serif; }
+@font-face { font-family: "TS-KaiTi"; src: local("楷体"), local("Kaiti"), local("Kaiti SC"), local("STKai"), local("DK-KAITI"); }
+.f-kt { font-family: TS-KaiTi, TS-Special, serif; }
+@font-face { font-family: "TS-SongTi"; src: local("宋体"), local("Songti"), local("Songti SC"), local("STSong"), local("DK-SONGTI"); }
+.f-st { font-family: TS-SongTi, TS-Special, serif; }
+@font-face { font-family: "TS-FangSong"; src: local("仿宋"), local("Fangsong"), local("Fangsong SC"),local("仿宋_GB2312"),local("DK-FANGSONG");
+}
+.f-fs,.makeinfo { font-family: TS-FangSong, TS-Special, serif; }
+@font-face { font-family: "TS-XIAOBIAOSONG"; src: local("小标宋"), local("Xiaobiaosong"), local("Xiaobiaosong SC"),local("STXiaobiaosong"), local("DK-XIAOBIAOSONG"); }
+.f-xbs { font-family: TS-XIAOBIAOSONG, TS-Special, serif; }
+@font-face {
+    font-family: "special";
+    src:url("../Fonts/special.ttf");
+}
+.special {
+    font-family: special, serif;
+}
+.article,.intro,.contents{
+	font-family: TS-Default, TS-Special, special, sans-serif; 
+}
+
+

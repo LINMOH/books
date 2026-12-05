@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2236416</integer>
+	<key>BKDisplayName</key>
+	<string>乌合之众群体心理学 (古斯塔夫·勒庞, Gustave Le Bon) (z-library.sk, 1lib.sk, z-lib.sk)</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>814121017</integer>
+	<key>artistName</key>
+	<string>古斯塔夫•勒庞</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>3E964AF6DD4A01047C2DDFB3B8592CA7</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>61DCC8685450193DD4FD19D44E39A736</string>
+		<key>publisher-unique-id</key>
+		<string>162f7271-bf29-493e-9672-da9bf0c99a9b</string>
+		<key>unique-id</key>
+		<integer>9132386437564072101</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>作家榜经典：乌合之众(新版！《乌合之众》原版原意终于恢复！译者荣获法国三任总理授骑士勋章！) (大星文化出品)</string>
+	<key>updateDate</key>
+	<date>2026-10-19T16:43:37Z</date>
+</dict>
+</plist>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5963776</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第一卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586842</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BA0C940BD88DA6CA7BAD63D45AF0B9BF</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/98399.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>76CB2501B249973BCDDF0892345EDA0C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:50ebea9e-e44b-11ef-a89b-31d45ffdbc32</string>
+		<key>unique-id</key>
+		<integer>3256506977143590593</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「请别在意。我是旅人，得继续旅行才行。」
+  某个地方有个正在旅行的魔女，她的名字是伊蕾娜。
+  身为旅人，在很长很长的旅途中，她与形形色色的国家与人们邂逅。
+  只允许魔法师入境的国家、最喜欢肌肉的壮汉、在死亡深渊等待恋人归来的青年、独自留守国家早已灭亡的公主，最后，还有她身为魔女的至今为止与从今以后。
+  和莫名其妙、滑稽可笑的人们相遇，接触某人美丽的日常生活，魔女日复一日编制出相逢与离别的故事。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第一卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:22Z</date>
+</dict>
+</plist>

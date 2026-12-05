@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5341184</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十二卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586840</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>60CFAF9134003FC4027C635831202414</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/137131.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>904FA8C7590801B6C816D73620053783</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:caddd124-e44e-11ef-ac62-dd528a79eb33</string>
+		<key>unique-id</key>
+		<integer>-4438930091122707600</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「有我出马根本小菜一碟。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+她正在无拘无束、了无牵挂、自由自在地独自旅行之途中。
+而这次迎接她，充满个性的人们有……
+狩猎精灵的团体以及寻求伴侣而徬徨的黑暗精灵、
+为了替少女找回笑容而奋斗的旅行富豪一行人、
+「炭之魔女」和她秘密调查中的妹妹、寻找新故乡的姐妹、
+企图以炎上商法大赚一笔的卑鄙女魔导士，
+以及造访某座村庄的年轻驱魔师青年──
+这些邂逅与事件会以何种形式留在伊蕾娜的日记里？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十二卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:20Z</date>
+</dict>
+</plist>

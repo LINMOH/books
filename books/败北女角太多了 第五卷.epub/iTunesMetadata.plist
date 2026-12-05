@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3739648</integer>
+	<key>BKDisplayName</key>
+	<string>败北女角太多了！ 第五卷 - 雨森たきび</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586868</integer>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>019B54263CA117537B5C86437B8703E7</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>B16669491F47DADEFEF89ED7AA52FC1C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:a533dade-7358-11ef-a1af-af0fb86b048e</string>
+		<key>unique-id</key>
+		<integer>-5686751873705210472</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>情人节即将到来。佳树要赠送手工巧克力的对象──竟然不是哥哥！？怎么会这样，还以为佳树一定…… 我为此心慌意乱，但文艺社成员个个冷漠以对。「你妹妹有喜欢的人了吧。」「一、一定是有男人了。」…… 这几个家伙，根本不明白事情多么严重。佳树才国二而已。本命巧克力什么的还太早了。采用烧盐的提议，我要潜入桃园国中调查──咦？我要变装成国中生吗？万一被佳树发现的话…… 呃，她大概会很高兴吧…… 超人气确定败北恋爱喜剧第 5 弹。兄控妹 × 妹控兄的明日究竟何在！？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>败北女角太多了！ 第五卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:48Z</date>
+</dict>
+</plist>

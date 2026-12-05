@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>德斯蒙德・图图</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>CA479C798086C82CC2343D7BF49FF245</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>508F08002023B570CF97406EA046231B</string>
+		<key>publisher-unique-id</key>
+		<string>08224780-fe8e-4eea-9a33-573a5aaec3ff</string>
+		<key>unique-id</key>
+		<integer>-7263573109349146366</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>南非“和解三部曲”（没有宽恕就没有未来+漫漫自由路+断臂上的花朵 套装共三册） (理想国译丛)</string>
+	<key>playlistName</key>
+	<string>南非“和解三部曲”（没有宽恕就没有未来+漫漫自由路+断臂上的花朵 套装共三册） (理想国译丛)</string>
+	<key>releaseDate</key>
+	<string>2016-09-29T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>德斯蒙德・图图 &amp;amp; 纳尔逊·曼德拉 &amp;amp; 奥比•萨克斯</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

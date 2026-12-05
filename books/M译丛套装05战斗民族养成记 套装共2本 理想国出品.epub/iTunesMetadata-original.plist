@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>奥兰多·费吉斯</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7A51A7261BD77EA33DE6C9E58910A4EA</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>DDEF0AF3AC3B21082793FAC101E4900A</string>
+		<key>publisher-unique-id</key>
+		<string>500a5e78-eace-4e80-b427-efa3a5bb5c0e</string>
+		<key>unique-id</key>
+		<integer>1305210679646925629</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>M译丛套装05：战斗民族养成记 （套装共2本 理想国出品）</string>
+	<key>playlistName</key>
+	<string>M译丛套装05：战斗民族养成记 （套装共2本 理想国出品）</string>
+	<key>releaseDate</key>
+	<string>2019-07-31T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>奥兰多·费吉斯</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

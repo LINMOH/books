@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3895296</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 11X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586860</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>855557F628CC7D7B938448070064459C</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>EA12FB50C85188CE4C97363AE79FCFD7</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:60c37165-48eb-41fe-b037-836afac51b0b</string>
+		<key>unique-id</key>
+		<integer>-3503101030410017109</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;那个只能以「不幸」自夸的男人·上条当麻，竟然抽中了海外旅行的双人票？！ 当上条当麻与幸运女神交汇之时，故事就从此开始——！&lt;/p&gt;
+&lt;p&gt;「呃——根据『入场者编号』的结果，您的指定数字中了头奖！奖品是『北意大利七天五夜的双人旅行』，恭喜中奖！」&lt;/p&gt;
+&lt;p&gt;那个只能以「不幸」自夸的男人·上条当麻，竟然抽中了海外旅行的双人票。&lt;/p&gt;
+&lt;p&gt;在这突如其来的幸运面前，上条和茵蒂克丝的情绪达到了顶点。&lt;/p&gt;
+&lt;p&gt;舞台将转移到漂浮在亚德里亚海的「水都」上的威尼斯本岛！憧憬已久的意大利假期中，还会有令人心跳加速★艳遇发生？！&lt;/p&gt;
+&lt;p&gt;当上条当麻与幸运女神交汇之时，故事就从此开始——！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 11X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:40Z</date>
+</dict>
+</plist>

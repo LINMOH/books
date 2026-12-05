@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>渡航</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>3B916EE00F7373F79C9D6499C9251C7D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C0F93A2672E4B2F86BB3B47C156A604C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:63adf839-bed4-41a5-9b05-76f5defd5688</string>
+		<key>unique-id</key>
+		<integer>-2172867762560643609</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>果然我的青春恋爱喜剧搞错了。 9</string>
+	<key>playlistName</key>
+	<string>果然我的青春恋爱喜剧搞错了。 9</string>
+	<key>releaseDate</key>
+	<string>2016-06-17T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>kid</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

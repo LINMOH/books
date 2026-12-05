@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3203072</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第九卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586842</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>249A5447D89D3374EDAF70D99DAB496F</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/134319.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>774CABD3F004AC65FA2CD80E806D7E06</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:022a42a1-e44e-11ef-9d51-cbf5695d24a1</string>
+		<key>unique-id</key>
+		<integer>-87557772439213706</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「老师，我们绝对要达成这个委托。」
+
+某个地方有一名魔女，她的名字叫伊蕾娜。
+她正难得与师父芙兰享受着优闲的旅行。
+这次她将会遇见住在神秘餐厅里的士官长与书记官、两名勤于探访历史的女学生、炭之魔女与优秀的助手、爱上王子的少女以及她困惑的家人，最后，还有出身自魔法师名家的少女，以及她的孤儿朋友。与魔女的邂逅，将为她们带来何种救赎？
+这是【灰】与【星尘】之魔女两人的旅行轨迹。
+以及开创未来之「离别」的故事──</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第九卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:22Z</date>
+</dict>
+</plist>

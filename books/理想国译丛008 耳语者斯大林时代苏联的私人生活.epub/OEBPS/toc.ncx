@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="1569884850" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛008 · 耳语者：斯大林时代苏联的私人生活</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>导读 沉默的记</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#41-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>引</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#K1-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>第章 1917年的孩子19171928</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第二章 大转变19281932</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#LH-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第三章 对幸福的求19321936</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#MF-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第四章 大恐19371938</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#N8-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第五章 大恐的余波19381941</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第六章 等我吧19411945</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#P5-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第七章 普的斯大林主义19451953</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#PH-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第八章 归来19531956</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#Q1-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第九章 记19562006</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#QO-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>后记及致谢</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#RP-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>[注释]</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#SM-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>[资料来源]</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#T9-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>[译名对照表]</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#U4-ed65beef4f5045e48eba9ab502cc3ecd"/>
+    </navPoint>
+  </navMap>
+</ncx>

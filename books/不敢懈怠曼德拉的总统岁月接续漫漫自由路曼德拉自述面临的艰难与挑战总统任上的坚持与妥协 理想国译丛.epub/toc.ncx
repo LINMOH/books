@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="9b606a94-2912-4e70-940c-8c98ea8e8e88" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (3.39.1)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>不敢懈怠：曼德拉的总统岁月(接续《漫漫自由路》，曼德拉自述面临的艰难与挑战，总统任上的坚持与妥协) (理想国译丛)</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="1">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0002.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="2">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="3">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="4">
+      <navLabel>
+        <text>前言</text>
+      </navLabel>
+      <content src="text/part0007.html#zw1"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="5">
+      <navLabel>
+        <text>致读者</text>
+      </navLabel>
+      <content src="text/part0008.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="6">
+      <navLabel>
+        <text>序</text>
+      </navLabel>
+      <content src="text/part0009.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="9">
+      <navLabel>
+        <text>第一章 自由的挑战</text>
+      </navLabel>
+      <content src="text/part0010.html#zw1"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>第二章 以谈判实现民主</text>
+      </navLabel>
+      <content src="text/part0009.html#C3-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_9" playOrder="8">
+      <navLabel>
+        <text>第三章 自由公平的选举</text>
+      </navLabel>
+      <content src="text/part0010.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="10">
+      <navLabel>
+        <text>第四章 进入总统府</text>
+      </navLabel>
+      <content src="text/part0010.html#F8-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_11" playOrder="11">
+      <navLabel>
+        <text>第五章 民族的团结</text>
+      </navLabel>
+      <content src="text/part0010.html#GC-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_12" playOrder="12">
+      <navLabel>
+        <text>第六章 总统与宪法</text>
+      </navLabel>
+      <content src="text/part0010.html#HG-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_13" playOrder="13">
+      <navLabel>
+        <text>第七章 议会</text>
+      </navLabel>
+      <content src="text/part0010.html#I1-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_14" playOrder="14">
+      <navLabel>
+        <text>第八章 传统领袖与民主</text>
+      </navLabel>
+      <content src="text/part0010.html#J5-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_15" playOrder="15">
+      <navLabel>
+        <text>第九章 国家转型</text>
+      </navLabel>
+      <content src="text/part0011.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_16" playOrder="28">
+      <navLabel>
+        <text>第十章 和解</text>
+      </navLabel>
+      <content src="text/part0019.html#zw1"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="16">
+      <navLabel>
+        <text>第十一章 社会与经济转型</text>
+      </navLabel>
+      <content src="text/part0011.html#MU-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_18" playOrder="17">
+      <navLabel>
+        <text>第十二章 与媒体交锋</text>
+      </navLabel>
+      <content src="text/part0011.html#O9-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_19" playOrder="18">
+      <navLabel>
+        <text>第十三章 在非洲和世界舞台上</text>
+      </navLabel>
+      <content src="text/part0011.html#PD-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_20" playOrder="19">
+      <navLabel>
+        <text>结语</text>
+      </navLabel>
+      <content src="text/part0011.html#R1-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_21" playOrder="20">
+      <navLabel>
+        <text>附录一 组织机构缩略语</text>
+      </navLabel>
+      <content src="text/part0011.html#S2-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_22" playOrder="21">
+      <navLabel>
+        <text>附录二 人物、地点与事件</text>
+      </navLabel>
+      <content src="text/part0011.html#SV-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_23" playOrder="22">
+      <navLabel>
+        <text>附录三 大事年表（1990—1999）</text>
+      </navLabel>
+      <content src="text/part0011.html#U1-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_24" playOrder="23">
+      <navLabel>
+        <text>附录四 南非地图，1996</text>
+      </navLabel>
+      <content src="text/part0011.html#105-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_25" playOrder="24">
+      <navLabel>
+        <text>注释</text>
+      </navLabel>
+      <content src="text/part0011.html#12L-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_26" playOrder="25">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0012.html"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_27" playOrder="26">
+      <navLabel>
+        <text>索引</text>
+      </navLabel>
+      <content src="text/part0012.html#156-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_28" playOrder="27">
+      <navLabel>
+        <text>插图</text>
+      </navLabel>
+      <content src="text/part0012.html#160-6766f6d7d7e245d88028730659f49436"/>
+    </navPoint>
+  </navMap>
+</ncx>

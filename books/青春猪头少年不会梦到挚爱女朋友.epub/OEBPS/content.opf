@@ -1,0 +1,100 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="ASIN" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="title">青春猪头少年不会梦到挚爱女朋友</dc:title>
+    <dc:creator id="id-1">鸭志田一</dc:creator>
+    <dc:identifier>calibre:58</dc:identifier>
+    <dc:identifier>uuid:5a9cbe48-7cd0-4c6a-9873-b7e98503e5ea</dc:identifier>
+    <dc:identifier id="ASIN">
+   B0DBZ4Q4S5
+  </dc:identifier>
+    <dc:language>ja</dc:language>
+    <dc:contributor id="id">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:date>2024-08-09T00:00:00+00:00</dc:date>
+    <dc:publisher>株式会社ＫＡＤＯＫＡＷＡ</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#title" property="title-type">main</opf:meta>
+    <opf:meta refines="#title" property="file-as">青春猪头少年不会梦到挚爱女朋友</opf:meta>
+    <meta property="dcterms:modified">
+   2024-08-14T00:45:20Z
+  </meta>
+    <meta name="primary-writing-mode" content="vertical-rl"/>
+    <meta name="cover" content="embed0012_HD"/>
+    <meta name="Sigil version" content="2.0.1.X1A"/>
+    <opf:meta refines="#id" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-1" property="file-as">鸭志田一</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-2">青春猪头少年</opf:meta>
+    <opf:meta refines="#id-2" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-2" property="group-position">14</opf:meta>
+  </metadata>
+  <manifest>
+    <item id="p-cover" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-fmatter-001" href="Text/part0000.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-fmatter-002" href="Text/part0001.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-titlepage" href="Text/part0002.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-caution" href="Text/part0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-toc-001" href="Text/part0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-001" href="Text/part0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-002" href="Text/part0006.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-003" href="Text/part0007.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-004" href="Text/part0008.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-005" href="Text/part0009.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-006" href="Text/part0010.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-007" href="Text/part0011.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-008" href="Text/part0012.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-009" href="Text/part0013.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-010" href="Text/part0014.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-011" href="Text/part0015.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-bmatter-001" href="Text/part0016.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-allcover-001" href="Text/part0017.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-colophon" href="Text/part0018.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-colophon2" href="Text/part0019.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-bookwalker" href="Text/part0020.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="navuks" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="ncxuks" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="flow0001" href="Styles/flow0001.css" media-type="text/css"/>
+    <item id="flow0005" href="Styles/flow0005.css" media-type="text/css"/>
+    <item id="flow0006" href="Styles/flow0006.css" media-type="text/css"/>
+    <item id="flow0007" href="Styles/flow0007.css" media-type="text/css"/>
+    <item id="flow0008" href="Styles/flow0008.css" media-type="text/css"/>
+    <item id="flow0009" href="Styles/flow0009.css" media-type="text/css"/>
+    <item id="flow0010" href="Styles/flow0010.css" media-type="text/css"/>
+    <item id="embed0000_HD" href="Images/embed0000_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0001_HD" href="Images/embed0001_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0002_HD" href="Images/embed0002_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0003_HD" href="Images/embed0003_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0004_HD" href="Images/embed0004_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0005_HD" href="Images/embed0005_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0006_HD" href="Images/embed0006_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0007_HD" href="Images/embed0007_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0008_HD" href="Images/embed0008_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0009_HD" href="Images/embed0009_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0010_HD" href="Images/embed0010_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0011_HD" href="Images/embed0011_HD.jpg" media-type="image/jpeg"/>
+    <item id="embed0012_HD" href="Images/embed0012_HD.jpg" media-type="image/jpeg" properties="cover-image"/>
+  </manifest>
+  <spine toc="ncxuks">
+    <itemref idref="p-cover" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="p-fmatter-001" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="p-fmatter-002" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="p-titlepage" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="p-caution" linear="yes"/>
+    <itemref idref="p-toc-001" linear="yes" properties="page-spread-left"/>
+    <itemref idref="p-001" linear="yes" properties="page-spread-right"/>
+    <itemref idref="p-002" linear="yes" properties="page-spread-left rendition:layout-pre-paginated"/>
+    <itemref idref="p-003" linear="yes" properties="page-spread-right"/>
+    <itemref idref="p-004" linear="yes" properties="page-spread-left rendition:layout-pre-paginated"/>
+    <itemref idref="p-005" linear="yes" properties="page-spread-right"/>
+    <itemref idref="p-006" linear="yes" properties="page-spread-left rendition:layout-pre-paginated"/>
+    <itemref idref="p-007" linear="yes" properties="page-spread-right"/>
+    <itemref idref="p-008" linear="yes" properties="page-spread-left rendition:layout-pre-paginated"/>
+    <itemref idref="p-009" linear="yes" properties="page-spread-right"/>
+    <itemref idref="p-010" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center access:scroll-both access:orientation-portrait"/>
+    <itemref idref="p-011" linear="yes" properties="page-spread-right rendition:layout-pre-paginated"/>
+    <itemref idref="p-bmatter-001" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="p-allcover-001" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center access:scroll-both access:orientation-portrait"/>
+    <itemref idref="p-colophon" linear="yes" properties="page-spread-left"/>
+    <itemref idref="p-colophon2" linear="yes"/>
+    <itemref idref="p-bookwalker" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+  </spine>
+</package>

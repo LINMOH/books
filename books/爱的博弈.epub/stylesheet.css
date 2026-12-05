@@ -1,0 +1,119 @@
+.block {
+    display: block;
+    font-size: 0.83333em;
+    line-height: 1.5em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }
+.calibre {
+    display: block;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    height: auto;
+    width: auto
+    }
+.calibre2 {
+    display: block;
+    line-height: 1.5em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }
+.calibre3 {
+    font-weight: bold
+    }
+.calibre4 {
+    font-size: 0.75em;
+    line-height: normal;
+    vertical-align: super
+    }
+.calibre5 {
+    color: gray;
+    display: block;
+    height: 2px;
+    margin: 0.5em auto;
+    border: currentColor inset 1px
+    }
+.calibre6 {
+    display: block;
+    list-style-type: disc;
+    margin-bottom: 1em;
+    margin-right: 0;
+    margin-top: 1em
+    }
+.calibre7 {
+    display: list-item
+    }
+.calibre8 {
+    display: block;
+    font-size: 1em;
+    line-height: 2em;
+    text-align: center;
+    margin: 0 5pt;
+    padding: 0
+    }
+.calibre9 {
+    display: block
+    }
+.calibre10 {
+    display: block;
+    font-size: 1.29167em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 1em 0 0.2em
+    }
+.calibre11 {
+    font-style: italic
+    }
+.calibre12 {
+    display: block;
+    font-size: 1.29167em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: left;
+    margin: 1em 0 0.2em
+    }
+.calibre13 {
+    font-size: 0.75em;
+    line-height: normal;
+    vertical-align: sub
+    }
+.center {
+    display: block;
+    line-height: 1.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0% 1em
+    }
+.front {
+    display: block;
+    font-size: 1.66667em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 1em 0
+    }
+.img {
+    color: #146Eb4;
+    display: block;
+    font-size: 0.83333em;
+    line-height: 1.5em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0 1em
+    }
+.imz {
+    height: 96%;
+    text-align: center;
+    width: auto
+    }
+.red {
+    color: #f00;
+    display: block;
+    font-size: 1.29167em;
+    font-weight: bold
+    }

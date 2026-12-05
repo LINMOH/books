@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta content="0" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>金与铁：俾斯麦、布莱希罗德与德意志帝国的建立</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#aid-21"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#aid-31"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#aid-61"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读　焦虑的联盟</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#aid-71"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>缩写说明</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#aid-7S"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>导言</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#aid-91"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一部分　危险的崛起，1859—1871</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#id_1"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第一章　初逢：容克贵族与犹太人</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#id_1"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第二章　俾斯麦的生存斗争</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#aid-C1"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第三章　宝座和绞刑架间</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#aid-CG"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第四章　银行家与俾斯麦的胜利</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#aid-D9"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第五章　俾斯麦的钱袋和布莱希罗德的地位</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#aid-DU"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第六章　第三场战争</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#aid-ES"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第七章　凡尔赛宫里的狂妄</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-G1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第二部分　帝国的银行家</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#id_1"/>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第八章　新柏林的新男爵</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#id_1"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第九章　政治和经济上的帝国风格</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-HD"/>
+      </navPoint>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>第十章　贪婪与阴谋</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-IG"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第十一章　第四等级</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-JE"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第十二章　发财的亲王</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-KB"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>第十三章　银行业与外交界</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-L2"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>第十四章　罗马尼亚：权宜的胜利</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-LT"/>
+      </navPoint>
+      <navPoint id="np_23" playOrder="23">
+      <navLabel>
+      <text>第十五章　不情愿的殖民者</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#aid-N6"/>
+      </navPoint>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第十六章　俾斯麦的倒台</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#aid-O1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_25" playOrder="25">
+    <navLabel>
+    <text>第三部分　融合的痛苦</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#id_1"/>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>第十七章　作为爱国新贵的犹太人</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#id_1"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+      <navLabel>
+      <text>第十八章　新反犹主义的人质</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#aid-PL"/>
+      </navPoint>
+      <navPoint id="np_28" playOrder="28">
+      <navLabel>
+      <text>第十九章　苦涩的结局</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#aid-QM"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_29" playOrder="29">
+    <navLabel>
+    <text>后记　家族的衰败</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-RM"/>
+    </navPoint>
+    <navPoint id="np_30" playOrder="30">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml#b1"/>
+    </navPoint>
+    <navPoint id="np_31" playOrder="31">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-TQ"/>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>参考书目</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-UM"/>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>关于作者</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-V6"/>
+    </navPoint>
+  </navMap>
+</ncx>

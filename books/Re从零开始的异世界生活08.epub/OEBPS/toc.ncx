@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="eng">
+  <head>
+    <meta content="6d67b485-6b3c-40b5-874d-3ed3cda32060" name="dtb:uid"/>
+    <meta content="3" name="dtb:depth"/>
+    <meta content="calibre (2.53.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>Re：从零开始的异世界生活08</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="1">
+      <navLabel>
+        <text>封面</text>
+      </navLabel>
+      <content src="Text/index_split_000.html"/>
+      <navPoint class="chapter" id="num_2" playOrder="2">
+        <navLabel>
+          <text>制作信息</text>
+        </navLabel>
+        <content src="Text/index_split_002.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_3" playOrder="3">
+        <navLabel>
+          <text>彩页</text>
+        </navLabel>
+        <content src="Text/index_split_003.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_4" playOrder="4">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/index_split_006.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_5" playOrder="5">
+        <navLabel>
+          <text>第一章【怠惰一闪】</text>
+        </navLabel>
+        <content src="Text/index_split_008.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_6" playOrder="6">
+        <navLabel>
+          <text>第二章【——战】</text>
+        </navLabel>
+        <content src="Text/index_split_013.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_7" playOrder="7">
+        <navLabel>
+          <text>第三章【回归的意义】</text>
+        </navLabel>
+        <content src="Text/index_split_022.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_8" playOrder="8">
+        <navLabel>
+          <text>第四章【恶毒的怠惰】</text>
+        </navLabel>
+        <content src="Text/index_split_029.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_9" playOrder="9">
+        <navLabel>
+          <text>第五章【契约的履行】</text>
+        </navLabel>
+        <content src="Text/index_split_030.html"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_10" playOrder="10">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="Text/index_split_032.html"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

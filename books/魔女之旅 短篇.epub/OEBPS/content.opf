@@ -1,0 +1,85 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0" prefix="calibre: https://calibre-ebook.com">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id">魔女之旅 短篇</dc:title>
+    <dc:creator id="id-2">白石定規</dc:creator>
+    <dc:identifier>calibre:233</dc:identifier>
+    <dc:identifier>uuid:753dee91-4d2f-4c69-98bc-c93ebe56ea90</dc:identifier>
+    <dc:identifier id="BookId">urn:uuid:429e77b6-e44f-11ef-b76e-b78c55093254</dc:identifier>
+    <dc:source>https://www.wenku8.cc/book/2255.htm</dc:source>
+    <dc:language>zh</dc:language>
+    <dc:contributor id="id-1">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:description>「请别在意。我是旅人，得继续旅行才行。」
+  某个地方有个正在旅行的魔女，她的名字是伊蕾娜。
+  身为旅人，在很长很长的旅途中，她与形形色色的国家与人们邂逅。
+  只允许魔法师入境的国家、最喜欢肌肉的壮汉、在死亡深渊等待恋人归来的青年、独自留守国家早已灭亡的公主，最后，还有她身为魔女的至今为止与从今以后。
+  和莫名其妙、滑稽可笑的人们相遇，接触某人美丽的日常生活，魔女日复一日编制出相逢与离别的故事。</dc:description>
+    <dc:publisher>GA文库</dc:publisher>
+    <dc:subject>奇幻</dc:subject>
+    <dc:subject>冒险</dc:subject>
+    <dc:subject>旅行</dc:subject>
+    <dc:subject>黑暗</dc:subject>
+    <dc:subject>百合</dc:subject>
+    <dc:subject>女性视角</dc:subject>
+    <opf:meta refines="#id" property="title-type">main</opf:meta>
+    <opf:meta refines="#id" property="file-as">魔女之旅 短篇</opf:meta>
+    <meta name="cover" content="img2255s.jpg"/>
+    <meta property="dcterms:modified">2025-02-06T00:00:00Z</meta>
+    <opf:meta property="calibre:user_metadata">{
+  "#ill": {
+    "#extra#": null,
+    "#value#": null,
+    "category_sort": "value",
+    "colnum": 1,
+    "column": "value",
+    "datatype": "text",
+    "display": {
+      "description": "",
+      "use_decorations": false
+    },
+    "is_category": true,
+    "is_csp": false,
+    "is_custom": true,
+    "is_editable": true,
+    "is_multiple": null,
+    "is_multiple2": {},
+    "kind": "field",
+    "label": "ill",
+    "link_column": "value",
+    "name": "Illust",
+    "rec_index": 22,
+    "search_terms": [
+      "#ill"
+    ],
+    "table": "custom_column_1"
+  }
+}</opf:meta>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-2" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-2" property="file-as">白石定規</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-3">魔女之旅 短篇</opf:meta>
+    <opf:meta refines="#id-3" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-3" property="group-position">1</opf:meta>
+  </metadata>
+  <manifest>
+    <item href="Text/Cover.xhtml" id="Cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter0.xhtml" id="chapter0.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter1.xhtml" id="chapter1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter2.xhtml" id="chapter2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter3.xhtml" id="chapter3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter4.xhtml" id="chapter4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Credits.xhtml" id="Credits.xhtml" media-type="application/xhtml+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncxuks" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/2255s.jpg" id="img2255s.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncxuks">
+    <itemref idref="Cover.xhtml"/>
+    <itemref idref="chapter0.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="Credits.xhtml"/>
+  </spine>
+</package>

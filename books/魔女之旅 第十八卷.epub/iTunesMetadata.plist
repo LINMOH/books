@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2482176</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十八卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586841</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>37614A5972438F30413690B21F36EAE9</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/175509.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>9D68733509008787B42280FA9D2A5A4D</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:c4728d20-e450-11ef-87bd-479f2bd1696f</string>
+		<key>unique-id</key>
+		<integer>561603390541328510</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「等哪天有空，我再来找你。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+这次就来一窥受到她引导的少女们后来的故事吧。
+寻找新故乡的姐妹与吸血鬼姐妹、不死之身的少女与长命的龙及她的监护人。「暗夜魔女」与她门下优秀的魔女见习生。
+正在历史探访的两名女学生与保护移动式旅馆的老板娘。
+魔法人偶、流浪的枪手、摄影师与发明家等等。
+受到坎坷命运指引的少女们将踏上崭新的旅程。
+敬请享受由相遇与离别的故事而生的不可思议邂逅。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十八卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:21Z</date>
+</dict>
+</plist>

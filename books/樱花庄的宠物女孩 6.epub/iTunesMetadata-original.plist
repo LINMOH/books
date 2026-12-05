@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F0083ABBE0D7BFE4DB0C3F0B7CC3A344</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>C0E9DDF3D3516DD26FF117D44FB5CC66</string>
+		<key>unique-id</key>
+		<integer>-4545858309561684526</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 6</string>
+	<key>playlistName</key>
+	<string>樱花庄的宠物女孩 6</string>
+	<key>releaseDate</key>
+	<string>2012-08-15T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>鸭志田一</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

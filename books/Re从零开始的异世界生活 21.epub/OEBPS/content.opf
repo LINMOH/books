@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:creator opf:role="aut">长月达平</dc:creator>
+    <dc:subject>轻小说</dc:subject>
+    <dc:language>zh</dc:language>
+    <dc:title>Re：从零开始的异世界生活 21</dc:title>
+    <meta content="0.9.14" name="Sigil version" />
+    <dc:date opf:event="modification" xmlns:opf="http://www.idpf.org/2007/opf">2020-05-16</dc:date>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:32e999f5-d75d-4349-9a5d-0eb54d29580b</dc:identifier>
+    <meta name="cover" content="Re_Zero_Volume_21_Cover.jpg" />
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Re_Zero_Light_Novel_21_1.jpg" href="Images/Re_Zero_Light_Novel_21_1.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_2.jpg" href="Images/Re_Zero_Light_Novel_21_2.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_3.jpg" href="Images/Re_Zero_Light_Novel_21_3.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_4.jpg" href="Images/Re_Zero_Light_Novel_21_4.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_5.jpg" href="Images/Re_Zero_Light_Novel_21_5.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_6.jpg" href="Images/Re_Zero_Light_Novel_21_6.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_7.jpg" href="Images/Re_Zero_Light_Novel_21_7.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_8.jpg" href="Images/Re_Zero_Light_Novel_21_8.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_9.jpg" href="Images/Re_Zero_Light_Novel_21_9.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_10.jpg" href="Images/Re_Zero_Light_Novel_21_10.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_11.jpg" href="Images/Re_Zero_Light_Novel_21_11.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_12.jpg" href="Images/Re_Zero_Light_Novel_21_12.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_13.jpg" href="Images/Re_Zero_Light_Novel_21_13.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_14.jpg" href="Images/Re_Zero_Light_Novel_21_14.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_15.jpg" href="Images/Re_Zero_Light_Novel_21_15.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Light_Novel_21_Contents.jpg" href="Images/Re_Zero_Light_Novel_21_Contents.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Volume_21_Cover.jpg" href="Images/Re_Zero_Volume_21_Cover.jpg" media-type="image/jpeg"/>
+    <item id="Re_Zero_Volume_21_Cover_Art.jpg" href="Images/Re_Zero_Volume_21_Cover_Art.jpg" media-type="image/jpeg"/>
+    <item id="postscript2.xhtml" href="Text/postscript2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration3.xhtml" href="Text/illustration3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="prologue.xhtml" href="Text/prologue.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1.xhtml" href="Text/chapter1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2.xhtml" href="Text/chapter2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3.xhtml" href="Text/chapter3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4.xhtml" href="Text/chapter4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter5.xhtml" href="Text/chapter5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="interlude.xhtml" href="Text/interlude.xhtml" media-type="application/xhtml+xml"/>
+    <item id="postscript.xhtml" href="Text/postscript.xhtml" media-type="application/xhtml+xml"/>
+    <item id="settings.xhtml" href="Text/settings.xhtml" media-type="application/xhtml+xml"/>
+    <item id="notice.xhtml" href="Text/notice.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration1.xhtml" href="Text/illustration1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration2.xhtml" href="Text/illustration2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="cover2.xhtml" href="Text/cover2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Style0001.css" href="Styles/Style0001.css" media-type="text/css"/>
+    <item id="contents2.xhtml" href="Text/contents2.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="cover2.xhtml"/>
+    <itemref idref="illustration1.xhtml"/>
+    <itemref idref="illustration2.xhtml"/>
+    <itemref idref="illustration3.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="contents2.xhtml"/>
+    <itemref idref="prologue.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="chapter5.xhtml"/>
+    <itemref idref="interlude.xhtml"/>
+    <itemref idref="postscript.xhtml"/>
+    <itemref idref="settings.xhtml"/>
+    <itemref idref="notice.xhtml"/>
+    <itemref idref="postscript2.xhtml"/>
+  </spine>
+  <guide>
+    <reference type="toc" title="目录" href="Text/contents2.xhtml"/>
+  </guide>
+</package>

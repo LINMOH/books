@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>23375872</integer>
+	<key>BKDisplayName</key>
+	<string>两次世界大战的战争记忆：奥斯曼帝国的衰亡+奥斯维辛+零年+活着回来的男人+罪孽的报应（共5册）</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586837</integer>
+	<key>artistName</key>
+	<string>尤金·罗根</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1C02A6A2583A5EB6C56C92481E8858B7</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>467A52439E7DD9DFB2FC6C7CEDC91504</string>
+		<key>publisher-unique-id</key>
+		<string>42ea9038-3fdd-4f84-9398-d6a6d084e346</string>
+		<key>unique-id</key>
+		<integer>-8719879358683296362</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>两次世界大战的战争记忆（理想国译丛战争主题套装共5册）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:17Z</date>
+</dict>
+</plist>

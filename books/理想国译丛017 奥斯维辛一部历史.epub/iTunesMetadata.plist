@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4718592</integer>
+	<key>BKDisplayName</key>
+	<string>奥斯维辛-[英]劳伦斯·里斯</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586836</integer>
+	<key>artistName</key>
+	<string>[英]劳伦斯·里斯(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>828242E28CB19E060E0B6658EA7D044D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00224.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CFA2138EC2CED147D3AE194D0D2A4CBE</string>
+		<key>publisher-unique-id</key>
+		<string>2037648460</string>
+		<key>unique-id</key>
+		<integer>-1698657788719138202</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛017 · 奥斯维辛：一部历史</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:16Z</date>
+</dict>
+</plist>

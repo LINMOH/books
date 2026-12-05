@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1C0C27129A3FF10D5AC2E296E2574333</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/184169.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>2D20ED516C73546871F48A84F7823A7C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:3c20a36d-e451-11ef-9784-49d5cffdc38f</string>
+		<key>unique-id</key>
+		<integer>-7222133975952441503</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>魔女之旅 第二十卷</string>
+	<key>playlistName</key>
+	<string>魔女之旅 第二十卷</string>
+</dict>
+</plist>

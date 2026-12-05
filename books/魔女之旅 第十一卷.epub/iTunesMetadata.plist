@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4857856</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十一卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586842</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F13355A6FAA2427F048F39E89FFEBE02</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/141004.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>679D0E59BF652F3DD3F1D9403BA2A6BB</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:898f1d0d-e44e-11ef-b139-1980ed70a217</string>
+		<key>unique-id</key>
+		<integer>6702961993049951652</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「你知道吗？对我来说你也是这样喔。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+她回到随心所欲的一人旅行，正在由衷享受人生。这次她将会邂逅…… 操纵玩偶的神秘侦探、不停守护废弃物处理场的魔法人偶、住在诡异洋馆中的「宠爱魔女」以及年轻的「暗夜魔女」、传闻中正在不伦恋的剧团团长、住在素食主义国家的兄弟、具有高度智慧的魔兽跟遁入森林之中的游民、以及周游列国寻求美女血液的吸血鬼。
+她今天也在这辽阔世界的角落，享受与奇人异士的邂逅。
+旅行魔女伊蕾娜写下的「离别」的故事，进入新的篇章。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十一卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:22Z</date>
+</dict>
+</plist>

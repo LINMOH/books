@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>950272</integer>
+	<key>BKDisplayName</key>
+	<string>资本主义的未来-[英]保罗·科利尔</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586826</integer>
+	<key>artistName</key>
+	<string>[英]保罗·科利尔</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>D6D888F51C78B72CC9EFFAB604A3C277</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00160.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>FA6D0EE52F6337CF35AE62229259277F</string>
+		<key>publisher-unique-id</key>
+		<string>1815210709</string>
+		<key>unique-id</key>
+		<integer>191950878459852659</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛043 资本主义的未来（比尔·盖茨年度书单推荐 一次对资本主义弊病的全面诊断 弥合撕裂不同地区、阶层和国家的鸿沟 从家庭、企业和政府多个层次提出治理之道 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:06Z</date>
+</dict>
+</plist>

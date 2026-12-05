@@ -1,0 +1,73 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="PrimaryID">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>笨蛋，测验，召唤兽 第12卷</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="井上坚二">井上坚二</dc:creator>
+    <dc:publisher>epub掌上书苑</dc:publisher>
+    <dc:description>内容简介 
+不在这里取胜就不是真汉子！二年级生马上就要输掉了吗！？面临这样的劣势，终于要向三年级生纳贡－－不，认真起来的雄二所想出的策略之下，总算千钧一发地结束第一天的试召战争。虽然战力差距依旧不小，但是多亏了雄二的指挥，二年级生逐渐取回当初的气势。正值激战之时，三年级的首席高城挡在了执行作战的明久面前。听到了瑞希的本意和烦恼……明久他将会！？「欸，明久」「怎么啦雄二？」「我们的学校，还真有趣啊」笨蛋们的盛宴，终于迎向结局－－！</dc:description>
+    <dc:coverage/>
+    <dc:source>http://www.cnepub.com</dc:source>
+    <dc:date>2013-12-27T16:00:00+00:00</dc:date>
+    <dc:rights>本电子书由epubBuilder制作生成，欢迎访问http://www.cnepub.com分享交流海量电子书。
+epubBuilder仅供交流使用，未经授权，不得用于商业用途。</dc:rights>
+    <dc:contributor/>
+    <dc:type>[type]</dc:type>
+    <dc:format/>
+    <dc:relation/>
+    <dc:builder>epubBuilder</dc:builder>
+    <dc:builder_version>3.1.08.28</dc:builder_version>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">e2bfdcf7-8502-42c4-8f69-924c489781cf</dc:identifier>
+    <meta name="cover" content="cover-image"/>
+    <meta name="calibre:title_sort" content="笨蛋，测验，召唤兽 第12卷"/>
+    <meta name="calibre:series" content="笨蛋、测验、召唤兽"/>
+    <meta name="calibre:series_index" content="1.0"/>
+  </metadata>
+  <manifest>
+    <!-- Content Documents -->
+    <item id="main-css" href="css/main.css" media-type="text/css"/>
+    <item id="coverpage" href="coverpage.html" media-type="application/xhtml+xml"/>
+    <item id="chapter2" href="chapter2.html" media-type="application/xhtml+xml"/>
+    <item id="chapter3" href="chapter3.html" media-type="application/xhtml+xml"/>
+    <item id="chapter4" href="chapter4.html" media-type="application/xhtml+xml"/>
+    <item id="chapter5" href="chapter5.html" media-type="application/xhtml+xml"/>
+    <item id="chapter6" href="chapter6.html" media-type="application/xhtml+xml"/>
+    <item id="chapter7" href="chapter7.html" media-type="application/xhtml+xml"/>
+    <item id="chapter8" href="chapter8.html" media-type="application/xhtml+xml"/>
+    <item id="chapter9" href="chapter9.html" media-type="application/xhtml+xml"/>
+    <item id="chapter10" href="chapter10.html" media-type="application/xhtml+xml"/>
+    <item id="chapter11" href="chapter11.html" media-type="application/xhtml+xml"/>
+    <item id="chapter12" href="chapter12.html" media-type="application/xhtml+xml"/>
+    <item id="chapter13" href="chapter13.html" media-type="application/xhtml+xml"/>
+    <item id="chapter14" href="chapter14.html" media-type="application/xhtml+xml"/>
+    <item id="chapter15" href="chapter15.html" media-type="application/xhtml+xml"/>
+    <item id="chapter16" href="chapter16.html" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="fb.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="css" href="css/main.css" media-type="text/css"/>
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="coverpage" linear="yes"/>
+    <itemref idref="chapter2" linear="yes"/>
+    <itemref idref="chapter3" linear="yes"/>
+    <itemref idref="chapter4" linear="yes"/>
+    <itemref idref="chapter5" linear="yes"/>
+    <itemref idref="chapter6" linear="yes"/>
+    <itemref idref="chapter7" linear="yes"/>
+    <itemref idref="chapter8" linear="yes"/>
+    <itemref idref="chapter9" linear="yes"/>
+    <itemref idref="chapter10" linear="yes"/>
+    <itemref idref="chapter11" linear="yes"/>
+    <itemref idref="chapter12" linear="yes"/>
+    <itemref idref="chapter13" linear="yes"/>
+    <itemref idref="chapter14" linear="yes"/>
+    <itemref idref="chapter15" linear="yes"/>
+    <itemref idref="chapter16" linear="yes"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="coverpage.html"/>
+  </guide>
+</package>

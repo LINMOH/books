@@ -1,0 +1,1275 @@
+/*
+  <link href="../Styles/style.css" rel="stylesheet" type="text/css"/>
+
+  <div class="illus duokan-image-single"></div>
+
+*/
+
+
+/*预设文本样式*/
+*{
+	margin:0;
+	padding:0;
+	border:none;
+}
+
+body{
+	padding: 0%;
+	margin-top: 0%;
+	margin-bottom: 0%;
+	margin-left: 1%;
+	margin-right: 1%;
+}
+
+a {
+  text-decoration:none;
+  color:#000;
+}
+
+p {
+  text-indent:2em;
+  font-family:'num',DK-HEITI;
+  line-height:1.5em;
+  text-align:justify;
+  margin:0.3em 0;
+}
+
+h1 {
+  text-indent:0;
+  margin:1.5em 0;
+  font-size:1.5em;
+  text-align:center; 
+  text-align:center !important;
+  font-weight:bold;
+  font-family:'toc','num',DK-HEITI;
+}
+
+h2 {
+  text-indent:0;
+  font-size:1.2em;
+  margin:1em 0;
+  text-align:center !important;  
+  text-align:center; 
+  font-weight:bold;
+  font-family:'toc','num',DK-HEITI;
+}
+
+h3 {
+  text-indent:0;
+  font-size:1em;
+  font-weight:bold;
+  font-family:'toc','num',DK-HEITI;
+}
+
+h4 {/* 用于文内顶格标题 */
+  text-indent:0;
+  font-size:1.2em;
+  margin:1em 0;
+  text-align:left !important;  
+  text-align:left; 
+  font-weight:bold;
+  font-family:'toc','num',DK-HEITI;
+}
+
+.fgf {/* 分隔符样式 */
+  text-indent:0;
+  text-align:center;
+  text-align:center !important;  
+  margin:1.3em 0;
+}
+/*
+body {
+    padding: 0;
+    margin: 0 1%;
+    line-height: 130%;
+    text-align: justify;
+}
+h1 {
+    font-size: 1.65em;
+    line-height: 120%;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 0.1em;
+    margin-bottom: 0.4em;
+}
+h2 {
+    font-size: 1.25em;
+    line-height: 120%;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 0.3em;
+    margin-bottom: 0.5em;
+}
+h3 {
+    font-size: 0.95em;
+    line-height: 120%;
+    text-align: center;
+    text-indent: 0em;
+    font-weight: bold;
+    margin-top: 0.2em;
+    margin-bottom: 0.2em;
+}
+h4 {
+    text-indent: 0em;
+    line-height: 1.1em;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 2em 0 2em 1.7em;
+}
+*/
+h5 {
+    text-align: center;
+    font-weight: bold;
+}
+div {
+    margin: 0px;
+    padding: 0px;
+    text-align: justify;
+}
+p {
+    text-indent: 2em;
+    display: block;
+    line-height: 1.3em;
+    margin-top: 0.4em;
+    margin-bottom: 0.4em;
+}
+
+
+/*图片相关*/
+/* 插图代码
+单独一页的插图：
+<div class="illu duokan-image-single">
+<img alt="cpic-001" src="../Images/cpic-001.jpg"/>
+</div>
+文内插图：
+<div class="ar-illu duokan-image-single">
+<img alt="cpic-008" src="../Images/cpic-008.jpg"/>
+</div>
+ */
+img {
+  text-align:center !important;
+  text-align:center;
+}
+
+.illu {/*单独占一页的插图用*/
+  text-align:center !important;
+  text-align:center;
+  text-indent:0;
+  duokan-bleed:leftright;
+}
+
+.illu img{
+  width:100%;
+}
+
+.ar-illu {/*文内插图用*/
+  text-align:center !important;
+  text-align:center;
+  text-indent:0;
+  margin:1.5em 0;
+  duokan-bleed:leftright;
+}
+
+.ar-illu img{
+  width:100%;
+}
+
+.ver-illu {/*垂直插画用*/
+  text-align:center !important;
+  text-align:center;
+  text-indent:0;
+  margin:10% 0;
+}
+
+.ver-illu img {
+  width:60%;
+}
+
+.duo1 {
+  duokan-bleed:leftright;
+}
+
+.duo2 {
+  duokan-bleed:lefttopright;
+}
+/*
+.illus{
+	text-indent: 0em;
+	text-align: center;
+}
+.cover{
+	margin: 0em;
+	padding: 0em;
+	text-indent: 0em;
+	text-align: center;
+}
+.coverborder{
+    border-style: none solid none solid;
+	border-color: #716F71;
+	border-width: 1px;
+}
+.images img{
+    width: 100%;
+    margin: 1.5em 0;
+}
+*/
+
+/*预设格式相关样式*/
+
+.right{
+	text-indent: 0em;
+	text-align: right;
+}
+.left{
+	text-indent: 0em;
+	text-align: left;
+}
+.center{
+	text-indent: 0em;
+	text-align: center;
+}
+.zin{
+	text-indent: 0em;
+}
+.bold{
+	font-weight: bold;
+}
+.ita{
+	font-style: italic;
+}
+.stress{
+	font-weight: bold;
+	font-size: 1.1em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+}
+/*
+.author{
+	font-size: 1.2em;
+	text-align: right;
+	font-weight: bold;
+	font-style: italic;
+	margin-right: 1em;
+}
+*/
+.dash-break{
+	word-break: break-all;
+	word-wrap: break-word;
+}
+.no-d{
+	text-decoration: none;
+}
+.bc{
+	border-collapse: collapse;
+	line-height: 1em;
+}
+.bs{
+	border-spacing:0;
+}
+.dash-break{
+	word-break: break-all;
+	word-wrap: break-word;
+}
+.message{
+	text-indent: 0em;
+	line-height: 1.2em;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+}
+.meg {
+    text-indent: 0em;
+    font-size: 1.3em;
+	font-weight: bold;
+    line-height: 1.3em;
+    margin: 0.5em 0;
+}
+.tilh{
+	text-indent: 0em;
+	line-height: 1em;
+	margin: 0;
+}
+
+
+/*文字大小*/
+
+.em03{
+    font-size: 0.3em;
+}
+.em04{
+    font-size: 0.4em;
+}
+.em05{
+	font-size: 0.5em;
+}
+.em06{
+	font-size: 0.6em;
+}
+.em07{
+	font-size: 0.7em;
+}
+.em08{
+	font-size: 0.8em;
+}
+.em09{
+	font-size: 0.9em;
+}
+.em11{
+	font-size: 1.1em;
+}
+.em12{
+	font-size: 1.2em;
+}
+.em125{
+    font-size: 1.25em;
+}
+.em13{
+	font-size: 1.3em;
+}
+.em14{
+	font-size: 1.4em;
+}
+.em15{
+	font-size: 1.5em;
+}
+.em16{
+	font-size: 1.6em;
+}
+.em17{
+	font-size: 1.7em;
+}
+.em18{
+	font-size: 1.8em;
+}
+.em19{
+	font-size: 1.9em;
+}
+.em20{
+	font-size: 2em;
+}
+.em21{
+    font-size: 2.1em;
+}
+.em22{
+    font-size: 2.2em;
+}
+.em23{
+    font-size: 2.3em;
+}
+.em24{
+    font-size: 2.4em;
+}
+.em25{
+    font-size: 2.5em;
+}
+.em26{
+    font-size: 2.6em;
+}
+.em27{
+    font-size: 2.7em;
+}
+.em28{
+    font-size: 2.8em;
+}
+.em29{
+    font-size: 2.9em;
+}
+.em30{
+    font-size: 3em;
+}
+.em31{
+    font-size: 3.1em;
+}
+.em32{
+    font-size: 3.2em;
+}
+.em33{
+    font-size: 3.3em;
+}
+.em34{
+    font-size: 3.4em;
+}
+.em35{
+    font-size: 3.5em;
+}
+.em40{
+    font-size: 4em;
+}
+
+
+/*预设title样式*/
+
+.title-width {
+    width: 100%;
+}
+.bb {
+    border-bottom: 3px solid #000000;
+}
+.blb {
+    border-left: 3px solid #000000;
+    border-bottom: 3px solid #000000;
+}
+.bl {
+    border-left: 3px solid #000000;
+}
+.br {
+    border-right: 3px solid #000000;
+}
+.brt {
+    border-right: 3px solid #000000;
+    border-top: 3px solid #000000;
+}
+.bt {
+    border-top: 3px solid #000000;
+}
+
+
+/*float*/
+
+.fl{
+	float:left;
+}
+.fr{
+	float:right;
+}
+.cl{
+	clear:left;
+}
+.cr{
+	clear:right;
+}
+.cb{
+	clear:both;
+}
+
+
+/*对齐*/
+
+.vt{
+	vertical-align: top;
+}
+.vb{
+	vertical-align: bottom;
+}
+.vm{
+	vertical-align: middle;
+}
+
+
+/*多看日文假名显示*/
+
+.jp{
+	font-family: "DK-XIAOBIAOSONG";
+}
+
+/*
+请在“查找——正则表达式”模式下进行替换所有操作：
+	查找：([あ-ヶー]+)
+	替换：<span class="jp">\1</span>
+*/
+
+
+/*格校着重号*/
+
+.dot {
+    -webkit-text-emphasis-style: filled dot;
+	-epub-text-emphasis-style:   filled circle;
+	text-emphasis: circle #000;
+	text-emphasis-position: under;
+}
+.em-dot{
+	-webkit-text-emphasis-style: filled dot;
+	-epub-text-emphasis-style:   filled circle;
+	text-emphasis: circle #000;
+}
+
+
+/*预设注释样式*/
+
+.footnote{
+	height: 1.2em!important;
+	width: auto;
+	border:0;
+}
+.duokan-footnote{
+	height: 1.2em!important;
+	width: auto;
+	border: 0;
+	color: #960014;/*这里调整"[注]"符号的字体颜色*/
+}
+.duokan-footnote-item{
+	text-indent: 0em;
+	font-family: "DK-SONGTI";
+	color: #960014;
+	text-shadow: 0em 0em 0.1em #960014;/*这里调整注释文字的阴影颜色*/
+	font-size: 0.9em;
+	text-align: left;
+}
+sup{
+	font-size: 0.75em;
+	line-height: 1.2;
+	vertical-align: super!important;
+}
+
+
+/*图片允许放大*/
+
+/*
+html代码：
+
+    <div class="illus duokan-image-single"><img alt="图片名" src="../Images/图片名.jpg" /></div>
+    <div class="images duokan-image-single"><img alt="001" src="../Images/001.jpg"/></div>
+*/
+
+/*注释*/
+
+/*
+html代码：
+
+	<a class="duokan-footnote" epub:type="noteref" href="#note1" id="note_ref1"><sup><img alt="note" class="footnote" src="../Images/note.png"/></sup></a>
+
+    <aside epub:type="footnote" id="note1">
+      <a href="#note_ref1"></a>
+      <ol class="duokan-footnote-content" style="list-style:none">
+        <li class="duokan-footnote-item" id="note1" value="1">注：这是注释</li>
+      </ol>
+    </aside>
+
+代码说明：
+1. 请将「href="#note1"」「id="note_ref1"」「id="note1"」「value="1"」中的数字修改为注释次数
+例：第3个注释的该段代码为「href="#note3"」「id="note_ref3"」「id="note3"」「value="3"」
+2. 「注：」根据不同情况可以改为其它文字，例如译者名
+3. 请记得按照书的主题颜色选择注释的颜色，在.duokan-footnote-item里面调整注释文字的阴影颜色
+*/
+
+/*注音*/
+
+/*<ruby>字<rt>音</rt></ruby>*/
+
+
+/*以下填写自定义css样式*/
+
+
+/*字型*/
+
+@font-face{
+    font-family: "title";
+    src: url(../Fonts/title.ttf);
+}
+.title{
+    font-family: title;
+}
+@font-face{
+    font-family: "illus1";
+    src: url(../Fonts/illus1.ttf);
+}
+.illus1{
+    font-family: illus1;
+}
+@font-face{
+    font-family: "illus2";
+    src: url(../Fonts/illus2.ttf);
+}
+.illus2{
+    font-family: illus2;
+}
+@font-face{
+    font-family: "illus3";
+    src: url(../Fonts/illus3.ttf);
+}
+.illus3{
+    font-family: illus3;
+}
+@font-face{
+    font-family: "illus4";
+    src: url(../Fonts/illus4.ttf);
+}
+.illus4{
+    font-family: illus4;
+}
+@font-face{
+    font-family: "titlefont";
+    src: url(../Fonts/titlefont.ttf);
+}
+.titlefont{
+    font-family: titlefont;
+}
+
+/*illus补上❈符号*/
+
+
+/*目录样式*/
+/*
+.contents{
+	text-indent: 0em;
+	text-align: left;
+    padding: 0 0 0.2em 0;
+	font-size: 2em;
+}
+*/
+.mulu{
+	text-indent: 0em;
+	text-align: left;
+	line-height: 1.1em;
+    padding: 0.35em 0 0.35em 0;
+}
+.back{
+	background-image: url(../Images/contents.jpg);
+	background-repeat:no-repeat;
+	background-position:top center;
+	background-size:cover;
+}
+.back-1{
+	background: #CEEAED;
+}
+
+
+/*关于 Summary */
+
+.s-hr1{
+	margin: 1.0em -3em -1px -3em;
+	border-top: solid 2px #000;
+	line-height: 1em;
+}
+.s-hr2{
+	margin: 11px -3em -0.5em -3em;
+	border-top: solid 2px #000;
+	line-height: 1em;
+}
+.summary{
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	text-indent: 0em;
+	font-family: "DK-SYMBOL";
+}
+.renwu{
+	margin-bottom:-0.6em;
+	text-align: center;
+	font-size: 1.4em;
+}
+.sumbox{
+	background-color: #99D3C7;
+	border: solid 1px #00D4A8;
+	box-shadow: 1px 1px 2px #00D4A8;
+	border-radius: 15px;
+	width: 22em;
+	line-height: 1em;
+	padding: 1.8em 0.8em 0.8em 0.8em;
+	margin: 0.8em auto;
+}
+.sline{
+	border-top: solid 1px #000;
+	line-height: 1em;
+	width: 18em;
+}
+.sline-1{
+	border-top: solid 1px #000;
+	line-height: 1em;
+	width: 18em;
+	margin: 1em auto 0em auto;
+}
+.sco1{
+	color: #000;
+}
+.sum p{
+    line-height: 1.1em;
+    margin: 0.5em auto;
+	text-align: left;
+	text-indent:2em;
+}
+.s-box{
+	border: solid 2px #EB5277;
+	border-radius: 10px;
+	background-color: #FFF;
+	width: 22em;
+	padding: 5px;
+	box-shadow: 1px 1px 2px #c7c7c7;
+}
+.s-box1{
+	border: solid 2px #EB5277;
+	border-radius: 50%;
+	background-color: #FFF;
+	width: 8em;
+	height: 3em;
+	color: #EB5277;
+}
+.s-line{
+	border-top: dotted 4px #EB5277;
+}
+
+/*以下填写自定义css样式*/
+
+.lh{
+	line-height: 1em;
+}
+.lh1{
+	line-height: 1.1em;
+}
+.lh2{
+	line-height: 1.2em;
+}
+.t-lt{
+	text-decoration:line-through;
+}
+.pius1{
+	text-indent: 0em;
+	line-height: 1.1em;
+	font-weight: bold;
+	margin: 1.8em 0;
+	text-align: center;
+	font-size: 1.4em;
+	font-family: illus1;
+}
+.biaoti1{
+	text-align: left;
+    font-size: 1.2em;
+    text-indent: 0em;
+	margin: 0 0 0 3em;
+    font-weight: bold;
+	font-family: illus5;
+}
+.biaoti2{
+    text-align: center;
+    font-size: 1.2em;
+    text-indent: 0em;
+    font-weight: bold;
+	font-family: illus5;
+}
+.rotate1{  
+   -webkit-transform: rotate(-18deg);
+   transform: rotate(-18deg);    
+}
+.symbol{
+	font-family: "DK-SYMBOL";
+}
+
+/*RGB颜色*/
+
+.white{
+	color: #FFFFFF;
+}
+.co0{
+	color: #000000;
+}
+.co1{
+	color: #FFF;
+	text-shadow: 0px 0px 3px #00D4A8;
+}
+.co2{
+	color: #F0156C;
+}
+.co3{
+	color: #A224F0;
+}
+
+/*title*/
+
+.tco1{
+	color: #EA6072;
+}
+.tco2{
+	color: #32B7E6;
+}
+.tco3{
+	color: #FFF;
+	text-shadow: 0px 0px 3px #EA6072;
+}
+.tco4{
+	color: #FFF;
+	text-shadow: 0px 0px 3px #32B7E6;
+}
+.tco5{
+	color: #6D0000;
+}
+.tco6{
+	color: #1BB2A7;
+}
+.tco7{
+	color: #FFF;
+	text-shadow: 0px 0px 2px #20B1E8;
+}
+
+/*彩页*/
+
+.ico1{
+	color: #E75198;
+}
+.ico2{
+	color: #FFF;
+	text-shadow: 0px 0px 3px #E75198;
+}
+.ico3{
+	color: #FFF;
+	text-shadow: 0px 0px 3px #F08100;
+}
+.ico4{
+	color: #FFF;
+	text-shadow: 0px 0px 3px #6456A3;
+}
+.ico5{
+	color: #E70012;
+}
+.ico6{
+	color: #00ABEB;
+}
+.ibox1 {
+    background-color:#E75198;
+	color: #FFF;
+    border-style: solid;
+    border-width: 0px;
+    border-radius: 0px;
+    line-height: 1em;
+}
+.ibox2 {
+    background-color:#000;
+	color: #FFF;
+    border-style: solid;
+    border-width: 0px;
+    border-radius: 0px;
+    line-height: 1em;
+}
+.ibox3 {
+    background-color: #32B7E6;
+	color: #FFF;
+    border-style: solid;
+    border-width: 0px;
+    border-radius: 0px;
+    line-height: 1em;
+}
+
+/*盒子*/
+
+.box{
+	width: 2em;
+	height: 2em;
+	border-style: solid;
+	border-color: #000000;
+	border-width: 2px;
+	border-radius: 50px;
+   	padding: 0;
+	margin: 0;
+	background-color: #000000;
+	color: #ffffff;
+	text-shadow: 0px 0px 3px #000000;
+	box-shadow: 0px 0px 3px #000000;
+}
+.box0{
+	width: 18em;
+   	padding: 0;
+	margin: 0 auto;
+}
+.box1{
+	border-style:solid;
+	border-color:#ffffff;
+	border-width:1px;
+	border-radius:0;
+   	padding:0 4px;
+	margin:0;
+	color:#ffffff;
+}
+.box4{
+	border-style:solid;
+	border-color:#ffffff;
+	border-width:1px;
+	border-radius:0;
+   	padding:0;
+	margin:0;
+	background-color:#006a56;
+	color:#ffffff;
+}
+.rhk{
+	border-style:none;
+	border-width:0.1em;
+	padding:0.2em 0em 0 0.2em;
+	width:14.2em;
+	height:7.2em;
+	background-color:#E75198;
+	border-radius:0.6em;
+}
+.shk{
+	border-style:dashed;
+    border-color:#FFF;
+	border-width:0.1em;
+	padding:0.2em 0.2em;
+	width:13.3em;
+	height:6.3em;
+	padding: 0.6em 0 0 0.6em;
+	background-color:#E75198;
+	border-radius:0.6em;
+	text-align:left;
+}
+
+/*标题样式*/
+
+.tit {
+  margin:6em 0 0 0;
+  font-weight:bold;
+  font-family:'title','num',DK-HEITI;
+
+}
+.tit p {
+  text-indent:0;
+  text-align:center !important;
+  text-align:center;
+}
+.bookname {
+  margin:0.3em 0 0 0;
+}
+.bookname p{
+  margin:-0.3em 0 0 0;
+  font-size:3em;
+  font-family: titlefont;
+}
+.subname {
+  margin:1em 0 1em 0;
+  font-size:2em;
+  font-family: titlefont;
+}
+.author {
+  margin:0.5em 0 0 0;
+  font-size:1.1em;
+  font-family: titlefont;
+}
+
+/*居中*/
+.chapter_outer {
+  display: table;
+  width: 100%;
+  height: 100%;
+}
+
+.chapter_block {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+}
+.chapter_block  p {
+  text-indent:0;
+  text-align:center !important;
+  text-align:center;
+}
+/*示例
+<style type="text/css">html, body {
+height: 100%;
+}</style> //這段在<head>上方
+
+    <div class="chapter_outer">
+      <div class="chapter_block">
+        <p>第1章</p>
+      </div>
+    </div>
+*/
+
+/*盒子颜色*/
+
+.tco1-1{
+	background-color:#e8421a;
+	box-shadow:0px 0px 3px #e8421a;
+}
+.tco1-2{
+	background-color:#df0515;
+	box-shadow:0px 0px 3px #df0515;
+}
+
+/*
+border-style: 上边框取值 右边框取值 下边框取值 左边框取值; 
+none 定义无边框。
+dotted 定义点状边框。
+dashed 定义虚线。
+solid 定义实线。
+double 定义双线。
+
+box-shadow: h-shadow v-shadow blur spread(阴影的尺寸) color inset(改为内部阴影);
+*/
+
+
+/* 字体 */
+@font-face{
+	font-family:"art";
+	src: url(../Fonts/art.ttf);
+}
+@font-face{
+	font-family:"title1";
+	src: url(../Fonts/title1.ttf);
+}
+@font-face{
+	font-family:"title2";
+	src: url(../Fonts/title2.ttf);
+}
+@font-face{
+	font-family:"toc";
+	src: url(../Fonts/toc.ttf);
+}
+@font-face{
+	font-family:"num";
+	src: url(../Fonts/serif.ttf);
+}
+@font-face{
+	font-family:"x-num";
+	src: url(../Fonts/san-serif.ttf);
+}
+/*字體示例
+@font-face{
+    font-family: "tit";
+    src: url(../Fonts/title.ttf);
+}
+.aa{
+    font-family:tit;
+    font-style: normal;
+}
+*/
+/*黑体*/
+@font-face {
+ font-family:"DK-HEITI";
+ src:
+ local("微软雅黑"),local("黑体"),
+ local("Heiti"),local("Heiti SC"),local("Heiti TC"),
+ local("MYing Hei S"),local("MYing Hei T"),local("TBGothic"),
+ local("DK-HEITI"),
+ url(../Fonts/ht.ttf),
+ url(res:///opt/sony/ebook/FONT/ht.ttf),
+ url(res:///Data/FONT/ht.ttf),
+ url(res:///opt/sony/ebook/FONT/tt0011m_.ttf),
+ url(res:///ebook/fonts/../../mnt/sdcard/fonts/ht.ttf),
+ url(res:///ebook/fonts/../../mnt/extsd/fonts/ht.ttf),
+ url(res:///ebook/fonts/ht.ttf),
+ url(res:///ebook/fonts/DroidSansFallback.ttf),
+ url(res:///fonts/ttf/ht.ttf),
+ url(res:///../../media/mmcblk0p1/fonts/ht.ttf),
+ url(file:///mnt/us/DK_System/system/fonts/ht.ttf),
+ url(file:///mnt/us/DK_System/xKindle/res/userfonts/ht.ttf),
+ url(res:///abook/fonts/ht.ttf),
+ url(res:///system/fonts/ht.ttf),
+ url(res:///system/media/sdcard/fonts/ht.ttf),
+ url(res:///media/fonts/ht.ttf),
+ url(res:///sdcard/fonts/ht.ttf),
+ url(res:///system/fonts/DroidSansFallback.ttf),
+ url(res:///mnt/MOVIFAT/font/ht.ttf),
+ url(res:///media/flash/fonts/ht.ttf),
+ url(res:///media/sd/fonts/ht.ttf),
+ url(res:///opt/onyx/arm/lib/fonts/AdobeHeitiStd-Regular.otf),
+ url(res:///../../fonts/ht.ttf),
+ url(res:///../fonts/ht.ttf),
+ url(../../../../../ht.ttf),
+ url(res:///mnt/sdcard/fonts/ht.ttf),
+ url(res:///fonts/ht.ttf),
+ url(res:///../../../../Windows/fonts/ht.ttf),
+ url(res:///fonts/normal/ht),
+ url(res:///fonts/normal/HeiTi);
+}
+
+/* Special */
+.normal { font-weight: normal; font-style: normal; letter-spacing: normal; }
+.void { width: 0; height: 0; color: transparent; background: transparent; display: none; visibility: hidden; margin: 0; padding: 0; border: none; }
+
+/*上标样式*/
+ruby{ruby-align:center}
+rt{font-size:0.7em;}
+/*下标黑点着重号*/
+.zzh {text-emphasis-style:dot;text-emphasis-position:under right;-webkit-text-emphasis-style:dot;-webkit-text-emphasis-position:under right;-epub-text-emphasis-style:dot;-epub-text-emphasis-position:under right;}
+
+/*深夜讀書會*/
+/* 默认信息样式 */
+.message {
+  font-family:'num',DK-HEITI;
+}
+.message p {
+  text-indent:0;
+  text-align:center !important;
+  text-align:center;
+}
+.p-message {
+  font-size:1.5em;
+  margin:1.5em 0 0 0;
+  font-weight:bold;
+  font-family:'title','num',DK-HEITI;
+}
+.source {
+  margin:1em 0;
+  font-size:1.2em;
+  font-weight:bold;
+  font-family:'title','num',DK-HEITI;
+}
+.warning {
+  font-size:0.8em;
+}
+.warning p{
+  text-indent:0;
+  text-align:center !important;
+  text-align:center;
+}
+
+/* logo */
+
+.logo {
+  margin:25% 0 3em 0;
+  text-align:center !important;
+  text-align:center;
+}
+.logo img {
+  width:90%;
+}
+.logo1 p{
+  text-indent:0;
+  margin:0.3em 0;
+  text-align:center !important;
+  text-align:center;
+  font-weight:bold;
+}
+.logo-m {/*logo格式*/
+  text-align:center;
+  margin:0.5em 0;
+  text-indent:0;
+}
+.logo-m img {
+  width:10em;
+}
+/* 目录总 */
+.content-1 {
+  text-align:center;
+  text-align:center !important;
+  margin:2.5em 0 0 0;
+  page-break-inside:auto !important;
+  font-family:'toc','num',DK-HEITI;
+}
+.content-1 p {
+  text-indent:0;
+  text-align:center;
+  text-align:center !important;
+  margin:0;
+}
+.content-1-1 {
+  margin:1em 0;
+}
+.content-1-1 p{
+  text-indent:0;
+  text-align:center;
+  text-align:center !important;
+  margin:0;
+}
+.content-2 {
+  margin:2.5em auto 1.5em;
+  page-break-inside:auto !important;
+  font-family:'toc','num',DK-HEITI;
+  text-align:center;
+  text-align:center !important;
+}
+.content-3 {
+  margin:2.5em auto 1.5em;
+  page-break-inside:auto !important;
+  font-family:'toc','num',DK-HEITI;
+  text-align:left;
+}
+.content-4 {
+  margin:2.5em 0 0 0;
+}
+.content-4 p {
+  margin:1em 0;
+}
+.con-t4 {
+  font-size:1.5em;
+  font-weight:bold;
+  text-indent:1.33em;
+}
+.content-5 {
+  margin:2.5em auto 1.5em;
+  page-break-inside:auto !important;
+  font-family:'toc','num',DK-HEITI;
+  text-align:left;
+  text-align:left !important;
+}
+.con-t {
+  font-size:1.5em;
+  font-weight:bold;
+}
+td {
+  padding:0.5em 0;
+}
+
+/*目录*/
+
+/*“目录”标题颜色*/
+.colorco{color:#000000}
+/*目录页超链接样式*/
+.nodeco{text-decoration:none}
+/*目录页超链接颜色*/
+.colorg{color:#000000}
+.contents ol {padding-left:2em; line-height:1; margin: 1.5em 0 0 0;}
+.contents li {list-style:none; padding: 0 0 0 3em; margin:0.75em 0 0 0; }
+.contents {width: 20em; max-width:100%; margin: 1.5em auto; padding: auto;}
+.contents p {line-height: 100%; margin-top: 0.2em; margin-bottom: 0.2em; font-weight:bold; text-align: left !important; text-indent:-3em; color:#000000; text-shadow:0 0 3px #5CBEFF; }
+.contents rt {font-size:0.5em;}
+
+
+/*sgc-nav*/
+nav#landmarks {
+    display:none;
+}
+
+nav#page-list {
+    display:none;
+}
+
+ol {
+    list-style-type: none;
+}
+
+
+/*颜色*/
+.color1{
+    color:#5CBEFF;
+}
+
+.color2{
+    color:#FEA400;
+}
+
+.color3{
+    color:#FFFFFF;
+    background: #5CBEFF; 
+}
+
+.color4{
+    color:#FFFFFF;
+    background: #000000; 
+}
+
+/*紙*/
+.paper{
+	width:85%;
+	margin:0 auto;
+	border:2px solid #000000;
+	padding:1em;
+	border-radius:5px;
+	margin:1.5em 0;
+}
+
+
+/*章节条插图*/
+.chapter_img{
+  width:5em;
+  float:right;
+}
+.chapter_img img{
+  width:100%;
+}
+
+/*代码示例
+<div class="chapter_img">
+
+</div>
+*/
+
+/*author_page*/
+.author_page{
+  padding: 0 2em 0 2em;
+}
+.author_page p {
+  text-indent:0em;
+  font-weight:bold;
+}
+.author_page h3 {
+  border-bottom: 2px solid #5CBEFF;
+  color:#5CBEFF;
+  font-size:1.2em;
+}

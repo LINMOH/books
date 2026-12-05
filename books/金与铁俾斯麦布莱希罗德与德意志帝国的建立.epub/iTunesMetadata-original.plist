@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>(美) 弗里茨·斯特恩</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>2643A3C5815F5CD39436DC95E32012A6</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00539.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CFCB3A3D16A95E4C1656C85BCD411F06</string>
+		<key>publisher-unique-id</key>
+		<string>0</string>
+		<key>unique-id</key>
+		<integer>-3473083983811222033</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>金与铁：俾斯麦、布莱希罗德与德意志帝国的建立</string>
+	<key>playlistName</key>
+	<string>金与铁：俾斯麦、布莱希罗德与德意志帝国的建立</string>
+	<key>releaseDate</key>
+	<string>2018-01-01</string>
+</dict>
+</plist>

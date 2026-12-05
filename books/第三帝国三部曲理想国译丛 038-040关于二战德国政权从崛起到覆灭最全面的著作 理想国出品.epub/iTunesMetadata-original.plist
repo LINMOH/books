@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[英]理查德·J.埃文斯(Richard J. Evans)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1C58C62AE2DB78F9CD90C1BAC7383D60</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>DE39133E94899F9AE36E25FA973B93AA</string>
+		<key>publisher-unique-id</key>
+		<string>874c2039-f6cf-49b3-a75b-31d6ee67e177</string>
+		<key>unique-id</key>
+		<integer>-8033971638208350793</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>第三帝国三部曲（理想国译丛 038-040）【关于二战德国政权从崛起到覆灭最全面的著作 理想国出品】</string>
+	<key>playlistName</key>
+	<string>第三帝国三部曲（理想国译丛 038-040）【关于二战德国政权从崛起到覆灭最全面的著作 理想国出品】</string>
+	<key>releaseDate</key>
+	<string>2020-08-31T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>[英]理查德·J.埃文斯(Richard J. Evans)</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

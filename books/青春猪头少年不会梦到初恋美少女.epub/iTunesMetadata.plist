@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4915200</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到初恋美少女 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586867</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E1D6BE363B03E027C91007DF397A56F5</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8145A5B19D65D54614F51D4FE64356DA</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「咲太小弟，我啊，希望自己喜欢的人获得幸福。」
+初恋对象翔子让咲太懂得的温柔。
+「我们两人一起幸福吧。」
+现在在旁扶持的女友麻衣让咲太学会的勇气。
+高中二年级的冬天，咲太为了让撑起现在与过去的重要人们获得幸福的未来，踏出脚步──
+迈向新未来的青春猪头少年系列第七弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到初恋美少女</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:47Z</date>
+</dict>
+</plist>

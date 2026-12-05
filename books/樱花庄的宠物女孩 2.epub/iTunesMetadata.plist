@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3821568</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女孩 2 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586872</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>C4E866EB11F98A3BDCBDE6E8EC39C76D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F65C06E519B22C3525DB1D0C1B42B2F7</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:33336e69-f659-4e60-b9b8-394fe6ef433d</string>
+		<key>unique-id</key>
+		<integer>-9150844719306146044</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 2</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:52Z</date>
+</dict>
+</plist>

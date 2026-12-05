@@ -1,0 +1,67 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:language>zh-TW</dc:language>
+    <dc:title>Deep Work 深度工作力：淺薄時代，個人成功的關鍵能力</dc:title>
+    <dc:creator id="cre">卡爾．紐波特</dc:creator>
+    <meta property="role" refines="#cre" scheme="marc:relators">aut</meta>
+    <dc:publisher>時報文化</dc:publisher>
+    <meta content="Cover.jpg" name="cover"/>
+    <meta content="0.9.8" name="Sigil version"/>
+    <meta property="dcterms:modified">2017-07-19T11:08:21Z</meta>
+  <dc:identifier id="BookId">urn:uuid:f6269455-afbb-4835-8816-35a0589d73d6</dc:identifier></metadata>
+  <manifest>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/sgc-nav.css" id="sgc-nav.css" media-type="text/css"/>
+    <item href="Text/nav.xhtml" id="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="Images/Cover.jpg" id="Cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item href="Text/Cover.xhtml" id="Cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/Copyright.xhtml" id="Copyright.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Styles/Copyright.css" id="Copyright.css" media-type="text/css"/>
+    <item href="Styles/Style.css" id="Style.css" media-type="text/css"/>
+    <item href="Text/Review.xhtml" id="Review.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Foreword1.xhtml" id="Foreword1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Introduction.xhtml" id="Introduction.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter1-1.xhtml" id="Chapter1-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Part1.xhtml" id="Part1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Foreword2.xhtml" id="Foreword2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Foreword3.xhtml" id="Foreword3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Foreword4.xhtml" id="Foreword4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Foreword5.xhtml" id="Foreword5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter1-2.xhtml" id="Chapter1-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Notes.xhtml" id="Notes.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter1-3.xhtml" id="Chapter1-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Part2.xhtml" id="Part2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter2-1.xhtml" id="Chapter2-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter2-2.xhtml" id="Chapter2-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter2-3.xhtml" id="Chapter2-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Chapter2-4.xhtml" id="Chapter2-4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Conclusion.xhtml" id="Conclusion.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="Cover.xhtml" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="nav.xhtml" linear="no"/>
+    <itemref idref="Review.xhtml"/>
+    <itemref idref="Foreword1.xhtml"/>
+    <itemref idref="Foreword2.xhtml"/>
+    <itemref idref="Foreword3.xhtml"/>
+    <itemref idref="Foreword4.xhtml"/>
+    <itemref idref="Foreword5.xhtml"/>
+    <itemref idref="Introduction.xhtml"/>
+    <itemref idref="Part1.xhtml"/>
+    <itemref idref="Chapter1-1.xhtml"/>
+    <itemref idref="Chapter1-2.xhtml"/>
+    <itemref idref="Chapter1-3.xhtml"/>
+    <itemref idref="Part2.xhtml"/>
+    <itemref idref="Chapter2-1.xhtml"/>
+    <itemref idref="Chapter2-2.xhtml"/>
+    <itemref idref="Chapter2-3.xhtml"/>
+    <itemref idref="Chapter2-4.xhtml"/>
+    <itemref idref="Conclusion.xhtml"/>
+    <itemref idref="Notes.xhtml"/>
+    <itemref idref="Copyright.xhtml"/>
+  </spine>
+  <guide>
+    <reference href="Text/nav.xhtml" title="Table of Content" type="toc"/>
+    <reference href="Text/Cover.xhtml" title="Cover" type="cover"/>
+  </guide>
+</package>

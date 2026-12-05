@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2764800</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十五卷 短篇集 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586843</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>98E91819C1079DFE6ACCA27D8138F62C</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/154744.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>6EDDB4AB8A4BD2B41BD73A600E093017</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:906447a8-e44f-11ef-964b-73195f046138</string>
+		<key>unique-id</key>
+		<integer>5521257684741329243</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「想要成为魔女根本不需要理由。」
+
+某个地方有一名魔女，她的名字叫做伊蕾娜。
+她一面在辽阔的世界游荡，一面撰写旅行的故事。
+这次说的是她以前写的短篇故事。
+共 43 篇加笔修正后的「完全版短篇集」囊括在各种时节及活动赠送的附录，与在社群网站与投稿网站上刊登的短篇小说。
+此外，本书还收录了「灰之魔女」们的故事等全新篇章。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十五卷 短篇集</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:23Z</date>
+</dict>
+</plist>

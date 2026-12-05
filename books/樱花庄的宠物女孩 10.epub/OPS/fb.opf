@@ -1,0 +1,67 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="PrimaryID">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>樱花庄的宠物女孩 10</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="鸭志田一">鸭志田一</dc:creator>
+    <dc:publisher>epub掌上书苑</dc:publisher>
+    <dc:description>帛帛制作，请勿拆解重制
+当有一天我们成为大人的时候…...
+想起在樱花庄度过的每一天，我们又会作何感想呢
+大家会不会感到『我们还有如此懵懂的时候呢』而一笑置之呢。
+还是说，想起以前热闹愉快的每一天，觉得非常怀念呢。
+如果要说两边都有的话，那也难怪啊。
+总之，在这里度过的每一天，都是我们至高无上的宝物。
+以聚集了学园问题儿童的『樱花庄』为舞台描绘出的，变态与天才与凡人交织的青春学园物语，终于迎来感动的完结。空太他们选择的『未来的颜色』，还请大家见证到最后一刻。</dc:description>
+    <dc:coverage/>
+    <dc:source>http://www.cnepub.com</dc:source>
+    <dc:date>2013-07-30T16:00:00+00:00</dc:date>
+    <dc:rights>本电子书由epubBuilder制作生成，欢迎访问http://www.cnepub.com分享交流海量电子书。
+epubBuilder仅供交流使用，未经授权，不得用于商业用途。</dc:rights>
+    <dc:contributor/>
+    <dc:type>[type]</dc:type>
+    <dc:format/>
+    <dc:relation/>
+    <dc:builder>epubBuilder</dc:builder>
+    <dc:builder_version>3.1.08.28</dc:builder_version>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">f0046169-1ef1-4be0-90f2-ac07b24666fd</dc:identifier>
+    <meta name="cover" content="cover-image"/>
+    <meta name="calibre:title_sort" content="樱花庄的宠物女孩 10"/>
+    <meta name="calibre:series" content="樱花庄的宠物女孩"/>
+    <meta name="calibre:series_index" content="10.0"/>
+  </metadata>
+  <manifest>
+    <!-- Content Documents -->
+    <item id="main-css" href="css/main.css" media-type="text/css"/>
+    <item id="coverpage" href="coverpage.html" media-type="application/xhtml+xml"/>
+    <item id="chapter1" href="chapter1.html" media-type="application/xhtml+xml"/>
+    <item id="chapter2" href="chapter2.html" media-type="application/xhtml+xml"/>
+    <item id="chapter3" href="chapter3.html" media-type="application/xhtml+xml"/>
+    <item id="chapter4" href="chapter4.html" media-type="application/xhtml+xml"/>
+    <item id="chapter5" href="chapter5.html" media-type="application/xhtml+xml"/>
+    <item id="chapter6" href="chapter6.html" media-type="application/xhtml+xml"/>
+    <item id="chapter7" href="chapter7.html" media-type="application/xhtml+xml"/>
+    <item id="chapter8" href="chapter8.html" media-type="application/xhtml+xml"/>
+    <item id="chapter9" href="chapter9.html" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="fb.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="css" href="css/main.css" media-type="text/css"/>
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="coverpage" linear="yes"/>
+    <itemref idref="chapter1" linear="yes"/>
+    <itemref idref="chapter2" linear="yes"/>
+    <itemref idref="chapter3" linear="yes"/>
+    <itemref idref="chapter4" linear="yes"/>
+    <itemref idref="chapter5" linear="yes"/>
+    <itemref idref="chapter6" linear="yes"/>
+    <itemref idref="chapter7" linear="yes"/>
+    <itemref idref="chapter8" linear="yes"/>
+    <itemref idref="chapter9" linear="yes"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="coverpage.html"/>
+  </guide>
+</package>

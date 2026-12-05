@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5390336</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第二十三卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586841</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>6BF810274036E751B6038AA9A8687542</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/embed0021_HD.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C1E6526040525889C0BFA5F3C634C660</string>
+		<key>publisher-unique-id</key>
+		<string>
+   B0D75ZRLMQ
+  </string>
+		<key>unique-id</key>
+		<integer>-7534800411632389982</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第二十三卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:21Z</date>
+</dict>
+</plist>

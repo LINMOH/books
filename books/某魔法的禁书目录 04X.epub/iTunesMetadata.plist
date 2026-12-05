@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3919872</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 04X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586858</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8E2AD8F52301A884B927CE4368CCA330</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C76852BFC0878B5888E0EF292CAF9B07</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:89fd912e-c784-4b06-8e66-04be404c5b15</string>
+		<key>unique-id</key>
+		<integer>-6084069799228187254</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;「外表」与「内在」互换了？当上条当麻被某种魔法袭击之时，故事就从此开始——！&lt;/p&gt;
+&lt;p&gt;从学园城市获得外出许可的上条当麻，和家人一起到海边度假。&lt;/p&gt;
+&lt;p&gt;而在那里看到的是，变成了茵蒂克丝的母亲、变成了蓝发耳环的茵蒂克丝、变成了史提尔的神裂火织、变成了海边大叔的史提尔、变成了大叔儿子的御坂妹妹、变成了当麻妹妹的御坂美琴？！&lt;/p&gt;
+&lt;p&gt;这一切、都由「某个」魔法引起。&lt;/p&gt;
+&lt;p&gt;神秘魔法「天使坠落」似乎以上条当麻为中心展开了——？！&lt;/p&gt;
+&lt;p&gt;超人气学园动作系列第四弹登场！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 04X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:38Z</date>
+</dict>
+</plist>

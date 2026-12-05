@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title>Re：从零开始的异世界生活16</dc:title>
+    <dc:creator opf:file-as="no3body" opf:role="aut">长月达平</dc:creator>
+    <dc:language>zh</dc:language>
+    <dc:description />
+    <dc:date opf:event="modification">2018-08-22</dc:date>
+    <meta name="Sigil version" content="0.9.7" />
+    <meta name="cover" content="x5e73a7e7-e253-4e56-bda8-d9adcfe83201" />
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="Style0001.css" href="Styles/Style0001.css" media-type="text/css"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents2.xhtml" href="Text/contents2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji.xhtml" href="Text/houji.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages01.xhtml" href="Text/colorpages01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x1.jpg" href="Images/1.jpg" media-type="image/jpeg"/>
+    <item id="x2.jpg" href="Images/2.jpg" media-type="image/jpeg"/>
+    <item id="x3.jpg" href="Images/3.jpg" media-type="image/jpeg"/>
+    <item id="x4.jpg" href="Images/4.jpg" media-type="image/jpeg"/>
+    <item id="x5.jpg" href="Images/5.jpg" media-type="image/jpeg"/>
+    <item id="x6.jpg" href="Images/6.jpg" media-type="image/jpeg"/>
+    <item id="x7.jpg" href="Images/7.jpg" media-type="image/jpeg"/>
+    <item id="x8.jpg" href="Images/8.jpg" media-type="image/jpeg"/>
+    <item id="x9.jpg" href="Images/9.jpg" media-type="image/jpeg"/>
+    <item id="x10.jpg" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="x11.jpg" href="Images/11.jpg" media-type="image/jpeg"/>
+    <item id="x12.jpg" href="Images/12.jpg" media-type="image/jpeg"/>
+    <item id="x13.jpg" href="Images/13.jpg" media-type="image/jpeg"/>
+    <item id="x14.jpg" href="Images/14.jpg" media-type="image/jpeg"/>
+    <item id="x15.jpg" href="Images/15.jpg" media-type="image/jpeg"/>
+    <item id="x16.jpg" href="Images/16.jpg" media-type="image/jpeg"/>
+    <item id="x17.jpg" href="Images/17.jpg" media-type="image/jpeg"/>
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="colorpages02.xhtml" href="Text/colorpages02.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages03.xhtml" href="Text/colorpages03.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages04.xhtml" href="Text/colorpages04.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x18.jpg" href="Images/18.jpg" media-type="image/jpeg"/>
+    <item id="x01.jpg" href="Images/01.jpg" media-type="image/jpeg"/>
+    <item id="x02.jpg" href="Images/02.jpg" media-type="image/jpeg"/>
+    <item id="x03.jpg" href="Images/03.jpg" media-type="image/jpeg"/>
+    <item id="x04.jpg" href="Images/04.jpg" media-type="image/jpeg"/>
+    <item id="x05.jpg" href="Images/05.jpg" media-type="image/jpeg"/>
+    <item id="x06.jpg" href="Images/06.jpg" media-type="image/jpeg"/>
+    <item id="x07.jpg" href="Images/07.jpg" media-type="image/jpeg"/>
+    <item id="x08.jpg" href="Images/08.jpg" media-type="image/jpeg"/>
+    <item id="x09.jpg" href="Images/09.jpg" media-type="image/jpeg"/>
+    <item id="x64ae2535-5b40-4ee2-94bd-2a1f028b16d0" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="x6b8cdc17-31ec-42e9-8573-1b8e05d799df" href="Images/11.jpg" media-type="image/jpeg"/>
+    <item id="x0f73f379-e0f3-420c-8070-a6a101788eb3" href="Images/12.jpg" media-type="image/jpeg"/>
+    <item id="xdf575dd5-9199-476a-a2b4-e756a5b64905" href="Images/13.jpg" media-type="image/jpeg"/>
+    <item id="x922570df-d6f3-41f1-89b9-9ae7477d637f" href="Images/14.jpg" media-type="image/jpeg"/>
+    <item id="x9182f08a-d13f-4ecd-8dce-6a88011195d9" href="Images/15.jpg" media-type="image/jpeg"/>
+    <item id="xcab7483c-8234-43e3-abf5-64a9819a7fcf" href="Images/16.jpg" media-type="image/jpeg"/>
+    <item id="x90b7be74-9a7b-4861-8710-cb259d972286" href="Images/17.jpg" media-type="image/jpeg"/>
+    <item id="x5efb53ab-3815-498a-a542-8fde166f5935" href="Images/18.jpg" media-type="image/jpeg"/>
+    <item id="x9862c721-5063-46ec-a70b-0c4879ac3c3f" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="houji3.xhtml" href="Text/houji3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x968d4ca5-a74a-457a-950f-3fc0141cb9fb" href="Images/06.jpg" media-type="image/jpeg"/>
+    <item id="xd7f8ff6e-83ce-4073-ac6a-40081fab3829" href="Images/14.jpg" media-type="image/jpeg"/>
+    <item id="x458fbdcb-dd0b-4c2d-ba71-8dd32683e871" href="Images/16.jpg" media-type="image/jpeg"/>
+    <item id="x459d3d3a-3e0a-4f24-9f2b-df7101b71557" href="Images/15.jpg" media-type="image/jpeg"/>
+    <item id="x0827350b-cdf1-4cee-9a61-0cb3b68bff90" href="Images/11.jpg" media-type="image/jpeg"/>
+    <item id="xce6a559c-1e4d-41c9-8d05-dd7f31816953" href="Images/12.jpg" media-type="image/jpeg"/>
+    <item id="x7c2aeba4-cedd-46a7-aa1f-272b5e12bc59" href="Images/13.jpg" media-type="image/jpeg"/>
+    <item id="x10db1e2b-248c-4ce4-9bf7-e3aa15aeb554" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="xf673910f-a350-46d2-a280-2a38e2a2d6c3" href="Images/09.jpg" media-type="image/jpeg"/>
+    <item id="xe238a398-91d7-492f-849f-9b0882e018fd" href="Images/08.jpg" media-type="image/jpeg"/>
+    <item id="x082ece49-fa05-41e4-80c8-ccaeaa836f80" href="Images/07.jpg" media-type="image/jpeg"/>
+    <item id="xc649ec43-a6e6-45b9-83b7-1efc6cd5876b" href="Images/04.jpg" media-type="image/jpeg"/>
+    <item id="x2dfa4f55-c18d-4de2-9ba2-ffa988250f21" href="Images/05.jpg" media-type="image/jpeg"/>
+    <item id="x8251ff31-dfc6-4b37-96dc-23406118f8b6" href="Images/03.jpg" media-type="image/jpeg"/>
+    <item id="x246ba4ff-1e78-4caa-bc13-cfd3cf85d0a9" href="Images/02.jpg" media-type="image/jpeg"/>
+    <item id="xf9052f13-ce99-4d2c-9dab-1369d4a342cd" href="Images/01.jpg" media-type="image/jpeg"/>
+    <item id="x5e73a7e7-e253-4e56-bda8-d9adcfe83201" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="colorpages05.xhtml" href="Text/colorpages05.xhtml" media-type="application/xhtml+xml"/>
+    <item id="xb8092bdb-51d6-4b6d-8d2c-03c34eedda02" href="Images/17.jpg" media-type="image/jpeg"/>
+    <item id="colorpages041.xhtml" href="Text/colorpages041.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages051.xhtml" href="Text/colorpages051.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="colorpages01.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="colorpages02.xhtml"/>
+    <itemref idref="colorpages03.xhtml"/>
+    <itemref idref="colorpages04.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="colorpages041.xhtml"/>
+    <itemref idref="colorpages05.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="colorpages051.xhtml"/>
+    <itemref idref="contents.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="contents2.xhtml"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
+    <itemref idref="Section0004.xhtml"/>
+    <itemref idref="Section0005.xhtml"/>
+    <itemref idref="houji.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="houji3.xhtml" properties="duokan-page-fullscreen"/>
+  </spine>
+  <guide>
+  </guide>
+</package>

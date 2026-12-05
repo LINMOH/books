@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>9957376</integer>
+	<key>BKDisplayName</key>
+	<string>Re：从零开始的异世界生活-14</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>804791857</integer>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E7E1B031A9D7377FDC81198D30F6854F</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/800020_1_20170920171001.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>9F1A0715E59493395D875A49BB0578AA</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:b7beadc5-fbe9-46cb-90a3-2c500a6355a0</string>
+		<key>unique-id</key>
+		<integer>-2987222256267475556</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活 14</string>
+	<key>updateDate</key>
+	<date>2026-07-03T17:17:37Z</date>
+</dict>
+</plist>

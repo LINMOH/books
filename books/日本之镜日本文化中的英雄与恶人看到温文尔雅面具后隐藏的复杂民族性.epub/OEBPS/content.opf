@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="uuid_id" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata" xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dcterms="http://purl.org/dc/terms/">
+    <dc:title>日本之镜：日本文化中的英雄与恶人（看到温文尔雅面具后隐藏的复杂民族性）</dc:title>
+    <dc:creator opf:file-as="伊恩·布鲁玛" opf:role="aut">伊恩·布鲁玛</dc:creator>
+    <dc:contributor opf:role="bkp">calibre (3.23.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:identifier id="uuid_id" opf:scheme="uuid">57dbe090-beb1-4bca-9474-26ee36ab8e16</dc:identifier>
+    <dc:publisher>上海三联书店</dc:publisher>
+    <dc:date>2018-06-01T22:00:00+00:00</dc:date>
+    <dc:language>zh</dc:language>
+    <dc:identifier opf:scheme="calibre">4b290ead-f416-4f56-b491-d5fb7d68eb35</dc:identifier>
+    <dc:identifier opf:scheme="ISBN">9787542662019</dc:identifier>
+    <dc:identifier opf:scheme="MOBI-ASIN">B07CZG2NNQ</dc:identifier>
+    <meta content="2018-06-01T16:14:00.725000+00:00" name="calibre:timestamp" />
+    <meta name="cover" content="cover" />
+    <meta content="日本之镜：日本文化中的英雄与恶人（看到温文尔雅面具后隐藏的复杂民族性）" name="calibre:title_sort" />
+    <meta content="horizontal-lr" name="primary-writing-mode" />
+    <meta content="{&quot;伊恩·布鲁玛&quot;: &quot;&quot;}" name="calibre:author_link_map" />
+    <meta content="0.9.14" name="Sigil version" />
+    <dc:date opf:event="modification" xmlns:opf="http://www.idpf.org/2007/opf">2020-03-23</dc:date>
+  </metadata>
+  <manifest>
+    <item id="titlepage" href="Text/titlepage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id48" href="Text/part0000.html" media-type="application/xhtml+xml"/>
+    <item id="id49" href="Text/part0001.html" media-type="application/xhtml+xml"/>
+    <item id="id51" href="Text/part0003.html" media-type="application/xhtml+xml"/>
+    <item id="id52" href="Text/part0004.html" media-type="application/xhtml+xml"/>
+    <item id="id53" href="Text/part0005.html" media-type="application/xhtml+xml"/>
+    <item id="id54" href="Text/part0006.html" media-type="application/xhtml+xml"/>
+    <item id="id55" href="Text/part0007.html" media-type="application/xhtml+xml"/>
+    <item id="id56" href="Text/part0008.html" media-type="application/xhtml+xml"/>
+    <item id="id57" href="Text/part0009.html" media-type="application/xhtml+xml"/>
+    <item id="id58" href="Text/part0010.html" media-type="application/xhtml+xml"/>
+    <item id="id59" href="Text/part0011.html" media-type="application/xhtml+xml"/>
+    <item id="id60" href="Text/part0012.html" media-type="application/xhtml+xml"/>
+    <item id="id61" href="Text/part0013.html" media-type="application/xhtml+xml"/>
+    <item id="id62" href="Text/part0014.html" media-type="application/xhtml+xml"/>
+    <item id="id63" href="Text/part0015.html" media-type="application/xhtml+xml"/>
+    <item id="id64" href="Text/part0016.html" media-type="application/xhtml+xml"/>
+    <item id="id65" href="Text/part0017.html" media-type="application/xhtml+xml"/>
+    <item id="id66" href="Text/part0018.html" media-type="application/xhtml+xml"/>
+    <item id="id67" href="Text/part0019.html" media-type="application/xhtml+xml"/>
+    <item id="id68" href="Text/part0020.html" media-type="application/xhtml+xml"/>
+    <item id="id69" href="Text/part0021.html" media-type="application/xhtml+xml"/>
+    <item id="id70" href="Text/part0022.html" media-type="application/xhtml+xml"/>
+    <item id="id72" href="Text/part0024.html" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="page_css" href="Styles/page_styles.css" media-type="text/css"/>
+    <item id="css" href="Styles/stylesheet.css" media-type="text/css"/>
+    <item id="cover" href="Images/cover.jpeg" media-type="image/jpeg"/>
+    <item id="id1" href="Images/00001.jpeg" media-type="image/jpeg"/>
+    <item id="id2" href="Images/00002.jpeg" media-type="image/jpeg"/>
+    <item id="id3" href="Images/00003.jpeg" media-type="image/jpeg"/>
+    <item id="id4" href="Images/00004.jpeg" media-type="image/jpeg"/>
+    <item id="id5" href="Images/00005.jpeg" media-type="image/jpeg"/>
+    <item id="id6" href="Images/00006.jpeg" media-type="image/jpeg"/>
+    <item id="id7" href="Images/00007.jpeg" media-type="image/jpeg"/>
+    <item id="id8" href="Images/00008.jpeg" media-type="image/jpeg"/>
+    <item id="id9" href="Images/00009.jpeg" media-type="image/jpeg"/>
+    <item id="id10" href="Images/00010.jpeg" media-type="image/jpeg"/>
+    <item id="id11" href="Images/00011.jpeg" media-type="image/jpeg"/>
+    <item id="id12" href="Images/00012.jpeg" media-type="image/jpeg"/>
+    <item id="id13" href="Images/00013.jpeg" media-type="image/jpeg"/>
+    <item id="id14" href="Images/00014.jpeg" media-type="image/jpeg"/>
+    <item id="id15" href="Images/00015.jpeg" media-type="image/jpeg"/>
+    <item id="id16" href="Images/00016.jpeg" media-type="image/jpeg"/>
+    <item id="id17" href="Images/00017.jpeg" media-type="image/jpeg"/>
+    <item id="id18" href="Images/00018.jpeg" media-type="image/jpeg"/>
+    <item id="id19" href="Images/00019.jpeg" media-type="image/jpeg"/>
+    <item id="id20" href="Images/00020.jpeg" media-type="image/jpeg"/>
+    <item id="id21" href="Images/00021.jpeg" media-type="image/jpeg"/>
+    <item id="id22" href="Images/00022.jpeg" media-type="image/jpeg"/>
+    <item id="id23" href="Images/00023.jpeg" media-type="image/jpeg"/>
+    <item id="id24" href="Images/00024.jpeg" media-type="image/jpeg"/>
+    <item id="id25" href="Images/00025.jpeg" media-type="image/jpeg"/>
+    <item id="id26" href="Images/00026.jpeg" media-type="image/jpeg"/>
+    <item id="id27" href="Images/00027.jpeg" media-type="image/jpeg"/>
+    <item id="id28" href="Images/00028.jpeg" media-type="image/jpeg"/>
+    <item id="id29" href="Images/00029.jpeg" media-type="image/jpeg"/>
+    <item id="id30" href="Images/00030.jpeg" media-type="image/jpeg"/>
+    <item id="id31" href="Images/00031.jpeg" media-type="image/jpeg"/>
+    <item id="id32" href="Images/00032.jpeg" media-type="image/jpeg"/>
+    <item id="id33" href="Images/00033.jpeg" media-type="image/jpeg"/>
+    <item id="id34" href="Images/00034.jpeg" media-type="image/jpeg"/>
+    <item id="id35" href="Images/00035.jpeg" media-type="image/jpeg"/>
+    <item id="id36" href="Images/00036.jpeg" media-type="image/jpeg"/>
+    <item id="id37" href="Images/00037.jpeg" media-type="image/jpeg"/>
+    <item id="id38" href="Images/00038.jpeg" media-type="image/jpeg"/>
+    <item id="id39" href="Images/00039.jpeg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="titlepage"/>
+    <itemref idref="id48"/>
+    <itemref idref="id49"/>
+    <itemref idref="id51"/>
+    <itemref idref="id52"/>
+    <itemref idref="id53"/>
+    <itemref idref="id54"/>
+    <itemref idref="id55"/>
+    <itemref idref="id56"/>
+    <itemref idref="id57"/>
+    <itemref idref="id58"/>
+    <itemref idref="id59"/>
+    <itemref idref="id60"/>
+    <itemref idref="id61"/>
+    <itemref idref="id62"/>
+    <itemref idref="id63"/>
+    <itemref idref="id64"/>
+    <itemref idref="id65"/>
+    <itemref idref="id66"/>
+    <itemref idref="id67"/>
+    <itemref idref="id68"/>
+    <itemref idref="id69"/>
+    <itemref idref="id70"/>
+    <itemref idref="id72"/>
+  </spine>
+  <guide>
+    <reference type="toc" title="contents" href="Text/part0003.html#2RHM0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    <reference type="cover" title="Cover" href="Text/titlepage.xhtml"/>
+  </guide>
+</package>

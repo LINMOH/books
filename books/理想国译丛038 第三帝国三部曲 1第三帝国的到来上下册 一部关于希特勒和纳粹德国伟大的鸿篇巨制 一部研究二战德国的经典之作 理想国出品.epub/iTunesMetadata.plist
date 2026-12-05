@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7282688</integer>
+	<key>BKDisplayName</key>
+	<string>第三帝国的到来-[英]理查德·埃文斯</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586836</integer>
+	<key>artistName</key>
+	<string>理查德·J.埃文斯</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7B1B99BF4A22AF05C62ADF08EB08B78A</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00473.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>769DFD88D1402FC377CA6124491AD6E8</string>
+		<key>publisher-unique-id</key>
+		<string>3707301981</string>
+		<key>unique-id</key>
+		<integer>4328365019375003959</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛038 第三帝国三部曲 1：第三帝国的到来（上下册 一部关于希特勒和纳粹德国伟大的鸿篇巨制 一部研究二战德国的经典之作 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:16Z</date>
+</dict>
+</plist>

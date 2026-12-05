@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5406720</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 02X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586857</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>4AC2713E0EC351A8FDA76325F78C79A8</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>959C616F18CB3DF068C32CD470005D34</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:39395c20-ece4-4efa-be9a-03e965198da5</string>
+		<key>unique-id</key>
+		<integer>5505517266355806035</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;由于英雄的复活，世界再次发生重大事件──才怪！而是突然进入日常恋爱喜剧篇！！&lt;/p&gt;
+&lt;p&gt;11月5日的学园都市。上条当麻、</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 02X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:37Z</date>
+</dict>
+</plist>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4726784</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到怀梦美少女 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586865</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>6B8B882EFEA22A7FD1B3A4B09112B80A</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F619BB45CB464EE74D41329B3C375BFD</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「两位是什么时候开始同居的？」
+围着暖桌，左边是初恋对象翔子，右边是交往中的麻衣。距离圣诞节不到一个月的这一天，咲太百般无奈地开始和翔子同居的生活被麻衣发现，陷入人生最大的困境。
+在这样的状况下，咲太得知国中生翔子病情恶化而住院。「长大成人是我的梦想。」如此述说的翔子即将面对的命运是——
+麻衣与咲太感情裂痕的去向，以及终将揭晓的「大人翔子」与「国中生翔子」的秘密。我们在天空与大海围绕的这座城镇上演的恋爱故事，进入紧凑的系列第六弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到怀梦美少女</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:45Z</date>
+</dict>
+</plist>

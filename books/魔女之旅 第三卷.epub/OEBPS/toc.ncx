@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+"http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta content="urn:uuid:347f9982-e44c-11ef-b031-5bf96716eeaf" name="dtb:uid" />
+        <meta content="0" name="dtb:depth" />
+        <meta content="0" name="dtb:totalPageCount" />
+        <meta content="0" name="dtb:maxPageNumber" />
+    </head>
+    <docTitle>
+        <text>魔女之旅</text>
+    </docTitle>
+    <docAuthor>
+        <text>白石定規</text>
+    </docAuthor>
+    <navMap>
+        <navPoint id="Cover" playOrder="1">
+            <navLabel>
+                <text>封面</text>
+            </navLabel>
+            <content src="Text/Cover.xhtml" />
+        </navPoint>
+        <navPoint id="chapter0" playOrder="2">
+<navLabel>
+<text>插图</text>
+</navLabel>
+<content src="Text/chapter0.xhtml"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="3">
+<navLabel>
+<text>第一章 某位小姐的烦恼</text>
+</navLabel>
+<content src="Text/chapter1.xhtml"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="4">
+<navLabel>
+<text>第二章 安详的永眠</text>
+</navLabel>
+<content src="Text/chapter2.xhtml"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="5">
+<navLabel>
+<text>第三章 某天的报纸</text>
+</navLabel>
+<content src="Text/chapter3.xhtml"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="6">
+<navLabel>
+<text>第四章 踩葡萄的少女</text>
+</navLabel>
+<content src="Text/chapter4.xhtml"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="7">
+<navLabel>
+<text>第五章 杂物语：小聪明师父与真聪明徒弟</text>
+</navLabel>
+<content src="Text/chapter5.xhtml"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="8">
+<navLabel>
+<text>第六章 甜点与菜鸟旅人</text>
+</navLabel>
+<content src="Text/chapter6.xhtml"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="9">
+<navLabel>
+<text>第七章 杂物语：真聪明徒弟与有生命的物品</text>
+</navLabel>
+<content src="Text/chapter7.xhtml"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="10">
+<navLabel>
+<text>第八章 战后第十年</text>
+</navLabel>
+<content src="Text/chapter8.xhtml"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="11">
+<navLabel>
+<text>第九章 杂物语：于废墟中蔓延</text>
+</navLabel>
+<content src="Text/chapter9.xhtml"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="12">
+<navLabel>
+<text>第十章 狼人或是某种别的东西之故事</text>
+</navLabel>
+<content src="Text/chapter10.xhtml"/>
+</navPoint>
+<navPoint id="chapter11" playOrder="13">
+<navLabel>
+<text>第十一章 回溯之叹</text>
+</navLabel>
+<content src="Text/chapter11.xhtml"/>
+</navPoint>
+<navPoint id="chapter12" playOrder="14">
+<navLabel>
+<text>第十二章 旅人铭刻之壁</text>
+</navLabel>
+<content src="Text/chapter12.xhtml"/>
+</navPoint>
+<navPoint id="chapter13" playOrder="15">
+<navLabel>
+<text>第十三章 刽子手</text>
+</navLabel>
+<content src="Text/chapter13.xhtml"/>
+</navPoint>
+<navPoint id="chapter14" playOrder="16">
+<navLabel>
+<text>第十四章 所有一切平凡无奇的灰之魔女故事</text>
+</navLabel>
+<content src="Text/chapter14.xhtml"/>
+</navPoint>
+<navPoint id="Credits" playOrder="17">
+<navLabel>
+<text>制作人员</text>
+</navLabel>
+<content src="Text/Credits.xhtml"/>
+</navPoint>
+    </navMap>
+</ncx>

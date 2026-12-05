@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[美]巴巴拉·塔奇曼</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>58E35F95BF80C65EE6A022317F14B315</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>A8136A9409DB3CFC9FCBF7BE6492F803</string>
+		<key>publisher-unique-id</key>
+		<string>a981abb8-c366-4ffb-91db-89884537216d</string>
+		<key>unique-id</key>
+		<integer>1930557872930817063</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛系列套装11册（033-043）【社会精英必看的关注世界丰富性与复杂性，为中国转型提供参照的具有国际水准的高品质丛书 理想国出品】</string>
+	<key>playlistName</key>
+	<string>理想国译丛系列套装11册（033-043）【社会精英必看的关注世界丰富性与复杂性，为中国转型提供参照的具有国际水准的高品质丛书 理想国出品】</string>
+	<key>releaseDate</key>
+	<string>2020-08-31T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>[美]巴巴拉·塔奇曼 &amp;amp; [南非] 纳尔逊·曼德拉 &amp;amp; [英]理查德·J.埃文斯 &amp;amp; 等</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

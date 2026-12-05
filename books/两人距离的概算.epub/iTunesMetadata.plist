@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1236992</integer>
+	<key>BKDisplayName</key>
+	<string>两人距离的概算 - 米泽穗信</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586876</integer>
+	<key>artistName</key>
+	<string>米泽穗信</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BAB3CAACCEFF6B86216A3FEE8BF65F97</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>73EB15DA99B52FF51A41DA31BFFD28D5</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>新学期新开始！一年一度的社团招生活动「赢新祭」上，
+千反田和奉太郎为了点心社团「制菓研」而起的谜团争论不休，
+这时，大日向友子悄悄加入战局，还动了加入古籍研究社的念头……
+
+眼看古籍研究社从废社危机走回正轨，又迎来新成员，
+未来蒸蒸日上，但——大日向友子突然表示不入社了？
+里志和摩耶花毫无头绪，千反田却万分自责，
+究竟大日向和她形容为「外表宛如菩萨」的千反田之间，有什么过节？
+
+神高正式申请入社的截止日就在「星之谷杯」马拉松的当天，
+节能少年奉太郎，历经偏离跑道、脚踝扭伤等磨难，
+能否及时挽回新社员，解开千反田和大日向的心结？
+
+跑步的话，二十公里太长；
+但我不知道，这是不是长到足以去理解另一个人……
+倒数计时的入社申请，二十公里的推理时间，
+友谊的背后，少女们千头万绪的纤细心思，正缓缓浮上台面……</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>两人距离的概算</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:56Z</date>
+</dict>
+</plist>

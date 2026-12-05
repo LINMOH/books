@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta content="0" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛024·创造日本：1853—1964（重新解读“日本成为现在的日本”的过程）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#aid-31"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#aid-41"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>导读 作为方法的日本</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#aid-51"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>序言 东京奥运会</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#aid-5L"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>第一章 黑船来袭</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#aid-61"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第二章 文明开化</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#aid-6J"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第三章 色情的、猎奇的、无意义的</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-71"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第四章 “啊，我们的满洲”</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-7F"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第五章 与西方开战</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-7P"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第六章 东京布基伍基</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-83"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第七章 1955年之散记</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-8M"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>跋 战后时期的终结</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-9F"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>专有名词词汇表</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#aid-A1"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>引用文献</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#aid-AI"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>索引</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#aid-AU"/>
+    </navPoint>
+  </navMap>
+</ncx>

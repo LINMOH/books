@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>18018304</integer>
+	<key>BKDisplayName</key>
+	<string>日本印象系列：日本之镜+创造日本+明治天皇+活着回来的男人+战争时期日本精神史（全五册）</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586830</integer>
+	<key>artistName</key>
+	<string>伊恩·布鲁玛</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>39957B0D24734A3A51CCB5339C00A87E</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>EF303C38CF4EC3A3E439EB7A5C3F5314</string>
+		<key>publisher-unique-id</key>
+		<string>bf1b1329-4dc0-4063-9ddc-79de9a414bac</string>
+		<key>unique-id</key>
+		<integer>-1838480500828130808</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛M系列 日本印象系列（全五册） （日本之镜 创造日本 明治天皇 活着回来的男人 战争时期日本精神史 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:10Z</date>
+</dict>
+</plist>

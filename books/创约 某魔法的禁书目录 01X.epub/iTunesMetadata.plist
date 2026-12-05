@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6127616</integer>
+	<key>BKDisplayName</key>
+	<string>创约 某魔法的禁书目录 01X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586860</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>75E42CE22AF0CA6557D2CAFA8C86E4B7</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/GT01_Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>7476E8D8440B06FFFDF1B019B4155741</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:c8318f38-7272-4b3f-89af-3008a1e878d5</string>
+		<key>unique-id</key>
+		<integer>-6728415434324957426</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;超越新约，开创新的时代！「创约」篇，开幕！！&lt;/p&gt;
+&lt;p&gt;科学与魔法交错的世界。&lt;/p&gt;
+&lt;p&gt;这里是进行超能力课程教学的学园都市。这座总人口里有八成为学生的城市，终于迎来了所有人都心跳不已的季节！&lt;/p&gt;
+&lt;p&gt;圣诞平安夜。&lt;/p&gt;
+&lt;p&gt;在城市欢快的喧闹声中，平凡的掉队少年上条当麻为了赶上这个节日，不得不忙于完成补习授课……&lt;/p&gt;
+&lt;p&gt;但是受到不幸体质的眷顾，寄住于宿舍的银发修女茵蒂克丝在与往常日子不同的节日氛围影响下，开启了全新的贪吃鬼技能？！&lt;/p&gt;
+&lt;p&gt;在拼死阻止她的上条面前，出现了同样被气氛影响的御坂美琴？！&lt;/p&gt;
+&lt;p&gt;「创约」篇在此华丽开幕！！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 01X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:40Z</date>
+</dict>
+</plist>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2117632</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十九卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586843</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>0DCD712D8124F7EE7D30297109EE1220</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/178443.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>1841F44F7A514B0E8AA842D313F5A75C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:017075bd-e451-11ef-a217-11d84cc88322</string>
+		<key>unique-id</key>
+		<integer>-1928203503721804727</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「请不要太小看旅行魔女了。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+这次接续上回，与她有缘的少女们再次登场。
+能预见未来的少女与吉星高照的假魔女、最近常彼此误会的好姐妹、继续历史探访的女学生二人组、擅长调制魔药的少女跟妙龄投书负责人、「煤之魔女」与听得见物品声音的美女，以及伤心的「薰衣魔女」和「炭之魔女」……
+与灰之魔女相遇大幅改变人生的少女们时而战斗，时而彼此扶持，编织出全新的故事。
+人气角色再次集结！！敬请见证她们踏出全新一步的身影。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十九卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:23Z</date>
+</dict>
+</plist>

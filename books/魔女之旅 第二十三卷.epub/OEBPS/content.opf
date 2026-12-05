@@ -1,0 +1,126 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="ASIN" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="title">魔女之旅 第二十三卷</dc:title>
+    <dc:creator id="id-1">白石定規</dc:creator>
+    <dc:identifier>calibre:223</dc:identifier>
+    <dc:identifier>uuid:d4475805-2c02-430a-bd31-e000884ae5ce</dc:identifier>
+    <dc:identifier id="ASIN">
+   B0D75ZRLMQ
+  </dc:identifier>
+    <dc:language>ja</dc:language>
+    <dc:contributor id="id">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:date>2024-10-13T00:00:00+00:00</dc:date>
+    <dc:publisher>SBクリエイティブ株式会社</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#title" property="title-type">main</opf:meta>
+    <opf:meta refines="#title" property="file-as">魔女之旅 第二十三卷</opf:meta>
+    <meta property="dcterms:modified">
+   2024-10-12T11:07:34Z
+  </meta>
+    <meta name="primary-writing-mode" content="vertical-rl"/>
+    <!-- Other meta from azw3
+<meta name="Updated_Title_(503)" content="魔女の旅々２３ (GAノベル)" />
+-->
+    <opf:meta refines="#id" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-1" property="file-as">白石定規</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-2">魔女之旅</opf:meta>
+    <opf:meta refines="#id-2" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-2" property="group-position">23</opf:meta>
+  </metadata>
+  <manifest>
+    <item href="Text/cover.xhtml" id="p-cover" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0000.xhtml" id="p-001" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0001.xhtml" id="p-002" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0002.xhtml" id="p-003" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0003.xhtml" id="p-004" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0004.xhtml" id="p-005" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0005.xhtml" id="p-006" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/part0006.xhtml" id="p-titlepage" media-type="application/xhtml+xml"/>
+    <item href="Text/part0007.xhtml" id="p-caution" media-type="application/xhtml+xml"/>
+    <item href="Text/part0008.xhtml" id="p-007" media-type="application/xhtml+xml"/>
+    <item href="Text/part0009.xhtml" id="p-toc" media-type="application/xhtml+xml"/>
+    <item href="Text/part0010.xhtml" id="p-008" media-type="application/xhtml+xml"/>
+    <item href="Text/part0011.xhtml" id="p-009" media-type="application/xhtml+xml"/>
+    <item href="Text/part0012.xhtml" id="p-010" media-type="application/xhtml+xml"/>
+    <item href="Text/part0013.xhtml" id="p-011" media-type="application/xhtml+xml"/>
+    <item href="Text/part0014.xhtml" id="p-012" media-type="application/xhtml+xml"/>
+    <item href="Text/part0015.xhtml" id="p-013" media-type="application/xhtml+xml"/>
+    <item href="Text/part0016.xhtml" id="p-014" media-type="application/xhtml+xml"/>
+    <item href="Text/part0017.xhtml" id="p-015" media-type="application/xhtml+xml"/>
+    <item href="Text/part0018.xhtml" id="p-016" media-type="application/xhtml+xml"/>
+    <item href="Text/part0019.xhtml" id="p-017" media-type="application/xhtml+xml"/>
+    <item href="Text/part0020.xhtml" id="p-018" media-type="application/xhtml+xml"/>
+    <item href="Text/part0021.xhtml" id="p-019" media-type="application/xhtml+xml"/>
+    <item href="Text/part0022.xhtml" id="p-020" media-type="application/xhtml+xml"/>
+    <item href="Text/part0023.xhtml" id="p-021" media-type="application/xhtml+xml"/>
+    <item href="Text/part0024.xhtml" id="p-022" media-type="application/xhtml+xml"/>
+    <item href="Text/part0025.xhtml" id="p-023" media-type="application/xhtml+xml"/>
+    <item href="Text/part0026.xhtml" id="p-024" media-type="application/xhtml+xml"/>
+    <item href="Text/part0027.xhtml" id="p-998" media-type="application/xhtml+xml"/>
+    <item href="Text/part0028.xhtml" id="p-999" media-type="application/xhtml+xml"/>
+    <item href="Text/part0029.xhtml" id="p-colophon" media-type="application/xhtml+xml"/>
+    <item href="nav.xhtml" id="navuks" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncxuks" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/flow0001.css" id="flow0001" media-type="text/css"/>
+    <item href="Styles/flow0008.css" id="flow0008" media-type="text/css"/>
+    <item href="Styles/flow0009.css" id="flow0009" media-type="text/css"/>
+    <item href="Styles/flow0010.css" id="flow0010" media-type="text/css"/>
+    <item href="Styles/flow0011.css" id="flow0011" media-type="text/css"/>
+    <item href="Images/embed0000.jpg" id="embed0000" media-type="image/jpeg"/>
+    <item href="Images/embed0001_HD.jpg" id="embed0001_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0002_HD.jpg" id="embed0002_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0003_HD.jpg" id="embed0003_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0004_HD.jpg" id="embed0004_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0005_HD.jpg" id="embed0005_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0006.gif" id="embed0006" media-type="image/gif"/>
+    <item href="Images/embed0007.jpg" id="embed0007" media-type="image/jpeg"/>
+    <item href="Images/embed0008.jpg" id="embed0008" media-type="image/jpeg"/>
+    <item href="Images/embed0009_HD.jpg" id="embed0009_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0010.jpg" id="embed0010" media-type="image/jpeg"/>
+    <item href="Images/embed0011_HD.jpg" id="embed0011_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0012.jpg" id="embed0012" media-type="image/jpeg"/>
+    <item href="Images/embed0013_HD.jpg" id="embed0013_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0014.jpg" id="embed0014" media-type="image/jpeg"/>
+    <item href="Images/embed0015.jpg" id="embed0015" media-type="image/jpeg"/>
+    <item href="Images/embed0016_HD.jpg" id="embed0016_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0017.jpg" id="embed0017" media-type="image/jpeg"/>
+    <item href="Images/embed0018.jpg" id="embed0018" media-type="image/jpeg"/>
+    <item href="Images/embed0019_HD.jpg" id="embed0019_HD" media-type="image/jpeg"/>
+    <item href="Images/embed0020.gif" id="embed0020" media-type="image/gif"/>
+    <item href="Images/embed0021_HD.jpg" properties="cover-image" id="embed0021_HD" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncxuks">
+    <itemref linear="yes" idref="p-cover" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref linear="yes" idref="p-001" properties="rendition:layout-pre-paginated page-spread-right"/>
+    <itemref linear="yes" idref="p-002" properties="rendition:layout-pre-paginated page-spread-left"/>
+    <itemref linear="yes" idref="p-003" properties="rendition:layout-pre-paginated page-spread-right"/>
+    <itemref linear="yes" idref="p-004" properties="rendition:layout-pre-paginated page-spread-left"/>
+    <itemref linear="yes" idref="p-005" properties="rendition:layout-pre-paginated page-spread-right"/>
+    <itemref linear="yes" idref="p-006" properties="rendition:layout-pre-paginated page-spread-left"/>
+    <itemref linear="yes" idref="p-titlepage" properties="page-spread-left"/>
+    <itemref linear="yes" idref="p-caution" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-007" properties="page-spread-left"/>
+    <itemref linear="yes" idref="p-toc" properties="page-spread-right"/>
+    <itemref linear="yes" idref="p-008"/>
+    <itemref linear="yes" idref="p-009"/>
+    <itemref linear="yes" idref="p-010"/>
+    <itemref linear="yes" idref="p-011"/>
+    <itemref linear="yes" idref="p-012"/>
+    <itemref linear="yes" idref="p-013"/>
+    <itemref linear="yes" idref="p-014"/>
+    <itemref linear="yes" idref="p-015"/>
+    <itemref linear="yes" idref="p-016"/>
+    <itemref linear="yes" idref="p-017"/>
+    <itemref linear="yes" idref="p-018"/>
+    <itemref linear="yes" idref="p-019"/>
+    <itemref linear="yes" idref="p-020"/>
+    <itemref linear="yes" idref="p-021"/>
+    <itemref linear="yes" idref="p-022"/>
+    <itemref linear="yes" idref="p-023"/>
+    <itemref linear="yes" idref="p-024"/>
+    <itemref linear="yes" idref="p-998"/>
+    <itemref linear="yes" idref="p-999"/>
+    <itemref linear="yes" idref="p-colophon"/>
+  </spine>
+</package>

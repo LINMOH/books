@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6131712</integer>
+	<key>BKDisplayName</key>
+	<string>创约 某魔法的禁书目录 04X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586852</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>5C029A6E4A03A300958BCA7AE9CBD0B3</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/GT04_Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>47136882FC8D8CBCF04B22A6DCAF83A7</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:3ed357ba-44d2-4f53-a1f0-053f2a468472</string>
+		<key>unique-id</key>
+		<integer>-4285473971816133643</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;为了夺回母女之间的牵绊，在洛杉矶极寒之中的上条当麻，奔跑吧！！&lt;/p&gt;
+&lt;p&gt;啊咯咯咯……真是冷死了、混蛋！&lt;/p&gt;
+&lt;p&gt;好不容易从医院病床上挣扎出来的上条当麻，面前竟然是本应温暖但却异常寒冷的洛杉矶！？……而且是全部人口消失的异常状况下的洛杉矶……！？&lt;/p&gt;
+&lt;p&gt;上条当麻和茵蒂克丝将去共同对抗由安娜率领的R&amp;amp;C超自然公司引起的异常事态。&lt;/p&gt;
+&lt;p&gt;躲开了敌方魔法师的猛攻后，遇到的唯一的幸存者是位银发褐色的幼小少女，以及她母亲的「踪迹」——&lt;/p&gt;
+&lt;p&gt;上条当麻继承母女意志之时，就是那个「黑暗」被打破之时！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 04X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:32Z</date>
+</dict>
+</plist>

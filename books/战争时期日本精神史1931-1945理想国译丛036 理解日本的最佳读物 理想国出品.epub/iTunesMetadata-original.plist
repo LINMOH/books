@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鹤见俊辅</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E4026D4D2C1587A3CC04D97901C34475</string>
+		<key>cover-image-path</key>
+		<string>images/00006.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>91C461658DD9488659B632CC5DDAD8A8</string>
+		<key>publisher-unique-id</key>
+		<string>a7543298-e7a5-47bb-966c-c343dd79a7be</string>
+		<key>unique-id</key>
+		<integer>2691226970113119059</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>战争时期日本精神史：1931-1945（理想国译丛036 理解日本的最佳读物 理想国出品）</string>
+	<key>playlistName</key>
+	<string>战争时期日本精神史：1931-1945（理想国译丛036 理解日本的最佳读物 理想国出品）</string>
+	<key>releaseDate</key>
+	<string>2019-11-04T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>未知</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

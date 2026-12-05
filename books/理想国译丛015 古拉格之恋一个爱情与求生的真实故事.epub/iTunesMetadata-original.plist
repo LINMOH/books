@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[英]奥兰多·费吉斯(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>ABD570E133878ADA9566E1C4E12EAE78</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00229.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>81A012D57C8F3F4E5FF9DC9FE3BE5BC0</string>
+		<key>publisher-unique-id</key>
+		<string>3182707895</string>
+		<key>unique-id</key>
+		<integer>4224160758072463985</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛015 · 古拉格之恋：一个爱情与求生的真实故事</string>
+	<key>playlistName</key>
+	<string>理想国译丛015 · 古拉格之恋：一个爱情与求生的真实故事</string>
+	<key>releaseDate</key>
+	<string>2018-03-30T16:00:00+00:00</string>
+</dict>
+</plist>

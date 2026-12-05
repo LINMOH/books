@@ -1,0 +1,492 @@
+/*样例：
+  <h1><p class="num color1">～第一败～</p>绝无任何企图<p class="raw">ターゲットは小麦色</p></h1>
+
+  <p>最近白昼变长了。<a class="duokan-footnote" epub:type="noteref" href="#note1" id="note_ref1"><sup><img alt="note" class="footnote" src="Images/note.png"/></sup></a></p>
+
+  <aside epub:type="footnote" id="note1">
+    <a href="#note_ref1"></a>
+    <ol class="duokan-footnote-content" style="list-style:none">
+        <li class="duokan-footnote-item" id="note1" value="1">注：按日本食品工业协会分类，原文「香味シャンタン」本质是含有香辛料的粉末调味剂。</li>
+    </ol>
+  </aside>
+
+  <p class="raw">最近白昼变长了。</p>
+
+  <p class="mark">◇</p>
+
+  <h4 class="magazine">文艺部活动报告 ～八奈见杏菜<br/>《向你说声早上好》<br/><p class="raw">ターゲットは小麦色</p></h4>
+
+  <span class="emph">活动室</span>
+*/
+img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-weight: 600;
+  font-style: bold;
+  src: url(../Fonts/NotoSerif.ttf);
+}
+
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-weight: 500;
+  font-style: normal;
+  src: url(../Fonts/NotoSerif.ttf);
+}
+
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-weight: 400;
+  font-style: normal;
+  src: url(../Fonts/NotoSans.ttf);
+}
+
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-weight: 300;
+  font-style: lighter;
+  src: url(../Fonts/NotoSans.ttf);
+}
+
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-weight: 600;
+  font-style: bold;
+  src: url(../Fonts/NotoSans.ttf);
+}
+
+@font-face {
+  font-family: 'Zhuzi Hei';
+  font-weight: normal;
+  font-style: normal;
+  src: url(../Fonts/ZhuziHei.ttf);
+}
+
+@font-face {
+  font-family: 'Zhuzi Ming';
+  font-weight: normal;
+  font-style: normal;
+  src: url(../Fonts/ZhuziMing.ttf);
+}
+
+@font-face {
+  font-family: 'Shangtu';
+  font-weight: normal;
+  font-style: normal;
+  src: url(../Fonts/Shangtu.ttf);
+}
+
+/* 基础设定 */
+a {
+  text-decoration: none;
+  color: inherit !important;
+}
+
+p {
+  text-indent: 2em;
+  margin: 0 0 0.3em 0;
+}
+
+/* 便捷样式 */
+.notoSans {
+  font-family: 'Noto Sans SC';
+}
+
+.notoSerif {
+  font-family: 'Noto Serif SC';
+}
+
+.color1 {
+  color: #B8384F;
+}
+
+.color2 {
+  color: #3A9BBC;
+}
+
+.left {
+  text-align: left;
+}
+
+.right {
+  text-align: right;
+}
+
+.fl {
+  float: left;
+}
+
+.fr {
+  float: right;
+}
+
+/* 扉页 */
+.bookTitle {
+  margin: 3.5em 0 0 0;
+  text-align: center;
+}
+
+.bookTitle span {
+  line-height: 1em !important;
+}
+
+.makeine1 {
+  font-size: 2.5em;
+  height: 0.84em;
+  font-family: 'Zhuzi Hei';
+}
+
+.makeine2 {
+  font-size: 2.1em;
+  font-weight: bold;
+  font-family: 'Noto Serif SC';
+}
+
+.makeine3 {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 0.76em;
+  height: 0.76em;
+  font-size: 1.7em;
+  font-weight: bold;
+  font-family: 'Noto Serif SC';
+  color: #FFF;
+  background-color: #3A9BBC;
+  border-radius: 50%;
+  padding: 0.21em 0.25em 0.32em 0.29em;
+  position: relative;
+  bottom: 0.1em;
+}
+
+.bookTitle .rotate {
+  font-size: 2.8em;
+  font-family: 'Noto Serif SC';
+  display: inline-block;
+  transform: rotate(25deg);
+  transform-origin: left;
+}
+
+p.engTitle {
+  font-size: 0.7em;
+  font-family: 'Noto Sans SC';
+  font-weight: bold;
+  text-indent: 0 !important;
+  margin: 0.5em 0 0 0;
+  line-height: 1em !important;
+  letter-spacing: 0.04em;
+  color: #FFF;
+  text-shadow: 0.75px 0 0.5px #C34F65, -0.75px 0 0.5px #C34F65, 0 -0.75px 0.5px #C34F65, 0 0.75px 0.5px #C34F65;
+}
+
+.engTitle .losing {
+  text-shadow: 0.75px 0 0.5px #AACCDD, -0.75px 0 0.5px #AACCDD, 0 -0.75px 0.5px #AACCDD, 0 0.75px 0.5px #AACCDD;
+  color: #AACCDD;
+}
+
+.volume {
+  color: #FFF !important;
+  line-height: 1em;
+  width: 2.85em;
+  height: 2.85em;
+  padding: 2.5px;
+  background-color: #a13d4f;
+  border-radius: 50%;
+  margin: 2em auto 0 auto;
+}
+
+.volume span {
+  text-indent: 0 !important;
+  line-height: 1em;
+  text-align: center;
+  font-family: 'Noto Sans SC';
+  font-weight: bold;
+  margin: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.volume .vol {
+  font-size: 0.9em;
+  padding: 0.45em 0.1em 0 0;
+}
+
+.volume .num {
+  font-size: 1.8em;
+  padding-top: 0.25em;
+}
+
+p.authName {
+  font-weight: lighter;
+  font-size: 1.3em;
+  font-family: 'Noto Sans SC';
+  letter-spacing: 0.1em;
+  text-indent: 0 !important;
+}
+
+p.pos {
+  font-size: 0.8em;
+  font-family: 'Noto Sans SC';
+  line-height: 1em;
+  color: #0A9FC8;
+  text-indent: 0 !important;
+}
+
+/* 声明 */
+.declare p {
+  font-size: 0.9em;
+}
+
+.meme {
+  margin: 1em 0.5em;
+  text-indent: 0;
+  text-align: center;
+}
+
+.meme img {
+  border-radius: 0.4em;
+  max-width: 100%;
+}
+
+.rlink {
+  text-indent: 0.5em !important;
+}
+
+.rlink a {
+  color: #B8384F !important;
+}
+
+/* 彩插 */
+.illus {
+  text-indent: 0;
+  text-align: center;
+  margin: 0 0 0 0;
+}
+
+.illusName {
+  text-indent: 0;
+  line-height: 1em;
+  font-family: 'Noto Sans SC';
+  font-weight: bold;
+  font-size: 0.8em;
+  margin: 0.5em 0 0 0;
+}
+
+.illusDialog {
+  text-indent: 0 !important;
+  line-height: 1.4em;
+  margin: 1em 0 -0.5em 0;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+/* 人物介绍 */
+.charTitle {
+  position: absolute;
+  bottom: 5%;
+  left: 3%;
+  max-width: 20%;
+  text-align: center;
+  font-size: 0.8em;
+}
+
+.charTitle .cn {
+  position: relative;
+  margin: 0 0 0.1em 0 !important;
+  text-indent: 0 !important;
+  font-family: 'Shangtu';
+  font-size: 1.5em;
+}
+
+.charTitle .en {
+  margin: 0 0 0.05em 0 !important;
+  text-indent: 0 !important;
+  font-family: 'Noto Sans SC';
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+.charTable {
+  position: absolute;
+  top: 4%;
+  left: 23%;
+  font-size: 0.8em;
+}
+
+.charName {
+  font-family: 'Noto Sans SC';
+  font-weight: lighter;
+  font-size: 1.1em;
+  width: 6em;
+  vertical-align: top;
+}
+
+.charDes {
+  font-family: 'Noto Serif SC';
+  font-size: 0.9em;
+  line-height: 1.3em;
+}
+
+.charTable table {
+  border-collapse: separate;
+  border-spacing: 0 0.27em;
+}
+
+/* 目录 */
+body.contBG {
+  background: linear-gradient(#E0AEA6, 40%, #FFF);
+}
+
+div.contBox {
+  width: 30em;
+  height: auto;
+  margin: 0 auto 0 auto;
+}
+
+.contBox > .title {
+  margin: 2em 0 0 0;
+  text-shadow: 1px 0 0.5px #AC6B6C, -1px 0 0.5px #AC6B6C, 0 -1px 0.5px #AC6B6C, 0 1px 0.5px #AC6B6C;
+  font-family: 'Noto Sans SC';
+  color: #D7B0A4;
+  font-weight: bold;
+  font-size: 1.5em;
+  letter-spacing: 0.1em;
+  text-indent: 0 !important;
+  float: left;
+  -webkit-transform: rotate(15deg);
+  transform: rotate(15deg);
+}
+
+div.contents-container {
+  margin: 0em 0 0 0;
+  text-indent: 0;
+  text-align: center;
+}
+
+div.tocBox {
+  color: #000;
+  height: auto;
+  background-color: #FFF !important;
+  margin: 0em auto 0 auto;
+  padding: 0.6em;
+  line-height: 1.4em;
+}
+
+.tocBox .num {
+  background-color: #FAFAA0;
+  color: #FF0000;
+  line-height: 1em;
+  font-family: 'Noto Sans SC';
+  font-weight: bold;
+  font-size: 0.8em;
+}
+
+.tocBox > .title {
+  font-family: 'Zhuzi Ming';
+  font-size: 1em;
+  padding-top: 0.1em;
+}
+
+/* 正文 */
+/* 标题 */
+h1 {
+  font-family: 'Shangtu';
+  font-weight: normal;
+  text-align: center !important;
+  text-indent: 0 !important;
+  line-height: 0.6em;
+  font-size: 1.35em;
+  margin: 2em 0 1.5em 0;
+}
+
+h1 p {
+  line-height: 1 !important;
+  text-indent: 0 !important;
+}
+
+h1 .num {
+  font-size: 0.8em;
+  margin: 0 0 1em 0;
+}
+
+h1 .raw {
+  font-family: initial;
+  font-size: 0.55em;
+  opacity: 0.8;
+  margin: 1em 0 0 0;
+}
+
+/* 日语原文适配 */
+.raw {
+  opacity: 0.4;
+  margin: 0 0 0.6em 0;
+}
+
+/*章节符 ◇ */
+.mark {
+  text-indent: 0 !important;
+  text-align: center !important;
+  margin: 1.5em 0 1.25em 0;
+}
+
+/* 活动报告 */
+.magazine {
+  text-indent: 0 !important;
+  text-align: center !important;
+  font-family: 'Shangtu';
+  font-weight: normal;
+  line-height: 1.5;
+  font-size: 1.1em;
+  margin: 0 0 0.7em 0;
+}
+
+.magazine .raw {
+  font-family: initial;
+  font-size: 0.65em;
+  opacity: 0.8;
+  text-indent: 0 !important;
+}
+
+/* 注释 */
+.footnote {
+  height: 1.2em;
+  width: auto;
+  border: 0;
+}
+
+.duokan-footnote {
+  height: 1.2em !important;
+  width: auto;
+  border: 0;
+}
+
+.duokan-footnote-item {
+  text-indent: 0em;
+  opacity: 0.8;
+  font-size: 0.9em;
+  text-align: left;
+}
+
+sup {
+  font-size: 0.75em;
+  line-height: 1.2;
+  vertical-align: super !important;
+}
+
+li.duokan-footnote-item a {
+  color: #000;
+  text-decoration: none;
+}
+
+/* 着重符号 */
+.emph {
+  -webkit-text-emphasis-style: filled dot;
+  text-emphasis-style: filled dot;
+  -webkit-text-emphasis-position: under right;
+  text-emphasis-position: under right;
+}

@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="e3f1ad93-283c-4ee8-9e53-00b7b9b14ca0" name="dtb:uid"/>
+    <meta content="3" name="dtb:depth"/>
+    <meta content="calibre (4.3.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>理想国译丛046 风雨横渡：英国、奴隶和美国革命（ 理想国出品）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>扉页</text>
+      </navLabel>
+      <content src="text/part0000.html#0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>版权页</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html#2RHM0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html#3Q280-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>图片列表</text>
+      </navLabel>
+      <content src="text/part0007.html#6LJU0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>主要人物</text>
+      </navLabel>
+      <content src="text/part0008.html#7K4G0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="6">
+      <navLabel>
+        <text>“英国·自由”的希望</text>
+      </navLabel>
+      <content src="text/part0009.html#8IL20-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>第一部分 格里尼</text>
+      </navLabel>
+      <content src="text/part0010.html#9H5K0-e4621c846225482f826600ad1cc8f534"/>
+      <navPoint class="chapter" id="num_9" playOrder="8">
+        <navLabel>
+          <text>第一章</text>
+        </navLabel>
+        <content src="text/part0011.html#AFM60-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_10" playOrder="9">
+        <navLabel>
+          <text>第二章</text>
+        </navLabel>
+        <content src="text/part0012.html#BE6O0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_11" playOrder="10">
+        <navLabel>
+          <text>第三章</text>
+        </navLabel>
+        <content src="text/part0013.html#CCNA0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_12" playOrder="11">
+        <navLabel>
+          <text>第四章</text>
+        </navLabel>
+        <content src="text/part0014.html#DB7S0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_13" playOrder="12">
+        <navLabel>
+          <text>第五章</text>
+        </navLabel>
+        <content src="text/part0015.html#E9OE0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_14" playOrder="13">
+        <navLabel>
+          <text>第六章</text>
+        </navLabel>
+        <content src="text/part0016.html#F8900-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_15" playOrder="14">
+        <navLabel>
+          <text>第七章</text>
+        </navLabel>
+        <content src="text/part0017.html#G6PI0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_16" playOrder="15">
+        <navLabel>
+          <text>第八章</text>
+        </navLabel>
+        <content src="text/part0018.html#H5A40-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="16">
+      <navLabel>
+        <text>第二部分 约翰</text>
+      </navLabel>
+      <content src="text/part0019.html#I3QM0-e4621c846225482f826600ad1cc8f534"/>
+      <navPoint class="chapter" id="num_18" playOrder="17">
+        <navLabel>
+          <text>第九章</text>
+        </navLabel>
+        <content src="text/part0020.html#J2B80-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_19" playOrder="18">
+        <navLabel>
+          <text>第十章</text>
+        </navLabel>
+        <content src="text/part0021.html#K0RQ0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_20" playOrder="19">
+        <navLabel>
+          <text>第十一章</text>
+        </navLabel>
+        <content src="text/part0022.html#KVCC0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_21" playOrder="20">
+        <navLabel>
+          <text>第十二章</text>
+        </navLabel>
+        <content src="text/part0023.html#LTSU0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_22" playOrder="21">
+        <navLabel>
+          <text>结束，开始</text>
+        </navLabel>
+        <content src="text/part0024.html#MSDG0-e4621c846225482f826600ad1cc8f534"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_23" playOrder="22">
+      <navLabel>
+        <text>大事年表</text>
+      </navLabel>
+      <content src="text/part0025.html#NQU20-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_24" playOrder="23">
+      <navLabel>
+        <text>注释与参考文献</text>
+      </navLabel>
+      <content src="text/part0026.html#OPEK0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_25" playOrder="24">
+      <navLabel>
+        <text>延伸阅读</text>
+      </navLabel>
+      <content src="text/part0027.html#PNV60-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_26" playOrder="25">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0028.html#QMFO0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_27" playOrder="26">
+      <navLabel>
+        <text>理想国译丛</text>
+      </navLabel>
+      <content src="text/part0029.html#RL0A0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_28" playOrder="27">
+      <navLabel>
+        <text>理想国·imaginist</text>
+      </navLabel>
+      <content src="text/part0031.html#TI1E0-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_29" playOrder="28">
+      <navLabel>
+        <text>封底</text>
+      </navLabel>
+      <content src="text/part0032.html#UGI00-e4621c846225482f826600ad1cc8f534"/>
+    </navPoint>
+  </navMap>
+</ncx>

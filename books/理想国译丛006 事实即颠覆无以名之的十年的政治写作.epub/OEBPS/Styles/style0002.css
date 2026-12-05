@@ -1,0 +1,167 @@
+.block {
+    display: block;
+    font-size: 1em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em 2em
+    }
+.blockkc {
+    display: block;
+    font-size: 1em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0% 1em 2em
+    }
+.blockkr {
+    display: block;
+    font-size: 1em;
+    text-align: right;
+    text-indent: 2em;
+    margin: 0.5em 0 1em 2em
+    }
+.calibre {
+    display: block;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    display: block;
+    font-size: 1em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }
+.calibre2 {
+    display: block
+    }
+.calibre3 {
+    display: block;
+    line-height: 1.2
+    }
+.calibre4 {
+    font-weight: bold
+    }
+.calibre5 {
+    display: block;
+    font-size: 1.83333em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2em 0 2em 0%
+    }
+.calibre6 {
+    display: block;
+    font-size: 1.125em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2em 0 2em 0%
+    }
+.calibre7 {
+    font-style: italic
+    }
+.calibre8 {
+    display: block;
+    list-style-type: disc;
+    margin: 1em 0
+    }
+.calibre9 {
+    display: list-item
+    }
+.calibre10 {
+    display: block;
+    list-style-type: circle;
+    margin: 0
+    }
+.calibre11 {
+    display: block;
+    font-size: 1.41667em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: left;
+    margin: 2em 0 2em 0%
+    }
+.calibre12 {
+    font-size: 0.75em;
+    line-height: normal;
+    vertical-align: super
+    }
+.calibre13 {
+    color: gray;
+    display: block;
+    height: 2px;
+    margin: 0.5em auto;
+    border: currentColor inset 1px
+    }
+.calibre14 {
+    line-height: 1.2
+    }
+.calibre15 {
+    font-size: 0.79412em;
+    line-height: normal;
+    vertical-align: super
+    }
+.center {
+    display: block;
+    font-size: 1em;
+    text-align: center;
+    text-indent: 0;
+    margin: 0.5em 0% 1em
+    }
+.fontsize {
+    font-size: 0.75em
+    }
+.fontsize1 {
+    font-size: 0.70588em
+    }
+.fontsize2 {
+    font-size: 0.77273em;
+    line-height: 1.2
+    }
+.front {
+    display: block;
+    font-size: 1.41667em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+    margin: 2em 0 1em 0%
+    }
+.front1 {
+    display: block;
+    font-size: 1.41667em;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: left;
+    text-indent: 0;
+    margin: 2em 0% 1em 2em
+    }
+.imz {
+    height: 96%;
+    text-align: center;
+    width: auto
+    }
+.inline {
+    height: 1em;
+    vertical-align: top;
+    width: auto
+    }
+.left {
+    display: block;
+    font-size: 1em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0% 1em 2em
+    }
+.note {
+    display: block;
+    font-size: 0.58333em;
+    text-indent: 2em;
+    margin: 0.5em 0 1em
+    }
+.right {
+    display: block;
+    font-size: 1em;
+    text-align: right;
+    text-indent: 2em;
+    margin: 0.5em 0 1em 0%
+    }

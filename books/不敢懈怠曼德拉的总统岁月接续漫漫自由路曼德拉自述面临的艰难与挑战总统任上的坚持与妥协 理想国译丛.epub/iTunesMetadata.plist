@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>8155136</integer>
+	<key>BKDisplayName</key>
+	<string>不敢懈怠-[南非]纳尔逊·曼德拉</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586837</integer>
+	<key>artistName</key>
+	<string>纳尔逊·曼德拉</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>ED7671B1B70FB4EE26D4A2A15A3D21C7</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>9F95A24E03554139441419FEFBE6E51F</string>
+		<key>publisher-unique-id</key>
+		<string>9b606a94-2912-4e70-940c-8c98ea8e8e88</string>
+		<key>unique-id</key>
+		<integer>7502673798395151326</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>不敢懈怠：曼德拉的总统岁月(接续《漫漫自由路》，曼德拉自述面临的艰难与挑战，总统任上的坚持与妥协) (理想国译丛)</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:17Z</date>
+</dict>
+</plist>

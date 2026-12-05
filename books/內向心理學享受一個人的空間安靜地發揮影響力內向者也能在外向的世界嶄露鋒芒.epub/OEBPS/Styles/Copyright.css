@@ -1,0 +1,37 @@
+p {
+  font-size: 0.8em;
+  line-height: 1.4em;
+}
+.book-title-number {
+  display: block;
+  font-size: 1em;
+  font-weight: 800;
+  padding-bottom: 0.75em;
+}
+.book-title-main {
+  display: block;
+  font-size: 1.4em;
+  margin-bottom: 0;
+  padding-bottom: 0.5em;
+}
+.book-title-deputy {
+  display: block;
+  font-size: 1.1em;
+  padding-bottom: 0.5em;
+}
+.book-title-original {
+  display: block;
+  font-size: 1em;
+  margin-bottom: 1.75em;
+  padding-bottom: 0.5em;
+}
+.main {
+  margin: auto 2em;
+}
+hr {
+  border-top: 1px solid #8e8e8e;
+  border-bottom: 0px;
+  border-right: 0px;
+  border-left: 0px;
+  height: 0;
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[南非]纳尔逊·曼德拉(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>69C9FE3FE219B38E7914258CB0A8B2A4</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00421.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8F2C2D835F16271244EF0E53E4200E74</string>
+		<key>publisher-unique-id</key>
+		<string>3681506484</string>
+		<key>unique-id</key>
+		<integer>1450191630258844396</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛002 · 漫漫自由路：曼德拉自传</string>
+	<key>playlistName</key>
+	<string>理想国译丛002 · 漫漫自由路：曼德拉自传</string>
+	<key>releaseDate</key>
+	<string>2013-06-30T16:00:00+00:00</string>
+</dict>
+</plist>

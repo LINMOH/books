@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+  <metadata xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:opf="http://www.idpf.org/2007/opf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <dc:date>0101-01-01T00:00:00+00:00</dc:date>
+    <dc:identifier id="uuid_id" opf:scheme="uuid">69c95f61-7e98-4a8d-9ecb-ad92e2e54a88</dc:identifier>
+    <dc:identifier opf:scheme="calibre">69c95f61-7e98-4a8d-9ecb-ad92e2e54a88</dc:identifier>
+    <dc:language>en</dc:language>
+    <dc:contributor opf:role="bkp">calibre (2.53.0) [http://calibre-ebook.com]</dc:contributor>
+    <dc:title>re从零开始的异世界生活 09</dc:title>
+    <meta content="2017-05-17T07:47:17.575000+00:00" name="calibre:timestamp" />
+    <dc:creator opf:file-as="長月 達平" opf:role="aut">長月 達平</dc:creator>
+    <meta content="re从零开始的异世界生活 09" name="calibre:title_sort" />
+    <meta name="cover" content="cover" />
+    <meta content="0.8.5" name="Sigil version" />
+    <dc:date opf:event="modification">2017-05-17</dc:date>
+  </metadata>
+  <manifest>
+    <item href="Images/cover.jpeg" id="cover" media-type="image/jpeg" />
+    <item href="Images/image10.png" id="id4" media-type="image/png" />
+    <item href="Images/image11.png" id="id5" media-type="image/png" />
+    <item href="Images/image12.png" id="id6" media-type="image/png" />
+    <item href="Images/image13.png" id="id7" media-type="image/png" />
+    <item href="Images/image14.png" id="id8" media-type="image/png" />
+    <item href="Images/image15.png" id="id9" media-type="image/png" />
+    <item href="Images/image16.png" id="id10" media-type="image/png" />
+    <item href="Images/image17.png" id="id11" media-type="image/png" />
+    <item href="Images/image18.png" id="id12" media-type="image/png" />
+    <item href="Images/image2.jpeg" id="id13" media-type="image/jpeg" />
+    <item href="Images/image3.jpeg" id="id14" media-type="image/jpeg" />
+    <item href="Images/image4.jpeg" id="id15" media-type="image/jpeg" />
+    <item href="Images/image5.jpeg" id="id16" media-type="image/jpeg" />
+    <item href="Images/image6.png" id="id17" media-type="image/png" />
+    <item href="Images/image7.png" id="id18" media-type="image/png" />
+    <item href="Images/image8.png" id="id19" media-type="image/png" />
+    <item href="Images/image9.png" id="id20" media-type="image/png" />
+    <item href="Text/index_split_000.html" id="id219" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_001.html" id="id218" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_002.html" id="id217" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_003.html" id="id216" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_004.html" id="id215" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_005.html" id="id214" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_006.html" id="id213" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_007.html" id="id212" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_008.html" id="id211" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_009.html" id="id210" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_010.html" id="id29" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_011.html" id="id28" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_012.html" id="id27" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_013.html" id="id26" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_014.html" id="id25" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_015.html" id="id24" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_016.html" id="id23" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_017.html" id="id22" media-type="application/xhtml+xml" />
+    <item href="Text/index_split_018.html" id="id21" media-type="application/xhtml+xml" />
+    <item href="Styles/page_styles.css" id="page_css" media-type="text/css" />
+    <item href="Styles/stylesheet.css" id="css" media-type="text/css" />
+    <item href="Text/titlepage.xhtml" id="titlepage" media-type="application/xhtml+xml" />
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml" />
+    <item href="Text/index_split_019.html" id="index_split_019.html" media-type="application/xhtml+xml" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="titlepage" />
+    <itemref idref="id219" />
+    <itemref idref="index_split_019.html" />
+    <itemref idref="id218" />
+    <itemref idref="id217" />
+    <itemref idref="id216" />
+    <itemref idref="id215" />
+    <itemref idref="id214" />
+    <itemref idref="id213" />
+    <itemref idref="id212" />
+    <itemref idref="id211" />
+    <itemref idref="id210" />
+    <itemref idref="id29" />
+    <itemref idref="id28" />
+    <itemref idref="id27" />
+    <itemref idref="id26" />
+    <itemref idref="id25" />
+    <itemref idref="id24" />
+    <itemref idref="id23" />
+    <itemref idref="id22" />
+    <itemref idref="id21" />
+  </spine>
+  <guide>
+    <reference href="Text/titlepage.xhtml" title="Cover" type="cover" />
+  </guide>
+</package>

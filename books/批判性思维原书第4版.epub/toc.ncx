@@ -1,0 +1,3671 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+   "http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="readest:c3979db0"/>
+    <meta name="dtb:depth" content="4"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+  </head>
+  <docTitle>
+    <text>批判性思维（原书第4版）</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="navPoint-1" playOrder="1">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="OEBPS/chapter2.xhtml"/>
+    </navPoint>
+    <navPoint id="navPoint-2" playOrder="2">
+      <navLabel>
+        <text>作者简介</text>
+      </navLabel>
+      <content src="OEBPS/chapter3.xhtml"/>
+    </navPoint>
+    <navPoint id="navPoint-3" playOrder="3">
+      <navLabel>
+        <text>译者序</text>
+      </navLabel>
+      <content src="OEBPS/chapter4.xhtml"/>
+    </navPoint>
+    <navPoint id="navPoint-4" playOrder="4">
+      <navLabel>
+        <text>前言</text>
+      </navLabel>
+      <content src="OEBPS/chapter5.xhtml"/>
+      <navPoint id="navPoint-5" playOrder="5">
+        <navLabel>
+          <text>第4版的新内容</text>
+        </navLabel>
+        <content src="OEBPS/chapter5.xhtml#sigil_toc_id_1"/>
+      </navPoint>
+      <navPoint id="navPoint-6" playOrder="6">
+        <navLabel>
+          <text>献词</text>
+        </navLabel>
+        <content src="OEBPS/chapter5.xhtml#sigil_toc_id_2"/>
+      </navPoint>
+      <navPoint id="navPoint-7" playOrder="7">
+        <navLabel>
+          <text>感谢</text>
+        </navLabel>
+        <content src="OEBPS/chapter5.xhtml#sigil_toc_id_3"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-8" playOrder="8">
+      <navLabel>
+        <text>绪论</text>
+      </navLabel>
+      <content src="OEBPS/chapter6.xhtml"/>
+      <navPoint id="navPoint-9" playOrder="9">
+        <navLabel>
+          <text>批判性思维初始定义</text>
+        </navLabel>
+        <content src="OEBPS/chapter7.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-10" playOrder="10">
+        <navLabel>
+          <text>批判性思维的扩展概念</text>
+        </navLabel>
+        <content src="OEBPS/chapter8.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-11" playOrder="11">
+        <navLabel>
+          <text>作为一个思考者，你的技能如何</text>
+        </navLabel>
+        <content src="OEBPS/chapter9.xhtml"/>
+        <navPoint id="navPoint-12" playOrder="12">
+          <navLabel>
+            <text>0.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter9.xhtml#sigil_toc_id_4"/>
+        </navPoint>
+        <navPoint id="navPoint-13" playOrder="13">
+          <navLabel>
+            <text>0.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter9.xhtml#sigil_toc_id_5"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-14" playOrder="14">
+        <navLabel>
+          <text>培养良好的思维需要付出艰苦的努力</text>
+        </navLabel>
+        <content src="OEBPS/chapter10.xhtml"/>
+        <navPoint id="navPoint-15" playOrder="15">
+          <navLabel>
+            <text>0.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter10.xhtml#sigil_toc_id_6"/>
+        </navPoint>
+        <navPoint id="navPoint-16" playOrder="16">
+          <navLabel>
+            <text>0.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter10.xhtml#sigil_toc_id_7"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-17" playOrder="17">
+        <navLabel>
+          <text>批判性思维之根</text>
+        </navLabel>
+        <content src="OEBPS/chapter11.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-18" playOrder="18">
+        <navLabel>
+          <text>成为自己思维的批判者</text>
+        </navLabel>
+        <content src="OEBPS/chapter12.xhtml"/>
+        <navPoint id="navPoint-19" playOrder="19">
+          <navLabel>
+            <text>0.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter12.xhtml#sigil_toc_id_8"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-20" playOrder="20">
+        <navLabel>
+          <text>养成新的思维习惯</text>
+        </navLabel>
+        <content src="OEBPS/chapter13.xhtml"/>
+        <navPoint id="navPoint-21" playOrder="21">
+          <navLabel>
+            <text>0.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter13.xhtml#sigil_toc_id_9"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-22" playOrder="22">
+        <navLabel>
+          <text>培养自己笃信理性和识别事物的能力</text>
+        </navLabel>
+        <content src="OEBPS/chapter14.xhtml"/>
+        <navPoint id="navPoint-23" playOrder="23">
+          <navLabel>
+            <text>0.7 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter14.xhtml#sigil_toc_id_10"/>
+        </navPoint>
+        <navPoint id="navPoint-24" playOrder="24">
+          <navLabel>
+            <text>0.8 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter14.xhtml#sigil_toc_id_11"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-25" playOrder="25">
+        <navLabel>
+          <text>以图表形式综述批判性思维的主要概念</text>
+        </navLabel>
+        <content src="OEBPS/chapter15.xhtml"/>
+        <navPoint id="navPoint-26" playOrder="26">
+          <navLabel>
+            <text>公正的批判性思考者</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_12"/>
+        </navPoint>
+        <navPoint id="navPoint-27" playOrder="27">
+          <navLabel>
+            <text>自私的批判性思考者</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_13"/>
+        </navPoint>
+        <navPoint id="navPoint-28" playOrder="28">
+          <navLabel>
+            <text>天真的思考者</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_14"/>
+        </navPoint>
+        <navPoint id="navPoint-29" playOrder="29">
+          <navLabel>
+            <text>一个行之有效的批判性思维方法</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_15"/>
+        </navPoint>
+        <navPoint id="navPoint-30" playOrder="30">
+          <navLabel>
+            <text>批判性思考者经常将理智的标准应用于推理的要素</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_16"/>
+        </navPoint>
+        <navPoint id="navPoint-31" playOrder="31">
+          <navLabel>
+            <text>将我们的思维拆解成要素，以找出其中的问题，并解决它们</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_17"/>
+        </navPoint>
+        <navPoint id="navPoint-32" playOrder="32">
+          <navLabel>
+            <text>理智的标准帮助你更好地思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_18"/>
+        </navPoint>
+        <navPoint id="navPoint-33" playOrder="33">
+          <navLabel>
+            <text>批判性思考者寻求更好的方法</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_19"/>
+        </navPoint>
+        <navPoint id="navPoint-34" playOrder="34">
+          <navLabel>
+            <text>批判性思考者相信他们心智的力量</text>
+          </navLabel>
+          <content src="OEBPS/chapter15.xhtml#sigil_toc_id_20"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-35" playOrder="35">
+      <navLabel>
+        <text>第1章 成为公正的思考者</text>
+      </navLabel>
+      <content src="OEBPS/chapter16.xhtml"/>
+      <navPoint id="navPoint-36" playOrder="36">
+        <navLabel>
+          <text>弱批判性思维与强批判性思维</text>
+        </navLabel>
+        <content src="OEBPS/chapter17.xhtml"/>
+        <navPoint id="navPoint-37" playOrder="37">
+          <navLabel>
+            <text>1.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter17.xhtml#sigil_toc_id_21"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-38" playOrder="38">
+        <navLabel>
+          <text>公正心需要什么</text>
+        </navLabel>
+        <content src="OEBPS/chapter18.xhtml"/>
+        <navPoint id="navPoint-39" playOrder="39">
+          <navLabel>
+            <text>理智的谦逊：发现自己的无知</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_22"/>
+          <navPoint id="navPoint-40" playOrder="40">
+            <navLabel>
+              <text>1.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_23"/>
+          </navPoint>
+          <navPoint id="navPoint-41" playOrder="41">
+            <navLabel>
+              <text>1.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_24"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-42" playOrder="42">
+          <navLabel>
+            <text>理智的勇气：挑战大众信念和自己的信念</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_25"/>
+          <navPoint id="navPoint-43" playOrder="43">
+            <navLabel>
+              <text>1.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_26"/>
+          </navPoint>
+          <navPoint id="navPoint-44" playOrder="44">
+            <navLabel>
+              <text>1.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_27"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-45" playOrder="45">
+          <navLabel>
+            <text>理智的同理心：学会换位思考看待对立的观点</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_28"/>
+          <navPoint id="navPoint-46" playOrder="46">
+            <navLabel>
+              <text>1.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_29"/>
+          </navPoint>
+          <navPoint id="navPoint-47" playOrder="47">
+            <navLabel>
+              <text>1.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_30"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-48" playOrder="48">
+          <navLabel>
+            <text>理智的正直：用相同的标准要求自己和他人</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_31"/>
+          <navPoint id="navPoint-49" playOrder="49">
+            <navLabel>
+              <text>1.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_32"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-50" playOrder="50">
+          <navLabel>
+            <text>理智的毅力：拒绝轻易放弃，努力克服困难和挫折</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_33"/>
+          <navPoint id="navPoint-51" playOrder="51">
+            <navLabel>
+              <text>1.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_34"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-52" playOrder="52">
+          <navLabel>
+            <text>笃信理性：在求真的过程中信服证据和推理</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_35"/>
+          <navPoint id="navPoint-53" playOrder="53">
+            <navLabel>
+              <text>1.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_36"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-54" playOrder="54">
+          <navLabel>
+            <text>理智的自主：珍视思考的独立性</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_37"/>
+          <navPoint id="navPoint-55" playOrder="55">
+            <navLabel>
+              <text>1.11 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_38"/>
+          </navPoint>
+          <navPoint id="navPoint-56" playOrder="56">
+            <navLabel>
+              <text>1.12 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_39"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-57" playOrder="57">
+          <navLabel>
+            <text>理智诸美德相互依存</text>
+          </navLabel>
+          <content src="OEBPS/chapter18.xhtml#sigil_toc_id_40"/>
+          <navPoint id="navPoint-58" playOrder="58">
+            <navLabel>
+              <text>1.13 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter18.xhtml#sigil_toc_id_41"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-59" playOrder="59">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter19.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-60" playOrder="60">
+      <navLabel>
+        <text>第2章 批判性思维的发展阶段：你处于哪个阶段</text>
+      </navLabel>
+      <content src="OEBPS/chapter20.xhtml"/>
+      <navPoint id="navPoint-61" playOrder="61">
+        <navLabel>
+          <text>第一阶段：非反思型的思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter21.xhtml"/>
+        <navPoint id="navPoint-62" playOrder="62">
+          <navLabel>
+            <text>2.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter21.xhtml#sigil_toc_id_42"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-63" playOrder="63">
+        <navLabel>
+          <text>第二阶段：接受挑战的思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter22.xhtml"/>
+        <navPoint id="navPoint-64" playOrder="64">
+          <navLabel>
+            <text>2.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter22.xhtml#sigil_toc_id_43"/>
+        </navPoint>
+        <navPoint id="navPoint-65" playOrder="65">
+          <navLabel>
+            <text>2.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter22.xhtml#sigil_toc_id_44"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-66" playOrder="66">
+        <navLabel>
+          <text>第三阶段：初级思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter23.xhtml"/>
+        <navPoint id="navPoint-67" playOrder="67">
+          <navLabel>
+            <text>2.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter23.xhtml#sigil_toc_id_45"/>
+        </navPoint>
+        <navPoint id="navPoint-68" playOrder="68">
+          <navLabel>
+            <text>2.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter23.xhtml#sigil_toc_id_46"/>
+        </navPoint>
+        <navPoint id="navPoint-69" playOrder="69">
+          <navLabel>
+            <text>2.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter23.xhtml#sigil_toc_id_47"/>
+        </navPoint>
+        <navPoint id="navPoint-70" playOrder="70">
+          <navLabel>
+            <text>2.7 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter23.xhtml#sigil_toc_id_48"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-71" playOrder="71">
+        <navLabel>
+          <text>第四阶段：实践型思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter24.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-72" playOrder="72">
+        <navLabel>
+          <text>卓越的思维需要训练</text>
+        </navLabel>
+        <content src="OEBPS/chapter25.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-73" playOrder="73">
+        <navLabel>
+          <text>改进思维的可行方法</text>
+        </navLabel>
+        <content src="OEBPS/chapter26.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-74" playOrder="74">
+        <navLabel>
+          <text>设计灵活的改进策略</text>
+        </navLabel>
+        <content src="OEBPS/chapter27.xhtml"/>
+        <navPoint id="navPoint-75" playOrder="75">
+          <navLabel>
+            <text>2.8 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter27.xhtml#sigil_toc_id_49"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-76" playOrder="76">
+      <navLabel>
+        <text>第3章 复杂世界中的自我理解</text>
+      </navLabel>
+      <content src="OEBPS/chapter28.xhtml"/>
+      <navPoint id="navPoint-77" playOrder="77">
+        <navLabel>
+          <text>监控思维和生活中的自我中心主义</text>
+        </navLabel>
+        <content src="OEBPS/chapter29.xhtml"/>
+        <navPoint id="navPoint-78" playOrder="78">
+          <navLabel>
+            <text>3.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter29.xhtml#sigil_toc_id_50"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-79" playOrder="79">
+        <navLabel>
+          <text>葆有公正心</text>
+        </navLabel>
+        <content src="OEBPS/chapter30.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-80" playOrder="80">
+        <navLabel>
+          <text>心智的三个独特功能</text>
+        </navLabel>
+        <content src="OEBPS/chapter31.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-81" playOrder="81">
+        <navLabel>
+          <text>了解你与心智的特殊联系</text>
+        </navLabel>
+        <content src="OEBPS/chapter32.xhtml"/>
+        <navPoint id="navPoint-82" playOrder="82">
+          <navLabel>
+            <text>3.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter32.xhtml#sigil_toc_id_51"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-83" playOrder="83">
+        <navLabel>
+          <text>将所学知识与你的生活和解决问题联系起来</text>
+        </navLabel>
+        <content src="OEBPS/chapter33.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-84" playOrder="84">
+        <navLabel>
+          <text>兼顾理智学习与情绪学习</text>
+        </navLabel>
+        <content src="OEBPS/chapter34.xhtml"/>
+        <navPoint id="navPoint-85" playOrder="85">
+          <navLabel>
+            <text>3.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter34.xhtml#sigil_toc_id_52"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-86" playOrder="86">
+        <navLabel>
+          <text>警惕互联网和其他技术对你生活的渗透和影响</text>
+        </navLabel>
+        <content src="OEBPS/chapter35.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-87" playOrder="87">
+        <navLabel>
+          <text>互联网如何运作</text>
+        </navLabel>
+        <content src="OEBPS/chapter36.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-88" playOrder="88">
+        <navLabel>
+          <text>按照理智的标准评估网站</text>
+        </navLabel>
+        <content src="OEBPS/chapter37.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-89" playOrder="89">
+      <navLabel>
+        <text>第4章 思维的要件</text>
+      </navLabel>
+      <content src="OEBPS/chapter38.xhtml"/>
+      <navPoint id="navPoint-90" playOrder="90">
+        <navLabel>
+          <text>推理在人类生活中无处不在</text>
+        </navLabel>
+        <content src="OEBPS/chapter39.xhtml"/>
+        <navPoint id="navPoint-91" playOrder="91">
+          <navLabel>
+            <text>4.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter39.xhtml#sigil_toc_id_53"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-92" playOrder="92">
+        <navLabel>
+          <text>思维的要素</text>
+        </navLabel>
+        <content src="OEBPS/chapter40.xhtml"/>
+        <navPoint id="navPoint-93" playOrder="93">
+          <navLabel>
+            <text>如何拆解思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter40.xhtml#sigil_toc_id_54"/>
+        </navPoint>
+        <navPoint id="navPoint-94" playOrder="94">
+          <navLabel>
+            <text>生活实例：小杰和小静</text>
+          </navLabel>
+          <content src="OEBPS/chapter40.xhtml#sigil_toc_id_55"/>
+        </navPoint>
+        <navPoint id="navPoint-95" playOrder="95">
+          <navLabel>
+            <text>实例分析</text>
+          </navLabel>
+          <content src="OEBPS/chapter40.xhtml#sigil_toc_id_56"/>
+        </navPoint>
+        <navPoint id="navPoint-96" playOrder="96">
+          <navLabel>
+            <text>思维的要素是如何组合的</text>
+          </navLabel>
+          <content src="OEBPS/chapter40.xhtml#sigil_toc_id_57"/>
+          <navPoint id="navPoint-97" playOrder="97">
+            <navLabel>
+              <text>4.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter40.xhtml#sigil_toc_id_58"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-98" playOrder="98">
+        <navLabel>
+          <text>要素之间的关系</text>
+        </navLabel>
+        <content src="OEBPS/chapter41.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-99" playOrder="99">
+        <navLabel>
+          <text>批判性思考者出于一定的目的而思考</text>
+        </navLabel>
+        <content src="OEBPS/chapter42.xhtml"/>
+        <navPoint id="navPoint-100" playOrder="100">
+          <navLabel>
+            <text>4.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter42.xhtml#sigil_toc_id_59"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-101" playOrder="101">
+        <navLabel>
+          <text>批判性思考者掌握各种概念</text>
+        </navLabel>
+        <content src="OEBPS/chapter43.xhtml"/>
+        <navPoint id="navPoint-102" playOrder="102">
+          <navLabel>
+            <text>4.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter43.xhtml#sigil_toc_id_60"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-103" playOrder="103">
+        <navLabel>
+          <text>批判性思考者评估信息</text>
+        </navLabel>
+        <content src="OEBPS/chapter44.xhtml"/>
+        <navPoint id="navPoint-104" playOrder="104">
+          <navLabel>
+            <text>惰性信息</text>
+          </navLabel>
+          <content src="OEBPS/chapter44.xhtml#sigil_toc_id_61"/>
+          <navPoint id="navPoint-105" playOrder="105">
+            <navLabel>
+              <text>4.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter44.xhtml#sigil_toc_id_62"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-106" playOrder="106">
+          <navLabel>
+            <text>自以为是</text>
+          </navLabel>
+          <content src="OEBPS/chapter44.xhtml#sigil_toc_id_63"/>
+          <navPoint id="navPoint-107" playOrder="107">
+            <navLabel>
+              <text>4.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter44.xhtml#sigil_toc_id_64"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-108" playOrder="108">
+          <navLabel>
+            <text>激活的知识</text>
+          </navLabel>
+          <content src="OEBPS/chapter44.xhtml#sigil_toc_id_65"/>
+          <navPoint id="navPoint-109" playOrder="109">
+            <navLabel>
+              <text>4.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter44.xhtml#sigil_toc_id_66"/>
+          </navPoint>
+          <navPoint id="navPoint-110" playOrder="110">
+            <navLabel>
+              <text>4.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter44.xhtml#sigil_toc_id_67"/>
+          </navPoint>
+          <navPoint id="navPoint-111" playOrder="111">
+            <navLabel>
+              <text>4.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter44.xhtml#sigil_toc_id_68"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-112" playOrder="112">
+        <navLabel>
+          <text>批判性思考者区分推论和假设</text>
+        </navLabel>
+        <content src="OEBPS/chapter45.xhtml"/>
+        <navPoint id="navPoint-113" playOrder="113">
+          <navLabel>
+            <text>4.10 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter45.xhtml#sigil_toc_id_69"/>
+        </navPoint>
+        <navPoint id="navPoint-114" playOrder="114">
+          <navLabel>
+            <text>4.11 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter45.xhtml#sigil_toc_id_70"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-115" playOrder="115">
+        <navLabel>
+          <text>批判性思考者通过蕴含进行思考</text>
+        </navLabel>
+        <content src="OEBPS/chapter46.xhtml"/>
+        <navPoint id="navPoint-116" playOrder="116">
+          <navLabel>
+            <text>4.12 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter46.xhtml#sigil_toc_id_71"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-117" playOrder="117">
+        <navLabel>
+          <text>批判性思考者从不同角度看待问题</text>
+        </navLabel>
+        <content src="OEBPS/chapter47.xhtml"/>
+        <navPoint id="navPoint-118" playOrder="118">
+          <navLabel>
+            <text>4.13 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter47.xhtml#sigil_toc_id_72"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-119" playOrder="119">
+        <navLabel>
+          <text>批判性思考者看问题的角度</text>
+        </navLabel>
+        <content src="OEBPS/chapter48.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-120" playOrder="120">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter49.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-121" playOrder="121">
+      <navLabel>
+        <text>第5章 理智的标准</text>
+      </navLabel>
+      <content src="OEBPS/chapter50.xhtml"/>
+      <navPoint id="navPoint-122" playOrder="122">
+        <navLabel>
+          <text>5.1 独立思考</text>
+        </navLabel>
+        <content src="OEBPS/chapter50.xhtml#sigil_toc_id_73"/>
+      </navPoint>
+      <navPoint id="navPoint-123" playOrder="123">
+        <navLabel>
+          <text>深入理解通用理智的标准</text>
+        </navLabel>
+        <content src="OEBPS/chapter51.xhtml"/>
+        <navPoint id="navPoint-124" playOrder="124">
+          <navLabel>
+            <text>清晰性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_74"/>
+          <navPoint id="navPoint-125" playOrder="125">
+            <navLabel>
+              <text>5.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_75"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-126" playOrder="126">
+          <navLabel>
+            <text>准确性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_76"/>
+          <navPoint id="navPoint-127" playOrder="127">
+            <navLabel>
+              <text>5.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_77"/>
+          </navPoint>
+          <navPoint id="navPoint-128" playOrder="128">
+            <navLabel>
+              <text>5.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_78"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-129" playOrder="129">
+          <navLabel>
+            <text>精确性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_79"/>
+          <navPoint id="navPoint-130" playOrder="130">
+            <navLabel>
+              <text>5.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_80"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-131" playOrder="131">
+          <navLabel>
+            <text>相关性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_81"/>
+          <navPoint id="navPoint-132" playOrder="132">
+            <navLabel>
+              <text>5.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_82"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-133" playOrder="133">
+          <navLabel>
+            <text>深度</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_83"/>
+          <navPoint id="navPoint-134" playOrder="134">
+            <navLabel>
+              <text>5.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_84"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-135" playOrder="135">
+          <navLabel>
+            <text>广度</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_85"/>
+          <navPoint id="navPoint-136" playOrder="136">
+            <navLabel>
+              <text>5.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_86"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-137" playOrder="137">
+          <navLabel>
+            <text>逻辑性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_87"/>
+          <navPoint id="navPoint-138" playOrder="138">
+            <navLabel>
+              <text>5.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_88"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-139" playOrder="139">
+          <navLabel>
+            <text>重要性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_89"/>
+          <navPoint id="navPoint-140" playOrder="140">
+            <navLabel>
+              <text>5.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_90"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-141" playOrder="141">
+          <navLabel>
+            <text>公正性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_91"/>
+          <navPoint id="navPoint-142" playOrder="142">
+            <navLabel>
+              <text>5.11 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_92"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-143" playOrder="143">
+          <navLabel>
+            <text>充分性</text>
+          </navLabel>
+          <content src="OEBPS/chapter51.xhtml#sigil_toc_id_93"/>
+          <navPoint id="navPoint-144" playOrder="144">
+            <navLabel>
+              <text>5.12 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_94"/>
+          </navPoint>
+          <navPoint id="navPoint-145" playOrder="145">
+            <navLabel>
+              <text>5.13 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter51.xhtml#sigil_toc_id_95"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-146" playOrder="146">
+        <navLabel>
+          <text>将思维的要素和理智的标准结合</text>
+        </navLabel>
+        <content src="OEBPS/chapter52.xhtml"/>
+        <navPoint id="navPoint-147" playOrder="147">
+          <navLabel>
+            <text>目的、目标或者意图</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_96"/>
+          <navPoint id="navPoint-148" playOrder="148">
+            <navLabel>
+              <text>5.14 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_97"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-149" playOrder="149">
+          <navLabel>
+            <text>需要解决的重要问题</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_98"/>
+          <navPoint id="navPoint-150" playOrder="150">
+            <navLabel>
+              <text>5.15 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_99"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-151" playOrder="151">
+          <navLabel>
+            <text>看问题的角度或推理框架</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_100"/>
+          <navPoint id="navPoint-152" playOrder="152">
+            <navLabel>
+              <text>5.16 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_101"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-153" playOrder="153">
+          <navLabel>
+            <text>信息、数据、经验</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_102"/>
+          <navPoint id="navPoint-154" playOrder="154">
+            <navLabel>
+              <text>5.17 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_103"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-155" playOrder="155">
+          <navLabel>
+            <text>概念、理论、观念</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_104"/>
+          <navPoint id="navPoint-156" playOrder="156">
+            <navLabel>
+              <text>5.18 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_105"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-157" playOrder="157">
+          <navLabel>
+            <text>假设</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_106"/>
+          <navPoint id="navPoint-158" playOrder="158">
+            <navLabel>
+              <text>5.19 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_107"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-159" playOrder="159">
+          <navLabel>
+            <text>蕴含和后果</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_108"/>
+          <navPoint id="navPoint-160" playOrder="160">
+            <navLabel>
+              <text>5.20 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_109"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-161" playOrder="161">
+          <navLabel>
+            <text>推论</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_110"/>
+          <navPoint id="navPoint-162" playOrder="162">
+            <navLabel>
+              <text>5.21 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_111"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-163" playOrder="163">
+          <navLabel>
+            <text>使用理智的标准的简要指南</text>
+          </navLabel>
+          <content src="OEBPS/chapter52.xhtml#sigil_toc_id_112"/>
+          <navPoint id="navPoint-164" playOrder="164">
+            <navLabel>
+              <text>5.22 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter52.xhtml#sigil_toc_id_113"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-165" playOrder="165">
+      <navLabel>
+        <text>第6章 提出能培养良好思维的问题</text>
+      </navLabel>
+      <content src="OEBPS/chapter53.xhtml"/>
+      <navPoint id="navPoint-166" playOrder="166">
+        <navLabel>
+          <text>思维中提问的重要性</text>
+        </navLabel>
+        <content src="OEBPS/chapter54.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-167" playOrder="167">
+        <navLabel>
+          <text>质疑你的问题</text>
+        </navLabel>
+        <content src="OEBPS/chapter55.xhtml"/>
+        <navPoint id="navPoint-168" playOrder="168">
+          <navLabel>
+            <text>6.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter55.xhtml#sigil_toc_id_114"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-169" playOrder="169">
+        <navLabel>
+          <text>呆板的问题反映惰性的思考</text>
+        </navLabel>
+        <content src="OEBPS/chapter56.xhtml"/>
+        <navPoint id="navPoint-170" playOrder="170">
+          <navLabel>
+            <text>6.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter56.xhtml#sigil_toc_id_115"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-171" playOrder="171">
+        <navLabel>
+          <text>三种问题类型</text>
+        </navLabel>
+        <content src="OEBPS/chapter57.xhtml"/>
+        <navPoint id="navPoint-172" playOrder="172">
+          <navLabel>
+            <text>6.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter57.xhtml#sigil_toc_id_116"/>
+        </navPoint>
+        <navPoint id="navPoint-173" playOrder="173">
+          <navLabel>
+            <text>6.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter57.xhtml#sigil_toc_id_117"/>
+        </navPoint>
+        <navPoint id="navPoint-174" playOrder="174">
+          <navLabel>
+            <text>6.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter57.xhtml#sigil_toc_id_118"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-175" playOrder="175">
+        <navLabel>
+          <text>成为苏格拉底式诘问者</text>
+        </navLabel>
+        <content src="OEBPS/chapter58.xhtml"/>
+        <navPoint id="navPoint-176" playOrder="176">
+          <navLabel>
+            <text>6.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter58.xhtml#sigil_toc_id_119"/>
+        </navPoint>
+        <navPoint id="navPoint-177" playOrder="177">
+          <navLabel>
+            <text>将你的思维集中在被问到的问题上</text>
+          </navLabel>
+          <content src="OEBPS/chapter58.xhtml#sigil_toc_id_120"/>
+        </navPoint>
+        <navPoint id="navPoint-178" playOrder="178">
+          <navLabel>
+            <text>将你的问题集中在理智的标准上</text>
+          </navLabel>
+          <content src="OEBPS/chapter58.xhtml#sigil_toc_id_121"/>
+          <navPoint id="navPoint-179" playOrder="179">
+            <navLabel>
+              <text>6.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter58.xhtml#sigil_toc_id_122"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-180" playOrder="180">
+          <navLabel>
+            <text>将你的问题集中在思维的要素上</text>
+          </navLabel>
+          <content src="OEBPS/chapter58.xhtml#sigil_toc_id_123"/>
+          <navPoint id="navPoint-181" playOrder="181">
+            <navLabel>
+              <text>6.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter58.xhtml#sigil_toc_id_124"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-182" playOrder="182">
+          <navLabel>
+            <text>将你的问题集中在优先次序上</text>
+          </navLabel>
+          <content src="OEBPS/chapter58.xhtml#sigil_toc_id_125"/>
+          <navPoint id="navPoint-183" playOrder="183">
+            <navLabel>
+              <text>6.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter58.xhtml#sigil_toc_id_126"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-184" playOrder="184">
+          <navLabel>
+            <text>将你的问题集中在思想领域上</text>
+          </navLabel>
+          <content src="OEBPS/chapter58.xhtml#sigil_toc_id_127"/>
+          <navPoint id="navPoint-185" playOrder="185">
+            <navLabel>
+              <text>6.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter58.xhtml#sigil_toc_id_128"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-186" playOrder="186">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter59.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-187" playOrder="187">
+      <navLabel>
+        <text>第7章 掌握思考，掌握内容</text>
+      </navLabel>
+      <content src="OEBPS/chapter60.xhtml"/>
+      <navPoint id="navPoint-188" playOrder="188">
+        <navLabel>
+          <text>超越肤浅的记忆，迈向深度学习</text>
+        </navLabel>
+        <content src="OEBPS/chapter61.xhtml"/>
+        <navPoint id="navPoint-189" playOrder="189">
+          <navLabel>
+            <text>7.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter61.xhtml#sigil_toc_id_129"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-190" playOrder="190">
+        <navLabel>
+          <text>内容与思维的关系</text>
+        </navLabel>
+        <content src="OEBPS/chapter62.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-191" playOrder="191">
+        <navLabel>
+          <text>通过思考理解内容，通过内容进行思考</text>
+        </navLabel>
+        <content src="OEBPS/chapter63.xhtml"/>
+        <navPoint id="navPoint-192" playOrder="192">
+          <navLabel>
+            <text>7.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter63.xhtml#sigil_toc_id_130"/>
+        </navPoint>
+        <navPoint id="navPoint-193" playOrder="193">
+          <navLabel>
+            <text>学习任何内容都涉及在内容内进行思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter63.xhtml#sigil_toc_id_131"/>
+        </navPoint>
+        <navPoint id="navPoint-194" playOrder="194">
+          <navLabel>
+            <text>所有内容都是由概念组成的</text>
+          </navLabel>
+          <content src="OEBPS/chapter63.xhtml#sigil_toc_id_132"/>
+          <navPoint id="navPoint-195" playOrder="195">
+            <navLabel>
+              <text>7.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter63.xhtml#sigil_toc_id_133"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-196" playOrder="196">
+          <navLabel>
+            <text>所有内容在逻辑上都是相互依赖的</text>
+          </navLabel>
+          <content src="OEBPS/chapter63.xhtml#sigil_toc_id_134"/>
+          <navPoint id="navPoint-197" playOrder="197">
+            <navLabel>
+              <text>7.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter63.xhtml#sigil_toc_id_135"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-198" playOrder="198">
+        <navLabel>
+          <text>用相关思维的知识来思考你的课程</text>
+        </navLabel>
+        <content src="OEBPS/chapter64.xhtml"/>
+        <navPoint id="navPoint-199" playOrder="199">
+          <navLabel>
+            <text>7.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter64.xhtml#sigil_toc_id_136"/>
+        </navPoint>
+        <navPoint id="navPoint-200" playOrder="200">
+          <navLabel>
+            <text>一个提醒：没有人可以替你思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter64.xhtml#sigil_toc_id_137"/>
+          <navPoint id="navPoint-201" playOrder="201">
+            <navLabel>
+              <text>7.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter64.xhtml#sigil_toc_id_138"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-202" playOrder="202">
+      <navLabel>
+        <text>第8章 揭晓善思者的学习之道</text>
+      </navLabel>
+      <content src="OEBPS/chapter65.xhtml"/>
+      <navPoint id="navPoint-203" playOrder="203">
+        <navLabel>
+          <text>增强学习效果的20个观念</text>
+        </navLabel>
+        <content src="OEBPS/chapter66.xhtml"/>
+        <navPoint id="navPoint-204" playOrder="204">
+          <navLabel>
+            <text>8.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter66.xhtml#sigil_toc_id_139"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-205" playOrder="205">
+        <navLabel>
+          <text>典型大学课程的逻辑</text>
+        </navLabel>
+        <content src="OEBPS/chapter67.xhtml"/>
+        <navPoint id="navPoint-206" playOrder="206">
+          <navLabel>
+            <text>8.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter67.xhtml#sigil_toc_id_140"/>
+        </navPoint>
+        <navPoint id="navPoint-207" playOrder="207">
+          <navLabel>
+            <text>成为熟练的思考者</text>
+          </navLabel>
+          <content src="OEBPS/chapter67.xhtml#sigil_toc_id_141"/>
+          <navPoint id="navPoint-208" playOrder="208">
+            <navLabel>
+              <text>8.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter67.xhtml#sigil_toc_id_142"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-209" playOrder="209">
+          <navLabel>
+            <text>典型的大学课程设计和典型的大学生</text>
+          </navLabel>
+          <content src="OEBPS/chapter67.xhtml#sigil_toc_id_143"/>
+          <navPoint id="navPoint-210" playOrder="210">
+            <navLabel>
+              <text>8.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter67.xhtml#sigil_toc_id_144"/>
+          </navPoint>
+          <navPoint id="navPoint-211" playOrder="211">
+            <navLabel>
+              <text>8.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter67.xhtml#sigil_toc_id_145"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-212" playOrder="212">
+        <navLabel>
+          <text>明确课程的基本概念</text>
+        </navLabel>
+        <content src="OEBPS/chapter68.xhtml"/>
+        <navPoint id="navPoint-213" playOrder="213">
+          <navLabel>
+            <text>8.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter68.xhtml#sigil_toc_id_146"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-214" playOrder="214">
+        <navLabel>
+          <text>厘清课程或者学科所必需的思维形式</text>
+        </navLabel>
+        <content src="OEBPS/chapter69.xhtml"/>
+        <navPoint id="navPoint-215" playOrder="215">
+          <navLabel>
+            <text>8.7 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter69.xhtml#sigil_toc_id_147"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-216" playOrder="216">
+        <navLabel>
+          <text>在学科逻辑中思考</text>
+        </navLabel>
+        <content src="OEBPS/chapter70.xhtml"/>
+        <navPoint id="navPoint-217" playOrder="217">
+          <navLabel>
+            <text>8.8 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter70.xhtml#sigil_toc_id_148"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-218" playOrder="218">
+        <navLabel>
+          <text>六大学科的逻辑</text>
+        </navLabel>
+        <content src="OEBPS/chapter71.xhtml"/>
+        <navPoint id="navPoint-219" playOrder="219">
+          <navLabel>
+            <text>生物学逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter71.xhtml#sigil_toc_id_149"/>
+        </navPoint>
+        <navPoint id="navPoint-220" playOrder="220">
+          <navLabel>
+            <text>生态学逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter71.xhtml#sigil_toc_id_150"/>
+        </navPoint>
+        <navPoint id="navPoint-221" playOrder="221">
+          <navLabel>
+            <text>航空航天工程学逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter71.xhtml#sigil_toc_id_151"/>
+        </navPoint>
+        <navPoint id="navPoint-222" playOrder="222">
+          <navLabel>
+            <text>电气工程学逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter71.xhtml#sigil_toc_id_152"/>
+        </navPoint>
+        <navPoint id="navPoint-223" playOrder="223">
+          <navLabel>
+            <text>历史学逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter71.xhtml#sigil_toc_id_153"/>
+        </navPoint>
+        <navPoint id="navPoint-224" playOrder="224">
+          <navLabel>
+            <text>生物化学逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter71.xhtml#sigil_toc_id_154"/>
+          <navPoint id="navPoint-225" playOrder="225">
+            <navLabel>
+              <text>8.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter71.xhtml#sigil_toc_id_155"/>
+          </navPoint>
+          <navPoint id="navPoint-226" playOrder="226">
+            <navLabel>
+              <text>8.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter71.xhtml#sigil_toc_id_156"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-227" playOrder="227">
+        <navLabel>
+          <text>让课程设计为你所用</text>
+        </navLabel>
+        <content src="OEBPS/chapter72.xhtml"/>
+        <navPoint id="navPoint-228" playOrder="228">
+          <navLabel>
+            <text>样本课程：美国历史（1600—1800年）</text>
+          </navLabel>
+          <content src="OEBPS/chapter72.xhtml#sigil_toc_id_157"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-229" playOrder="229">
+        <navLabel>
+          <text>听、说、读、写、思</text>
+        </navLabel>
+        <content src="OEBPS/chapter73.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-230" playOrder="230">
+        <navLabel>
+          <text>厘清文章或者论文的逻辑</text>
+        </navLabel>
+        <content src="OEBPS/chapter74.xhtml"/>
+        <navPoint id="navPoint-231" playOrder="231">
+          <navLabel>
+            <text>8.11 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter74.xhtml#sigil_toc_id_158"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-232" playOrder="232">
+        <navLabel>
+          <text>厘清教材的逻辑</text>
+        </navLabel>
+        <content src="OEBPS/chapter75.xhtml"/>
+        <navPoint id="navPoint-233" playOrder="233">
+          <navLabel>
+            <text>8.12 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter75.xhtml#sigil_toc_id_159"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-234" playOrder="234">
+        <navLabel>
+          <text>评估作者推理能力的标准</text>
+        </navLabel>
+        <content src="OEBPS/chapter76.xhtml"/>
+        <navPoint id="navPoint-235" playOrder="235">
+          <navLabel>
+            <text>每节课、每个学科都要重复测试</text>
+          </navLabel>
+          <content src="OEBPS/chapter76.xhtml#sigil_toc_id_160"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-236" playOrder="236">
+      <navLabel>
+        <text>第9章 重新评估自己的思考和学习水平</text>
+      </navLabel>
+      <content src="OEBPS/chapter77.xhtml"/>
+      <navPoint id="navPoint-237" playOrder="237">
+        <navLabel>
+          <text>制定自我评估策略</text>
+        </navLabel>
+        <content src="OEBPS/chapter78.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-238" playOrder="238">
+        <navLabel>
+          <text>使用标准评估你的表现</text>
+        </navLabel>
+        <content src="OEBPS/chapter79.xhtml"/>
+        <navPoint id="navPoint-239" playOrder="239">
+          <navLabel>
+            <text>典范学生（A级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter79.xhtml#sigil_toc_id_161"/>
+        </navPoint>
+        <navPoint id="navPoint-240" playOrder="240">
+          <navLabel>
+            <text>学业优异的学生（B级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter79.xhtml#sigil_toc_id_162"/>
+        </navPoint>
+        <navPoint id="navPoint-241" playOrder="241">
+          <navLabel>
+            <text>学业中等的学生（C级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter79.xhtml#sigil_toc_id_163"/>
+        </navPoint>
+        <navPoint id="navPoint-242" playOrder="242">
+          <navLabel>
+            <text>学业不佳的学生（D级或F级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter79.xhtml#sigil_toc_id_164"/>
+          <navPoint id="navPoint-243" playOrder="243">
+            <navLabel>
+              <text>9.1 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter79.xhtml#sigil_toc_id_165"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-244" playOrder="244">
+        <navLabel>
+          <text>设计一个框架来评估你的学科表现</text>
+        </navLabel>
+        <content src="OEBPS/chapter80.xhtml"/>
+        <navPoint id="navPoint-245" playOrder="245">
+          <navLabel>
+            <text>心理学典范学生的思维（A级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter80.xhtml#sigil_toc_id_166"/>
+        </navPoint>
+        <navPoint id="navPoint-246" playOrder="246">
+          <navLabel>
+            <text>心理学优异学生的思维（B级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter80.xhtml#sigil_toc_id_167"/>
+        </navPoint>
+        <navPoint id="navPoint-247" playOrder="247">
+          <navLabel>
+            <text>心理学中等学生的思维（C级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter80.xhtml#sigil_toc_id_168"/>
+        </navPoint>
+        <navPoint id="navPoint-248" playOrder="248">
+          <navLabel>
+            <text>心理学差等学生的思维（D级或F级）</text>
+          </navLabel>
+          <content src="OEBPS/chapter80.xhtml#sigil_toc_id_169"/>
+          <navPoint id="navPoint-249" playOrder="249">
+            <navLabel>
+              <text>9.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter80.xhtml#sigil_toc_id_170"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-250" playOrder="250">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter81.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-251" playOrder="251">
+      <navLabel>
+        <text>第10章 决策与解决问题</text>
+      </navLabel>
+      <content src="OEBPS/chapter82.xhtml"/>
+      <navPoint id="navPoint-252" playOrder="252">
+        <navLabel>
+          <text>决策</text>
+        </navLabel>
+        <content src="OEBPS/chapter83.xhtml"/>
+        <navPoint id="navPoint-253" playOrder="253">
+          <navLabel>
+            <text>评价决策的模式</text>
+          </navLabel>
+          <content src="OEBPS/chapter83.xhtml#sigil_toc_id_171"/>
+        </navPoint>
+        <navPoint id="navPoint-254" playOrder="254">
+          <navLabel>
+            <text>“重大”决策</text>
+          </navLabel>
+          <content src="OEBPS/chapter83.xhtml#sigil_toc_id_172"/>
+        </navPoint>
+        <navPoint id="navPoint-255" playOrder="255">
+          <navLabel>
+            <text>决策的逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter83.xhtml#sigil_toc_id_173"/>
+          <navPoint id="navPoint-256" playOrder="256">
+            <navLabel>
+              <text>10.1 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter83.xhtml#sigil_toc_id_174"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-257" playOrder="257">
+          <navLabel>
+            <text>决策的维度</text>
+          </navLabel>
+          <content src="OEBPS/chapter83.xhtml#sigil_toc_id_175"/>
+          <navPoint id="navPoint-258" playOrder="258">
+            <navLabel>
+              <text>10.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter83.xhtml#sigil_toc_id_176"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-259" playOrder="259">
+          <navLabel>
+            <text>早期决策（2～11岁）</text>
+          </navLabel>
+          <content src="OEBPS/chapter83.xhtml#sigil_toc_id_177"/>
+          <navPoint id="navPoint-260" playOrder="260">
+            <navLabel>
+              <text>10.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter83.xhtml#sigil_toc_id_178"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-261" playOrder="261">
+          <navLabel>
+            <text>青春期决策（12～17岁）</text>
+          </navLabel>
+          <content src="OEBPS/chapter83.xhtml#sigil_toc_id_179"/>
+          <navPoint id="navPoint-262" playOrder="262">
+            <navLabel>
+              <text>10.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter83.xhtml#sigil_toc_id_180"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-263" playOrder="263">
+        <navLabel>
+          <text>解决问题</text>
+        </navLabel>
+        <content src="OEBPS/chapter84.xhtml"/>
+        <navPoint id="navPoint-264" playOrder="264">
+          <navLabel>
+            <text>成为一名积极的问题解决者</text>
+          </navLabel>
+          <content src="OEBPS/chapter84.xhtml#sigil_toc_id_181"/>
+          <navPoint id="navPoint-265" playOrder="265">
+            <navLabel>
+              <text>10.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_182"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-266" playOrder="266">
+          <navLabel>
+            <text>评价问题解决的模式</text>
+          </navLabel>
+          <content src="OEBPS/chapter84.xhtml#sigil_toc_id_183"/>
+          <navPoint id="navPoint-267" playOrder="267">
+            <navLabel>
+              <text>10.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_184"/>
+          </navPoint>
+          <navPoint id="navPoint-268" playOrder="268">
+            <navLabel>
+              <text>10.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_185"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-269" playOrder="269">
+          <navLabel>
+            <text>“重大”的问题</text>
+          </navLabel>
+          <content src="OEBPS/chapter84.xhtml#sigil_toc_id_186"/>
+        </navPoint>
+        <navPoint id="navPoint-270" playOrder="270">
+          <navLabel>
+            <text>问题解决的维度</text>
+          </navLabel>
+          <content src="OEBPS/chapter84.xhtml#sigil_toc_id_187"/>
+          <navPoint id="navPoint-271" playOrder="271">
+            <navLabel>
+              <text>10.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_188"/>
+          </navPoint>
+          <navPoint id="navPoint-272" playOrder="272">
+            <navLabel>
+              <text>10.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_189"/>
+          </navPoint>
+          <navPoint id="navPoint-273" playOrder="273">
+            <navLabel>
+              <text>10.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_190"/>
+          </navPoint>
+          <navPoint id="navPoint-274" playOrder="274">
+            <navLabel>
+              <text>10.11 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_191"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-275" playOrder="275">
+          <navLabel>
+            <text>避免问题解决的陷阱</text>
+          </navLabel>
+          <content src="OEBPS/chapter84.xhtml#sigil_toc_id_192"/>
+          <navPoint id="navPoint-276" playOrder="276">
+            <navLabel>
+              <text>10.12 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_193"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-277" playOrder="277">
+          <navLabel>
+            <text>运用思维的要素分析问题</text>
+          </navLabel>
+          <content src="OEBPS/chapter84.xhtml#sigil_toc_id_194"/>
+          <navPoint id="navPoint-278" playOrder="278">
+            <navLabel>
+              <text>10.13 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_195"/>
+          </navPoint>
+          <navPoint id="navPoint-279" playOrder="279">
+            <navLabel>
+              <text>10.14 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter84.xhtml#sigil_toc_id_196"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-280" playOrder="280">
+        <navLabel>
+          <text>问题解决的艺术</text>
+        </navLabel>
+        <content src="OEBPS/chapter85.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-281" playOrder="281">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter86.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-282" playOrder="282">
+      <navLabel>
+        <text>第11章 论证理论与批判性思维</text>
+      </navLabel>
+      <content src="OEBPS/chapter87.xhtml"/>
+      <navPoint id="navPoint-283" playOrder="283">
+        <navLabel>
+          <text>分析和评估论证：一般准则</text>
+        </navLabel>
+        <content src="OEBPS/chapter88.xhtml"/>
+        <navPoint id="navPoint-284" playOrder="284">
+          <navLabel>
+            <text>11.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter88.xhtml#sigil_toc_id_197"/>
+        </navPoint>
+        <navPoint id="navPoint-285" playOrder="285">
+          <navLabel>
+            <text>11.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter88.xhtml#sigil_toc_id_198"/>
+        </navPoint>
+        <navPoint id="navPoint-286" playOrder="286">
+          <navLabel>
+            <text>11.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter88.xhtml#sigil_toc_id_199"/>
+        </navPoint>
+        <navPoint id="navPoint-287" playOrder="287">
+          <navLabel>
+            <text>11.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter88.xhtml#sigil_toc_id_200"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-288" playOrder="288">
+        <navLabel>
+          <text>分析给定论证的逻辑</text>
+        </navLabel>
+        <content src="OEBPS/chapter89.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-289" playOrder="289">
+        <navLabel>
+          <text>评估作者在论证中的推理</text>
+        </navLabel>
+        <content src="OEBPS/chapter90.xhtml"/>
+        <navPoint id="navPoint-290" playOrder="290">
+          <navLabel>
+            <text>11.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter90.xhtml#sigil_toc_id_201"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-291" playOrder="291">
+      <navLabel>
+        <text>第12章 应对自身的非理性心智</text>
+      </navLabel>
+      <content src="OEBPS/chapter91.xhtml"/>
+      <navPoint id="navPoint-292" playOrder="292">
+        <navLabel>
+          <text>管好以自我为中心的天性</text>
+        </navLabel>
+        <content src="OEBPS/chapter92.xhtml"/>
+        <navPoint id="navPoint-293" playOrder="293">
+          <navLabel>
+            <text>12.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_202"/>
+        </navPoint>
+        <navPoint id="navPoint-294" playOrder="294">
+          <navLabel>
+            <text>了解自我中心思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_203"/>
+          <navPoint id="navPoint-295" playOrder="295">
+            <navLabel>
+              <text>12.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_204"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-296" playOrder="296">
+          <navLabel>
+            <text>自我中心是一种思维方式</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_205"/>
+          <navPoint id="navPoint-297" playOrder="297">
+            <navLabel>
+              <text>12.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_206"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-298" playOrder="298">
+          <navLabel>
+            <text>成功的自我中心思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_207"/>
+          <navPoint id="navPoint-299" playOrder="299">
+            <navLabel>
+              <text>12.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_208"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-300" playOrder="300">
+          <navLabel>
+            <text>不成功的自我中心思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_209"/>
+          <navPoint id="navPoint-301" playOrder="301">
+            <navLabel>
+              <text>12.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_210"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-302" playOrder="302">
+          <navLabel>
+            <text>理性、合理的思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_211"/>
+          <navPoint id="navPoint-303" playOrder="303">
+            <navLabel>
+              <text>12.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_212"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-304" playOrder="304">
+          <navLabel>
+            <text>以自我为中心的两种模式</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_213"/>
+          <navPoint id="navPoint-305" playOrder="305">
+            <navLabel>
+              <text>12.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_214"/>
+          </navPoint>
+          <navPoint id="navPoint-306" playOrder="306">
+            <navLabel>
+              <text>12.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_215"/>
+          </navPoint>
+          <navPoint id="navPoint-307" playOrder="307">
+            <navLabel>
+              <text>12.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_216"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-308" playOrder="308">
+          <navLabel>
+            <text>人类心智中以自我为中心的非理智倾向</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_217"/>
+          <navPoint id="navPoint-309" playOrder="309">
+            <navLabel>
+              <text>12.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter92.xhtml#sigil_toc_id_218"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-310" playOrder="310">
+          <navLabel>
+            <text>挑战以自我为中心的非理智倾向</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_219"/>
+        </navPoint>
+        <navPoint id="navPoint-311" playOrder="311">
+          <navLabel>
+            <text>理智的防御机制</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_220"/>
+        </navPoint>
+        <navPoint id="navPoint-312" playOrder="312">
+          <navLabel>
+            <text>理性的挑战</text>
+          </navLabel>
+          <content src="OEBPS/chapter92.xhtml#sigil_toc_id_221"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-313" playOrder="313">
+        <navLabel>
+          <text>控制你的以社群为中心的倾向</text>
+        </navLabel>
+        <content src="OEBPS/chapter93.xhtml"/>
+        <navPoint id="navPoint-314" playOrder="314">
+          <navLabel>
+            <text>社群中心主义的本质</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_222"/>
+          <navPoint id="navPoint-315" playOrder="315">
+            <navLabel>
+              <text>12.11 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter93.xhtml#sigil_toc_id_223"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-316" playOrder="316">
+          <navLabel>
+            <text>以社群为中心的主要形式</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_224"/>
+        </navPoint>
+        <navPoint id="navPoint-317" playOrder="317">
+          <navLabel>
+            <text>社会分层</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_225"/>
+          <navPoint id="navPoint-318" playOrder="318">
+            <navLabel>
+              <text>12.12 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter93.xhtml#sigil_toc_id_226"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-319" playOrder="319">
+          <navLabel>
+            <text>以社群为中心的思维是无意识并有潜在危险的</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_227"/>
+        </navPoint>
+        <navPoint id="navPoint-320" playOrder="320">
+          <navLabel>
+            <text>以社群为中心的语言在群体中的应用</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_228"/>
+        </navPoint>
+        <navPoint id="navPoint-321" playOrder="321">
+          <navLabel>
+            <text>通过概念分析揭示社群中心主义</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_229"/>
+        </navPoint>
+        <navPoint id="navPoint-322" playOrder="322">
+          <navLabel>
+            <text>通过概念分析揭示工作中的意识形态</text>
+          </navLabel>
+          <content src="OEBPS/chapter93.xhtml#sigil_toc_id_230"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-323" playOrder="323">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter94.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-324" playOrder="324">
+      <navLabel>
+        <text>第13章 努力成为一名道德推理者</text>
+      </navLabel>
+      <content src="OEBPS/chapter95.xhtml"/>
+      <navPoint id="navPoint-325" playOrder="325">
+        <navLabel>
+          <text>为什么人们对道德感到困惑</text>
+        </navLabel>
+        <content src="OEBPS/chapter96.xhtml"/>
+        <navPoint id="navPoint-326" playOrder="326">
+          <navLabel>
+            <text>13.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter96.xhtml#sigil_toc_id_231"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-327" playOrder="327">
+        <navLabel>
+          <text>道德推理的基础</text>
+        </navLabel>
+        <content src="OEBPS/chapter97.xhtml"/>
+        <navPoint id="navPoint-328" playOrder="328">
+          <navLabel>
+            <text>道德概念和原则</text>
+          </navLabel>
+          <content src="OEBPS/chapter97.xhtml#sigil_toc_id_232"/>
+        </navPoint>
+        <navPoint id="navPoint-329" playOrder="329">
+          <navLabel>
+            <text>道德原则的一般本质</text>
+          </navLabel>
+          <content src="OEBPS/chapter97.xhtml#sigil_toc_id_233"/>
+          <navPoint id="navPoint-330" playOrder="330">
+            <navLabel>
+              <text>13.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_234"/>
+          </navPoint>
+          <navPoint id="navPoint-331" playOrder="331">
+            <navLabel>
+              <text>13.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_235"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-332" playOrder="332">
+          <navLabel>
+            <text>区分道德与其他思想领域</text>
+          </navLabel>
+          <content src="OEBPS/chapter97.xhtml#sigil_toc_id_236"/>
+          <navPoint id="navPoint-333" playOrder="333">
+            <navLabel>
+              <text>13.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_237"/>
+          </navPoint>
+          <navPoint id="navPoint-334" playOrder="334">
+            <navLabel>
+              <text>13.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_238"/>
+          </navPoint>
+          <navPoint id="navPoint-335" playOrder="335">
+            <navLabel>
+              <text>13.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_239"/>
+          </navPoint>
+          <navPoint id="navPoint-336" playOrder="336">
+            <navLabel>
+              <text>13.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_240"/>
+          </navPoint>
+          <navPoint id="navPoint-337" playOrder="337">
+            <navLabel>
+              <text>13.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter97.xhtml#sigil_toc_id_241"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-338" playOrder="338">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter98.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-339" playOrder="339">
+      <navLabel>
+        <text>第14章 如何甄别媒体偏见和宣教</text>
+      </navLabel>
+      <content src="OEBPS/chapter99.xhtml"/>
+      <navPoint id="navPoint-340" playOrder="340">
+        <navLabel>
+          <text>为什么批判性思维对理解新闻至关重要</text>
+        </navLabel>
+        <content src="OEBPS/chapter99.xhtml#sigil_toc_id_242"/>
+        <navPoint id="navPoint-341" playOrder="341">
+          <navLabel>
+            <text>什么是新闻</text>
+          </navLabel>
+          <content src="OEBPS/chapter99.xhtml#sigil_toc_id_243"/>
+        </navPoint>
+        <navPoint id="navPoint-342" playOrder="342">
+          <navLabel>
+            <text>新闻中的政治观点：理解思想自由者</text>
+          </navLabel>
+          <content src="OEBPS/chapter99.xhtml#sigil_toc_id_244"/>
+        </navPoint>
+        <navPoint id="navPoint-343" playOrder="343">
+          <navLabel>
+            <text>新闻媒体的逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter99.xhtml#sigil_toc_id_245"/>
+        </navPoint>
+        <navPoint id="navPoint-344" playOrder="344">
+          <navLabel>
+            <text>政治影响、广告与群体思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter99.xhtml#sigil_toc_id_246"/>
+          <navPoint id="navPoint-345" playOrder="345">
+            <navLabel>
+              <text>14.1 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter99.xhtml#sigil_toc_id_247"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-346" playOrder="346">
+          <navLabel>
+            <text>新闻中的技术障碍</text>
+          </navLabel>
+          <content src="OEBPS/chapter99.xhtml#sigil_toc_id_248"/>
+        </navPoint>
+        <navPoint id="navPoint-347" playOrder="347">
+          <navLabel>
+            <text>我们需要新闻媒体为我们做什么</text>
+          </navLabel>
+          <content src="OEBPS/chapter99.xhtml#sigil_toc_id_249"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-348" playOrder="348">
+        <navLabel>
+          <text>影响我们如何看待新闻的当下趋势</text>
+        </navLabel>
+        <content src="OEBPS/chapter101.xhtml"/>
+        <navPoint id="navPoint-349" playOrder="349">
+          <navLabel>
+            <text>寻找新闻时需要问的关键批判性思维问题</text>
+          </navLabel>
+          <content src="OEBPS/chapter101.xhtml#sigil_toc_id_250"/>
+        </navPoint>
+        <navPoint id="navPoint-350" playOrder="350">
+          <navLabel>
+            <text>阻碍我们获取客观性新闻的现实</text>
+          </navLabel>
+          <content src="OEBPS/chapter101.xhtml#sigil_toc_id_251"/>
+        </navPoint>
+        <navPoint id="navPoint-351" playOrder="351">
+          <navLabel>
+            <text>虚假新闻</text>
+          </navLabel>
+          <content src="OEBPS/chapter101.xhtml#sigil_toc_id_252"/>
+          <navPoint id="navPoint-352" playOrder="352">
+            <navLabel>
+              <text>14.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter101.xhtml#sigil_toc_id_253"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-353" playOrder="353">
+          <navLabel>
+            <text>社交媒体不是可靠的新闻来源</text>
+          </navLabel>
+          <content src="OEBPS/chapter101.xhtml#sigil_toc_id_254"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-354" playOrder="354">
+        <navLabel>
+          <text>理解人类推理和媒体逻辑的批判性思维工具</text>
+        </navLabel>
+        <content src="OEBPS/chapter102.xhtml"/>
+        <navPoint id="navPoint-355" playOrder="355">
+          <navLabel>
+            <text>质疑新闻中的推理</text>
+          </navLabel>
+          <content src="OEBPS/chapter102.xhtml#sigil_toc_id_255"/>
+        </navPoint>
+        <navPoint id="navPoint-356" playOrder="356">
+          <navLabel>
+            <text>评估新闻报道、社论和事件的理智的标准</text>
+          </navLabel>
+          <content src="OEBPS/chapter102.xhtml#sigil_toc_id_256"/>
+        </navPoint>
+        <navPoint id="navPoint-357" playOrder="357">
+          <navLabel>
+            <text>有助于检测偏见的、训练有素的思维特质</text>
+          </navLabel>
+          <content src="OEBPS/chapter102.xhtml#sigil_toc_id_257"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-358" playOrder="358">
+        <navLabel>
+          <text>客观性、偏见和潜在的议程</text>
+        </navLabel>
+        <content src="OEBPS/chapter103.xhtml"/>
+        <navPoint id="navPoint-359" playOrder="359">
+          <navLabel>
+            <text>民主与新闻媒体</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_258"/>
+          <navPoint id="navPoint-360" playOrder="360">
+            <navLabel>
+              <text>14.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_259"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-361" playOrder="361">
+          <navLabel>
+            <text>使新闻媒体逻辑晦涩难懂的谬见</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_260"/>
+        </navPoint>
+        <navPoint id="navPoint-362" playOrder="362">
+          <navLabel>
+            <text>新闻媒体的偏见与客观性</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_261"/>
+          <navPoint id="navPoint-363" playOrder="363">
+            <navLabel>
+              <text>14.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_262"/>
+          </navPoint>
+          <navPoint id="navPoint-364" playOrder="364">
+            <navLabel>
+              <text>14.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_263"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-365" playOrder="365">
+          <navLabel>
+            <text>新闻媒体如何看待客观性</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_264"/>
+        </navPoint>
+        <navPoint id="navPoint-366" playOrder="366">
+          <navLabel>
+            <text>客观性的形式</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_265"/>
+          <navPoint id="navPoint-367" playOrder="367">
+            <navLabel>
+              <text>14.6 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_266"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-368" playOrder="368">
+          <navLabel>
+            <text>主流社会对偏见的看法</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_267"/>
+        </navPoint>
+        <navPoint id="navPoint-369" playOrder="369">
+          <navLabel>
+            <text>宣教与新闻报道的撰写</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_268"/>
+          <navPoint id="navPoint-370" playOrder="370">
+            <navLabel>
+              <text>14.7 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_269"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-371" playOrder="371">
+          <navLabel>
+            <text>避免本国受众产生负罪感</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_270"/>
+          <navPoint id="navPoint-372" playOrder="372">
+            <navLabel>
+              <text>14.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_271"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-373" playOrder="373">
+          <navLabel>
+            <text>新闻媒体如何辨别以社群为中心的思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter103.xhtml#sigil_toc_id_272"/>
+          <navPoint id="navPoint-374" playOrder="374">
+            <navLabel>
+              <text>14.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter103.xhtml#sigil_toc_id_273"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-375" playOrder="375">
+        <navLabel>
+          <text>成为敏锐的媒体受众</text>
+        </navLabel>
+        <content src="OEBPS/chapter104.xhtml"/>
+        <navPoint id="navPoint-376" playOrder="376">
+          <navLabel>
+            <text>如何从宣教和标准新闻报道中获取有益信息</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_274"/>
+          <navPoint id="navPoint-377" playOrder="377">
+            <navLabel>
+              <text>14.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_275"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-378" playOrder="378">
+          <navLabel>
+            <text>成为批判性新闻受众的步骤</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_276"/>
+          <navPoint id="navPoint-379" playOrder="379">
+            <navLabel>
+              <text>14.11 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_277"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-380" playOrder="380">
+          <navLabel>
+            <text>媒体对自身偏见的意识</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_278"/>
+        </navPoint>
+        <navPoint id="navPoint-381" playOrder="381">
+          <navLabel>
+            <text>审慎对待广告商</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_279"/>
+        </navPoint>
+        <navPoint id="navPoint-382" playOrder="382">
+          <navLabel>
+            <text>审慎对待政治家和政府</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_280"/>
+          <navPoint id="navPoint-383" playOrder="383">
+            <navLabel>
+              <text>14.12 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_281"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-384" playOrder="384">
+          <navLabel>
+            <text>审慎对待权力集团和利益集团</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_282"/>
+          <navPoint id="navPoint-385" playOrder="385">
+            <navLabel>
+              <text>14.13 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_283"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-386" playOrder="386">
+          <navLabel>
+            <text>审慎对待竞争媒体</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_284"/>
+          <navPoint id="navPoint-387" playOrder="387">
+            <navLabel>
+              <text>14.14 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_285"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-388" playOrder="388">
+          <navLabel>
+            <text>对新奇和哗众取宠的偏爱</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_286"/>
+          <navPoint id="navPoint-389" playOrder="389">
+            <navLabel>
+              <text>14.15 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_287"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-390" playOrder="390">
+          <navLabel>
+            <text>具有批判性思维的新闻受众</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_288"/>
+          <navPoint id="navPoint-391" playOrder="391">
+            <navLabel>
+              <text>14.16 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_289"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-392" playOrder="392">
+          <navLabel>
+            <text>主流观点和反对观点：找到替代的信息源</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_290"/>
+        </navPoint>
+        <navPoint id="navPoint-393" playOrder="393">
+          <navLabel>
+            <text>被淹没、忽视和弱化处理的报道</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_291"/>
+          <navPoint id="navPoint-394" playOrder="394">
+            <navLabel>
+              <text>14.17 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter104.xhtml#sigil_toc_id_292"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-395" playOrder="395">
+          <navLabel>
+            <text>利用互联网获取新闻</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_293"/>
+        </navPoint>
+        <navPoint id="navPoint-396" playOrder="396">
+          <navLabel>
+            <text>其他可供选择的新闻来源</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_294"/>
+        </navPoint>
+        <navPoint id="navPoint-397" playOrder="397">
+          <navLabel>
+            <text>帮助你成为独立思考者的阅读材料</text>
+          </navLabel>
+          <content src="OEBPS/chapter104.xhtml#sigil_toc_id_295"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-398" playOrder="398">
+        <navLabel>
+          <text>新闻的未来</text>
+        </navLabel>
+        <content src="OEBPS/chapter105.xhtml"/>
+        <navPoint id="navPoint-399" playOrder="399">
+          <navLabel>
+            <text>新闻媒体改革是可行的吗</text>
+          </navLabel>
+          <content src="OEBPS/chapter105.xhtml#sigil_toc_id_296"/>
+          <navPoint id="navPoint-400" playOrder="400">
+            <navLabel>
+              <text>14.18 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter105.xhtml#sigil_toc_id_297"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-401" playOrder="401">
+          <navLabel>
+            <text>“批判性社会”的出现能否成为现实</text>
+          </navLabel>
+          <content src="OEBPS/chapter105.xhtml#sigil_toc_id_298"/>
+          <navPoint id="navPoint-402" playOrder="402">
+            <navLabel>
+              <text>14.19 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter105.xhtml#sigil_toc_id_299"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-403" playOrder="403">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter106.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-404" playOrder="404">
+      <navLabel>
+        <text>第15章 谬误：心理诡计和操纵的艺术</text>
+      </navLabel>
+      <content src="OEBPS/chapter107.xhtml"/>
+      <navPoint id="navPoint-405" playOrder="405">
+        <navLabel>
+          <text>人类心智中的真实和欺骗</text>
+        </navLabel>
+        <content src="OEBPS/chapter108.xhtml"/>
+        <navPoint id="navPoint-406" playOrder="406">
+          <navLabel>
+            <text>15.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter108.xhtml#sigil_toc_id_300"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-407" playOrder="407">
+        <navLabel>
+          <text>三类思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter109.xhtml"/>
+        <navPoint id="navPoint-408" playOrder="408">
+          <navLabel>
+            <text>非批判性思考者（无思维技巧的思考者）</text>
+          </navLabel>
+          <content src="OEBPS/chapter109.xhtml#sigil_toc_id_301"/>
+        </navPoint>
+        <navPoint id="navPoint-409" playOrder="409">
+          <navLabel>
+            <text>娴熟的操纵者（弱批判性思考者）</text>
+          </navLabel>
+          <content src="OEBPS/chapter109.xhtml#sigil_toc_id_302"/>
+        </navPoint>
+        <navPoint id="navPoint-410" playOrder="410">
+          <navLabel>
+            <text>公正的批判性思考者（强批判性思考者）</text>
+          </navLabel>
+          <content src="OEBPS/chapter109.xhtml#sigil_toc_id_303"/>
+          <navPoint id="navPoint-411" playOrder="411">
+            <navLabel>
+              <text>15.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter109.xhtml#sigil_toc_id_304"/>
+          </navPoint>
+          <navPoint id="navPoint-412" playOrder="412">
+            <navLabel>
+              <text>15.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter109.xhtml#sigil_toc_id_305"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-413" playOrder="413">
+        <navLabel>
+          <text>思维谬误的概念</text>
+        </navLabel>
+        <content src="OEBPS/chapter110.xhtml"/>
+        <navPoint id="navPoint-414" playOrder="414">
+          <navLabel>
+            <text>界定谬误</text>
+          </navLabel>
+          <content src="OEBPS/chapter110.xhtml#sigil_toc_id_306"/>
+          <navPoint id="navPoint-415" playOrder="415">
+            <navLabel>
+              <text>15.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter110.xhtml#sigil_toc_id_307"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-416" playOrder="416">
+          <navLabel>
+            <text>错误和谬误</text>
+          </navLabel>
+          <content src="OEBPS/chapter110.xhtml#sigil_toc_id_308"/>
+        </navPoint>
+        <navPoint id="navPoint-417" playOrder="417">
+          <navLabel>
+            <text>没有穷尽的谬误清单</text>
+          </navLabel>
+          <content src="OEBPS/chapter110.xhtml#sigil_toc_id_309"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-418" playOrder="418">
+        <navLabel>
+          <text>错误的概括</text>
+        </navLabel>
+        <content src="OEBPS/chapter111.xhtml"/>
+        <navPoint id="navPoint-419" playOrder="419">
+          <navLabel>
+            <text>15.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter111.xhtml#sigil_toc_id_310"/>
+        </navPoint>
+        <navPoint id="navPoint-420" playOrder="420">
+          <navLabel>
+            <text>15.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter111.xhtml#sigil_toc_id_311"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-421" playOrder="421">
+        <navLabel>
+          <text>分析概括</text>
+        </navLabel>
+        <content src="OEBPS/chapter112.xhtml"/>
+        <navPoint id="navPoint-422" playOrder="422">
+          <navLabel>
+            <text>15.7 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter112.xhtml#sigil_toc_id_312"/>
+        </navPoint>
+        <navPoint id="navPoint-423" playOrder="423">
+          <navLabel>
+            <text>以先后为因果的概括</text>
+          </navLabel>
+          <content src="OEBPS/chapter112.xhtml#sigil_toc_id_313"/>
+        </navPoint>
+        <navPoint id="navPoint-424" playOrder="424">
+          <navLabel>
+            <text>类比和隐喻</text>
+          </navLabel>
+          <content src="OEBPS/chapter112.xhtml#sigil_toc_id_314"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-425" playOrder="425">
+        <navLabel>
+          <text>44种赢得辩论的诡辩</text>
+        </navLabel>
+        <content src="OEBPS/chapter113.xhtml"/>
+        <navPoint id="navPoint-426" playOrder="426">
+          <navLabel>
+            <text>诡辩1</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_315"/>
+        </navPoint>
+        <navPoint id="navPoint-427" playOrder="427">
+          <navLabel>
+            <text>诡辩2</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_316"/>
+        </navPoint>
+        <navPoint id="navPoint-428" playOrder="428">
+          <navLabel>
+            <text>诡辩3</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_317"/>
+        </navPoint>
+        <navPoint id="navPoint-429" playOrder="429">
+          <navLabel>
+            <text>诡辩4</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_318"/>
+        </navPoint>
+        <navPoint id="navPoint-430" playOrder="430">
+          <navLabel>
+            <text>诡辩5</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_319"/>
+        </navPoint>
+        <navPoint id="navPoint-431" playOrder="431">
+          <navLabel>
+            <text>诡辩6</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_320"/>
+        </navPoint>
+        <navPoint id="navPoint-432" playOrder="432">
+          <navLabel>
+            <text>诡辩7</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_321"/>
+        </navPoint>
+        <navPoint id="navPoint-433" playOrder="433">
+          <navLabel>
+            <text>诡辩8</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_322"/>
+        </navPoint>
+        <navPoint id="navPoint-434" playOrder="434">
+          <navLabel>
+            <text>诡辩9</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_323"/>
+        </navPoint>
+        <navPoint id="navPoint-435" playOrder="435">
+          <navLabel>
+            <text>诡辩10</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_324"/>
+          <navPoint id="navPoint-436" playOrder="436">
+            <navLabel>
+              <text>15.8 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter113.xhtml#sigil_toc_id_325"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-437" playOrder="437">
+          <navLabel>
+            <text>诡辩11</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_326"/>
+        </navPoint>
+        <navPoint id="navPoint-438" playOrder="438">
+          <navLabel>
+            <text>诡辩12</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_327"/>
+        </navPoint>
+        <navPoint id="navPoint-439" playOrder="439">
+          <navLabel>
+            <text>诡辩13</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_328"/>
+        </navPoint>
+        <navPoint id="navPoint-440" playOrder="440">
+          <navLabel>
+            <text>诡辩14</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_329"/>
+        </navPoint>
+        <navPoint id="navPoint-441" playOrder="441">
+          <navLabel>
+            <text>诡辩15</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_330"/>
+        </navPoint>
+        <navPoint id="navPoint-442" playOrder="442">
+          <navLabel>
+            <text>诡辩16</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_331"/>
+        </navPoint>
+        <navPoint id="navPoint-443" playOrder="443">
+          <navLabel>
+            <text>诡辩17</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_332"/>
+        </navPoint>
+        <navPoint id="navPoint-444" playOrder="444">
+          <navLabel>
+            <text>诡辩18</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_333"/>
+        </navPoint>
+        <navPoint id="navPoint-445" playOrder="445">
+          <navLabel>
+            <text>诡辩19</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_334"/>
+        </navPoint>
+        <navPoint id="navPoint-446" playOrder="446">
+          <navLabel>
+            <text>诡辩20</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_335"/>
+          <navPoint id="navPoint-447" playOrder="447">
+            <navLabel>
+              <text>15.9 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter113.xhtml#sigil_toc_id_336"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-448" playOrder="448">
+          <navLabel>
+            <text>诡辩21</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_337"/>
+        </navPoint>
+        <navPoint id="navPoint-449" playOrder="449">
+          <navLabel>
+            <text>诡辩22</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_338"/>
+        </navPoint>
+        <navPoint id="navPoint-450" playOrder="450">
+          <navLabel>
+            <text>诡辩23</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_339"/>
+        </navPoint>
+        <navPoint id="navPoint-451" playOrder="451">
+          <navLabel>
+            <text>诡辩24</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_340"/>
+        </navPoint>
+        <navPoint id="navPoint-452" playOrder="452">
+          <navLabel>
+            <text>诡辩25</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_341"/>
+        </navPoint>
+        <navPoint id="navPoint-453" playOrder="453">
+          <navLabel>
+            <text>诡辩26</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_342"/>
+        </navPoint>
+        <navPoint id="navPoint-454" playOrder="454">
+          <navLabel>
+            <text>诡辩27</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_343"/>
+        </navPoint>
+        <navPoint id="navPoint-455" playOrder="455">
+          <navLabel>
+            <text>诡辩28</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_344"/>
+        </navPoint>
+        <navPoint id="navPoint-456" playOrder="456">
+          <navLabel>
+            <text>诡辩29</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_345"/>
+        </navPoint>
+        <navPoint id="navPoint-457" playOrder="457">
+          <navLabel>
+            <text>诡辩30</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_346"/>
+          <navPoint id="navPoint-458" playOrder="458">
+            <navLabel>
+              <text>15.10 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter113.xhtml#sigil_toc_id_347"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-459" playOrder="459">
+          <navLabel>
+            <text>诡辩31</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_348"/>
+        </navPoint>
+        <navPoint id="navPoint-460" playOrder="460">
+          <navLabel>
+            <text>诡辩32</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_349"/>
+        </navPoint>
+        <navPoint id="navPoint-461" playOrder="461">
+          <navLabel>
+            <text>诡辩33</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_350"/>
+        </navPoint>
+        <navPoint id="navPoint-462" playOrder="462">
+          <navLabel>
+            <text>诡辩34</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_351"/>
+        </navPoint>
+        <navPoint id="navPoint-463" playOrder="463">
+          <navLabel>
+            <text>诡辩35</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_352"/>
+        </navPoint>
+        <navPoint id="navPoint-464" playOrder="464">
+          <navLabel>
+            <text>诡辩36</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_353"/>
+        </navPoint>
+        <navPoint id="navPoint-465" playOrder="465">
+          <navLabel>
+            <text>诡辩37</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_354"/>
+        </navPoint>
+        <navPoint id="navPoint-466" playOrder="466">
+          <navLabel>
+            <text>诡辩38</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_355"/>
+        </navPoint>
+        <navPoint id="navPoint-467" playOrder="467">
+          <navLabel>
+            <text>诡辩39</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_356"/>
+        </navPoint>
+        <navPoint id="navPoint-468" playOrder="468">
+          <navLabel>
+            <text>诡辩40</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_357"/>
+          <navPoint id="navPoint-469" playOrder="469">
+            <navLabel>
+              <text>15.11 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter113.xhtml#sigil_toc_id_358"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-470" playOrder="470">
+          <navLabel>
+            <text>诡辩41</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_359"/>
+        </navPoint>
+        <navPoint id="navPoint-471" playOrder="471">
+          <navLabel>
+            <text>诡辩42</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_360"/>
+        </navPoint>
+        <navPoint id="navPoint-472" playOrder="472">
+          <navLabel>
+            <text>诡辩43</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_361"/>
+        </navPoint>
+        <navPoint id="navPoint-473" playOrder="473">
+          <navLabel>
+            <text>诡辩44</text>
+          </navLabel>
+          <content src="OEBPS/chapter113.xhtml#sigil_toc_id_362"/>
+          <navPoint id="navPoint-474" playOrder="474">
+            <navLabel>
+              <text>15.12 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter113.xhtml#sigil_toc_id_363"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-475" playOrder="475">
+        <navLabel>
+          <text>谬误识别：分析过去的一则演讲</text>
+        </navLabel>
+        <content src="OEBPS/chapter114.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-476" playOrder="476">
+        <navLabel>
+          <text>谬误识别：分析当代的一则演讲</text>
+        </navLabel>
+        <content src="OEBPS/chapter115.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-477" playOrder="477">
+        <navLabel>
+          <text>谬误识别：分析一则总统候选人的演讲</text>
+        </navLabel>
+        <content src="OEBPS/chapter116.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-478" playOrder="478">
+        <navLabel>
+          <text>避免两个极端</text>
+        </navLabel>
+        <content src="OEBPS/chapter117.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-479" playOrder="479">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter118.xhtml"/>
+        <navPoint id="navPoint-480" playOrder="480">
+          <navLabel>
+            <text>15.13 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter118.xhtml#sigil_toc_id_364"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-481" playOrder="481">
+      <navLabel>
+        <text>第16章 以批判和道德的态度学习和使用信息：第一部分 评论学科</text>
+      </navLabel>
+      <content src="OEBPS/chapter119.xhtml"/>
+      <navPoint id="navPoint-482" playOrder="482">
+        <navLabel>
+          <text>获取知识的理想状态</text>
+        </navLabel>
+        <content src="OEBPS/chapter120.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-483" playOrder="483">
+        <navLabel>
+          <text>对学科的真正忠诚</text>
+        </navLabel>
+        <content src="OEBPS/chapter121.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-484" playOrder="484">
+        <navLabel>
+          <text>事实与理想间的差距</text>
+        </navLabel>
+        <content src="OEBPS/chapter122.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-485" playOrder="485">
+        <navLabel>
+          <text>理想与现实的比较</text>
+        </navLabel>
+        <content src="OEBPS/chapter123.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-486" playOrder="486">
+        <navLabel>
+          <text>数学学习的理想状态</text>
+        </navLabel>
+        <content src="OEBPS/chapter124.xhtml"/>
+        <navPoint id="navPoint-487" playOrder="487">
+          <navLabel>
+            <text>抽象量化</text>
+          </navLabel>
+          <content src="OEBPS/chapter124.xhtml#sigil_toc_id_365"/>
+          <navPoint id="navPoint-488" playOrder="488">
+            <navLabel>
+              <text>16.1 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter124.xhtml#sigil_toc_id_366"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-489" playOrder="489">
+        <navLabel>
+          <text>科学学习的理想状态：物理、化学、天文学、地质学、生物学</text>
+        </navLabel>
+        <content src="OEBPS/chapter125.xhtml"/>
+        <navPoint id="navPoint-490" playOrder="490">
+          <navLabel>
+            <text>16.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter125.xhtml#sigil_toc_id_367"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-491" playOrder="491">
+        <navLabel>
+          <text>科学学习的理想状态：历史学、社会学、人类学、经济学、心理学</text>
+        </navLabel>
+        <content src="OEBPS/chapter126.xhtml"/>
+        <navPoint id="navPoint-492" playOrder="492">
+          <navLabel>
+            <text>16.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter126.xhtml#sigil_toc_id_368"/>
+        </navPoint>
+        <navPoint id="navPoint-493" playOrder="493">
+          <navLabel>
+            <text>社会研究的教学与实践</text>
+          </navLabel>
+          <content src="OEBPS/chapter126.xhtml#sigil_toc_id_369"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-494" playOrder="494">
+        <navLabel>
+          <text>艺术与人文学科的理想状态</text>
+        </navLabel>
+        <content src="OEBPS/chapter127.xhtml"/>
+        <navPoint id="navPoint-495" playOrder="495">
+          <navLabel>
+            <text>音乐、绘画、雕塑、建筑、舞蹈、文学、哲学</text>
+          </navLabel>
+          <content src="OEBPS/chapter127.xhtml#sigil_toc_id_370"/>
+          <navPoint id="navPoint-496" playOrder="496">
+            <navLabel>
+              <text>16.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter127.xhtml#sigil_toc_id_371"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-497" playOrder="497">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter128.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-498" playOrder="498">
+      <navLabel>
+        <text>第17章 以批判和道德的方式学习和使用信息：第二部分</text>
+      </navLabel>
+      <content src="OEBPS/chapter129.xhtml"/>
+      <navPoint id="navPoint-499" playOrder="499">
+        <navLabel>
+          <text>方法与典型案例</text>
+        </navLabel>
+        <content src="OEBPS/chapter129.xhtml#sigil_toc_id_372"/>
+      </navPoint>
+      <navPoint id="navPoint-500" playOrder="500">
+        <navLabel>
+          <text>现实理解</text>
+        </navLabel>
+        <content src="OEBPS/chapter131.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-501" playOrder="501">
+        <navLabel>
+          <text>成为批判者，而非傲慢者</text>
+        </navLabel>
+        <content src="OEBPS/chapter132.xhtml"/>
+        <navPoint id="navPoint-502" playOrder="502">
+          <navLabel>
+            <text>17.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter132.xhtml#sigil_toc_id_373"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-503" playOrder="503">
+        <navLabel>
+          <text>认识知识的心理本质</text>
+        </navLabel>
+        <content src="OEBPS/chapter133.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-504" playOrder="504">
+        <navLabel>
+          <text>提高对滥用信息危害的意识</text>
+        </navLabel>
+        <content src="OEBPS/chapter134.xhtml"/>
+        <navPoint id="navPoint-505" playOrder="505">
+          <navLabel>
+            <text>17.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter134.xhtml#sigil_toc_id_374"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-506" playOrder="506">
+        <navLabel>
+          <text>质疑学术和“专家”信息</text>
+        </navLabel>
+        <content src="OEBPS/chapter135.xhtml"/>
+        <navPoint id="navPoint-507" playOrder="507">
+          <navLabel>
+            <text>17.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter135.xhtml#sigil_toc_id_375"/>
+        </navPoint>
+        <navPoint id="navPoint-508" playOrder="508">
+          <navLabel>
+            <text>17.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter135.xhtml#sigil_toc_id_376"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-509" playOrder="509">
+        <navLabel>
+          <text>对某一领域的知识状况进行质疑</text>
+        </navLabel>
+        <content src="OEBPS/chapter136.xhtml"/>
+        <navPoint id="navPoint-510" playOrder="510">
+          <navLabel>
+            <text>17.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter136.xhtml#sigil_toc_id_377"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-511" playOrder="511">
+        <navLabel>
+          <text>案例：质疑心理学和心理健康专业</text>
+        </navLabel>
+        <content src="OEBPS/chapter137.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-512" playOrder="512">
+        <navLabel>
+          <text>米尔格拉姆实验</text>
+        </navLabel>
+        <content src="OEBPS/chapter138.xhtml"/>
+        <navPoint id="navPoint-513" playOrder="513">
+          <navLabel>
+            <text>17.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter138.xhtml#sigil_toc_id_378"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-514" playOrder="514">
+        <navLabel>
+          <text>心理学的科学研究</text>
+        </navLabel>
+        <content src="OEBPS/chapter139.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-515" playOrder="515">
+        <navLabel>
+          <text>心理健康领域的负面部分</text>
+        </navLabel>
+        <content src="OEBPS/chapter140.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-516" playOrder="516">
+        <navLabel>
+          <text>将根深蒂固的社会信念合理化</text>
+        </navLabel>
+        <content src="OEBPS/chapter141.xhtml"/>
+        <navPoint id="navPoint-517" playOrder="517">
+          <navLabel>
+            <text>17.7 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter141.xhtml#sigil_toc_id_379"/>
+        </navPoint>
+        <navPoint id="navPoint-518" playOrder="518">
+          <navLabel>
+            <text>17.8 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter141.xhtml#sigil_toc_id_380"/>
+        </navPoint>
+        <navPoint id="navPoint-519" playOrder="519">
+          <navLabel>
+            <text>17.9 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter141.xhtml#sigil_toc_id_381"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-520" playOrder="520">
+        <navLabel>
+          <text>质疑心理疗法</text>
+        </navLabel>
+        <content src="OEBPS/chapter142.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-521" playOrder="521">
+        <navLabel>
+          <text>从心理学和心理健康专业的可疑主张中吸取教训</text>
+        </navLabel>
+        <content src="OEBPS/chapter143.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-522" playOrder="522">
+        <navLabel>
+          <text>以心理学的方式思考：后记</text>
+        </navLabel>
+        <content src="OEBPS/chapter144.xhtml"/>
+        <navPoint id="navPoint-523" playOrder="523">
+          <navLabel>
+            <text>思维形式</text>
+          </navLabel>
+          <content src="OEBPS/chapter144.xhtml#sigil_toc_id_382"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-524" playOrder="524">
+      <navLabel>
+        <text>第18章 策略性思维：第一部分</text>
+      </navLabel>
+      <content src="OEBPS/chapter145.xhtml"/>
+      <navPoint id="navPoint-525" playOrder="525">
+        <navLabel>
+          <text>理解和运用策略性思维</text>
+        </navLabel>
+        <content src="OEBPS/chapter146.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-526" playOrder="526">
+        <navLabel>
+          <text>策略性思维的组成部分</text>
+        </navLabel>
+        <content src="OEBPS/chapter147.xhtml"/>
+        <navPoint id="navPoint-527" playOrder="527">
+          <navLabel>
+            <text>18.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter147.xhtml#sigil_toc_id_383"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-528" playOrder="528">
+        <navLabel>
+          <text>策略性思维的起步</text>
+        </navLabel>
+        <content src="OEBPS/chapter148.xhtml"/>
+        <navPoint id="navPoint-529" playOrder="529">
+          <navLabel>
+            <text>核心理念1：思考、感受和需求之间相互关联</text>
+          </navLabel>
+          <content src="OEBPS/chapter148.xhtml#sigil_toc_id_384"/>
+          <navPoint id="navPoint-530" playOrder="530">
+            <navLabel>
+              <text>18.2 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter148.xhtml#sigil_toc_id_385"/>
+          </navPoint>
+          <navPoint id="navPoint-531" playOrder="531">
+            <navLabel>
+              <text>18.3 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter148.xhtml#sigil_toc_id_386"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-532" playOrder="532">
+          <navLabel>
+            <text>核心理念2：这有其逻辑，你可以弄清楚</text>
+          </navLabel>
+          <content src="OEBPS/chapter148.xhtml#sigil_toc_id_387"/>
+          <navPoint id="navPoint-533" playOrder="533">
+            <navLabel>
+              <text>18.4 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter148.xhtml#sigil_toc_id_388"/>
+          </navPoint>
+        </navPoint>
+        <navPoint id="navPoint-534" playOrder="534">
+          <navLabel>
+            <text>核心理念3：要想提升思维，我们必须经常对其进行评估</text>
+          </navLabel>
+          <content src="OEBPS/chapter148.xhtml#sigil_toc_id_389"/>
+          <navPoint id="navPoint-535" playOrder="535">
+            <navLabel>
+              <text>18.5 独立思考</text>
+            </navLabel>
+            <content src="OEBPS/chapter148.xhtml#sigil_toc_id_390"/>
+          </navPoint>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-536" playOrder="536">
+      <navLabel>
+        <text>第19章 策略性思维：第二部分</text>
+      </navLabel>
+      <content src="OEBPS/chapter149.xhtml"/>
+      <navPoint id="navPoint-537" playOrder="537">
+        <navLabel>
+          <text>核心理念4：自我中心是一种默认的心理机制</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_391"/>
+        <navPoint id="navPoint-538" playOrder="538">
+          <navLabel>
+            <text>19.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_392"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-539" playOrder="539">
+        <navLabel>
+          <text>核心理念5：审慎对待我们周围人的自我中心主义</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_393"/>
+        <navPoint id="navPoint-540" playOrder="540">
+          <navLabel>
+            <text>19.2 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_394"/>
+        </navPoint>
+        <navPoint id="navPoint-541" playOrder="541">
+          <navLabel>
+            <text>19.3 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_395"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-542" playOrder="542">
+        <navLabel>
+          <text>核心理念6：人们倾向于做出超出个人经验的概括</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_396"/>
+        <navPoint id="navPoint-543" playOrder="543">
+          <navLabel>
+            <text>19.4 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_397"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-544" playOrder="544">
+        <navLabel>
+          <text>核心理念7：误把自我中心思维作为理性思维</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_398"/>
+        <navPoint id="navPoint-545" playOrder="545">
+          <navLabel>
+            <text>19.5 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_399"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-546" playOrder="546">
+        <navLabel>
+          <text>核心理念8：自我中心思维是自动发生的</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_400"/>
+        <navPoint id="navPoint-547" playOrder="547">
+          <navLabel>
+            <text>19.6 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_401"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-548" playOrder="548">
+        <navLabel>
+          <text>核心理念9：我们常常通过支配或屈从他人来追求权力</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_402"/>
+        <navPoint id="navPoint-549" playOrder="549">
+          <navLabel>
+            <text>19.7 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_403"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-550" playOrder="550">
+        <navLabel>
+          <text>核心理念10：人类天生是以社群为中心的动物</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_404"/>
+        <navPoint id="navPoint-551" playOrder="551">
+          <navLabel>
+            <text>19.8 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_405"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-552" playOrder="552">
+        <navLabel>
+          <text>核心理念11: 发展理性需要付出努力</text>
+        </navLabel>
+        <content src="OEBPS/chapter149.xhtml#sigil_toc_id_406"/>
+        <navPoint id="navPoint-553" playOrder="553">
+          <navLabel>
+            <text>19.9 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter149.xhtml#sigil_toc_id_407"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-554" playOrder="554">
+        <navLabel>
+          <text>小结</text>
+        </navLabel>
+        <content src="OEBPS/chapter150.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-555" playOrder="555">
+      <navLabel>
+        <text>第20章 成为高级思考者：结论</text>
+      </navLabel>
+      <content src="OEBPS/chapter151.xhtml"/>
+      <navPoint id="navPoint-556" playOrder="556">
+        <navLabel>
+          <text>练习批判性思维</text>
+        </navLabel>
+        <content src="OEBPS/chapter152.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-557" playOrder="557">
+        <navLabel>
+          <text>第五阶段：高级思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter153.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-558" playOrder="558">
+        <navLabel>
+          <text>第六阶段：成功的思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter154.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-559" playOrder="559">
+        <navLabel>
+          <text>成功的思考者的思维特质</text>
+        </navLabel>
+        <content src="OEBPS/chapter155.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-560" playOrder="560">
+        <navLabel>
+          <text>成功的思考者的内在逻辑</text>
+        </navLabel>
+        <content src="OEBPS/chapter156.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-561" playOrder="561">
+        <navLabel>
+          <text>理想的思考者</text>
+        </navLabel>
+        <content src="OEBPS/chapter157.xhtml"/>
+        <navPoint id="navPoint-562" playOrder="562">
+          <navLabel>
+            <text>20.1 独立思考</text>
+          </navLabel>
+          <content src="OEBPS/chapter157.xhtml#sigil_toc_id_408"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-563" playOrder="563">
+      <navLabel>
+        <text>附录</text>
+      </navLabel>
+      <content src="OEBPS/chapter158.xhtml"/>
+      <navPoint id="navPoint-564" playOrder="564">
+        <navLabel>
+          <text>附录</text>
+        </navLabel>
+        <content src="OEBPS/chapter158.xhtml#sigil_toc_id_409"/>
+      </navPoint>
+      <navPoint id="navPoint-565" playOrder="565">
+        <navLabel>
+          <text>批判性思维简史</text>
+        </navLabel>
+        <content src="OEBPS/chapter158.xhtml#sigil_toc_id_410"/>
+      </navPoint>
+      <navPoint id="navPoint-566" playOrder="566">
+        <navLabel>
+          <text>批判性思维的一般特征</text>
+        </navLabel>
+        <content src="OEBPS/chapter160.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-567" playOrder="567">
+        <navLabel>
+          <text>逻辑分析示例</text>
+        </navLabel>
+        <content src="OEBPS/chapter161.xhtml"/>
+        <navPoint id="navPoint-568" playOrder="568">
+          <navLabel>
+            <text>经济学的逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter161.xhtml#sigil_toc_id_411"/>
+        </navPoint>
+        <navPoint id="navPoint-569" playOrder="569">
+          <navLabel>
+            <text>科学的逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter161.xhtml#sigil_toc_id_412"/>
+        </navPoint>
+        <navPoint id="navPoint-570" playOrder="570">
+          <navLabel>
+            <text>生态学的逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter161.xhtml#sigil_toc_id_413"/>
+        </navPoint>
+        <navPoint id="navPoint-571" playOrder="571">
+          <navLabel>
+            <text>天文学的逻辑</text>
+          </navLabel>
+          <content src="OEBPS/chapter161.xhtml#sigil_toc_id_414"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-572" playOrder="572">
+        <navLabel>
+          <text>术语表</text>
+        </navLabel>
+        <content src="OEBPS/chapter162.xhtml"/>
+      </navPoint>
+      <navPoint id="navPoint-573" playOrder="573">
+        <navLabel>
+          <text>术语表</text>
+        </navLabel>
+        <content src="OEBPS/chapter162.xhtml#sigil_toc_id_415"/>
+      </navPoint>
+      <navPoint id="navPoint-574" playOrder="574">
+        <navLabel>
+          <text>英语中的批判性分析词语</text>
+        </navLabel>
+        <content src="OEBPS/chapter162.xhtml#sigil_toc_id_416"/>
+      </navPoint>
+      <navPoint id="navPoint-575" playOrder="575">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="OEBPS/chapter164.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint-576" playOrder="576">
+      <navLabel>
+        <text>《批判性思维》导读手册</text>
+      </navLabel>
+      <content src="OEBPS/chapter165.xhtml"/>
+      <navPoint id="navPoint-577" playOrder="577">
+        <navLabel>
+          <text>作者导读</text>
+        </navLabel>
+        <content src="OEBPS/chapter165.xhtml#sigil_toc_id_417"/>
+        <navPoint id="navPoint-578" playOrder="578">
+          <navLabel>
+            <text>批判性思维的概念</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_418"/>
+        </navPoint>
+        <navPoint id="navPoint-579" playOrder="579">
+          <navLabel>
+            <text>批判性思维总体结构</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_419"/>
+        </navPoint>
+        <navPoint id="navPoint-580" playOrder="580">
+          <navLabel>
+            <text>思维的三个层次</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_420"/>
+        </navPoint>
+        <navPoint id="navPoint-581" playOrder="581">
+          <navLabel>
+            <text>思考者的三种类型</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_421"/>
+        </navPoint>
+        <navPoint id="navPoint-582" playOrder="582">
+          <navLabel>
+            <text>培养批判性思维的方法</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_422"/>
+        </navPoint>
+        <navPoint id="navPoint-583" playOrder="583">
+          <navLabel>
+            <text>批判性思维的障碍</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_423"/>
+        </navPoint>
+        <navPoint id="navPoint-584" playOrder="584">
+          <navLabel>
+            <text>成为批判性思考者的六个阶段</text>
+          </navLabel>
+          <content src="OEBPS/chapter165.xhtml#sigil_toc_id_424"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-585" playOrder="585">
+        <navLabel>
+          <text>专家导读</text>
+        </navLabel>
+        <content src="OEBPS/chapter167.xhtml"/>
+        <navPoint id="navPoint-586" playOrder="586">
+          <navLabel>
+            <text>推荐语</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_425"/>
+        </navPoint>
+        <navPoint id="navPoint-587" playOrder="587">
+          <navLabel>
+            <text>导读文</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_426"/>
+        </navPoint>
+        <navPoint id="navPoint-588" playOrder="588">
+          <navLabel>
+            <text>1</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_427"/>
+        </navPoint>
+        <navPoint id="navPoint-589" playOrder="589">
+          <navLabel>
+            <text>2</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_428"/>
+        </navPoint>
+        <navPoint id="navPoint-590" playOrder="590">
+          <navLabel>
+            <text>3</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_429"/>
+        </navPoint>
+        <navPoint id="navPoint-591" playOrder="591">
+          <navLabel>
+            <text>4</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_430"/>
+        </navPoint>
+        <navPoint id="navPoint-592" playOrder="592">
+          <navLabel>
+            <text>5</text>
+          </navLabel>
+          <content src="OEBPS/chapter167.xhtml#sigil_toc_id_431"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint-593" playOrder="593">
+        <navLabel>
+          <text>中国逻辑学会专题解读</text>
+        </navLabel>
+        <content src="OEBPS/chapter168.xhtml"/>
+        <navPoint id="navPoint-594" playOrder="594">
+          <navLabel>
+            <text>推荐语</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_432"/>
+        </navPoint>
+        <navPoint id="navPoint-595" playOrder="595">
+          <navLabel>
+            <text>导读文</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_433"/>
+        </navPoint>
+        <navPoint id="navPoint-596" playOrder="596">
+          <navLabel>
+            <text>一、批判性思维的误区与正确认识批判性思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_434"/>
+        </navPoint>
+        <navPoint id="navPoint-597" playOrder="597">
+          <navLabel>
+            <text>二、如何在质疑的基础上提出问题</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_435"/>
+        </navPoint>
+        <navPoint id="navPoint-598" playOrder="598">
+          <navLabel>
+            <text>三、批判性思维的分析过程</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_436"/>
+        </navPoint>
+        <navPoint id="navPoint-599" playOrder="599">
+          <navLabel>
+            <text>四、评价与超越</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_437"/>
+        </navPoint>
+        <navPoint id="navPoint-600" playOrder="600">
+          <navLabel>
+            <text>五、结论</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_438"/>
+        </navPoint>
+        <navPoint id="navPoint-601" playOrder="601">
+          <navLabel>
+            <text>参考文献：</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_439"/>
+        </navPoint>
+        <navPoint id="navPoint-602" playOrder="602">
+          <navLabel>
+            <text>初识批判性思维</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_440"/>
+        </navPoint>
+        <navPoint id="navPoint-603" playOrder="603">
+          <navLabel>
+            <text>《批判性思维》课程开设</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_441"/>
+        </navPoint>
+        <navPoint id="navPoint-604" playOrder="604">
+          <navLabel>
+            <text>批判性思维应用研究</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_442"/>
+        </navPoint>
+        <navPoint id="navPoint-605" playOrder="605">
+          <navLabel>
+            <text>将批判性思维推向基础教育</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_443"/>
+        </navPoint>
+        <navPoint id="navPoint-606" playOrder="606">
+          <navLabel>
+            <text>1.理智的美德：批判性思维的德育目标</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_444"/>
+        </navPoint>
+        <navPoint id="navPoint-607" playOrder="607">
+          <navLabel>
+            <text>2.推理的要素：学科逻辑的探索框架</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_445"/>
+        </navPoint>
+        <navPoint id="navPoint-608" playOrder="608">
+          <navLabel>
+            <text>3.理智的标准：批判性思维水平测试的未来前景</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_446"/>
+        </navPoint>
+        <navPoint id="navPoint-609" playOrder="609">
+          <navLabel>
+            <text>4.批判性思维的障碍：思考、感受和需求的辩证关系</text>
+          </navLabel>
+          <content src="OEBPS/chapter168.xhtml#sigil_toc_id_447"/>
+        </navPoint>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

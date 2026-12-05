@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F643BC83AF568BCE747830682A15DC10</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0ADA28E4DA09D04B24753A45AA0B11E0</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:2d4fdb56-43ef-42b6-87c9-a0454e1fa26e</string>
+		<key>unique-id</key>
+		<integer>-6541267445714412519</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>败犬女主太多了！ 09【贴吧版】</string>
+	<key>playlistName</key>
+	<string>败犬女主太多了！ 09【贴吧版】</string>
+	<key>releaseDate</key>
+	<string>2026-07-17</string>
+</dict>
+</plist>

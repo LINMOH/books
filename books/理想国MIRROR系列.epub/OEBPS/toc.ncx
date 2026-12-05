@@ -1,0 +1,6081 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ncx version="2005-1" xml:lang="zh" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <meta content="2826160006" name="dtb:uid"/>
+    <meta content="3" name="dtb:depth"/>
+    <meta content="mobiunpack.py" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>理想国MIRROR系列</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="np_1" playOrder="1">
+      <navLabel>
+        <text>书名页</text>
+      </navLabel>
+      <content src="Text/part0001.xhtml"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="Text/part0002.xhtml"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="Text/part0003.xhtml"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+      <navLabel>
+        <text>没有宽恕就没有未来</text>
+      </navLabel>
+      <content src="Text/part0004.xhtml"/>
+      <navPoint id="np_5" playOrder="5">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0005.xhtml"/>
+      </navPoint>
+      <navPoint id="np_6" playOrder="6">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0006.xhtml"/>
+      </navPoint>
+      <navPoint id="np_7" playOrder="7">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0007.xhtml"/>
+      </navPoint>
+      <navPoint id="np_8" playOrder="8">
+        <navLabel>
+          <text>导读 修复未来</text>
+        </navLabel>
+        <content src="Text/part0008.xhtml"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+        <navLabel>
+          <text>中文版自序 过去的从来就没有过去</text>
+        </navLabel>
+        <content src="Text/part0009.xhtml"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+        <navLabel>
+          <text>第一章 转折点</text>
+        </navLabel>
+        <content src="Text/part0011.xhtml"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+        <navLabel>
+          <text>第二章 纽伦堡还是全民遗忘？——第三条道路</text>
+        </navLabel>
+        <content src="Text/part0012.xhtml"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+        <navLabel>
+          <text>第三章 时机已到</text>
+        </navLabel>
+        <content src="Text/part0013.xhtml"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+        <navLabel>
+          <text>第四章 何谓正义？</text>
+        </navLabel>
+        <content src="Text/part0014.xhtml"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+        <navLabel>
+          <text>第五章 开始行动</text>
+        </navLabel>
+        <content src="Text/part0015.xhtml"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+        <navLabel>
+          <text>第六章 受害者，抑或幸存者的国度？</text>
+        </navLabel>
+        <content src="Text/part0016.xhtml"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+        <navLabel>
+          <text>第七章 “我们确想宽恕，但不知宽恕谁”</text>
+        </navLabel>
+        <content src="Text/part0017.xhtml"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+        <navLabel>
+          <text>第八章 “我感到如重见光明一般”</text>
+        </navLabel>
+        <content src="Text/part0018.xhtml"/>
+      </navPoint>
+      <navPoint id="np_18" playOrder="18">
+        <navLabel>
+          <text>第九章 我为什么做这份吃力不讨好的工作？</text>
+        </navLabel>
+        <content src="Text/part0019.xhtml"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+        <navLabel>
+          <text>第十章 “我们原来不知道”</text>
+        </navLabel>
+        <content src="Text/part0020.xhtml"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+        <navLabel>
+          <text>第十一章 没有宽恕，真的没有未来</text>
+        </navLabel>
+        <content src="Text/part0021.xhtml"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0022.xhtml"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+        <navLabel>
+          <text>后记 吸尘器与洗碗机</text>
+        </navLabel>
+        <content src="Text/part0023.xhtml"/>
+      </navPoint>
+      <navPoint id="np_23" playOrder="23">
+        <navLabel>
+          <text>［译名对照表］</text>
+        </navLabel>
+        <content src="Text/part0024.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_24" playOrder="24">
+      <navLabel>
+        <text>漫漫自由路：曼德拉自传</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml"/>
+      <navPoint id="np_25" playOrder="25">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0026.xhtml"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0027.xhtml"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0028.xhtml"/>
+      </navPoint>
+      <navPoint id="np_28" playOrder="28">
+        <navLabel>
+          <text>导读 光辉岁月</text>
+        </navLabel>
+        <content src="Text/part0029.xhtml"/>
+      </navPoint>
+      <navPoint id="np_29" playOrder="29">
+        <navLabel>
+          <text>译序 勇者曼德拉</text>
+        </navLabel>
+        <content src="Text/part0030.xhtml"/>
+      </navPoint>
+      <navPoint id="np_30" playOrder="30">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0032.xhtml"/>
+      </navPoint>
+      <navPoint id="np_31" playOrder="31">
+        <navLabel>
+          <text>影像集 自由之路（1918—2013）</text>
+        </navLabel>
+        <content src="Text/part0033.xhtml"/>
+      </navPoint>
+      <navPoint id="np_32" playOrder="32">
+        <navLabel>
+          <text>第一部 乡村童年</text>
+        </navLabel>
+        <content src="Text/part0034.xhtml"/>
+      </navPoint>
+      <navPoint id="np_33" playOrder="33">
+        <navLabel>
+          <text>第二部 约翰内斯堡</text>
+        </navLabel>
+        <content src="Text/part0035.xhtml"/>
+      </navPoint>
+      <navPoint id="np_34" playOrder="34">
+        <navLabel>
+          <text>第三部 一个自由战士的诞生</text>
+        </navLabel>
+        <content src="Text/part0036.xhtml"/>
+      </navPoint>
+      <navPoint id="np_35" playOrder="35">
+        <navLabel>
+          <text>第四部 斗争是我的生命</text>
+        </navLabel>
+        <content src="Text/part0037.xhtml"/>
+      </navPoint>
+      <navPoint id="np_36" playOrder="36">
+        <navLabel>
+          <text>第五部 叛国罪</text>
+        </navLabel>
+        <content src="Text/part0038.xhtml"/>
+      </navPoint>
+      <navPoint id="np_37" playOrder="37">
+        <navLabel>
+          <text>第六部 黑色的海绿花</text>
+        </navLabel>
+        <content src="Text/part0039.xhtml"/>
+      </navPoint>
+      <navPoint id="np_38" playOrder="38">
+        <navLabel>
+          <text>第七部 利沃尼亚</text>
+        </navLabel>
+        <content src="Text/part0040.xhtml"/>
+      </navPoint>
+      <navPoint id="np_39" playOrder="39">
+        <navLabel>
+          <text>第八部 罗本岛：黑暗的岁月</text>
+        </navLabel>
+        <content src="Text/part0041.xhtml"/>
+      </navPoint>
+      <navPoint id="np_40" playOrder="40">
+        <navLabel>
+          <text>第九部 罗本岛：希望的曙光</text>
+        </navLabel>
+        <content src="Text/part0042.xhtml"/>
+      </navPoint>
+      <navPoint id="np_41" playOrder="41">
+        <navLabel>
+          <text>第十部 与敌人对话</text>
+        </navLabel>
+        <content src="Text/part0043.xhtml"/>
+      </navPoint>
+      <navPoint id="np_42" playOrder="42">
+        <navLabel>
+          <text>第十一部 自由</text>
+        </navLabel>
+        <content src="Text/part0044.xhtml"/>
+      </navPoint>
+      <navPoint id="np_43" playOrder="43">
+        <navLabel>
+          <text>［译名对照表］</text>
+        </navLabel>
+        <content src="Text/part0046.xhtml"/>
+      </navPoint>
+      <navPoint id="np_44" playOrder="44">
+        <navLabel>
+          <text>［纳尔逊·曼德拉年表］</text>
+        </navLabel>
+        <content src="Text/part0047.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_45" playOrder="45">
+      <navLabel>
+        <text>断臂上的花朵：人生与法律的奇幻炼金术</text>
+      </navLabel>
+      <content src="Text/part0048.xhtml"/>
+      <navPoint id="np_46" playOrder="46">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0049.xhtml"/>
+      </navPoint>
+      <navPoint id="np_47" playOrder="47">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0050.xhtml"/>
+      </navPoint>
+      <navPoint id="np_48" playOrder="48">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0051.xhtml"/>
+      </navPoint>
+      <navPoint id="np_49" playOrder="49">
+        <navLabel>
+          <text>写在前面</text>
+        </navLabel>
+        <content src="Text/part0052.xhtml"/>
+      </navPoint>
+      <navPoint id="np_50" playOrder="50">
+        <navLabel>
+          <text>导读 英雄救美</text>
+        </navLabel>
+        <content src="Text/part0053.xhtml"/>
+      </navPoint>
+      <navPoint id="np_51" playOrder="51">
+        <navLabel>
+          <text>谢词</text>
+        </navLabel>
+        <content src="Text/part0055.xhtml"/>
+      </navPoint>
+      <navPoint id="np_52" playOrder="52">
+        <navLabel>
+          <text>前言</text>
+        </navLabel>
+        <content src="Text/part0056.xhtml"/>
+      </navPoint>
+      <navPoint id="np_53" playOrder="53">
+        <navLabel>
+          <text>第一章 恐怖主义与刑讯的故事</text>
+        </navLabel>
+        <content src="Text/part0057.xhtml"/>
+      </navPoint>
+      <navPoint id="np_54" playOrder="54">
+        <navLabel>
+          <text>第二章 我的每则判决都是谎言</text>
+        </navLabel>
+        <content src="Text/part0058.xhtml"/>
+      </navPoint>
+      <navPoint id="np_55" playOrder="55">
+        <navLabel>
+          <text>第三章 他的名字叫亨利：真相、和解与正义</text>
+        </navLabel>
+        <content src="Text/part0059.xhtml"/>
+      </navPoint>
+      <navPoint id="np_56" playOrder="56">
+        <navLabel>
+          <text>第四章 理性与热情</text>
+        </navLabel>
+        <content src="Text/part0060.xhtml"/>
+      </navPoint>
+      <navPoint id="np_57" playOrder="57">
+        <navLabel>
+          <text>第五章 法律与幽默</text>
+        </navLabel>
+        <content src="Text/part0061.xhtml"/>
+      </navPoint>
+      <navPoint id="np_58" playOrder="58">
+        <navLabel>
+          <text>第六章 理性与判决</text>
+        </navLabel>
+        <content src="Text/part0062.xhtml"/>
+      </navPoint>
+      <navPoint id="np_59" playOrder="59">
+        <navLabel>
+          <text>第七章 哭泣的法官：司法权与社会经济权利的保障</text>
+        </navLabel>
+        <content src="Text/part0063.xhtml"/>
+      </navPoint>
+      <navPoint id="np_60" playOrder="60">
+        <navLabel>
+          <text>第八章 人性尊严与比例原则</text>
+        </navLabel>
+        <content src="Text/part0064.xhtml"/>
+      </navPoint>
+      <navPoint id="np_61" playOrder="61">
+        <navLabel>
+          <text>第九章 当神圣与世俗相遇：同性恋婚姻的双重挑战</text>
+        </navLabel>
+        <content src="Text/part0065.xhtml"/>
+      </navPoint>
+      <navPoint id="np_62" playOrder="62">
+        <navLabel>
+          <text>第十章 开始与结束</text>
+        </navLabel>
+        <content src="Text/part0066.xhtml"/>
+      </navPoint>
+      <navPoint id="np_63" playOrder="63">
+        <navLabel>
+          <text>跋与致谢</text>
+        </navLabel>
+        <content src="Text/part0067.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_64" playOrder="64">
+      <navLabel>
+        <text>历史的终结与最后的人</text>
+      </navLabel>
+      <content src="Text/part0068.xhtml"/>
+      <navPoint id="np_65" playOrder="65">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0069.xhtml"/>
+      </navPoint>
+      <navPoint id="np_66" playOrder="66">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0070.xhtml"/>
+      </navPoint>
+      <navPoint id="np_67" playOrder="67">
+        <navLabel>
+          <text>总序</text>
+        </navLabel>
+        <content src="Text/part0072.xhtml"/>
+      </navPoint>
+      <navPoint id="np_68" playOrder="68">
+        <navLabel>
+          <text>导读 历史漫长的终结</text>
+        </navLabel>
+        <content src="Text/part0073.xhtml"/>
+      </navPoint>
+      <navPoint id="np_69" playOrder="69">
+        <navLabel>
+          <text>新版序 民主依然挺立在“历史的终结”处</text>
+        </navLabel>
+        <content src="Text/part0074.xhtml"/>
+      </navPoint>
+      <navPoint id="np_70" playOrder="70">
+        <navLabel>
+          <text>代序</text>
+        </navLabel>
+        <content src="Text/part0075.xhtml"/>
+      </navPoint>
+      <navPoint id="np_71" playOrder="71">
+        <navLabel>
+          <text>第一部分 旧题新问</text>
+        </navLabel>
+        <content src="Text/part0076.xhtml"/>
+        <navPoint id="np_72" playOrder="72">
+          <navLabel>
+            <text>第1章 我们的悲观主义</text>
+          </navLabel>
+          <content src="Text/part0076.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_73" playOrder="73">
+          <navLabel>
+            <text>第2章 强权国家的缺陷（I）</text>
+          </navLabel>
+          <content src="Text/part0077.xhtml"/>
+        </navPoint>
+        <navPoint id="np_74" playOrder="74">
+          <navLabel>
+            <text>第3章 强权国家的缺陷（II）或，在月亮上吃菠萝</text>
+          </navLabel>
+          <content src="Text/part0078.xhtml"/>
+        </navPoint>
+        <navPoint id="np_75" playOrder="75">
+          <navLabel>
+            <text>第4章 世界范围的自由革命</text>
+          </navLabel>
+          <content src="Text/part0079.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_76" playOrder="76">
+        <navLabel>
+          <text>第二部分 人类的老年时代</text>
+        </navLabel>
+        <content src="Text/part0080.xhtml"/>
+        <navPoint id="np_77" playOrder="77">
+          <navLabel>
+            <text>第5章 普世史观念</text>
+          </navLabel>
+          <content src="Text/part0080.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_78" playOrder="78">
+          <navLabel>
+            <text>第6章 欲望的机制</text>
+          </navLabel>
+          <content src="Text/part0081.xhtml"/>
+        </navPoint>
+        <navPoint id="np_79" playOrder="79">
+          <navLabel>
+            <text>第7章 大门口没有野蛮人</text>
+          </navLabel>
+          <content src="Text/part0082.xhtml"/>
+        </navPoint>
+        <navPoint id="np_80" playOrder="80">
+          <navLabel>
+            <text>第8章 无止尽的积累</text>
+          </navLabel>
+          <content src="Text/part0083.xhtml"/>
+        </navPoint>
+        <navPoint id="np_81" playOrder="81">
+          <navLabel>
+            <text>第9章 录像机的胜利</text>
+          </navLabel>
+          <content src="Text/part0084.xhtml"/>
+        </navPoint>
+        <navPoint id="np_82" playOrder="82">
+          <navLabel>
+            <text>第10章 在教育的国度</text>
+          </navLabel>
+          <content src="Text/part0085.xhtml"/>
+        </navPoint>
+        <navPoint id="np_83" playOrder="83">
+          <navLabel>
+            <text>第11章 已然回答的老问题</text>
+          </navLabel>
+          <content src="Text/part0086.xhtml"/>
+        </navPoint>
+        <navPoint id="np_84" playOrder="84">
+          <navLabel>
+            <text>第12章 不存在没有民主人的民主</text>
+          </navLabel>
+          <content src="Text/part0087.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_85" playOrder="85">
+        <navLabel>
+          <text>第三部分 寻求承认的斗争</text>
+        </navLabel>
+        <content src="Text/part0088.xhtml"/>
+        <navPoint id="np_86" playOrder="86">
+          <navLabel>
+            <text>第13章 最初，一场为了纯粹名誉的决斗</text>
+          </navLabel>
+          <content src="Text/part0088.xhtml#b013"/>
+        </navPoint>
+        <navPoint id="np_87" playOrder="87">
+          <navLabel>
+            <text>第14章 最初的人</text>
+          </navLabel>
+          <content src="Text/part0089.xhtml"/>
+        </navPoint>
+        <navPoint id="np_88" playOrder="88">
+          <navLabel>
+            <text>第15章 保加利亚假期</text>
+          </navLabel>
+          <content src="Text/part0090.xhtml"/>
+        </navPoint>
+        <navPoint id="np_89" playOrder="89">
+          <navLabel>
+            <text>第16章 红脸颊野兽</text>
+          </navLabel>
+          <content src="Text/part0091.xhtml"/>
+        </navPoint>
+        <navPoint id="np_90" playOrder="90">
+          <navLabel>
+            <text>第17章 激情的兴衰</text>
+          </navLabel>
+          <content src="Text/part0092.xhtml"/>
+        </navPoint>
+        <navPoint id="np_91" playOrder="91">
+          <navLabel>
+            <text>第18章 主人与奴隶</text>
+          </navLabel>
+          <content src="Text/part0093.xhtml"/>
+        </navPoint>
+        <navPoint id="np_92" playOrder="92">
+          <navLabel>
+            <text>第19章 普遍同质的国家</text>
+          </navLabel>
+          <content src="Text/part0094.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_93" playOrder="93">
+        <navLabel>
+          <text>第四部分 越过罗陀斯</text>
+        </navLabel>
+        <content src="Text/part0095.xhtml"/>
+        <navPoint id="np_94" playOrder="94">
+          <navLabel>
+            <text>第20章 冷酷怪物中的最冷酷者</text>
+          </navLabel>
+          <content src="Text/part0095.xhtml#b020"/>
+        </navPoint>
+        <navPoint id="np_95" playOrder="95">
+          <navLabel>
+            <text>第21章 工作的激情起源</text>
+          </navLabel>
+          <content src="Text/part0096.xhtml"/>
+        </navPoint>
+        <navPoint id="np_96" playOrder="96">
+          <navLabel>
+            <text>第22章 不满的帝国与顺从的帝国</text>
+          </navLabel>
+          <content src="Text/part0097.xhtml"/>
+        </navPoint>
+        <navPoint id="np_97" playOrder="97">
+          <navLabel>
+            <text>第23章 “现实主义”的不现实性</text>
+          </navLabel>
+          <content src="Text/part0098.xhtml"/>
+        </navPoint>
+        <navPoint id="np_98" playOrder="98">
+          <navLabel>
+            <text>第24章 无权者的权力</text>
+          </navLabel>
+          <content src="Text/part0099.xhtml"/>
+        </navPoint>
+        <navPoint id="np_99" playOrder="99">
+          <navLabel>
+            <text>第25章 民族利益</text>
+          </navLabel>
+          <content src="Text/part0100.xhtml"/>
+        </navPoint>
+        <navPoint id="np_100" playOrder="100">
+          <navLabel>
+            <text>第26章 走向太平洋联盟</text>
+          </navLabel>
+          <content src="Text/part0101.xhtml"/>
+        </navPoint>
+        <navPoint id="np_101" playOrder="101">
+          <navLabel>
+            <text>第27章 在自由王国里</text>
+          </navLabel>
+          <content src="Text/part0102.xhtml"/>
+        </navPoint>
+        <navPoint id="np_102" playOrder="102">
+          <navLabel>
+            <text>第28章 没有胸膛的人</text>
+          </navLabel>
+          <content src="Text/part0103.xhtml"/>
+        </navPoint>
+        <navPoint id="np_103" playOrder="103">
+          <navLabel>
+            <text>第29章 自由与不平等</text>
+          </navLabel>
+          <content src="Text/part0104.xhtml"/>
+        </navPoint>
+        <navPoint id="np_104" playOrder="104">
+          <navLabel>
+            <text>第30章 十足的权利与非十足的义务</text>
+          </navLabel>
+          <content src="Text/part0105.xhtml"/>
+        </navPoint>
+        <navPoint id="np_105" playOrder="105">
+          <navLabel>
+            <text>第31章 无边的精神之战</text>
+          </navLabel>
+          <content src="Text/part0106.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_106" playOrder="106">
+        <navLabel>
+          <text>附录 “历史的终结”之后</text>
+        </navLabel>
+        <content src="Text/part0107.xhtml"/>
+      </navPoint>
+      <navPoint id="np_107" playOrder="107">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0108.xhtml"/>
+      </navPoint>
+      <navPoint id="np_108" playOrder="108">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0109.xhtml"/>
+      </navPoint>
+      <navPoint id="np_109" playOrder="109">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0110.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_110" playOrder="110">
+      <navLabel>
+        <text>政治秩序的起源：从前人类时代到法国大革命</text>
+      </navLabel>
+      <content src="Text/part0112.xhtml"/>
+      <navPoint id="np_111" playOrder="111">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0113.xhtml"/>
+      </navPoint>
+      <navPoint id="np_112" playOrder="112">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0114.xhtml"/>
+      </navPoint>
+      <navPoint id="np_113" playOrder="113">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0116.xhtml"/>
+      </navPoint>
+      <navPoint id="np_114" playOrder="114">
+        <navLabel>
+          <text>导读 重新带回国家</text>
+        </navLabel>
+        <content src="Text/part0117.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_115" playOrder="115">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0118.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_116" playOrder="116">
+        <navLabel>
+          <text>第一部分 国家之前</text>
+        </navLabel>
+        <content src="Text/part0119.xhtml#a010"/>
+        <navPoint id="np_117" playOrder="117">
+          <navLabel>
+            <text>第1章 政治的必需</text>
+          </navLabel>
+          <content src="Text/part0120.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_118" playOrder="118">
+          <navLabel>
+            <text>第2章 自然状态</text>
+          </navLabel>
+          <content src="Text/part0121.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_119" playOrder="119">
+          <navLabel>
+            <text>第3章 表亲的专横</text>
+          </navLabel>
+          <content src="Text/part0122.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_120" playOrder="120">
+          <navLabel>
+            <text>第4章 部落社会的财产、正义、战争</text>
+          </navLabel>
+          <content src="Text/part0123.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_121" playOrder="121">
+          <navLabel>
+            <text>第5章 “利维坦”的降临</text>
+          </navLabel>
+          <content src="Text/part0124.xhtml#b005"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_122" playOrder="122">
+        <navLabel>
+          <text>第二部分 国家建设</text>
+        </navLabel>
+        <content src="Text/part0125.xhtml#a011"/>
+        <navPoint id="np_123" playOrder="123">
+          <navLabel>
+            <text>第6章 中国的部落制</text>
+          </navLabel>
+          <content src="Text/part0126.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_124" playOrder="124">
+          <navLabel>
+            <text>第7章 战争和中国国家的兴起</text>
+          </navLabel>
+          <content src="Text/part0127.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_125" playOrder="125">
+          <navLabel>
+            <text>第8章 伟大的汉朝制度</text>
+          </navLabel>
+          <content src="Text/part0128.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_126" playOrder="126">
+          <navLabel>
+            <text>第9章 政治衰败和家族政府的复辟</text>
+          </navLabel>
+          <content src="Text/part0129.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_127" playOrder="127">
+          <navLabel>
+            <text>第10章 印度的弯路</text>
+          </navLabel>
+          <content src="Text/part0130.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_128" playOrder="128">
+          <navLabel>
+            <text>第11章 瓦尔纳和迦提</text>
+          </navLabel>
+          <content src="Text/part0131.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_129" playOrder="129">
+          <navLabel>
+            <text>第12章 印度政体的弱点</text>
+          </navLabel>
+          <content src="Text/part0132.xhtml#b012"/>
+        </navPoint>
+        <navPoint id="np_130" playOrder="130">
+          <navLabel>
+            <text>第13章 军事奴隶制与穆斯林走出部落制</text>
+          </navLabel>
+          <content src="Text/part0133.xhtml#b013"/>
+        </navPoint>
+        <navPoint id="np_131" playOrder="131">
+          <navLabel>
+            <text>第14章 马穆鲁克挽救伊斯兰教</text>
+          </navLabel>
+          <content src="Text/part0134.xhtml#b014"/>
+        </navPoint>
+        <navPoint id="np_132" playOrder="132">
+          <navLabel>
+            <text>第15章 奥斯曼帝国的运作和衰退</text>
+          </navLabel>
+          <content src="Text/part0135.xhtml#b015"/>
+        </navPoint>
+        <navPoint id="np_133" playOrder="133">
+          <navLabel>
+            <text>第16章 基督教打破家庭观念</text>
+          </navLabel>
+          <content src="Text/part0136.xhtml#b016"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_134" playOrder="134">
+        <navLabel>
+          <text>第三部分 法治</text>
+        </navLabel>
+        <content src="Text/part0137.xhtml#a012"/>
+        <navPoint id="np_135" playOrder="135">
+          <navLabel>
+            <text>第17章 法治的起源</text>
+          </navLabel>
+          <content src="Text/part0138.xhtml#b017"/>
+        </navPoint>
+        <navPoint id="np_136" playOrder="136">
+          <navLabel>
+            <text>第18章 教会变为国家</text>
+          </navLabel>
+          <content src="Text/part0139.xhtml#b018"/>
+        </navPoint>
+        <navPoint id="np_137" playOrder="137">
+          <navLabel>
+            <text>第19章 国家变为教会</text>
+          </navLabel>
+          <content src="Text/part0140.xhtml#b019"/>
+        </navPoint>
+        <navPoint id="np_138" playOrder="138">
+          <navLabel>
+            <text>第20章 东方专制主义</text>
+          </navLabel>
+          <content src="Text/part0141.xhtml#b020"/>
+        </navPoint>
+        <navPoint id="np_139" playOrder="139">
+          <navLabel>
+            <text>第21章 “坐寇”</text>
+          </navLabel>
+          <content src="Text/part0142.xhtml#b021"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_140" playOrder="140">
+        <navLabel>
+          <text>第四部分 负责制政府</text>
+        </navLabel>
+        <content src="Text/part0143.xhtml#a013"/>
+        <navPoint id="np_141" playOrder="141">
+          <navLabel>
+            <text>第22章 政治负责制的兴起</text>
+          </navLabel>
+          <content src="Text/part0144.xhtml#b022"/>
+        </navPoint>
+        <navPoint id="np_142" playOrder="142">
+          <navLabel>
+            <text>第23章 寻租者</text>
+          </navLabel>
+          <content src="Text/part0145.xhtml#b023"/>
+        </navPoint>
+        <navPoint id="np_143" playOrder="143">
+          <navLabel>
+            <text>第24章 家族化跨越大西洋</text>
+          </navLabel>
+          <content src="Text/part0146.xhtml#b024"/>
+        </navPoint>
+        <navPoint id="np_144" playOrder="144">
+          <navLabel>
+            <text>第25章 易北河以东</text>
+          </navLabel>
+          <content src="Text/part0147.xhtml#b025"/>
+        </navPoint>
+        <navPoint id="np_145" playOrder="145">
+          <navLabel>
+            <text>第26章 更完美的专制主义</text>
+          </navLabel>
+          <content src="Text/part0148.xhtml#b026"/>
+        </navPoint>
+        <navPoint id="np_146" playOrder="146">
+          <navLabel>
+            <text>第27章 征税和代表权</text>
+          </navLabel>
+          <content src="Text/part0149.xhtml#b027"/>
+        </navPoint>
+        <navPoint id="np_147" playOrder="147">
+          <navLabel>
+            <text>第28章 负责制或专制主义？</text>
+          </navLabel>
+          <content src="Text/part0150.xhtml#b028"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_148" playOrder="148">
+        <navLabel>
+          <text>第五部分 迈向政治发展理论</text>
+        </navLabel>
+        <content src="Text/part0151.xhtml#a014"/>
+        <navPoint id="np_149" playOrder="149">
+          <navLabel>
+            <text>第29章 政治发展和政治衰败</text>
+          </navLabel>
+          <content src="Text/part0152.xhtml#b029"/>
+        </navPoint>
+        <navPoint id="np_150" playOrder="150">
+          <navLabel>
+            <text>第30章 政治发展的过去和现在</text>
+          </navLabel>
+          <content src="Text/part0153.xhtml#b030"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_151" playOrder="151">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0154.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_152" playOrder="152">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0155.xhtml#a016"/>
+      </navPoint>
+      <navPoint id="np_153" playOrder="153">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0156.xhtml"/>
+      </navPoint>
+      <navPoint id="np_154" playOrder="154">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0157.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_155" playOrder="155">
+      <navLabel>
+        <text>事实即颠覆</text>
+      </navLabel>
+      <content src="Text/part0158.xhtml"/>
+      <navPoint id="np_156" playOrder="156">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0161.xhtml"/>
+      </navPoint>
+      <navPoint id="np_157" playOrder="157">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0162.xhtml"/>
+      </navPoint>
+      <navPoint id="np_158" playOrder="158">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0163.xhtml"/>
+      </navPoint>
+      <navPoint id="np_159" playOrder="159">
+        <navLabel>
+          <text>导读 老英国自由派的犹豫</text>
+        </navLabel>
+        <content src="Text/part0164.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_160" playOrder="160">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0166.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_161" playOrder="161">
+        <navLabel>
+          <text>第一章 天鹅绒革命，绵延不绝</text>
+        </navLabel>
+        <content src="Text/part0167.xhtml#a010"/>
+        <navPoint id="np_162" playOrder="162">
+          <navLabel>
+            <text>米洛舍维奇的奇怪倒台</text>
+          </navLabel>
+          <content src="Text/part0168.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_163" playOrder="163">
+          <navLabel>
+            <text>国家召唤我</text>
+          </navLabel>
+          <content src="Text/part0169.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_164" playOrder="164">
+          <navLabel>
+            <text>乌克兰的橙色革命</text>
+          </navLabel>
+          <content src="Text/part0170.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_165" playOrder="165">
+          <navLabel>
+            <text>这不是革命</text>
+          </navLabel>
+          <content src="Text/part0171.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_166" playOrder="166">
+          <navLabel>
+            <text>1968和1989</text>
+          </navLabel>
+          <content src="Text/part0172.xhtml#b005"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_167" playOrder="167">
+        <navLabel>
+          <text>第二章 欧洲和其他令人头痛的问题</text>
+        </navLabel>
+        <content src="Text/part0173.xhtml#a011"/>
+        <navPoint id="np_168" playOrder="168">
+          <navLabel>
+            <text>机器中的鬼魂</text>
+          </navLabel>
+          <content src="Text/part0174.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_169" playOrder="169">
+          <navLabel>
+            <text>英国属于欧洲吗？</text>
+          </navLabel>
+          <content src="Text/part0175.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_170" playOrder="170">
+          <navLabel>
+            <text>欧洲实力有道德基础吗？</text>
+          </navLabel>
+          <content src="Text/part0176.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_171" playOrder="171">
+          <navLabel>
+            <text>孪生兄弟的新波兰</text>
+          </navLabel>
+          <content src="Text/part0177.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_172" playOrder="172">
+          <navLabel>
+            <text>帝国的变迁</text>
+          </navLabel>
+          <content src="Text/part0178.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_173" playOrder="173">
+          <navLabel>
+            <text>为什么英国在欧洲</text>
+          </navLabel>
+          <content src="Text/part0179.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_174" playOrder="174">
+          <navLabel>
+            <text>欧洲的新故事</text>
+          </navLabel>
+          <content src="Text/part0180.xhtml#b012"/>
+        </navPoint>
+        <navPoint id="np_175" playOrder="175">
+          <navLabel>
+            <text>国歌</text>
+          </navLabel>
+          <content src="Text/part0181.xhtml#b013"/>
+        </navPoint>
+        <navPoint id="np_176" playOrder="176">
+          <navLabel>
+            <text>啊，裂缝，属于你的墙在哪里？</text>
+          </navLabel>
+          <content src="Text/part0182.xhtml#b014"/>
+        </navPoint>
+        <navPoint id="np_177" playOrder="177">
+          <navLabel>
+            <text>完美的欧盟成员国</text>
+          </navLabel>
+          <content src="Text/part0183.xhtml#b015"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_178" playOrder="178">
+        <navLabel>
+          <text>第三章 伊斯兰、恐怖和自由</text>
+        </navLabel>
+        <content src="Text/part0184.xhtml#a012"/>
+        <navPoint id="np_179" playOrder="179">
+          <navLabel>
+            <text>有好的恐怖分子吗？</text>
+          </navLabel>
+          <content src="Text/part0185.xhtml#b016"/>
+        </navPoint>
+        <navPoint id="np_180" playOrder="180">
+          <navLabel>
+            <text>阿尔罕布拉</text>
+          </navLabel>
+          <content src="Text/part0186.xhtml#b017"/>
+        </navPoint>
+        <navPoint id="np_181" playOrder="181">
+          <navLabel>
+            <text>欧洲的伊斯兰</text>
+          </navLabel>
+          <content src="Text/part0187.xhtml#b018"/>
+        </navPoint>
+        <navPoint id="np_182" playOrder="182">
+          <navLabel>
+            <text>无形的前线</text>
+          </navLabel>
+          <content src="Text/part0188.xhtml#b019"/>
+        </navPoint>
+        <navPoint id="np_183" playOrder="183">
+          <navLabel>
+            <text>破除禁忌</text>
+          </navLabel>
+          <content src="Text/part0189.xhtml#b020"/>
+        </navPoint>
+        <navPoint id="np_184" playOrder="184">
+          <navLabel>
+            <text>尊重？</text>
+          </navLabel>
+          <content src="Text/part0190.xhtml#b021"/>
+        </navPoint>
+        <navPoint id="np_185" playOrder="185">
+          <navLabel>
+            <text>世俗主义还是无神论？</text>
+          </navLabel>
+          <content src="Text/part0191.xhtml#b022"/>
+        </navPoint>
+        <navPoint id="np_186" playOrder="186">
+          <navLabel>
+            <text>没有如果，没有但是</text>
+          </navLabel>
+          <content src="Text/part0192.xhtml#b023"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_187" playOrder="187">
+        <navLabel>
+          <text>第四章 美国！美国！</text>
+        </navLabel>
+        <content src="Text/part0193.xhtml#a013"/>
+        <navPoint id="np_188" playOrder="188">
+          <navLabel>
+            <text>总统先生</text>
+          </navLabel>
+          <content src="Text/part0194.xhtml#b024"/>
+        </navPoint>
+        <navPoint id="np_189" playOrder="189">
+          <navLabel>
+            <text>“9·11”</text>
+          </navLabel>
+          <content src="Text/part0195.xhtml#b025"/>
+        </navPoint>
+        <navPoint id="np_190" playOrder="190">
+          <navLabel>
+            <text>美国的反欧主义</text>
+          </navLabel>
+          <content src="Text/part0196.xhtml#b026"/>
+        </navPoint>
+        <navPoint id="np_191" playOrder="191">
+          <navLabel>
+            <text>为骑墙派辩护</text>
+          </navLabel>
+          <content src="Text/part0197.xhtml#b027"/>
+        </navPoint>
+        <navPoint id="np_192" playOrder="192">
+          <navLabel>
+            <text>左尔巴布什</text>
+          </navLabel>
+          <content src="Text/part0198.xhtml#b028"/>
+        </navPoint>
+        <navPoint id="np_193" playOrder="193">
+          <navLabel>
+            <text>世界的选举</text>
+          </navLabel>
+          <content src="Text/part0199.xhtml#b029"/>
+        </navPoint>
+        <navPoint id="np_194" playOrder="194">
+          <navLabel>
+            <text>密苏里州的华沙</text>
+          </navLabel>
+          <content src="Text/part0200.xhtml#b030"/>
+        </navPoint>
+        <navPoint id="np_195" playOrder="195">
+          <navLabel>
+            <text>与历史共舞</text>
+          </navLabel>
+          <content src="Text/part0201.xhtml#b031"/>
+        </navPoint>
+        <navPoint id="np_196" playOrder="196">
+          <navLabel>
+            <text>自由主义</text>
+          </navLabel>
+          <content src="Text/part0202.xhtml#b032"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_197" playOrder="197">
+        <navLabel>
+          <text>第五章 西方之外的世界</text>
+        </navLabel>
+        <content src="Text/part0203.xhtml#a014"/>
+        <navPoint id="np_198" playOrder="198">
+          <navLabel>
+            <text>缅甸的美女与野兽</text>
+          </navLabel>
+          <content src="Text/part0204.xhtml#b033"/>
+        </navPoint>
+        <navPoint id="np_199" playOrder="199">
+          <navLabel>
+            <text>隐遁伊玛目的战士</text>
+          </navLabel>
+          <content src="Text/part0205.xhtml#b034"/>
+        </navPoint>
+        <navPoint id="np_200" playOrder="200">
+          <navLabel>
+            <text>东西相接</text>
+          </navLabel>
+          <content src="Text/part0206.xhtml#b035"/>
+        </navPoint>
+        <navPoint id="np_201" playOrder="201">
+          <navLabel>
+            <text>穆斯林兄弟会对抗法老</text>
+          </navLabel>
+          <content src="Text/part0207.xhtml#b036"/>
+        </navPoint>
+        <navPoint id="np_202" playOrder="202">
+          <navLabel>
+            <text>无上帝之城</text>
+          </navLabel>
+          <content src="Text/part0208.xhtml#b037"/>
+        </navPoint>
+        <navPoint id="np_203" playOrder="203">
+          <navLabel>
+            <text>超越种族</text>
+          </navLabel>
+          <content src="Text/part0209.xhtml#b038"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_204" playOrder="204">
+        <navLabel>
+          <text>第六章 作家和事实</text>
+        </navLabel>
+        <content src="Text/part0210.xhtml#a015"/>
+        <navPoint id="np_205" playOrder="205">
+          <navLabel>
+            <text>格拉斯的棕色记忆</text>
+          </navLabel>
+          <content src="Text/part0211.xhtml#b039"/>
+        </navPoint>
+        <navPoint id="np_206" playOrder="206">
+          <navLabel>
+            <text>我们脑海中的斯塔西</text>
+          </navLabel>
+          <content src="Text/part0212.xhtml#b040"/>
+        </navPoint>
+        <navPoint id="np_207" playOrder="207">
+          <navLabel>
+            <text>我们这个时代的奥威尔</text>
+          </navLabel>
+          <content src="Text/part0213.xhtml#b041"/>
+        </navPoint>
+        <navPoint id="np_208" playOrder="208">
+          <navLabel>
+            <text>奥威尔的名单</text>
+          </navLabel>
+          <content src="Text/part0214.xhtml#b042"/>
+        </navPoint>
+        <navPoint id="np_209" playOrder="209">
+          <navLabel>
+            <text>“英国知识分子”是矛盾修辞吗？</text>
+          </navLabel>
+          <content src="Text/part0215.xhtml#b043"/>
+        </navPoint>
+        <navPoint id="np_210" playOrder="210">
+          <navLabel>
+            <text>“我是柏林人”</text>
+          </navLabel>
+          <content src="Text/part0216.xhtml#b044"/>
+        </navPoint>
+        <navPoint id="np_211" playOrder="211">
+          <navLabel>
+            <text>事实文学</text>
+          </navLabel>
+          <content src="Text/part0217.xhtml#b045"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_212" playOrder="212">
+        <navLabel>
+          <text>第七章 尾声</text>
+        </navLabel>
+        <content src="Text/part0218.xhtml#a016"/>
+        <navPoint id="np_213" playOrder="213">
+          <navLabel>
+            <text>大象，泥足</text>
+          </navLabel>
+          <content src="Text/part0219.xhtml#b046"/>
+        </navPoint>
+        <navPoint id="np_214" playOrder="214">
+          <navLabel>
+            <text>去文明</text>
+          </navLabel>
+          <content src="Text/part0220.xhtml#b047"/>
+        </navPoint>
+        <navPoint id="np_215" playOrder="215">
+          <navLabel>
+            <text>风琴里的老鼠</text>
+          </navLabel>
+          <content src="Text/part0221.xhtml#b048"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_216" playOrder="216">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0222.xhtml#a017"/>
+      </navPoint>
+      <navPoint id="np_217" playOrder="217">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0223.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_218" playOrder="218">
+      <navLabel>
+        <text>零年：1945：现代世界诞生的时刻</text>
+      </navLabel>
+      <content src="Text/part0224.xhtml"/>
+      <navPoint id="np_219" playOrder="219">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0225.xhtml"/>
+      </navPoint>
+      <navPoint id="np_220" playOrder="220">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0226.xhtml"/>
+      </navPoint>
+      <navPoint id="np_221" playOrder="221">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0227.xhtml"/>
+      </navPoint>
+      <navPoint id="np_222" playOrder="222">
+        <navLabel>
+          <text>导读 历史的暧昧角落</text>
+        </navLabel>
+        <content src="Text/part0228.xhtml"/>
+      </navPoint>
+      <navPoint id="np_223" playOrder="223">
+        <navLabel>
+          <text>序</text>
+        </navLabel>
+        <content src="Text/part0230.xhtml"/>
+      </navPoint>
+      <navPoint id="np_224" playOrder="224">
+        <navLabel>
+          <text>第一部分 解放心态</text>
+        </navLabel>
+        <content src="Text/part0231.xhtml"/>
+        <navPoint id="np_225" playOrder="225">
+          <navLabel>
+            <text>第一章 欢腾</text>
+          </navLabel>
+          <content src="Text/part0231.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_226" playOrder="226">
+          <navLabel>
+            <text>第二章 饥饿</text>
+          </navLabel>
+          <content src="Text/part0232.xhtml"/>
+        </navPoint>
+        <navPoint id="np_227" playOrder="227">
+          <navLabel>
+            <text>第三章 复仇</text>
+          </navLabel>
+          <content src="Text/part0233.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_228" playOrder="228">
+        <navLabel>
+          <text>第二部分 清理废墟</text>
+        </navLabel>
+        <content src="Text/part0234.xhtml"/>
+        <navPoint id="np_229" playOrder="229">
+          <navLabel>
+            <text>第四章 回家</text>
+          </navLabel>
+          <content src="Text/part0234.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_230" playOrder="230">
+          <navLabel>
+            <text>第五章 沥干毒药</text>
+          </navLabel>
+          <content src="Text/part0235.xhtml"/>
+        </navPoint>
+        <navPoint id="np_231" playOrder="231">
+          <navLabel>
+            <text>第六章 法治</text>
+          </navLabel>
+          <content src="Text/part0236.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_232" playOrder="232">
+        <navLabel>
+          <text>第三部分 绝不让历史重演</text>
+        </navLabel>
+        <content src="Text/part0237.xhtml"/>
+        <navPoint id="np_233" playOrder="233">
+          <navLabel>
+            <text>第七章 明媚、自信的早晨</text>
+          </navLabel>
+          <content src="Text/part0237.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_234" playOrder="234">
+          <navLabel>
+            <text>第八章 教化野蛮人</text>
+          </navLabel>
+          <content src="Text/part0238.xhtml"/>
+        </navPoint>
+        <navPoint id="np_235" playOrder="235">
+          <navLabel>
+            <text>第九章 同一个世界</text>
+          </navLabel>
+          <content src="Text/part0239.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_236" playOrder="236">
+        <navLabel>
+          <text>跋</text>
+        </navLabel>
+        <content src="Text/part0240.xhtml"/>
+      </navPoint>
+      <navPoint id="np_237" playOrder="237">
+        <navLabel>
+          <text>鸣谢</text>
+        </navLabel>
+        <content src="Text/part0241.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_238" playOrder="238">
+      <navLabel>
+        <text>大断裂：人类本性与社会秩序的重建</text>
+      </navLabel>
+      <content src="Text/part0243.xhtml"/>
+      <navPoint id="np_239" playOrder="239">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0245.xhtml"/>
+      </navPoint>
+      <navPoint id="np_240" playOrder="240">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0246.xhtml"/>
+      </navPoint>
+      <navPoint id="np_241" playOrder="241">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0249.xhtml"/>
+      </navPoint>
+      <navPoint id="np_242" playOrder="242">
+        <navLabel>
+          <text>导读 西方的危机？</text>
+        </navLabel>
+        <content src="Text/part0250.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_243" playOrder="243">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0251.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_244" playOrder="244">
+        <navLabel>
+          <text>第一部分 大断裂</text>
+        </navLabel>
+        <content src="Text/part0252.xhtml#a011"/>
+        <navPoint id="np_245" playOrder="245">
+          <navLabel>
+            <text>第1章 也算“导言”</text>
+          </navLabel>
+          <content src="Text/part0253.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_246" playOrder="246">
+          <navLabel>
+            <text>第2章 犯罪、家庭和信任：怎么了</text>
+          </navLabel>
+          <content src="Text/part0254.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_247" playOrder="247">
+          <navLabel>
+            <text>第3章 关于原因的一般看法</text>
+          </navLabel>
+          <content src="Text/part0255.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_248" playOrder="248">
+          <navLabel>
+            <text>第4章 人口、经济与文化方面的原因</text>
+          </navLabel>
+          <content src="Text/part0256.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_249" playOrder="249">
+          <navLabel>
+            <text>第5章 女性的特殊作用</text>
+          </navLabel>
+          <content src="Text/part0257.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_250" playOrder="250">
+          <navLabel>
+            <text>第6章 大断裂的后果</text>
+          </navLabel>
+          <content src="Text/part0258.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_251" playOrder="251">
+          <navLabel>
+            <text>第7章 大断裂不可避免吗</text>
+          </navLabel>
+          <content src="Text/part0259.xhtml#b007"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_252" playOrder="252">
+        <navLabel>
+          <text>第二部分 论道德的谱系</text>
+        </navLabel>
+        <content src="Text/part0260.xhtml#a012"/>
+        <navPoint id="np_253" playOrder="253">
+          <navLabel>
+            <text>第8章 规范从何而来</text>
+          </navLabel>
+          <content src="Text/part0261.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_254" playOrder="254">
+          <navLabel>
+            <text>第9章 人类本性与社会秩序</text>
+          </navLabel>
+          <content src="Text/part0262.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_255" playOrder="255">
+          <navLabel>
+            <text>第10章 合作的起源</text>
+          </navLabel>
+          <content src="Text/part0263.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_256" playOrder="256">
+          <navLabel>
+            <text>第11章 自我组织</text>
+          </navLabel>
+          <content src="Text/part0264.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_257" playOrder="257">
+          <navLabel>
+            <text>第12章 技术、网络与社会资本</text>
+          </navLabel>
+          <content src="Text/part0265.xhtml#b012"/>
+        </navPoint>
+        <navPoint id="np_258" playOrder="258">
+          <navLabel>
+            <text>第13章 自发性的局限和等级制的必然</text>
+          </navLabel>
+          <content src="Text/part0266.xhtml#b013"/>
+        </navPoint>
+        <navPoint id="np_259" playOrder="259">
+          <navLabel>
+            <text>第14章 超越“76号洞穴”</text>
+          </navLabel>
+          <content src="Text/part0267.xhtml#b014"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_260" playOrder="260">
+        <navLabel>
+          <text>第三部分 大重建</text>
+        </navLabel>
+        <content src="Text/part0268.xhtml#a013"/>
+        <navPoint id="np_261" playOrder="261">
+          <navLabel>
+            <text>第15章 资本主义将会耗尽社会资本吗</text>
+          </navLabel>
+          <content src="Text/part0269.xhtml#b015"/>
+        </navPoint>
+        <navPoint id="np_262" playOrder="262">
+          <navLabel>
+            <text>第16章 过去、现在与未来的重建</text>
+          </navLabel>
+          <content src="Text/part0270.xhtml#b016"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_263" playOrder="263">
+        <navLabel>
+          <text>附录 附加材料及其来源</text>
+        </navLabel>
+        <content src="Text/part0271.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_264" playOrder="264">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0273.xhtml"/>
+      </navPoint>
+      <navPoint id="np_265" playOrder="265">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0274.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_266" playOrder="266">
+      <navLabel>
+        <text>政治秩序与政治衰败：从工业革命到民主全球化</text>
+      </navLabel>
+      <content src="Text/part0275.xhtml"/>
+      <navPoint id="np_267" playOrder="267">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0276.xhtml"/>
+      </navPoint>
+      <navPoint id="np_268" playOrder="268">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0277.xhtml"/>
+      </navPoint>
+      <navPoint id="np_269" playOrder="269">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0279.xhtml"/>
+      </navPoint>
+      <navPoint id="np_270" playOrder="270">
+        <navLabel>
+          <text>导读 如何到达丹麦</text>
+        </navLabel>
+        <content src="Text/part0280.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_271" playOrder="271">
+        <navLabel>
+          <text>引言 政治制度在法国大革命前的发展</text>
+        </navLabel>
+        <content src="Text/part0281.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_272" playOrder="272">
+        <navLabel>
+          <text>第一部分 国家</text>
+        </navLabel>
+        <content src="Text/part0282.xhtml#a010"/>
+        <navPoint id="np_273" playOrder="273">
+          <navLabel>
+            <text>第1章 何为政治发展</text>
+          </navLabel>
+          <content src="Text/part0283.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_274" playOrder="274">
+          <navLabel>
+            <text>第2章 发展的各个方面</text>
+          </navLabel>
+          <content src="Text/part0284.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_275" playOrder="275">
+          <navLabel>
+            <text>第3章 官僚体系</text>
+          </navLabel>
+          <content src="Text/part0285.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_276" playOrder="276">
+          <navLabel>
+            <text>第4章 普鲁士建立国家</text>
+          </navLabel>
+          <content src="Text/part0286.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_277" playOrder="277">
+          <navLabel>
+            <text>第5章 腐败</text>
+          </navLabel>
+          <content src="Text/part0287.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_278" playOrder="278">
+          <navLabel>
+            <text>第6章 民主发源地</text>
+          </navLabel>
+          <content src="Text/part0288.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_279" playOrder="279">
+          <navLabel>
+            <text>第7章 意大利和低信任的平衡</text>
+          </navLabel>
+          <content src="Text/part0289.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_280" playOrder="280">
+          <navLabel>
+            <text>第8章 庇护政治和改革</text>
+          </navLabel>
+          <content src="Text/part0290.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_281" playOrder="281">
+          <navLabel>
+            <text>第9章 美国开创依附主义</text>
+          </navLabel>
+          <content src="Text/part0291.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_282" playOrder="282">
+          <navLabel>
+            <text>第10章 分赃体系的终结</text>
+          </navLabel>
+          <content src="Text/part0292.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_283" playOrder="283">
+          <navLabel>
+            <text>第11章 铁路、森林和美国的国家建设</text>
+          </navLabel>
+          <content src="Text/part0293.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_284" playOrder="284">
+          <navLabel>
+            <text>第12章 民族建设</text>
+          </navLabel>
+          <content src="Text/part0294.xhtml#b012"/>
+        </navPoint>
+        <navPoint id="np_285" playOrder="285">
+          <navLabel>
+            <text>第13章 好政府，坏政府</text>
+          </navLabel>
+          <content src="Text/part0295.xhtml#b013"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_286" playOrder="286">
+        <navLabel>
+          <text>第二部分 外来制度</text>
+        </navLabel>
+        <content src="Text/part0296.xhtml#a011"/>
+        <navPoint id="np_287" playOrder="287">
+          <navLabel>
+            <text>第14章 尼日利亚</text>
+          </navLabel>
+          <content src="Text/part0297.xhtml#b014"/>
+        </navPoint>
+        <navPoint id="np_288" playOrder="288">
+          <navLabel>
+            <text>第15章 地理</text>
+          </navLabel>
+          <content src="Text/part0298.xhtml#b015"/>
+        </navPoint>
+        <navPoint id="np_289" playOrder="289">
+          <navLabel>
+            <text>第16章 白银、黄金和蔗糖</text>
+          </navLabel>
+          <content src="Text/part0299.xhtml#b016"/>
+        </navPoint>
+        <navPoint id="np_290" playOrder="290">
+          <navLabel>
+            <text>第17章 不叫的狗</text>
+          </navLabel>
+          <content src="Text/part0300.xhtml#b017"/>
+        </navPoint>
+        <navPoint id="np_291" playOrder="291">
+          <navLabel>
+            <text>第18章 清洁的石板</text>
+          </navLabel>
+          <content src="Text/part0301.xhtml#b018"/>
+        </navPoint>
+        <navPoint id="np_292" playOrder="292">
+          <navLabel>
+            <text>第19章 非洲风暴</text>
+          </navLabel>
+          <content src="Text/part0302.xhtml#b019"/>
+        </navPoint>
+        <navPoint id="np_293" playOrder="293">
+          <navLabel>
+            <text>第20章 间接统治</text>
+          </navLabel>
+          <content src="Text/part0303.xhtml#b020"/>
+        </navPoint>
+        <navPoint id="np_294" playOrder="294">
+          <navLabel>
+            <text>第21章 国产或进口的制度</text>
+          </navLabel>
+          <content src="Text/part0304.xhtml#b021"/>
+        </navPoint>
+        <navPoint id="np_295" playOrder="295">
+          <navLabel>
+            <text>第22章 共同语</text>
+          </navLabel>
+          <content src="Text/part0305.xhtml#b022"/>
+        </navPoint>
+        <navPoint id="np_296" playOrder="296">
+          <navLabel>
+            <text>第23章 强大的亚洲国家</text>
+          </navLabel>
+          <content src="Text/part0306.xhtml#b023"/>
+        </navPoint>
+        <navPoint id="np_297" playOrder="297">
+          <navLabel>
+            <text>第24章 法律在中国的挣扎</text>
+          </navLabel>
+          <content src="Text/part0307.xhtml#b024"/>
+        </navPoint>
+        <navPoint id="np_298" playOrder="298">
+          <navLabel>
+            <text>第25章 中国国家的再造</text>
+          </navLabel>
+          <content src="Text/part0308.xhtml#b025"/>
+        </navPoint>
+        <navPoint id="np_299" playOrder="299">
+          <navLabel>
+            <text>第26章 三个地区</text>
+          </navLabel>
+          <content src="Text/part0309.xhtml#b026"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_300" playOrder="300">
+        <navLabel>
+          <text>第三部分 民主</text>
+        </navLabel>
+        <content src="Text/part0310.xhtml#a012"/>
+        <navPoint id="np_301" playOrder="301">
+          <navLabel>
+            <text>第27章 民主为什么会扩展？</text>
+          </navLabel>
+          <content src="Text/part0311.xhtml#b027"/>
+        </navPoint>
+        <navPoint id="np_302" playOrder="302">
+          <navLabel>
+            <text>第28章 通向民主的漫长之路</text>
+          </navLabel>
+          <content src="Text/part0312.xhtml#b028"/>
+        </navPoint>
+        <navPoint id="np_303" playOrder="303">
+          <navLabel>
+            <text>第29章 从1848年到阿拉伯之春</text>
+          </navLabel>
+          <content src="Text/part0313.xhtml#b029"/>
+        </navPoint>
+        <navPoint id="np_304" playOrder="304">
+          <navLabel>
+            <text>第30章 中产阶级和民主的未来</text>
+          </navLabel>
+          <content src="Text/part0314.xhtml#b030"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_305" playOrder="305">
+        <navLabel>
+          <text>第四部分 政治衰败</text>
+        </navLabel>
+        <content src="Text/part0315.xhtml#a013"/>
+        <navPoint id="np_306" playOrder="306">
+          <navLabel>
+            <text>第31章 政治衰败</text>
+          </navLabel>
+          <content src="Text/part0316.xhtml#b031"/>
+        </navPoint>
+        <navPoint id="np_307" playOrder="307">
+          <navLabel>
+            <text>第32章 法院和政党的国家</text>
+          </navLabel>
+          <content src="Text/part0317.xhtml#b032"/>
+        </navPoint>
+        <navPoint id="np_308" playOrder="308">
+          <navLabel>
+            <text>第33章 国会和美国政治的家族制复辟</text>
+          </navLabel>
+          <content src="Text/part0318.xhtml#b033"/>
+        </navPoint>
+        <navPoint id="np_309" playOrder="309">
+          <navLabel>
+            <text>第34章 否决制的美国</text>
+          </navLabel>
+          <content src="Text/part0319.xhtml#b034"/>
+        </navPoint>
+        <navPoint id="np_310" playOrder="310">
+          <navLabel>
+            <text>第35章 自主和服从</text>
+          </navLabel>
+          <content src="Text/part0320.xhtml#b035"/>
+        </navPoint>
+        <navPoint id="np_311" playOrder="311">
+          <navLabel>
+            <text>第36章 政治秩序和政治衰败</text>
+          </navLabel>
+          <content src="Text/part0321.xhtml#b036"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_312" playOrder="312">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0322.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_313" playOrder="313">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0323.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_314" playOrder="314">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0324.xhtml"/>
+      </navPoint>
+      <navPoint id="np_315" playOrder="315">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0325.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_316" playOrder="316">
+      <navLabel>
+        <text>罪孽的报应：德国和日本的战争记忆</text>
+      </navLabel>
+      <content src="Text/part0326.xhtml"/>
+      <navPoint id="np_317" playOrder="317">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0329.xhtml"/>
+      </navPoint>
+      <navPoint id="np_318" playOrder="318">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0330.xhtml"/>
+      </navPoint>
+      <navPoint id="np_319" playOrder="319">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0331.xhtml#Preface2_00001"/>
+      </navPoint>
+      <navPoint id="np_320" playOrder="320">
+        <navLabel>
+          <text>导读 国家以什么理由来记忆</text>
+        </navLabel>
+        <content src="Text/part0332.xhtml#Preface3_00001"/>
+      </navPoint>
+      <navPoint id="np_321" playOrder="321">
+        <navLabel>
+          <text>前言</text>
+        </navLabel>
+        <content src="Text/part0334.xhtml#Preface4_00001"/>
+      </navPoint>
+      <navPoint id="np_322" playOrder="322">
+        <navLabel>
+          <text>序：敌人们</text>
+        </navLabel>
+        <content src="Text/part0335.xhtml#Preface5_00001"/>
+      </navPoint>
+      <navPoint id="np_323" playOrder="323">
+        <navLabel>
+          <text>第一部分</text>
+        </navLabel>
+        <content src="Text/part0336.xhtml#Chapter3_1_00001"/>
+        <navPoint id="np_324" playOrder="324">
+          <navLabel>
+            <text>第一章 反对西方之战</text>
+          </navLabel>
+          <content src="Text/part0337.xhtml#Chapter3_2_1_00002"/>
+        </navPoint>
+        <navPoint id="np_325" playOrder="325">
+          <navLabel>
+            <text>第二章 废墟中的浪漫</text>
+          </navLabel>
+          <content src="Text/part0338.xhtml#Chapter3_2_2_00003"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_326" playOrder="326">
+        <navLabel>
+          <text>第二部分</text>
+        </navLabel>
+        <content src="Text/part0339.xhtml#Chapter4_1_00001"/>
+        <navPoint id="np_327" playOrder="327">
+          <navLabel>
+            <text>第三章 奥斯维辛</text>
+          </navLabel>
+          <content src="Text/part0340.xhtml#Chapter4_2_1_00002"/>
+        </navPoint>
+        <navPoint id="np_328" playOrder="328">
+          <navLabel>
+            <text>第四章 广岛</text>
+          </navLabel>
+          <content src="Text/part0341.xhtml#Chapter4_2_2_00003"/>
+        </navPoint>
+        <navPoint id="np_329" playOrder="329">
+          <navLabel>
+            <text>第五章 南京</text>
+          </navLabel>
+          <content src="Text/part0342.xhtml#Chapter4_2_3_00004"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_330" playOrder="330">
+        <navLabel>
+          <text>第三部分</text>
+        </navLabel>
+        <content src="Text/part0343.xhtml#Chapter5_1_00001"/>
+        <navPoint id="np_331" playOrder="331">
+          <navLabel>
+            <text>第六章 历史站上审判席</text>
+          </navLabel>
+          <content src="Text/part0344.xhtml#Chapter5_2_1_00002"/>
+        </navPoint>
+        <navPoint id="np_332" playOrder="332">
+          <navLabel>
+            <text>第七章 教科书风波</text>
+          </navLabel>
+          <content src="Text/part0345.xhtml#Chapter5_2_2_00003"/>
+        </navPoint>
+        <navPoint id="np_333" playOrder="333">
+          <navLabel>
+            <text>第八章 纪念堂、博物馆和纪念碑</text>
+          </navLabel>
+          <content src="Text/part0346.xhtml#Chapter5_2_3_00004"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_334" playOrder="334">
+        <navLabel>
+          <text>第四部分</text>
+        </navLabel>
+        <content src="Text/part0347.xhtml#Chapter6_1_00001"/>
+        <navPoint id="np_335" playOrder="335">
+          <navLabel>
+            <text>第九章 一个正常国家</text>
+          </navLabel>
+          <content src="Text/part0348.xhtml#Chapter6_2_1_00002"/>
+        </navPoint>
+        <navPoint id="np_336" playOrder="336">
+          <navLabel>
+            <text>第十章 两座普通小城</text>
+          </navLabel>
+          <content src="Text/part0349.xhtml#Chapter6_2_2_00003"/>
+        </navPoint>
+        <navPoint id="np_337" playOrder="337">
+          <navLabel>
+            <text>第十一章 告别废墟</text>
+          </navLabel>
+          <content src="Text/part0350.xhtml#Chapter6_2_3_00004"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_338" playOrder="338">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="Text/part0351.xhtml#Chapter7_00001"/>
+      </navPoint>
+      <navPoint id="np_339" playOrder="339">
+        <navLabel>
+          <text>鸣谢</text>
+        </navLabel>
+        <content src="Text/part0352.xhtml#Postscript1_00001"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_340" playOrder="340">
+      <navLabel>
+        <text>档案：一部个人史</text>
+      </navLabel>
+      <content src="Text/part0353.xhtml"/>
+      <navPoint id="np_341" playOrder="341">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0354.xhtml"/>
+      </navPoint>
+      <navPoint id="np_342" playOrder="342">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0355.xhtml"/>
+      </navPoint>
+      <navPoint id="np_343" playOrder="343">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0356.xhtml"/>
+      </navPoint>
+      <navPoint id="np_344" playOrder="344">
+        <navLabel>
+          <text>导读 出卖作为一种美德</text>
+        </navLabel>
+        <content src="Text/part0357.xhtml"/>
+      </navPoint>
+      <navPoint id="np_345" playOrder="345">
+        <navLabel>
+          <text>本书人物表</text>
+        </navLabel>
+        <content src="Text/part0358.xhtml"/>
+      </navPoint>
+      <navPoint id="np_346" playOrder="346">
+        <navLabel>
+          <text>关于部分人名的说明</text>
+        </navLabel>
+        <content src="Text/part0359.xhtml"/>
+      </navPoint>
+      <navPoint id="np_347" playOrder="347">
+        <navLabel>
+          <text>前言 罗密欧？</text>
+        </navLabel>
+        <content src="Text/part0360.xhtml"/>
+      </navPoint>
+      <navPoint id="np_348" playOrder="348">
+        <navLabel>
+          <text>第一章 序言报告</text>
+        </navLabel>
+        <content src="Text/part0361.xhtml"/>
+      </navPoint>
+      <navPoint id="np_349" playOrder="349">
+        <navLabel>
+          <text>第二章 驰赴柏林</text>
+        </navLabel>
+        <content src="Text/part0362.xhtml"/>
+      </navPoint>
+      <navPoint id="np_350" playOrder="350">
+        <navLabel>
+          <text>第三章 跨越围墙</text>
+        </navLabel>
+        <content src="Text/part0363.xhtml"/>
+      </navPoint>
+      <navPoint id="np_351" playOrder="351">
+        <navLabel>
+          <text>第四章 IM“指导教授”？</text>
+        </navLabel>
+        <content src="Text/part0364.xhtml"/>
+      </navPoint>
+      <navPoint id="np_352" playOrder="352">
+        <navLabel>
+          <text>第五章 IMV“米夏拉”</text>
+        </navLabel>
+        <content src="Text/part0365.xhtml"/>
+      </navPoint>
+      <navPoint id="np_353" playOrder="353">
+        <navLabel>
+          <text>第六章 IM“舒尔特”</text>
+        </navLabel>
+        <content src="Text/part0366.xhtml"/>
+      </navPoint>
+      <navPoint id="np_354" playOrder="354">
+        <navLabel>
+          <text>第七章 IMB“史密斯”</text>
+        </navLabel>
+        <content src="Text/part0367.xhtml"/>
+      </navPoint>
+      <navPoint id="np_355" playOrder="355">
+        <navLabel>
+          <text>第八章 IM“R太太”</text>
+        </navLabel>
+        <content src="Text/part0368.xhtml"/>
+      </navPoint>
+      <navPoint id="np_356" playOrder="356">
+        <navLabel>
+          <text>第九章 波澜壮阔在波兰</text>
+        </navLabel>
+        <content src="Text/part0369.xhtml"/>
+      </navPoint>
+      <navPoint id="np_357" playOrder="357">
+        <navLabel>
+          <text>第十章 禁止入境黑名单</text>
+        </navLabel>
+        <content src="Text/part0370.xhtml"/>
+      </navPoint>
+      <navPoint id="np_358" playOrder="358">
+        <navLabel>
+          <text>第十一章 浮士德群像</text>
+        </navLabel>
+        <content src="Text/part0371.xhtml"/>
+      </navPoint>
+      <navPoint id="np_359" playOrder="359">
+        <navLabel>
+          <text>第十二章 冷战终结</text>
+        </navLabel>
+        <content src="Text/part0372.xhtml"/>
+      </navPoint>
+      <navPoint id="np_360" playOrder="360">
+        <navLabel>
+          <text>第十三章 档案效应</text>
+        </navLabel>
+        <content src="Text/part0373.xhtml"/>
+      </navPoint>
+      <navPoint id="np_361" playOrder="361">
+        <navLabel>
+          <text>第十四章 英伦谍影</text>
+        </navLabel>
+        <content src="Text/part0374.xhtml"/>
+      </navPoint>
+      <navPoint id="np_362" playOrder="362">
+        <navLabel>
+          <text>第十五章 档案封存</text>
+        </navLabel>
+        <content src="Text/part0375.xhtml"/>
+      </navPoint>
+      <navPoint id="np_363" playOrder="363">
+        <navLabel>
+          <text>修订后记</text>
+        </navLabel>
+        <content src="Text/part0376.xhtml"/>
+      </navPoint>
+      <navPoint id="np_364" playOrder="364">
+        <navLabel>
+          <text>出版说明</text>
+        </navLabel>
+        <content src="Text/part0377.xhtml"/>
+      </navPoint>
+      <navPoint id="np_365" playOrder="365">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0378.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_366" playOrder="366">
+      <navLabel>
+        <text>布达佩斯往事</text>
+      </navLabel>
+      <content src="Text/part0379.xhtml"/>
+      <navPoint id="np_367" playOrder="367">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0380.xhtml"/>
+      </navPoint>
+      <navPoint id="np_368" playOrder="368">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0381.xhtml"/>
+      </navPoint>
+      <navPoint id="np_369" playOrder="369">
+        <navLabel>
+          <text>理想国译从序</text>
+        </navLabel>
+        <content src="Text/part0382.xhtml"/>
+      </navPoint>
+      <navPoint id="np_370" playOrder="370">
+        <navLabel>
+          <text>导读 见证冷战历史的家庭故事</text>
+        </navLabel>
+        <content src="Text/part0385.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_371" playOrder="371">
+        <navLabel>
+          <text>中文版自序 送给我的中国读者</text>
+        </navLabel>
+        <content src="Text/part0386.xhtml#a007"/>
+      </navPoint>
+      <navPoint id="np_372" playOrder="372">
+        <navLabel>
+          <text>引言</text>
+        </navLabel>
+        <content src="Text/part0387.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_373" playOrder="373">
+        <navLabel>
+          <text>第一章 从热战到冷战</text>
+        </navLabel>
+        <content src="Text/part0388.xhtml#a011"/>
+      </navPoint>
+      <navPoint id="np_374" playOrder="374">
+        <navLabel>
+          <text>第二章 幸福的童年</text>
+        </navLabel>
+        <content src="Text/part0389.xhtml#a012"/>
+      </navPoint>
+      <navPoint id="np_375" playOrder="375">
+        <navLabel>
+          <text>第三章 妈妈和爸爸</text>
+        </navLabel>
+        <content src="Text/part0390.xhtml#a013"/>
+      </navPoint>
+      <navPoint id="np_376" playOrder="376">
+        <navLabel>
+          <text>第四章 美国人</text>
+        </navLabel>
+        <content src="Text/part0391.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_377" playOrder="377">
+        <navLabel>
+          <text>第五章 罪上加罪</text>
+        </navLabel>
+        <content src="Text/part0392.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_378" playOrder="378">
+        <navLabel>
+          <text>第六章 缓刑</text>
+        </navLabel>
+        <content src="Text/part0393.xhtml#a016"/>
+      </navPoint>
+      <navPoint id="np_379" playOrder="379">
+        <navLabel>
+          <text>第七章 童年的终止</text>
+        </navLabel>
+        <content src="Text/part0394.xhtml#a017"/>
+      </navPoint>
+      <navPoint id="np_380" playOrder="380">
+        <navLabel>
+          <text>第八章 囚犯</text>
+        </navLabel>
+        <content src="Text/part0395.xhtml#a018"/>
+      </navPoint>
+      <navPoint id="np_381" playOrder="381">
+        <navLabel>
+          <text>第九章 我们仨</text>
+        </navLabel>
+        <content src="Text/part0396.xhtml#a019"/>
+      </navPoint>
+      <navPoint id="np_382" playOrder="382">
+        <navLabel>
+          <text>第十章 可怕的夏天</text>
+        </navLabel>
+        <content src="Text/part0397.xhtml#a020"/>
+      </navPoint>
+      <navPoint id="np_383" playOrder="383">
+        <navLabel>
+          <text>第十一章 父亲的屈服</text>
+        </navLabel>
+        <content src="Text/part0398.xhtml#a021"/>
+      </navPoint>
+      <navPoint id="np_384" playOrder="384">
+        <navLabel>
+          <text>第十二章 我们的新家庭</text>
+        </navLabel>
+        <content src="Text/part0399.xhtml#a022"/>
+      </navPoint>
+      <navPoint id="np_385" playOrder="385">
+        <navLabel>
+          <text>第十三章 父母的审判</text>
+        </navLabel>
+        <content src="Text/part0400.xhtml#a023"/>
+      </navPoint>
+      <navPoint id="np_386" playOrder="386">
+        <navLabel>
+          <text>第十四章 大洋彼岸</text>
+        </navLabel>
+        <content src="Text/part0401.xhtml#a024"/>
+      </navPoint>
+      <navPoint id="np_387" playOrder="387">
+        <navLabel>
+          <text>第十五章 重聚</text>
+        </navLabel>
+        <content src="Text/part0402.xhtml#a025"/>
+      </navPoint>
+      <navPoint id="np_388" playOrder="388">
+        <navLabel>
+          <text>第十六章 革命</text>
+        </navLabel>
+        <content src="Text/part0403.xhtml#a026"/>
+      </navPoint>
+      <navPoint id="np_389" playOrder="389">
+        <navLabel>
+          <text>第十七章 美国</text>
+        </navLabel>
+        <content src="Text/part0404.xhtml#a027"/>
+      </navPoint>
+      <navPoint id="np_390" playOrder="390">
+        <navLabel>
+          <text>第十八章 “花”</text>
+        </navLabel>
+        <content src="Text/part0405.xhtml#a028"/>
+      </navPoint>
+      <navPoint id="np_391" playOrder="391">
+        <navLabel>
+          <text>第十九章 往返布达佩斯</text>
+        </navLabel>
+        <content src="Text/part0406.xhtml#a029"/>
+      </navPoint>
+      <navPoint id="np_392" playOrder="392">
+        <navLabel>
+          <text>第二十章 又一惊奇</text>
+        </navLabel>
+        <content src="Text/part0407.xhtml#a030"/>
+      </navPoint>
+      <navPoint id="np_393" playOrder="393">
+        <navLabel>
+          <text>尾声</text>
+        </navLabel>
+        <content src="Text/part0408.xhtml#a031"/>
+      </navPoint>
+      <navPoint id="np_394" playOrder="394">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0409.xhtml#a032"/>
+      </navPoint>
+      <navPoint id="np_395" playOrder="395">
+        <navLabel>
+          <text>译名对照表</text>
+        </navLabel>
+        <content src="Text/part0410.xhtml#a033"/>
+      </navPoint>
+      <navPoint id="np_396" playOrder="396">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0411.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_397" playOrder="397">
+      <navLabel>
+        <text>信任：社会美德与创造经济繁荣</text>
+      </navLabel>
+      <content src="Text/part0412.xhtml"/>
+      <navPoint id="np_398" playOrder="398">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0413.xhtml"/>
+      </navPoint>
+      <navPoint id="np_399" playOrder="399">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0414.xhtml"/>
+      </navPoint>
+      <navPoint id="np_400" playOrder="400">
+        <navLabel>
+          <text>理想国译从序</text>
+        </navLabel>
+        <content src="Text/part0415.xhtml"/>
+      </navPoint>
+      <navPoint id="np_401" playOrder="401">
+        <navLabel>
+          <text>导读 福山的慧眼：社会资本的积累与自发社会的力量</text>
+        </navLabel>
+        <content src="Text/part0417.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_402" playOrder="402">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0420.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_403" playOrder="403">
+        <navLabel>
+          <text>第一部分 信任之理念</text>
+        </navLabel>
+        <content src="Text/part0421.xhtml#a011"/>
+        <navPoint id="np_404" playOrder="404">
+          <navLabel>
+            <text>第1章 历史终结处的人类处境</text>
+          </navLabel>
+          <content src="Text/part0422.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_405" playOrder="405">
+          <navLabel>
+            <text>第2章 “百分之二十”解决方案</text>
+          </navLabel>
+          <content src="Text/part0423.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_406" playOrder="406">
+          <navLabel>
+            <text>第3章 规模与信任</text>
+          </navLabel>
+          <content src="Text/part0424.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_407" playOrder="407">
+          <navLabel>
+            <text>第4章 善与恶的语言</text>
+          </navLabel>
+          <content src="Text/part0425.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_408" playOrder="408">
+          <navLabel>
+            <text>第5章 社会美德</text>
+          </navLabel>
+          <content src="Text/part0426.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_409" playOrder="409">
+          <navLabel>
+            <text>第6章 世界各地的结社之道</text>
+          </navLabel>
+          <content src="Text/part0427.xhtml#b006"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_410" playOrder="410">
+        <navLabel>
+          <text>第二部分 低信任社会与家庭价值观的悖论</text>
+        </navLabel>
+        <content src="Text/part0428.xhtml#a012"/>
+        <navPoint id="np_411" playOrder="411">
+          <navLabel>
+            <text>第7章 通往社会性的坦途和弯路</text>
+          </navLabel>
+          <content src="Text/part0429.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_412" playOrder="412">
+          <navLabel>
+            <text>第8章 一盘散沙</text>
+          </navLabel>
+          <content src="Text/part0430.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_413" playOrder="413">
+          <navLabel>
+            <text>第9章 “布登勃洛克”现象</text>
+          </navLabel>
+          <content src="Text/part0431.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_414" playOrder="414">
+          <navLabel>
+            <text>第10章 意大利的儒家主义</text>
+          </navLabel>
+          <content src="Text/part0432.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_415" playOrder="415">
+          <navLabel>
+            <text>第11章 法国：面对面</text>
+          </navLabel>
+          <content src="Text/part0433.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_416" playOrder="416">
+          <navLabel>
+            <text>第12章 韩国：骨子里的中国式企业</text>
+          </navLabel>
+          <content src="Text/part0434.xhtml#b012"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_417" playOrder="417">
+        <navLabel>
+          <text>第三部分 高信任社会与延续社会性的挑战</text>
+        </navLabel>
+        <content src="Text/part0435.xhtml#a013"/>
+        <navPoint id="np_418" playOrder="418">
+          <navLabel>
+            <text>第13章 无摩擦经济</text>
+          </navLabel>
+          <content src="Text/part0436.xhtml#b013"/>
+        </navPoint>
+        <navPoint id="np_419" playOrder="419">
+          <navLabel>
+            <text>第14章 坚如磐石</text>
+          </navLabel>
+          <content src="Text/part0437.xhtml#b014"/>
+        </navPoint>
+        <navPoint id="np_420" playOrder="420">
+          <navLabel>
+            <text>第15章 儿子与陌生人</text>
+          </navLabel>
+          <content src="Text/part0438.xhtml#b015"/>
+        </navPoint>
+        <navPoint id="np_421" playOrder="421">
+          <navLabel>
+            <text>第16章 终身雇用制</text>
+          </navLabel>
+          <content src="Text/part0439.xhtml#b016"/>
+        </navPoint>
+        <navPoint id="np_422" playOrder="422">
+          <navLabel>
+            <text>第17章 财团</text>
+          </navLabel>
+          <content src="Text/part0440.xhtml#b017"/>
+        </navPoint>
+        <navPoint id="np_423" playOrder="423">
+          <navLabel>
+            <text>第18章 德国巨人</text>
+          </navLabel>
+          <content src="Text/part0441.xhtml#b018"/>
+        </navPoint>
+        <navPoint id="np_424" playOrder="424">
+          <navLabel>
+            <text>第19章 韦伯与泰勒</text>
+          </navLabel>
+          <content src="Text/part0442.xhtml#b019"/>
+        </navPoint>
+        <navPoint id="np_425" playOrder="425">
+          <navLabel>
+            <text>第20章 团队中的信任</text>
+          </navLabel>
+          <content src="Text/part0443.xhtml#b020"/>
+        </navPoint>
+        <navPoint id="np_426" playOrder="426">
+          <navLabel>
+            <text>第21章 局内人与局外人</text>
+          </navLabel>
+          <content src="Text/part0444.xhtml#b021"/>
+        </navPoint>
+        <navPoint id="np_427" playOrder="427">
+          <navLabel>
+            <text>第22章 高信任的工厂</text>
+          </navLabel>
+          <content src="Text/part0445.xhtml#b022"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_428" playOrder="428">
+        <navLabel>
+          <text>第四部分 美国社会与信任危机</text>
+        </navLabel>
+        <content src="Text/part0446.xhtml#a014"/>
+        <navPoint id="np_429" playOrder="429">
+          <navLabel>
+            <text>第23章 “鹰隼不群”——果真？</text>
+          </navLabel>
+          <content src="Text/part0447.xhtml#b023"/>
+        </navPoint>
+        <navPoint id="np_430" playOrder="430">
+          <navLabel>
+            <text>第24章 循道合群</text>
+          </navLabel>
+          <content src="Text/part0448.xhtml#b024"/>
+        </navPoint>
+        <navPoint id="np_431" playOrder="431">
+          <navLabel>
+            <text>第25章 美国的黑人和亚裔人</text>
+          </navLabel>
+          <content src="Text/part0449.xhtml#b025"/>
+        </navPoint>
+        <navPoint id="np_432" playOrder="432">
+          <navLabel>
+            <text>第26章 正在消失的中间层</text>
+          </navLabel>
+          <content src="Text/part0450.xhtml#b026"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_433" playOrder="433">
+        <navLabel>
+          <text>第五部分 丰富信任</text>
+        </navLabel>
+        <content src="Text/part0451.xhtml#a015"/>
+        <navPoint id="np_434" playOrder="434">
+          <navLabel>
+            <text>第27章 后起之秀</text>
+          </navLabel>
+          <content src="Text/part0452.xhtml#b027"/>
+        </navPoint>
+        <navPoint id="np_435" playOrder="435">
+          <navLabel>
+            <text>第28章 重返规模</text>
+          </navLabel>
+          <content src="Text/part0453.xhtml#b028"/>
+        </navPoint>
+        <navPoint id="np_436" playOrder="436">
+          <navLabel>
+            <text>第29章 奇迹迭出</text>
+          </navLabel>
+          <content src="Text/part0454.xhtml#b029"/>
+        </navPoint>
+        <navPoint id="np_437" playOrder="437">
+          <navLabel>
+            <text>第30章 社会工程终结之后</text>
+          </navLabel>
+          <content src="Text/part0455.xhtml#b030"/>
+        </navPoint>
+        <navPoint id="np_438" playOrder="438">
+          <navLabel>
+            <text>第31章 经济生活的精神化</text>
+          </navLabel>
+          <content src="Text/part0456.xhtml#b031"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_439" playOrder="439">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0457.xhtml#a016"/>
+      </navPoint>
+      <navPoint id="np_440" playOrder="440">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0458.xhtml"/>
+      </navPoint>
+      <navPoint id="np_441" playOrder="441">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0459.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_442" playOrder="442">
+      <navLabel>
+        <text>奥斯维辛：一部历史</text>
+      </navLabel>
+      <content src="Text/part0460.xhtml"/>
+      <navPoint id="np_443" playOrder="443">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0461.xhtml"/>
+      </navPoint>
+      <navPoint id="np_444" playOrder="444">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0462.xhtml"/>
+      </navPoint>
+      <navPoint id="np_445" playOrder="445">
+        <navLabel>
+          <text>理想国译从序</text>
+        </navLabel>
+        <content src="Text/part0463.xhtml"/>
+      </navPoint>
+      <navPoint id="np_446" playOrder="446">
+        <navLabel>
+          <text>导读 集中营：一个牲人和兽人的世界</text>
+        </navLabel>
+        <content src="Text/part0465.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_447" playOrder="447">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0467.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_448" playOrder="448">
+        <navLabel>
+          <text>第一章 意想不到的开端</text>
+        </navLabel>
+        <content src="Text/part0468.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_449" playOrder="449">
+        <navLabel>
+          <text>第二章 服从命令与自主行动</text>
+        </navLabel>
+        <content src="Text/part0470.xhtml#a011"/>
+      </navPoint>
+      <navPoint id="np_450" playOrder="450">
+        <navLabel>
+          <text>第三章 死亡工厂</text>
+        </navLabel>
+        <content src="Text/part0472.xhtml#a012"/>
+      </navPoint>
+      <navPoint id="np_451" playOrder="451">
+        <navLabel>
+          <text>第四章 腐败</text>
+        </navLabel>
+        <content src="Text/part0474.xhtml#a013"/>
+      </navPoint>
+      <navPoint id="np_452" playOrder="452">
+        <navLabel>
+          <text>第五章 疯狂的杀戮</text>
+        </navLabel>
+        <content src="Text/part0476.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_453" playOrder="453">
+        <navLabel>
+          <text>第六章 解放与报复</text>
+        </navLabel>
+        <content src="Text/part0478.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_454" playOrder="454">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0480.xhtml"/>
+      </navPoint>
+      <navPoint id="np_455" playOrder="455">
+        <navLabel>
+          <text>图片出处说明</text>
+        </navLabel>
+        <content src="Text/part0481.xhtml#a017"/>
+      </navPoint>
+      <navPoint id="np_456" playOrder="456">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0482.xhtml"/>
+      </navPoint>
+      <navPoint id="np_457" playOrder="457">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0483.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_458" playOrder="458">
+      <navLabel>
+        <text>活着回来的男人：一个普通日本兵的二战及战后生命史</text>
+      </navLabel>
+      <content src="Text/part0484.xhtml"/>
+      <navPoint id="np_459" playOrder="459">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0485.xhtml"/>
+      </navPoint>
+      <navPoint id="np_460" playOrder="460">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0486.xhtml"/>
+      </navPoint>
+      <navPoint id="np_461" playOrder="461">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0487.xhtml"/>
+      </navPoint>
+      <navPoint id="np_462" playOrder="462">
+        <navLabel>
+          <text>导读 一个普通人的常识</text>
+        </navLabel>
+        <content src="Text/part0489.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_463" playOrder="463">
+        <navLabel>
+          <text>国际版序</text>
+        </navLabel>
+        <content src="Text/part0491.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_464" playOrder="464">
+        <navLabel>
+          <text>第一章 入伍之前</text>
+        </navLabel>
+        <content src="Text/part0492.xhtml#a010"/>
+        <navPoint id="np_465" playOrder="465">
+          <navLabel>
+            <text>一、从北海道到东京</text>
+          </navLabel>
+          <content src="Text/part0493.xhtml#c001"/>
+        </navPoint>
+        <navPoint id="np_466" playOrder="466">
+          <navLabel>
+            <text>二、谦二的小学记忆</text>
+          </navLabel>
+          <content src="Text/part0493.xhtml#c002"/>
+        </navPoint>
+        <navPoint id="np_467" playOrder="467">
+          <navLabel>
+            <text>三、升学时代来临</text>
+          </navLabel>
+          <content src="Text/part0493.xhtml#c003"/>
+        </navPoint>
+        <navPoint id="np_468" playOrder="468">
+          <navLabel>
+            <text>四、走向统制经济与爱国教育</text>
+          </navLabel>
+          <content src="Text/part0493.xhtml#c004"/>
+        </navPoint>
+        <navPoint id="np_469" playOrder="469">
+          <navLabel>
+            <text>五、战时就职</text>
+          </navLabel>
+          <content src="Text/part0493.xhtml#c005"/>
+        </navPoint>
+        <navPoint id="np_470" playOrder="470">
+          <navLabel>
+            <text>六、我出发了</text>
+          </navLabel>
+          <content src="Text/part0493.xhtml#c006"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_471" playOrder="471">
+        <navLabel>
+          <text>第二章 前往战俘营</text>
+        </navLabel>
+        <content src="Text/part0494.xhtml#a011"/>
+        <navPoint id="np_472" playOrder="472">
+          <navLabel>
+            <text>一、那种事我办得到吗？</text>
+          </navLabel>
+          <content src="Text/part0495.xhtml#c007"/>
+        </navPoint>
+        <navPoint id="np_473" playOrder="473">
+          <navLabel>
+            <text>二、没跟着原部队走是我的幸运</text>
+          </navLabel>
+          <content src="Text/part0495.xhtml#c008"/>
+        </navPoint>
+        <navPoint id="np_474" playOrder="474">
+          <navLabel>
+            <text>三、赤塔流放地</text>
+          </navLabel>
+          <content src="Text/part0495.xhtml#c009"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_475" playOrder="475">
+        <navLabel>
+          <text>第三章 西伯利亚</text>
+        </navLabel>
+        <content src="Text/part0496.xhtml#a012"/>
+        <navPoint id="np_476" playOrder="476">
+          <navLabel>
+            <text>一、每个人的生存能力不一样</text>
+          </navLabel>
+          <content src="Text/part0497.xhtml#c010"/>
+        </navPoint>
+        <navPoint id="np_477" playOrder="477">
+          <navLabel>
+            <text>二、国家应负起的责任</text>
+          </navLabel>
+          <content src="Text/part0497.xhtml#c011"/>
+        </navPoint>
+        <navPoint id="np_478" playOrder="478">
+          <navLabel>
+            <text>三、饭盒是活命的基础</text>
+          </navLabel>
+          <content src="Text/part0497.xhtml#c012"/>
+        </navPoint>
+        <navPoint id="np_479" playOrder="479">
+          <navLabel>
+            <text>四、对某位青年的追忆</text>
+          </navLabel>
+          <content src="Text/part0497.xhtml#c013"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_480" playOrder="480">
+        <navLabel>
+          <text>第四章 民主运动</text>
+        </navLabel>
+        <content src="Text/part0498.xhtml#a013"/>
+        <navPoint id="np_481" playOrder="481">
+          <navLabel>
+            <text>一、不同的管理体制</text>
+          </navLabel>
+          <content src="Text/part0499.xhtml#c014"/>
+        </navPoint>
+        <navPoint id="np_482" playOrder="482">
+          <navLabel>
+            <text>二、《日本新闻》与壁报新闻</text>
+          </navLabel>
+          <content src="Text/part0499.xhtml#c015"/>
+        </navPoint>
+        <navPoint id="np_483" playOrder="483">
+          <navLabel>
+            <text>三、气氛改变了</text>
+          </navLabel>
+          <content src="Text/part0499.xhtml#c016"/>
+        </navPoint>
+        <navPoint id="np_484" playOrder="484">
+          <navLabel>
+            <text>四、检举反动分子</text>
+          </navLabel>
+          <content src="Text/part0499.xhtml#c017"/>
+        </navPoint>
+        <navPoint id="np_485" playOrder="485">
+          <navLabel>
+            <text>五、归国竟然就是这么回事吗？</text>
+          </navLabel>
+          <content src="Text/part0499.xhtml#c018"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_486" playOrder="486">
+        <navLabel>
+          <text>第五章 辗转的生活</text>
+        </navLabel>
+        <content src="Text/part0500.xhtml#a014"/>
+        <navPoint id="np_487" playOrder="487">
+          <navLabel>
+            <text>一、西伯利亚归国者的处境</text>
+          </navLabel>
+          <content src="Text/part0501.xhtml#c019"/>
+        </navPoint>
+        <navPoint id="np_488" playOrder="488">
+          <navLabel>
+            <text>二、滚石般的日子</text>
+          </navLabel>
+          <content src="Text/part0501.xhtml#c020"/>
+        </navPoint>
+        <navPoint id="np_489" playOrder="489">
+          <navLabel>
+            <text>三、无论如何都希望能知道真相</text>
+          </navLabel>
+          <content src="Text/part0501.xhtml#c021"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_490" playOrder="490">
+        <navLabel>
+          <text>第六章 结核病疗养所</text>
+        </navLabel>
+        <content src="Text/part0502.xhtml#a015"/>
+        <navPoint id="np_491" playOrder="491">
+          <navLabel>
+            <text>一、失去一半的肺叶</text>
+          </navLabel>
+          <content src="Text/part0503.xhtml#c022"/>
+        </navPoint>
+        <navPoint id="np_492" playOrder="492">
+          <navLabel>
+            <text>二、最难熬的时期</text>
+          </navLabel>
+          <content src="Text/part0503.xhtml#c023"/>
+        </navPoint>
+        <navPoint id="np_493" playOrder="493">
+          <navLabel>
+            <text>三、无能为力的小市民</text>
+          </navLabel>
+          <content src="Text/part0503.xhtml#c024"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_494" playOrder="494">
+        <navLabel>
+          <text>第七章 经济高速增长</text>
+        </navLabel>
+        <content src="Text/part0504.xhtml#a016"/>
+        <navPoint id="np_495" playOrder="495">
+          <navLabel>
+            <text>一、下层的下层</text>
+          </navLabel>
+          <content src="Text/part0505.xhtml#c025"/>
+        </navPoint>
+        <navPoint id="np_496" playOrder="496">
+          <navLabel>
+            <text>二、最重要的是判断谁有权限</text>
+          </navLabel>
+          <content src="Text/part0505.xhtml#c026"/>
+        </navPoint>
+        <navPoint id="np_497" playOrder="497">
+          <navLabel>
+            <text>三、当时就是可以卖出这些商品的时代</text>
+          </navLabel>
+          <content src="Text/part0505.xhtml#c027"/>
+        </navPoint>
+        <navPoint id="np_498" playOrder="498">
+          <navLabel>
+            <text>四、搬入都营住宅</text>
+          </navLabel>
+          <content src="Text/part0505.xhtml#c028"/>
+        </navPoint>
+        <navPoint id="np_499" playOrder="499">
+          <navLabel>
+            <text>五、结婚生子</text>
+          </navLabel>
+          <content src="Text/part0505.xhtml#c029"/>
+        </navPoint>
+        <navPoint id="np_500" playOrder="500">
+          <navLabel>
+            <text>六、自立门户</text>
+          </navLabel>
+          <content src="Text/part0505.xhtml#c030"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_501" playOrder="501">
+        <navLabel>
+          <text>第八章 战争的记忆</text>
+        </navLabel>
+        <content src="Text/part0506.xhtml#a017"/>
+        <navPoint id="np_502" playOrder="502">
+          <navLabel>
+            <text>一、“一亿总中流”的社会想象</text>
+          </navLabel>
+          <content src="Text/part0507.xhtml#c031"/>
+        </navPoint>
+        <navPoint id="np_503" playOrder="503">
+          <navLabel>
+            <text>二、安定还是停滞？</text>
+          </navLabel>
+          <content src="Text/part0507.xhtml#c032"/>
+        </navPoint>
+        <navPoint id="np_504" playOrder="504">
+          <navLabel>
+            <text>三、是战争我就讨厌</text>
+          </navLabel>
+          <content src="Text/part0507.xhtml#c033"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_505" playOrder="505">
+        <navLabel>
+          <text>第九章 战后赔偿审判</text>
+        </navLabel>
+        <content src="Text/part0508.xhtml#a018"/>
+        <navPoint id="np_506" playOrder="506">
+          <navLabel>
+            <text>一、社会性活动时代</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c034"/>
+        </navPoint>
+        <navPoint id="np_507" playOrder="507">
+          <navLabel>
+            <text>二、非战兵士之会</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c035"/>
+        </navPoint>
+        <navPoint id="np_508" playOrder="508">
+          <navLabel>
+            <text>三、重访赤塔</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c036"/>
+        </navPoint>
+        <navPoint id="np_509" playOrder="509">
+          <navLabel>
+            <text>四、只抚慰、不赔偿</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c037"/>
+        </navPoint>
+        <navPoint id="np_510" playOrder="510">
+          <navLabel>
+            <text>五、殖民地征兵问题</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c038"/>
+        </navPoint>
+        <navPoint id="np_511" playOrder="511">
+          <navLabel>
+            <text>六、我完全不在意别人的评价</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c039"/>
+        </navPoint>
+        <navPoint id="np_512" playOrder="512">
+          <navLabel>
+            <text>七、国民的良心</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c040"/>
+        </navPoint>
+        <navPoint id="np_513" playOrder="513">
+          <navLabel>
+            <text>八、只要还有希望，人就能活下去</text>
+          </navLabel>
+          <content src="Text/part0509.xhtml#c041"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_514" playOrder="514">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="Text/part0510.xhtml#a019"/>
+      </navPoint>
+      <navPoint id="np_515" playOrder="515">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0511.xhtml"/>
+      </navPoint>
+      <navPoint id="np_516" playOrder="516">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0512.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_517" playOrder="517">
+      <navLabel>
+        <text>我们的后人类未来</text>
+      </navLabel>
+      <content src="Text/part0513.xhtml"/>
+      <navPoint id="np_518" playOrder="518">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0514.xhtml"/>
+      </navPoint>
+      <navPoint id="np_519" playOrder="519">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0515.xhtml"/>
+      </navPoint>
+      <navPoint id="np_520" playOrder="520">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0516.xhtml"/>
+      </navPoint>
+      <navPoint id="np_521" playOrder="521">
+        <navLabel>
+          <text>导读 用政治“锁死”科技？</text>
+        </navLabel>
+        <content src="Text/part0518.xhtml"/>
+      </navPoint>
+      <navPoint id="np_522" playOrder="522">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0521.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_523" playOrder="523">
+        <navLabel>
+          <text>第一部分 通往未来的路径</text>
+        </navLabel>
+        <content src="Text/part0522.xhtml#a011"/>
+        <navPoint id="np_524" playOrder="524">
+          <navLabel>
+            <text>第1章 两部反乌托邦小说</text>
+          </navLabel>
+          <content src="Text/part0523.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_525" playOrder="525">
+          <navLabel>
+            <text>第2章 大脑科学</text>
+          </navLabel>
+          <content src="Text/part0524.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_526" playOrder="526">
+          <navLabel>
+            <text>第3章 神经药理学与行为的控制</text>
+          </navLabel>
+          <content src="Text/part0525.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_527" playOrder="527">
+          <navLabel>
+            <text>第4章 寿命的延长</text>
+          </navLabel>
+          <content src="Text/part0526.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_528" playOrder="528">
+          <navLabel>
+            <text>第5章 基因工程</text>
+          </navLabel>
+          <content src="Text/part0527.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_529" playOrder="529">
+          <navLabel>
+            <text>第6章 我们为什么应该担忧</text>
+          </navLabel>
+          <content src="Text/part0528.xhtml#b006"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_530" playOrder="530">
+        <navLabel>
+          <text>第二部分 人之为人</text>
+        </navLabel>
+        <content src="Text/part0529.xhtml#a012"/>
+        <navPoint id="np_531" playOrder="531">
+          <navLabel>
+            <text>第7章 人的权利</text>
+          </navLabel>
+          <content src="Text/part0530.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_532" playOrder="532">
+          <navLabel>
+            <text>第8章 人的本性</text>
+          </navLabel>
+          <content src="Text/part0531.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_533" playOrder="533">
+          <navLabel>
+            <text>第9章 人的尊严</text>
+          </navLabel>
+          <content src="Text/part0532.xhtml#b009"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_534" playOrder="534">
+        <navLabel>
+          <text>第三部分 怎么办？</text>
+        </navLabel>
+        <content src="Text/part0533.xhtml#a013"/>
+        <navPoint id="np_535" playOrder="535">
+          <navLabel>
+            <text>第10章 生物技术的政治管制</text>
+          </navLabel>
+          <content src="Text/part0534.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_536" playOrder="536">
+          <navLabel>
+            <text>第11章 当前生物技术是如何被管制的？</text>
+          </navLabel>
+          <content src="Text/part0535.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_537" playOrder="537">
+          <navLabel>
+            <text>第12章 未来的政策</text>
+          </navLabel>
+          <content src="Text/part0536.xhtml#b012"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_538" playOrder="538">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0537.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_539" playOrder="539">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0538.xhtml"/>
+      </navPoint>
+      <navPoint id="np_540" playOrder="540">
+        <navLabel>
+          <text>弗朗西斯·福山作品</text>
+        </navLabel>
+        <content src="Text/part0539.xhtml"/>
+      </navPoint>
+      <navPoint id="np_541" playOrder="541">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0540.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_542" playOrder="542">
+      <navLabel>
+        <text>奥斯曼帝国的衰亡：一战中东，1914—1920</text>
+      </navLabel>
+      <content src="Text/part0541.xhtml"/>
+      <navPoint id="np_543" playOrder="543">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0542.xhtml"/>
+      </navPoint>
+      <navPoint id="np_544" playOrder="544">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0543.xhtml"/>
+      </navPoint>
+      <navPoint id="np_545" playOrder="545">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0544.xhtml"/>
+      </navPoint>
+      <navPoint id="np_546" playOrder="546">
+        <navLabel>
+          <text>导读 作为“圣战”的第一次世界大战</text>
+        </navLabel>
+        <content src="Text/part0546.xhtml#a006"/>
+      </navPoint>
+      <navPoint id="np_547" playOrder="547">
+        <navLabel>
+          <text>地图列表</text>
+        </navLabel>
+        <content src="Text/part0549.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_548" playOrder="548">
+        <navLabel>
+          <text>专有名词</text>
+        </navLabel>
+        <content src="Text/part0550.xhtml#a011"/>
+      </navPoint>
+      <navPoint id="np_549" playOrder="549">
+        <navLabel>
+          <text>前言</text>
+        </navLabel>
+        <content src="Text/part0551.xhtml#a012"/>
+      </navPoint>
+      <navPoint id="np_550" playOrder="550">
+        <navLabel>
+          <text>第一章 一场革命，三次战争：1908—1913年</text>
+        </navLabel>
+        <content src="Text/part0552.xhtml#a013"/>
+      </navPoint>
+      <navPoint id="np_551" playOrder="551">
+        <navLabel>
+          <text>第二章 一战前的和平</text>
+        </navLabel>
+        <content src="Text/part0553.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_552" playOrder="552">
+        <navLabel>
+          <text>第三章 全球动员参战</text>
+        </navLabel>
+        <content src="Text/part0554.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_553" playOrder="553">
+        <navLabel>
+          <text>第四章 揭幕战：巴士拉、亚丁、埃及与地中海东部</text>
+        </navLabel>
+        <content src="Text/part0555.xhtml#a016"/>
+      </navPoint>
+      <navPoint id="np_554" playOrder="554">
+        <navLabel>
+          <text>第五章 发动圣战：奥斯曼帝国在高加索与西奈的战役</text>
+        </navLabel>
+        <content src="Text/part0556.xhtml#a017"/>
+      </navPoint>
+      <navPoint id="np_555" playOrder="555">
+        <navLabel>
+          <text>第六章 突袭达达尼尔海峡</text>
+        </navLabel>
+        <content src="Text/part0557.xhtml#a018"/>
+      </navPoint>
+      <navPoint id="np_556" playOrder="556">
+        <navLabel>
+          <text>第七章 亚美尼亚大屠杀</text>
+        </navLabel>
+        <content src="Text/part0558.xhtml#a019"/>
+      </navPoint>
+      <navPoint id="np_557" playOrder="557">
+        <navLabel>
+          <text>第八章 奥斯曼军在加里波利的胜利</text>
+        </navLabel>
+        <content src="Text/part0559.xhtml#a020"/>
+      </navPoint>
+      <navPoint id="np_558" playOrder="558">
+        <navLabel>
+          <text>第九章 入侵美索不达米亚</text>
+        </navLabel>
+        <content src="Text/part0560.xhtml#a021"/>
+      </navPoint>
+      <navPoint id="np_559" playOrder="559">
+        <navLabel>
+          <text>第十章 库特之围</text>
+        </navLabel>
+        <content src="Text/part0561.xhtml#a022"/>
+      </navPoint>
+      <navPoint id="np_560" playOrder="560">
+        <navLabel>
+          <text>第十一章 阿拉伯起义</text>
+        </navLabel>
+        <content src="Text/part0562.xhtml#a023"/>
+      </navPoint>
+      <navPoint id="np_561" playOrder="561">
+        <navLabel>
+          <text>第十二章 失势：巴格达、西奈半岛与耶路撒冷的陷落</text>
+        </navLabel>
+        <content src="Text/part0563.xhtml#a024"/>
+      </navPoint>
+      <navPoint id="np_562" playOrder="562">
+        <navLabel>
+          <text>第十三章 从停战到停战</text>
+        </navLabel>
+        <content src="Text/part0564.xhtml#a025"/>
+      </navPoint>
+      <navPoint id="np_563" playOrder="563">
+        <navLabel>
+          <text>小结 奥斯曼帝国的毁灭</text>
+        </navLabel>
+        <content src="Text/part0565.xhtml#a026"/>
+      </navPoint>
+      <navPoint id="np_564" playOrder="564">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0566.xhtml#a027"/>
+      </navPoint>
+      <navPoint id="np_565" playOrder="565">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0567.xhtml#a028"/>
+      </navPoint>
+      <navPoint id="np_566" playOrder="566">
+        <navLabel>
+          <text>照片出处</text>
+        </navLabel>
+        <content src="Text/part0568.xhtml#a029"/>
+      </navPoint>
+      <navPoint id="np_567" playOrder="567">
+        <navLabel>
+          <text>理想国译丛</text>
+        </navLabel>
+        <content src="Text/part0569.xhtml"/>
+      </navPoint>
+      <navPoint id="np_568" playOrder="568">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0570.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_569" playOrder="569">
+      <navLabel>
+        <text>国家构建：21世纪的国家治理与世界秩序</text>
+      </navLabel>
+      <content src="Text/part0571.xhtml"/>
+      <navPoint id="np_570" playOrder="570">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0572.xhtml"/>
+      </navPoint>
+      <navPoint id="np_571" playOrder="571">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0573.xhtml"/>
+      </navPoint>
+      <navPoint id="np_572" playOrder="572">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0574.xhtml"/>
+      </navPoint>
+      <navPoint id="np_573" playOrder="573">
+        <navLabel>
+          <text>导读 政治秩序中的国家构建——福山国家理论述评</text>
+        </navLabel>
+        <content src="Text/part0576.xhtml#a005"/>
+      </navPoint>
+      <navPoint id="np_574" playOrder="574">
+        <navLabel>
+          <text>2005年版序言</text>
+        </navLabel>
+        <content src="Text/part0577.xhtml#a008"/>
+      </navPoint>
+      <navPoint id="np_575" playOrder="575">
+        <navLabel>
+          <text>初版序言</text>
+        </navLabel>
+        <content src="Text/part0578.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_576" playOrder="576">
+        <navLabel>
+          <text>第1章 国家缺失</text>
+        </navLabel>
+        <content src="Text/part0579.xhtml#a010"/>
+        <navPoint id="np_577" playOrder="577">
+          <navLabel>
+            <text>国家角色之争议</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_578" playOrder="578">
+          <navLabel>
+            <text>范围与实力</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_579" playOrder="579">
+          <navLabel>
+            <text>范围、实力和经济发展</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_580" playOrder="580">
+          <navLabel>
+            <text>新传统智慧</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_581" playOrder="581">
+          <navLabel>
+            <text>制度的供给</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_582" playOrder="582">
+          <navLabel>
+            <text>对制度的需求</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_583" playOrder="583">
+          <navLabel>
+            <text>帮倒忙</text>
+          </navLabel>
+          <content src="Text/part0579.xhtml#b007"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_584" playOrder="584">
+        <navLabel>
+          <text>第2章 弱国家与公共行政黑洞</text>
+        </navLabel>
+        <content src="Text/part0580.xhtml#a011"/>
+        <navPoint id="np_585" playOrder="585">
+          <navLabel>
+            <text>制度经济学和组织理论</text>
+          </navLabel>
+          <content src="Text/part0580.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_586" playOrder="586">
+          <navLabel>
+            <text>目标的模糊性</text>
+          </navLabel>
+          <content src="Text/part0580.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_587" playOrder="587">
+          <navLabel>
+            <text>委托人、代理人和激励机制</text>
+          </navLabel>
+          <content src="Text/part0580.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_588" playOrder="588">
+          <navLabel>
+            <text>权力下放和自由裁量权</text>
+          </navLabel>
+          <content src="Text/part0580.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_589" playOrder="589">
+          <navLabel>
+            <text>重新捡起抛弃的轮子</text>
+          </navLabel>
+          <content src="Text/part0580.xhtml#b012"/>
+        </navPoint>
+        <navPoint id="np_590" playOrder="590">
+          <navLabel>
+            <text>组织模糊条件下的能力建设：对政策的启示</text>
+          </navLabel>
+          <content src="Text/part0580.xhtml#b013"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_591" playOrder="591">
+        <navLabel>
+          <text>第3章 弱国家与国际合法性</text>
+        </navLabel>
+        <content src="Text/part0581.xhtml#a012"/>
+        <navPoint id="np_592" playOrder="592">
+          <navLabel>
+            <text>新帝国</text>
+          </navLabel>
+          <content src="Text/part0581.xhtml#b014"/>
+        </navPoint>
+        <navPoint id="np_593" playOrder="593">
+          <navLabel>
+            <text>侵蚀主权</text>
+          </navLabel>
+          <content src="Text/part0581.xhtml#b015"/>
+        </navPoint>
+        <navPoint id="np_594" playOrder="594">
+          <navLabel>
+            <text>国家构建</text>
+          </navLabel>
+          <content src="Text/part0581.xhtml#b016"/>
+        </navPoint>
+        <navPoint id="np_595" playOrder="595">
+          <navLabel>
+            <text>国际层面上的民主合法性</text>
+          </navLabel>
+          <content src="Text/part0581.xhtml#b017"/>
+        </navPoint>
+        <navPoint id="np_596" playOrder="596">
+          <navLabel>
+            <text>超越民族国家</text>
+          </navLabel>
+          <content src="Text/part0581.xhtml#b018"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_597" playOrder="597">
+        <navLabel>
+          <text>第4章 小而强</text>
+        </navLabel>
+        <content src="Text/part0582.xhtml#a013"/>
+      </navPoint>
+      <navPoint id="np_598" playOrder="598">
+        <navLabel>
+          <text>BIBLIOGRAPHY</text>
+        </navLabel>
+        <content src="Text/part0583.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_599" playOrder="599">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0584.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_600" playOrder="600">
+      <navLabel>
+        <text>战争、枪炮与选票</text>
+      </navLabel>
+      <content src="Text/part0585.xhtml"/>
+      <navPoint id="np_601" playOrder="601">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0586.xhtml"/>
+      </navPoint>
+      <navPoint id="np_602" playOrder="602">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0587.xhtml"/>
+      </navPoint>
+      <navPoint id="np_603" playOrder="603">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0588.xhtml"/>
+      </navPoint>
+      <navPoint id="np_604" playOrder="604">
+        <navLabel>
+          <text>导读 如何拯救世界？</text>
+        </navLabel>
+        <content src="Text/part0589.xhtml#b001"/>
+      </navPoint>
+      <navPoint id="np_605" playOrder="605">
+        <navLabel>
+          <text>序言 危险地区的民主</text>
+        </navLabel>
+        <content src="Text/part0591.xhtml#b002"/>
+      </navPoint>
+      <navPoint id="np_606" playOrder="606">
+        <navLabel>
+          <text>第一部分 否认现实：疯狂民主</text>
+        </navLabel>
+        <content src="Text/part0592.xhtml#a009"/>
+        <navPoint id="np_607" playOrder="607">
+          <navLabel>
+            <text>第一章 选票与暴力</text>
+          </navLabel>
+          <content src="Text/part0593.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_608" playOrder="608">
+          <navLabel>
+            <text>第二章 族群政治</text>
+          </navLabel>
+          <content src="Text/part0594.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_609" playOrder="609">
+          <navLabel>
+            <text>第三章 危局之中：冲突后协议</text>
+          </navLabel>
+          <content src="Text/part0595.xhtml#b005"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_610" playOrder="610">
+        <navLabel>
+          <text>第二部分 面对现实：残酷、野蛮又漫长</text>
+        </navLabel>
+        <content src="Text/part0596.xhtml#a010"/>
+        <navPoint id="np_611" playOrder="611">
+          <navLabel>
+            <text>第四章 枪炮：火上浇油</text>
+          </navLabel>
+          <content src="Text/part0597.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_612" playOrder="612">
+          <navLabel>
+            <text>第五章 战争：关于破坏的政治经济学</text>
+          </navLabel>
+          <content src="Text/part0598.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_613" playOrder="613">
+          <navLabel>
+            <text>第六章 政变：不受控制的导弹</text>
+          </navLabel>
+          <content src="Text/part0599.xhtml#b008"/>
+        </navPoint>
+        <navPoint id="np_614" playOrder="614">
+          <navLabel>
+            <text>第七章 科特迪瓦的衰落</text>
+          </navLabel>
+          <content src="Text/part0600.xhtml#b009"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_615" playOrder="615">
+        <navLabel>
+          <text>第三部分 改变现状：政府问责和安全防御</text>
+        </navLabel>
+        <content src="Text/part0601.xhtml#a011"/>
+        <navPoint id="np_616" playOrder="616">
+          <navLabel>
+            <text>第八章 国家体制建设与民族国家建设</text>
+          </navLabel>
+          <content src="Text/part0602.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_617" playOrder="617">
+          <navLabel>
+            <text>第九章 宁死不吃救济粮？</text>
+          </navLabel>
+          <content src="Text/part0603.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_618" playOrder="618">
+          <navLabel>
+            <text>第十章 改变现实</text>
+          </navLabel>
+          <content src="Text/part0604.xhtml#b012"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_619" playOrder="619">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0605.xhtml#a012"/>
+      </navPoint>
+      <navPoint id="np_620" playOrder="620">
+        <navLabel>
+          <text>附录 最底层10亿人的国家</text>
+        </navLabel>
+        <content src="Text/part0606.xhtml#a013"/>
+      </navPoint>
+      <navPoint id="np_621" playOrder="621">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0607.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_622" playOrder="622">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0608.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_623" playOrder="623">
+      <navLabel>
+        <text>金与铁 : 俾斯麦、布莱希罗德与德意志帝国的建立</text>
+      </navLabel>
+      <content src="Text/part0609.xhtml"/>
+      <navPoint id="np_624" playOrder="624">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0610.xhtml"/>
+      </navPoint>
+      <navPoint id="np_625" playOrder="625">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0611.xhtml"/>
+      </navPoint>
+      <navPoint id="np_626" playOrder="626">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0612.xhtml"/>
+      </navPoint>
+      <navPoint id="np_627" playOrder="627">
+        <navLabel>
+          <text>导读　焦虑的联盟</text>
+        </navLabel>
+        <content src="Text/part0613.xhtml"/>
+      </navPoint>
+      <navPoint id="np_628" playOrder="628">
+        <navLabel>
+          <text>缩写说明</text>
+        </navLabel>
+        <content src="Text/part0615.xhtml"/>
+      </navPoint>
+      <navPoint id="np_629" playOrder="629">
+        <navLabel>
+          <text>导言</text>
+        </navLabel>
+        <content src="Text/part0616.xhtml"/>
+      </navPoint>
+      <navPoint id="np_630" playOrder="630">
+        <navLabel>
+          <text>第一部分　危险的崛起，1859—1871</text>
+        </navLabel>
+        <content src="Text/part0617.xhtml"/>
+        <navPoint id="np_631" playOrder="631">
+          <navLabel>
+            <text>第一章　初逢：容克贵族与犹太人</text>
+          </navLabel>
+          <content src="Text/part0617.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_632" playOrder="632">
+          <navLabel>
+            <text>第二章　俾斯麦的生存斗争</text>
+          </navLabel>
+          <content src="Text/part0618.xhtml"/>
+        </navPoint>
+        <navPoint id="np_633" playOrder="633">
+          <navLabel>
+            <text>第三章　宝座和绞刑架间</text>
+          </navLabel>
+          <content src="Text/part0619.xhtml"/>
+        </navPoint>
+        <navPoint id="np_634" playOrder="634">
+          <navLabel>
+            <text>第四章　银行家与俾斯麦的胜利</text>
+          </navLabel>
+          <content src="Text/part0620.xhtml"/>
+        </navPoint>
+        <navPoint id="np_635" playOrder="635">
+          <navLabel>
+            <text>第五章　俾斯麦的钱袋和布莱希罗德的地位</text>
+          </navLabel>
+          <content src="Text/part0621.xhtml"/>
+        </navPoint>
+        <navPoint id="np_636" playOrder="636">
+          <navLabel>
+            <text>第六章　第三场战争</text>
+          </navLabel>
+          <content src="Text/part0622.xhtml"/>
+        </navPoint>
+        <navPoint id="np_637" playOrder="637">
+          <navLabel>
+            <text>第七章　凡尔赛宫里的狂妄</text>
+          </navLabel>
+          <content src="Text/part0623.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_638" playOrder="638">
+        <navLabel>
+          <text>第二部分　帝国的银行家</text>
+        </navLabel>
+        <content src="Text/part0624.xhtml"/>
+        <navPoint id="np_639" playOrder="639">
+          <navLabel>
+            <text>第八章　新柏林的新男爵</text>
+          </navLabel>
+          <content src="Text/part0624.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_640" playOrder="640">
+          <navLabel>
+            <text>第九章　政治和经济上的帝国风格</text>
+          </navLabel>
+          <content src="Text/part0625.xhtml"/>
+        </navPoint>
+        <navPoint id="np_641" playOrder="641">
+          <navLabel>
+            <text>第十章　贪婪与阴谋</text>
+          </navLabel>
+          <content src="Text/part0626.xhtml"/>
+        </navPoint>
+        <navPoint id="np_642" playOrder="642">
+          <navLabel>
+            <text>第十一章　第四等级</text>
+          </navLabel>
+          <content src="Text/part0627.xhtml"/>
+        </navPoint>
+        <navPoint id="np_643" playOrder="643">
+          <navLabel>
+            <text>第十二章　发财的亲王</text>
+          </navLabel>
+          <content src="Text/part0628.xhtml"/>
+        </navPoint>
+        <navPoint id="np_644" playOrder="644">
+          <navLabel>
+            <text>第十三章　银行业与外交界</text>
+          </navLabel>
+          <content src="Text/part0629.xhtml"/>
+        </navPoint>
+        <navPoint id="np_645" playOrder="645">
+          <navLabel>
+            <text>第十四章　罗马尼亚：权宜的胜利</text>
+          </navLabel>
+          <content src="Text/part0630.xhtml"/>
+        </navPoint>
+        <navPoint id="np_646" playOrder="646">
+          <navLabel>
+            <text>第十五章　不情愿的殖民者</text>
+          </navLabel>
+          <content src="Text/part0631.xhtml"/>
+        </navPoint>
+        <navPoint id="np_647" playOrder="647">
+          <navLabel>
+            <text>第十六章　俾斯麦的倒台</text>
+          </navLabel>
+          <content src="Text/part0632.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_648" playOrder="648">
+        <navLabel>
+          <text>第三部分　融合的痛苦</text>
+        </navLabel>
+        <content src="Text/part0633.xhtml"/>
+        <navPoint id="np_649" playOrder="649">
+          <navLabel>
+            <text>第十七章　作为爱国新贵的犹太人</text>
+          </navLabel>
+          <content src="Text/part0633.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_650" playOrder="650">
+          <navLabel>
+            <text>第十八章　新反犹主义的人质</text>
+          </navLabel>
+          <content src="Text/part0634.xhtml"/>
+        </navPoint>
+        <navPoint id="np_651" playOrder="651">
+          <navLabel>
+            <text>第十九章　苦涩的结局</text>
+          </navLabel>
+          <content src="Text/part0635.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_652" playOrder="652">
+        <navLabel>
+          <text>后记　家族的衰败</text>
+        </navLabel>
+        <content src="Text/part0636.xhtml"/>
+      </navPoint>
+      <navPoint id="np_653" playOrder="653">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="Text/part0637.xhtml"/>
+      </navPoint>
+      <navPoint id="np_654" playOrder="654">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0638.xhtml"/>
+      </navPoint>
+      <navPoint id="np_655" playOrder="655">
+        <navLabel>
+          <text>参考书目</text>
+        </navLabel>
+        <content src="Text/part0639.xhtml"/>
+      </navPoint>
+      <navPoint id="np_656" playOrder="656">
+        <navLabel>
+          <text>关于作者</text>
+        </navLabel>
+        <content src="Text/part0640.xhtml"/>
+      </navPoint>
+      <navPoint id="np_657" playOrder="657">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0641.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_658" playOrder="658">
+      <navLabel>
+        <text>创造日本：1853-1964</text>
+      </navLabel>
+      <content src="Text/part0642.xhtml"/>
+      <navPoint id="np_659" playOrder="659">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0643.xhtml"/>
+      </navPoint>
+      <navPoint id="np_660" playOrder="660">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0644.xhtml"/>
+      </navPoint>
+      <navPoint id="np_661" playOrder="661">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0645.xhtml"/>
+      </navPoint>
+      <navPoint id="np_662" playOrder="662">
+        <navLabel>
+          <text>导读 作为方法的日本</text>
+        </navLabel>
+        <content src="Text/part0646.xhtml"/>
+      </navPoint>
+      <navPoint id="np_663" playOrder="663">
+        <navLabel>
+          <text>序言 东京奥运会</text>
+        </navLabel>
+        <content src="Text/part0647.xhtml"/>
+      </navPoint>
+      <navPoint id="np_664" playOrder="664">
+        <navLabel>
+          <text>第一章 黑船来袭</text>
+        </navLabel>
+        <content src="Text/part0648.xhtml"/>
+      </navPoint>
+      <navPoint id="np_665" playOrder="665">
+        <navLabel>
+          <text>第二章 文明开化</text>
+        </navLabel>
+        <content src="Text/part0649.xhtml"/>
+      </navPoint>
+      <navPoint id="np_666" playOrder="666">
+        <navLabel>
+          <text>第三章 色情的、猎奇的、无意义的</text>
+        </navLabel>
+        <content src="Text/part0650.xhtml"/>
+      </navPoint>
+      <navPoint id="np_667" playOrder="667">
+        <navLabel>
+          <text>第四章 “啊，我们的满洲”</text>
+        </navLabel>
+        <content src="Text/part0651.xhtml"/>
+      </navPoint>
+      <navPoint id="np_668" playOrder="668">
+        <navLabel>
+          <text>第五章 与西方开战</text>
+        </navLabel>
+        <content src="Text/part0652.xhtml"/>
+      </navPoint>
+      <navPoint id="np_669" playOrder="669">
+        <navLabel>
+          <text>第六章 东京布基伍基</text>
+        </navLabel>
+        <content src="Text/part0653.xhtml"/>
+      </navPoint>
+      <navPoint id="np_670" playOrder="670">
+        <navLabel>
+          <text>第七章 1955年之散记</text>
+        </navLabel>
+        <content src="Text/part0654.xhtml"/>
+      </navPoint>
+      <navPoint id="np_671" playOrder="671">
+        <navLabel>
+          <text>跋 战后时期的终结</text>
+        </navLabel>
+        <content src="Text/part0655.xhtml"/>
+      </navPoint>
+      <navPoint id="np_672" playOrder="672">
+        <navLabel>
+          <text>专有名词词汇表</text>
+        </navLabel>
+        <content src="Text/part0656.xhtml"/>
+      </navPoint>
+      <navPoint id="np_673" playOrder="673">
+        <navLabel>
+          <text>引用文献</text>
+        </navLabel>
+        <content src="Text/part0657.xhtml"/>
+      </navPoint>
+      <navPoint id="np_674" playOrder="674">
+        <navLabel>
+          <text>索引</text>
+        </navLabel>
+        <content src="Text/part0658.xhtml"/>
+      </navPoint>
+      <navPoint id="np_675" playOrder="675">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0659.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_676" playOrder="676">
+      <navLabel>
+        <text>娜塔莎之舞：俄罗斯文化史</text>
+      </navLabel>
+      <content src="Text/part0660.xhtml"/>
+      <navPoint id="np_677" playOrder="677">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0661.xhtml"/>
+      </navPoint>
+      <navPoint id="np_678" playOrder="678">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0662.xhtml"/>
+      </navPoint>
+      <navPoint id="np_679" playOrder="679">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0663.xhtml"/>
+      </navPoint>
+      <navPoint id="np_680" playOrder="680">
+        <navLabel>
+          <text>导读　“娜塔莎起舞”与俄罗斯文化之婆娑丽影</text>
+        </navLabel>
+        <content src="Text/part0664.xhtml"/>
+      </navPoint>
+      <navPoint id="np_681" playOrder="681">
+        <navLabel>
+          <text>关于本书地图及文本的说明</text>
+        </navLabel>
+        <content src="Text/part0666.xhtml"/>
+      </navPoint>
+      <navPoint id="np_682" playOrder="682">
+        <navLabel>
+          <text>导言</text>
+        </navLabel>
+        <content src="Text/part0667.xhtml"/>
+      </navPoint>
+      <navPoint id="np_683" playOrder="683">
+        <navLabel>
+          <text>第一章　欧化的俄罗斯</text>
+        </navLabel>
+        <content src="Text/part0668.xhtml"/>
+      </navPoint>
+      <navPoint id="np_684" playOrder="684">
+        <navLabel>
+          <text>第二章　1812年的孩子</text>
+        </navLabel>
+        <content src="Text/part0669.xhtml"/>
+      </navPoint>
+      <navPoint id="np_685" playOrder="685">
+        <navLabel>
+          <text>第三章　莫斯科！莫斯科！</text>
+        </navLabel>
+        <content src="Text/part0670.xhtml"/>
+      </navPoint>
+      <navPoint id="np_686" playOrder="686">
+        <navLabel>
+          <text>第四章　与农民结合</text>
+        </navLabel>
+        <content src="Text/part0671.xhtml"/>
+      </navPoint>
+      <navPoint id="np_687" playOrder="687">
+        <navLabel>
+          <text>第五章　寻找俄罗斯灵魂</text>
+        </navLabel>
+        <content src="Text/part0672.xhtml"/>
+      </navPoint>
+      <navPoint id="np_688" playOrder="688">
+        <navLabel>
+          <text>第六章　成吉思汗的后裔</text>
+        </navLabel>
+        <content src="Text/part0673.xhtml"/>
+      </navPoint>
+      <navPoint id="np_689" playOrder="689">
+        <navLabel>
+          <text>第七章　透过苏维埃看俄罗斯</text>
+        </navLabel>
+        <content src="Text/part0674.xhtml"/>
+      </navPoint>
+      <navPoint id="np_690" playOrder="690">
+        <navLabel>
+          <text>第八章　俄罗斯在海外</text>
+        </navLabel>
+        <content src="Text/part0675.xhtml"/>
+      </navPoint>
+      <navPoint id="np_691" playOrder="691">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="Text/part0676.xhtml"/>
+      </navPoint>
+      <navPoint id="np_692" playOrder="692">
+        <navLabel>
+          <text>术语表</text>
+        </navLabel>
+        <content src="Text/part0677.xhtml"/>
+      </navPoint>
+      <navPoint id="np_693" playOrder="693">
+        <navLabel>
+          <text>大事年表</text>
+        </navLabel>
+        <content src="Text/part0678.xhtml"/>
+      </navPoint>
+      <navPoint id="np_694" playOrder="694">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0679.xhtml"/>
+      </navPoint>
+      <navPoint id="np_695" playOrder="695">
+        <navLabel>
+          <text>版权许可</text>
+        </navLabel>
+        <content src="Text/part0680.xhtml"/>
+      </navPoint>
+      <navPoint id="np_696" playOrder="696">
+        <navLabel>
+          <text>延伸阅读</text>
+        </navLabel>
+        <content src="Text/part0681.xhtml"/>
+      </navPoint>
+      <navPoint id="np_697" playOrder="697">
+        <navLabel>
+          <text>译名对照表</text>
+        </navLabel>
+        <content src="Text/part0682.xhtml"/>
+      </navPoint>
+      <navPoint id="np_698" playOrder="698">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0683.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_699" playOrder="699">
+      <navLabel>
+        <text>日本之镜：日本文化中的英雄与恶人</text>
+      </navLabel>
+      <content src="Text/part0684.xhtml"/>
+      <navPoint id="np_700" playOrder="700">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0685.xhtml"/>
+      </navPoint>
+      <navPoint id="np_701" playOrder="701">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0686.xhtml"/>
+      </navPoint>
+      <navPoint id="np_702" playOrder="702">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0687.xhtml"/>
+      </navPoint>
+      <navPoint id="np_703" playOrder="703">
+        <navLabel>
+          <text>导读　日本：有容乃大的“亚”文化与社会</text>
+        </navLabel>
+        <content src="Text/part0688.xhtml"/>
+      </navPoint>
+      <navPoint id="np_704" playOrder="704">
+        <navLabel>
+          <text>新版序言</text>
+        </navLabel>
+        <content src="Text/part0689.xhtml"/>
+      </navPoint>
+      <navPoint id="np_705" playOrder="705">
+        <navLabel>
+          <text>初版序言</text>
+        </navLabel>
+        <content src="Text/part0690.xhtml"/>
+      </navPoint>
+      <navPoint id="np_706" playOrder="706">
+        <navLabel>
+          <text>第一章　神之镜</text>
+        </navLabel>
+        <content src="Text/part0691.xhtml"/>
+      </navPoint>
+      <navPoint id="np_707" playOrder="707">
+        <navLabel>
+          <text>第二章　永恒的母亲</text>
+        </navLabel>
+        <content src="Text/part0692.xhtml"/>
+      </navPoint>
+      <navPoint id="np_708" playOrder="708">
+        <navLabel>
+          <text>第三章　神圣的婚姻</text>
+        </navLabel>
+        <content src="Text/part0693.xhtml"/>
+      </navPoint>
+      <navPoint id="np_709" playOrder="709">
+        <navLabel>
+          <text>第四章　恶女</text>
+        </navLabel>
+        <content src="Text/part0694.xhtml"/>
+      </navPoint>
+      <navPoint id="np_710" playOrder="710">
+        <navLabel>
+          <text>第五章　活的艺术品</text>
+        </navLabel>
+        <content src="Text/part0695.xhtml"/>
+      </navPoint>
+      <navPoint id="np_711" playOrder="711">
+        <navLabel>
+          <text>第六章　卖身的艺术</text>
+        </navLabel>
+        <content src="Text/part0696.xhtml"/>
+      </navPoint>
+      <navPoint id="np_712" playOrder="712">
+        <navLabel>
+          <text>第七章　第三种性别</text>
+        </navLabel>
+        <content src="Text/part0697.xhtml"/>
+      </navPoint>
+      <navPoint id="np_713" playOrder="713">
+        <navLabel>
+          <text>第八章　硬派</text>
+        </navLabel>
+        <content src="Text/part0698.xhtml"/>
+      </navPoint>
+      <navPoint id="np_714" playOrder="714">
+        <navLabel>
+          <text>第九章　忠心的家臣</text>
+        </navLabel>
+        <content src="Text/part0699.xhtml"/>
+      </navPoint>
+      <navPoint id="np_715" playOrder="715">
+        <navLabel>
+          <text>第十章　黑帮和虚无主义者</text>
+        </navLabel>
+        <content src="Text/part0700.xhtml"/>
+      </navPoint>
+      <navPoint id="np_716" playOrder="716">
+        <navLabel>
+          <text>第十一章　取笑父亲</text>
+        </navLabel>
+        <content src="Text/part0701.xhtml"/>
+      </navPoint>
+      <navPoint id="np_717" playOrder="717">
+        <navLabel>
+          <text>第十二章　漂泊的灵魂</text>
+        </navLabel>
+        <content src="Text/part0702.xhtml"/>
+      </navPoint>
+      <navPoint id="np_718" playOrder="718">
+        <navLabel>
+          <text>第十三章　结语：一个温文尔雅的民族</text>
+        </navLabel>
+        <content src="Text/part0703.xhtml"/>
+      </navPoint>
+      <navPoint id="np_719" playOrder="719">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="Text/part0704.xhtml"/>
+      </navPoint>
+      <navPoint id="np_720" playOrder="720">
+        <navLabel>
+          <text>索引</text>
+        </navLabel>
+        <content src="Text/part0705.xhtml"/>
+      </navPoint>
+      <navPoint id="np_721" playOrder="721">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0706.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_722" playOrder="722">
+      <navLabel>
+        <text>教宗与墨索里尼：庇护十一世与法西斯崛起秘史</text>
+      </navLabel>
+      <content src="Text/part0707.xhtml"/>
+      <navPoint id="np_723" playOrder="723">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0708.xhtml"/>
+      </navPoint>
+      <navPoint id="np_724" playOrder="724">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0709.xhtml"/>
+      </navPoint>
+      <navPoint id="np_725" playOrder="725">
+        <navLabel>
+          <text>理想国译从序</text>
+        </navLabel>
+        <content src="Text/part0710.xhtml"/>
+      </navPoint>
+      <navPoint id="np_726" playOrder="726">
+        <navLabel>
+          <text>罗马城与梵蒂冈地图</text>
+        </navLabel>
+        <content src="Text/part0713.xhtml"/>
+      </navPoint>
+      <navPoint id="np_727" playOrder="727">
+        <navLabel>
+          <text>登场人物</text>
+        </navLabel>
+        <content src="Text/part0714.xhtml"/>
+      </navPoint>
+      <navPoint id="np_728" playOrder="728">
+        <navLabel>
+          <text>报刊与组织名录</text>
+        </navLabel>
+        <content src="Text/part0715.xhtml"/>
+      </navPoint>
+      <navPoint id="np_729" playOrder="729">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0716.xhtml"/>
+      </navPoint>
+      <navPoint id="np_730" playOrder="730">
+        <navLabel>
+          <text>第一部分 教宗与独裁者</text>
+        </navLabel>
+        <content src="Text/part0717.xhtml#a012"/>
+        <navPoint id="np_731" playOrder="731">
+          <navLabel>
+            <text>第一章 新任教宗</text>
+          </navLabel>
+          <content src="Text/part0718.xhtml#b001"/>
+        </navPoint>
+        <navPoint id="np_732" playOrder="732">
+          <navLabel>
+            <text>第二章 进军罗马</text>
+          </navLabel>
+          <content src="Text/part0719.xhtml#b002"/>
+        </navPoint>
+        <navPoint id="np_733" playOrder="733">
+          <navLabel>
+            <text>第三章 命运攸关的结盟</text>
+          </navLabel>
+          <content src="Text/part0720.xhtml#b003"/>
+        </navPoint>
+        <navPoint id="np_734" playOrder="734">
+          <navLabel>
+            <text>第四章 天生教宗</text>
+          </navLabel>
+          <content src="Text/part0721.xhtml#b004"/>
+        </navPoint>
+        <navPoint id="np_735" playOrder="735">
+          <navLabel>
+            <text>第五章 置之死地而后生</text>
+          </navLabel>
+          <content src="Text/part0722.xhtml#b005"/>
+        </navPoint>
+        <navPoint id="np_736" playOrder="736">
+          <navLabel>
+            <text>第六章 独裁统治</text>
+          </navLabel>
+          <content src="Text/part0723.xhtml#b006"/>
+        </navPoint>
+        <navPoint id="np_737" playOrder="737">
+          <navLabel>
+            <text>第七章 刺客、娈童者与间谍</text>
+          </navLabel>
+          <content src="Text/part0724.xhtml#b007"/>
+        </navPoint>
+        <navPoint id="np_738" playOrder="738">
+          <navLabel>
+            <text>第八章 《拉特兰条约》</text>
+          </navLabel>
+          <content src="Text/part0725.xhtml#b008"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_739" playOrder="739">
+        <navLabel>
+          <text>第二部分 共同的敌人</text>
+        </navLabel>
+        <content src="Text/part0726.xhtml#a013"/>
+        <navPoint id="np_740" playOrder="740">
+          <navLabel>
+            <text>第九章 救世主</text>
+          </navLabel>
+          <content src="Text/part0727.xhtml#b009"/>
+        </navPoint>
+        <navPoint id="np_741" playOrder="741">
+          <navLabel>
+            <text>第十章 步步紧逼</text>
+          </navLabel>
+          <content src="Text/part0728.xhtml#b010"/>
+        </navPoint>
+        <navPoint id="np_742" playOrder="742">
+          <navLabel>
+            <text>第十一章 土生子归来</text>
+          </navLabel>
+          <content src="Text/part0729.xhtml#b011"/>
+        </navPoint>
+        <navPoint id="np_743" playOrder="743">
+          <navLabel>
+            <text>第十二章 帕切利苦苦支撑</text>
+          </navLabel>
+          <content src="Text/part0730.xhtml#b012"/>
+        </navPoint>
+        <navPoint id="np_744" playOrder="744">
+          <navLabel>
+            <text>第十三章 墨索里尼永远正确</text>
+          </navLabel>
+          <content src="Text/part0731.xhtml#b013"/>
+        </navPoint>
+        <navPoint id="np_745" playOrder="745">
+          <navLabel>
+            <text>第十四章 新教敌人与犹太人</text>
+          </navLabel>
+          <content src="Text/part0732.xhtml#b014"/>
+        </navPoint>
+        <navPoint id="np_746" playOrder="746">
+          <navLabel>
+            <text>第十五章 希特勒、墨索里尼与教宗</text>
+          </navLabel>
+          <content src="Text/part0733.xhtml#b015"/>
+        </navPoint>
+        <navPoint id="np_747" playOrder="747">
+          <navLabel>
+            <text>第十六章 逾越雷池</text>
+          </navLabel>
+          <content src="Text/part0734.xhtml#b016"/>
+        </navPoint>
+        <navPoint id="np_748" playOrder="748">
+          <navLabel>
+            <text>第十七章 共同的敌人</text>
+          </navLabel>
+          <content src="Text/part0735.xhtml#b017"/>
+        </navPoint>
+        <navPoint id="np_749" playOrder="749">
+          <navLabel>
+            <text>第十八章 光荣之梦</text>
+          </navLabel>
+          <content src="Text/part0736.xhtml#b018"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_750" playOrder="750">
+        <navLabel>
+          <text>第三部分 墨索里尼、希特勒与犹太人</text>
+        </navLabel>
+        <content src="Text/part0737.xhtml#a014"/>
+        <navPoint id="np_751" playOrder="751">
+          <navLabel>
+            <text>第十九章 讨伐希特勒</text>
+          </navLabel>
+          <content src="Text/part0738.xhtml#b019"/>
+        </navPoint>
+        <navPoint id="np_752" playOrder="752">
+          <navLabel>
+            <text>第二十章 领袖万岁！</text>
+          </navLabel>
+          <content src="Text/part0739.xhtml#b020"/>
+        </navPoint>
+        <navPoint id="np_753" playOrder="753">
+          <navLabel>
+            <text>第二十一章 希特勒访问罗马</text>
+          </navLabel>
+          <content src="Text/part0740.xhtml#b021"/>
+        </navPoint>
+        <navPoint id="np_754" playOrder="754">
+          <navLabel>
+            <text>第二十二章 惊人的任务</text>
+          </navLabel>
+          <content src="Text/part0741.xhtml#b022"/>
+        </navPoint>
+        <navPoint id="np_755" playOrder="755">
+          <navLabel>
+            <text>第二十三章 秘密协议</text>
+          </navLabel>
+          <content src="Text/part0742.xhtml#b023"/>
+        </navPoint>
+        <navPoint id="np_756" playOrder="756">
+          <navLabel>
+            <text>第二十四章 种族法案</text>
+          </navLabel>
+          <content src="Text/part0743.xhtml#b024"/>
+        </navPoint>
+        <navPoint id="np_757" playOrder="757">
+          <navLabel>
+            <text>第二十五章 最后的战役</text>
+          </navLabel>
+          <content src="Text/part0744.xhtml#b025"/>
+        </navPoint>
+        <navPoint id="np_758" playOrder="758">
+          <navLabel>
+            <text>第二十六章 相信国王</text>
+          </navLabel>
+          <content src="Text/part0745.xhtml#b026"/>
+        </navPoint>
+        <navPoint id="np_759" playOrder="759">
+          <navLabel>
+            <text>第二十七章 死得正好</text>
+          </navLabel>
+          <content src="Text/part0746.xhtml#b027"/>
+        </navPoint>
+        <navPoint id="np_760" playOrder="760">
+          <navLabel>
+            <text>第二十八章 乌云消散</text>
+          </navLabel>
+          <content src="Text/part0747.xhtml#b028"/>
+        </navPoint>
+        <navPoint id="np_761" playOrder="761">
+          <navLabel>
+            <text>第二十九章 奔向灾难</text>
+          </navLabel>
+          <content src="Text/part0748.xhtml#b029"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_762" playOrder="762">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="Text/part0749.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_763" playOrder="763">
+        <navLabel>
+          <text>作者按</text>
+        </navLabel>
+        <content src="Text/part0750.xhtml#a016"/>
+      </navPoint>
+      <navPoint id="np_764" playOrder="764">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0751.xhtml#a017"/>
+      </navPoint>
+      <navPoint id="np_765" playOrder="765">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="Text/part0752.xhtml#a018"/>
+      </navPoint>
+      <navPoint id="np_766" playOrder="766">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0753.xhtml#a019"/>
+      </navPoint>
+      <navPoint id="np_767" playOrder="767">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0754.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_768" playOrder="768">
+      <navLabel>
+        <text>明治天皇</text>
+      </navLabel>
+      <content src="Text/part0755.xhtml"/>
+      <navPoint id="np_769" playOrder="769">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0756.xhtml"/>
+      </navPoint>
+      <navPoint id="np_770" playOrder="770">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0757.xhtml"/>
+      </navPoint>
+      <navPoint id="np_771" playOrder="771">
+        <navLabel>
+          <text>理想国译从序</text>
+        </navLabel>
+        <content src="Text/part0758.xhtml"/>
+      </navPoint>
+      <navPoint id="np_772" playOrder="772">
+        <navLabel>
+          <text>序章</text>
+        </navLabel>
+        <content src="Text/part0760.xhtml#a007"/>
+      </navPoint>
+      <navPoint id="np_773" playOrder="773">
+        <navLabel>
+          <text>第一章 孝明天皇</text>
+        </navLabel>
+        <content src="Text/part0761.xhtml#a008"/>
+      </navPoint>
+      <navPoint id="np_774" playOrder="774">
+        <navLabel>
+          <text>第二章 祐宫出生</text>
+        </navLabel>
+        <content src="Text/part0762.xhtml#a009"/>
+      </navPoint>
+      <navPoint id="np_775" playOrder="775">
+        <navLabel>
+          <text>第三章 开国难避</text>
+        </navLabel>
+        <content src="Text/part0763.xhtml#a010"/>
+      </navPoint>
+      <navPoint id="np_776" playOrder="776">
+        <navLabel>
+          <text>第四章 下田条约</text>
+        </navLabel>
+        <content src="Text/part0764.xhtml#a011"/>
+      </navPoint>
+      <navPoint id="np_777" playOrder="777">
+        <navLabel>
+          <text>第五章 安政大狱</text>
+        </navLabel>
+        <content src="Text/part0765.xhtml#a012"/>
+      </navPoint>
+      <navPoint id="np_778" playOrder="778">
+        <navLabel>
+          <text>第六章 赐名睦仁</text>
+        </navLabel>
+        <content src="Text/part0766.xhtml#a013"/>
+      </navPoint>
+      <navPoint id="np_779" playOrder="779">
+        <navLabel>
+          <text>第七章 和宫下嫁</text>
+        </navLabel>
+        <content src="Text/part0767.xhtml#a014"/>
+      </navPoint>
+      <navPoint id="np_780" playOrder="780">
+        <navLabel>
+          <text>第八章 “征夷大将军”</text>
+        </navLabel>
+        <content src="Text/part0768.xhtml#a015"/>
+      </navPoint>
+      <navPoint id="np_781" playOrder="781">
+        <navLabel>
+          <text>第九章 蛤御门之变</text>
+        </navLabel>
+        <content src="Text/part0769.xhtml#a016"/>
+      </navPoint>
+      <navPoint id="np_782" playOrder="782">
+        <navLabel>
+          <text>第十章 家茂去世</text>
+        </navLabel>
+        <content src="Text/part0770.xhtml#a017"/>
+      </navPoint>
+      <navPoint id="np_783" playOrder="783">
+        <navLabel>
+          <text>第十一章 孝明驾崩</text>
+        </navLabel>
+        <content src="Text/part0771.xhtml#a018"/>
+      </navPoint>
+      <navPoint id="np_784" playOrder="784">
+        <navLabel>
+          <text>第十二章 美子皇后</text>
+        </navLabel>
+        <content src="Text/part0772.xhtml#a019"/>
+      </navPoint>
+      <navPoint id="np_785" playOrder="785">
+        <navLabel>
+          <text>第十三章 末代将军</text>
+        </navLabel>
+        <content src="Text/part0773.xhtml#a020"/>
+      </navPoint>
+      <navPoint id="np_786" playOrder="786">
+        <navLabel>
+          <text>第十四章 将军遁走</text>
+        </navLabel>
+        <content src="Text/part0774.xhtml#a021"/>
+      </navPoint>
+      <navPoint id="np_787" playOrder="787">
+        <navLabel>
+          <text>第十五章 接见公使</text>
+        </navLabel>
+        <content src="Text/part0775.xhtml#a022"/>
+      </navPoint>
+      <navPoint id="np_788" playOrder="788">
+        <navLabel>
+          <text>第十六章 五条誓文</text>
+        </navLabel>
+        <content src="Text/part0776.xhtml#a023"/>
+      </navPoint>
+      <navPoint id="np_789" playOrder="789">
+        <navLabel>
+          <text>第十七章 亲王叛乱</text>
+        </navLabel>
+        <content src="Text/part0777.xhtml#a024"/>
+      </navPoint>
+      <navPoint id="np_790" playOrder="790">
+        <navLabel>
+          <text>第十八章 东都江户</text>
+        </navLabel>
+        <content src="Text/part0778.xhtml#a025"/>
+      </navPoint>
+      <navPoint id="np_791" playOrder="791">
+        <navLabel>
+          <text>第十九章 刚、毅、木、讷，近仁</text>
+        </navLabel>
+        <content src="Text/part0779.xhtml#a026"/>
+      </navPoint>
+      <navPoint id="np_792" playOrder="792">
+        <navLabel>
+          <text>第二十章 英国公爵来访</text>
+        </navLabel>
+        <content src="Text/part0780.xhtml#a027"/>
+      </navPoint>
+      <navPoint id="np_793" playOrder="793">
+        <navLabel>
+          <text>第二十一章 帝师元田永孚</text>
+        </navLabel>
+        <content src="Text/part0781.xhtml#a028"/>
+      </navPoint>
+      <navPoint id="np_794" playOrder="794">
+        <navLabel>
+          <text>第二十二章 废藩置县</text>
+        </navLabel>
+        <content src="Text/part0782.xhtml#a029"/>
+      </navPoint>
+      <navPoint id="np_795" playOrder="795">
+        <navLabel>
+          <text>第二十三章 初次巡幸</text>
+        </navLabel>
+        <content src="Text/part0783.xhtml#a030"/>
+      </navPoint>
+      <navPoint id="np_796" playOrder="796">
+        <navLabel>
+          <text>第二十四章 “征韩”论争</text>
+        </navLabel>
+        <content src="Text/part0784.xhtml#a031"/>
+      </navPoint>
+      <navPoint id="np_797" playOrder="797">
+        <navLabel>
+          <text>第二十五章 江藤新平之死</text>
+        </navLabel>
+        <content src="Text/part0785.xhtml#a032"/>
+      </navPoint>
+      <navPoint id="np_798" playOrder="798">
+        <navLabel>
+          <text>第二十六章 早蕨之局</text>
+        </navLabel>
+        <content src="Text/part0786.xhtml#a033"/>
+      </navPoint>
+      <navPoint id="np_799" playOrder="799">
+        <navLabel>
+          <text>第二十七章 西南战争</text>
+        </navLabel>
+        <content src="Text/part0787.xhtml#a034"/>
+      </navPoint>
+      <navPoint id="np_800" playOrder="800">
+        <navLabel>
+          <text>第二十八章 功臣？叛臣？</text>
+        </navLabel>
+        <content src="Text/part0788.xhtml#a035"/>
+      </navPoint>
+      <navPoint id="np_801" playOrder="801">
+        <navLabel>
+          <text>第二十九章 大久保遇刺</text>
+        </navLabel>
+        <content src="Text/part0789.xhtml#a036"/>
+      </navPoint>
+      <navPoint id="np_802" playOrder="802">
+        <navLabel>
+          <text>第三十章 吞并琉球</text>
+        </navLabel>
+        <content src="Text/part0790.xhtml#a037"/>
+      </navPoint>
+      <navPoint id="np_803" playOrder="803">
+        <navLabel>
+          <text>第三十一章 格兰特到访</text>
+        </navLabel>
+        <content src="Text/part0791.xhtml#a038"/>
+      </navPoint>
+      <navPoint id="np_804" playOrder="804">
+        <navLabel>
+          <text>第三十二章 教育改革</text>
+        </navLabel>
+        <content src="Text/part0792.xhtml#a039"/>
+      </navPoint>
+      <navPoint id="np_805" playOrder="805">
+        <navLabel>
+          <text>第三十三章 筹备宪法</text>
+        </navLabel>
+        <content src="Text/part0793.xhtml#a040"/>
+      </navPoint>
+      <navPoint id="np_806" playOrder="806">
+        <navLabel>
+          <text>第三十四章 卡拉卡瓦访日</text>
+        </navLabel>
+        <content src="Text/part0794.xhtml#a041"/>
+      </navPoint>
+      <navPoint id="np_807" playOrder="807">
+        <navLabel>
+          <text>第三十五章 自由民权</text>
+        </navLabel>
+        <content src="Text/part0795.xhtml#a042"/>
+      </navPoint>
+      <navPoint id="np_808" playOrder="808">
+        <navLabel>
+          <text>第三十六章 济物浦条约</text>
+        </navLabel>
+        <content src="Text/part0796.xhtml#a043"/>
+      </navPoint>
+      <navPoint id="np_809" playOrder="809">
+        <navLabel>
+          <text>第三十七章 岩仓逝世</text>
+        </navLabel>
+        <content src="Text/part0797.xhtml#a044"/>
+      </navPoint>
+      <navPoint id="np_810" playOrder="810">
+        <navLabel>
+          <text>第三十八章 江户的舞会</text>
+        </navLabel>
+        <content src="Text/part0798.xhtml#a045"/>
+      </navPoint>
+      <navPoint id="np_811" playOrder="811">
+        <navLabel>
+          <text>第三十九章 太子嘉仁</text>
+        </navLabel>
+        <content src="Text/part0799.xhtml#a046"/>
+      </navPoint>
+      <navPoint id="np_812" playOrder="812">
+        <navLabel>
+          <text>第四十章 帝国宪法</text>
+        </navLabel>
+        <content src="Text/part0800.xhtml#a047"/>
+      </navPoint>
+      <navPoint id="np_813" playOrder="813">
+        <navLabel>
+          <text>第四十一章 修学习业</text>
+        </navLabel>
+        <content src="Text/part0801.xhtml#a048"/>
+      </navPoint>
+      <navPoint id="np_814" playOrder="814">
+        <navLabel>
+          <text>第四十二章 大津事件</text>
+        </navLabel>
+        <content src="Text/part0802.xhtml#a049"/>
+      </navPoint>
+      <navPoint id="np_815" playOrder="815">
+        <navLabel>
+          <text>第四十三章 条约改正</text>
+        </navLabel>
+        <content src="Text/part0803.xhtml#a050"/>
+      </navPoint>
+      <navPoint id="np_816" playOrder="816">
+        <navLabel>
+          <text>第四十四章 对清宣战</text>
+        </navLabel>
+        <content src="Text/part0804.xhtml#a051"/>
+      </navPoint>
+      <navPoint id="np_817" playOrder="817">
+        <navLabel>
+          <text>第四十五章 旅顺屠杀</text>
+        </navLabel>
+        <content src="Text/part0805.xhtml#a052"/>
+      </navPoint>
+      <navPoint id="np_818" playOrder="818">
+        <navLabel>
+          <text>第四十六章 马关条约</text>
+        </navLabel>
+        <content src="Text/part0806.xhtml#a053"/>
+      </navPoint>
+      <navPoint id="np_819" playOrder="819">
+        <navLabel>
+          <text>第四十七章 暗杀闵妃</text>
+        </navLabel>
+        <content src="Text/part0807.xhtml#a054"/>
+      </navPoint>
+      <navPoint id="np_820" playOrder="820">
+        <navLabel>
+          <text>第四十八章 英照皇太后</text>
+        </navLabel>
+        <content src="Text/part0808.xhtml#a055"/>
+      </navPoint>
+      <navPoint id="np_821" playOrder="821">
+        <navLabel>
+          <text>第四十九章 藩阀终焉</text>
+        </navLabel>
+        <content src="Text/part0809.xhtml#a056"/>
+      </navPoint>
+      <navPoint id="np_822" playOrder="822">
+        <navLabel>
+          <text>第五十章 义和团运动</text>
+        </navLabel>
+        <content src="Text/part0810.xhtml#a057"/>
+      </navPoint>
+      <navPoint id="np_823" playOrder="823">
+        <navLabel>
+          <text>第五十一章 英日同盟</text>
+        </navLabel>
+        <content src="Text/part0811.xhtml#a058"/>
+      </navPoint>
+      <navPoint id="np_824" playOrder="824">
+        <navLabel>
+          <text>第五十二章 祸机暗藏</text>
+        </navLabel>
+        <content src="Text/part0812.xhtml#a059"/>
+      </navPoint>
+      <navPoint id="np_825" playOrder="825">
+        <navLabel>
+          <text>第五十三章 战前交涉</text>
+        </navLabel>
+        <content src="Text/part0813.xhtml#a060"/>
+      </navPoint>
+      <navPoint id="np_826" playOrder="826">
+        <navLabel>
+          <text>第五十四章 “发现敌船”</text>
+        </navLabel>
+        <content src="Text/part0814.xhtml#a061"/>
+      </navPoint>
+      <navPoint id="np_827" playOrder="827">
+        <navLabel>
+          <text>第五十五章 日俄谈判</text>
+        </navLabel>
+        <content src="Text/part0815.xhtml#a062"/>
+      </navPoint>
+      <navPoint id="np_828" playOrder="828">
+        <navLabel>
+          <text>第五十六章 高宗抵抗</text>
+        </navLabel>
+        <content src="Text/part0816.xhtml#a063"/>
+      </navPoint>
+      <navPoint id="np_829" playOrder="829">
+        <navLabel>
+          <text>第五十七章 庆子去世</text>
+        </navLabel>
+        <content src="Text/part0817.xhtml#a064"/>
+      </navPoint>
+      <navPoint id="np_830" playOrder="830">
+        <navLabel>
+          <text>第五十八章 伊藤遇刺</text>
+        </navLabel>
+        <content src="Text/part0818.xhtml#a065"/>
+      </navPoint>
+      <navPoint id="np_831" playOrder="831">
+        <navLabel>
+          <text>第五十九章 吞并韩国</text>
+        </navLabel>
+        <content src="Text/part0819.xhtml#a066"/>
+      </navPoint>
+      <navPoint id="np_832" playOrder="832">
+        <navLabel>
+          <text>第六十章 “大逆”阴谋</text>
+        </navLabel>
+        <content src="Text/part0820.xhtml#a067"/>
+      </navPoint>
+      <navPoint id="np_833" playOrder="833">
+        <navLabel>
+          <text>第六十一章 天皇驾崩</text>
+        </navLabel>
+        <content src="Text/part0821.xhtml#a068"/>
+      </navPoint>
+      <navPoint id="np_834" playOrder="834">
+        <navLabel>
+          <text>第六十二章 乃木徇死</text>
+        </navLabel>
+        <content src="Text/part0822.xhtml#a069"/>
+      </navPoint>
+      <navPoint id="np_835" playOrder="835">
+        <navLabel>
+          <text>终章</text>
+        </navLabel>
+        <content src="Text/part0823.xhtml#a070"/>
+      </navPoint>
+      <navPoint id="np_836" playOrder="836">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0824.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_837" playOrder="837">
+      <navLabel>
+        <text>八月炮火</text>
+      </navLabel>
+      <content src="Text/part0825.xhtml"/>
+      <navPoint id="np_838" playOrder="838">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0826.xhtml"/>
+      </navPoint>
+      <navPoint id="np_839" playOrder="839">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0827.xhtml"/>
+      </navPoint>
+      <navPoint id="np_840" playOrder="840">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0828.xhtml"/>
+      </navPoint>
+      <navPoint id="np_841" playOrder="841">
+        <navLabel>
+          <text>导读 “我是个作家，只是以历史为题材而已”</text>
+        </navLabel>
+        <content src="Text/part0830.xhtml"/>
+      </navPoint>
+      <navPoint id="np_842" playOrder="842">
+        <navLabel>
+          <text>自序</text>
+        </navLabel>
+        <content src="Text/part0831.xhtml"/>
+      </navPoint>
+      <navPoint id="np_843" playOrder="843">
+        <navLabel>
+          <text>作者的话</text>
+        </navLabel>
+        <content src="Text/part0832.xhtml"/>
+      </navPoint>
+      <navPoint id="np_844" playOrder="844">
+        <navLabel>
+          <text>引子 葬礼</text>
+        </navLabel>
+        <content src="Text/part0833.xhtml"/>
+      </navPoint>
+      <navPoint id="np_845" playOrder="845">
+        <navLabel>
+          <text>第一部分 计划</text>
+        </navLabel>
+        <content src="Text/part0834.xhtml"/>
+        <navPoint id="np_846" playOrder="846">
+          <navLabel>
+            <text>第1章 “让右翼末梢袖拂海峡”</text>
+          </navLabel>
+          <content src="Text/part0834.xhtml#sigil_toc_id_1"/>
+        </navPoint>
+        <navPoint id="np_847" playOrder="847">
+          <navLabel>
+            <text>第2章 色当的阴影</text>
+          </navLabel>
+          <content src="Text/part0835.xhtml"/>
+        </navPoint>
+        <navPoint id="np_848" playOrder="848">
+          <navLabel>
+            <text>第3章 “只需英国大兵一人……”</text>
+          </navLabel>
+          <content src="Text/part0836.xhtml"/>
+        </navPoint>
+        <navPoint id="np_849" playOrder="849">
+          <navLabel>
+            <text>第4章 俄国压路机</text>
+          </navLabel>
+          <content src="Text/part0837.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_850" playOrder="850">
+        <navLabel>
+          <text>第二部分 爆发</text>
+        </navLabel>
+        <content src="Text/part0838.xhtml"/>
+        <navPoint id="np_851" playOrder="851">
+          <navLabel>
+            <text>第5章 8月1日：柏林</text>
+          </navLabel>
+          <content src="Text/part0839.xhtml"/>
+        </navPoint>
+        <navPoint id="np_852" playOrder="852">
+          <navLabel>
+            <text>第6章 8月1日：巴黎和伦敦</text>
+          </navLabel>
+          <content src="Text/part0840.xhtml"/>
+        </navPoint>
+        <navPoint id="np_853" playOrder="853">
+          <navLabel>
+            <text>第7章 布鲁塞尔：德国的最后通牒</text>
+          </navLabel>
+          <content src="Text/part0841.xhtml"/>
+        </navPoint>
+        <navPoint id="np_854" playOrder="854">
+          <navLabel>
+            <text>第8章 “叶落之前凯旋”</text>
+          </navLabel>
+          <content src="Text/part0842.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_855" playOrder="855">
+        <navLabel>
+          <text>第三部分 激战</text>
+        </navLabel>
+        <content src="Text/part0843.xhtml"/>
+        <navPoint id="np_856" playOrder="856">
+          <navLabel>
+            <text>第9章 “当时在逃的敌舰‘格本’号”</text>
+          </navLabel>
+          <content src="Text/part0843.xhtml#sigil_toc_id_2"/>
+        </navPoint>
+        <navPoint id="np_857" playOrder="857">
+          <navLabel>
+            <text>第10章 列日和阿尔萨斯</text>
+          </navLabel>
+          <content src="Text/part0844.xhtml"/>
+        </navPoint>
+        <navPoint id="np_858" playOrder="858">
+          <navLabel>
+            <text>第11章 英国远征军开往大陆</text>
+          </navLabel>
+          <content src="Text/part0845.xhtml"/>
+        </navPoint>
+        <navPoint id="np_859" playOrder="859">
+          <navLabel>
+            <text>第12章 桑布尔河和默兹河</text>
+          </navLabel>
+          <content src="Text/part0846.xhtml"/>
+        </navPoint>
+        <navPoint id="np_860" playOrder="860">
+          <navLabel>
+            <text>第13章 在洛林、阿登、沙勒鲁瓦、蒙斯等地的溃退</text>
+          </navLabel>
+          <content src="Text/part0847.xhtml"/>
+        </navPoint>
+        <navPoint id="np_861" playOrder="861">
+          <navLabel>
+            <text>第14章 “哥萨克来啦！”</text>
+          </navLabel>
+          <content src="Text/part0848.xhtml"/>
+        </navPoint>
+        <navPoint id="np_862" playOrder="862">
+          <navLabel>
+            <text>第15章 坦嫩贝格战役</text>
+          </navLabel>
+          <content src="Text/part0849.xhtml"/>
+        </navPoint>
+        <navPoint id="np_863" playOrder="863">
+          <navLabel>
+            <text>第16章 火烧卢万</text>
+          </navLabel>
+          <content src="Text/part0850.xhtml"/>
+        </navPoint>
+        <navPoint id="np_864" playOrder="864">
+          <navLabel>
+            <text>第17章 大海、封锁、强大的中立国</text>
+          </navLabel>
+          <content src="Text/part0851.xhtml"/>
+        </navPoint>
+        <navPoint id="np_865" playOrder="865">
+          <navLabel>
+            <text>第18章 撤退</text>
+          </navLabel>
+          <content src="Text/part0852.xhtml"/>
+        </navPoint>
+        <navPoint id="np_866" playOrder="866">
+          <navLabel>
+            <text>第19章 巴黎是前线</text>
+          </navLabel>
+          <content src="Text/part0853.xhtml"/>
+        </navPoint>
+        <navPoint id="np_867" playOrder="867">
+          <navLabel>
+            <text>第20章 冯·克卢克的转向</text>
+          </navLabel>
+          <content src="Text/part0854.xhtml"/>
+        </navPoint>
+        <navPoint id="np_868" playOrder="868">
+          <navLabel>
+            <text>第21章 “先生们，让我们在马恩河战斗吧”</text>
+          </navLabel>
+          <content src="Text/part0855.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_869" playOrder="869">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="Text/part0856.xhtml"/>
+      </navPoint>
+      <navPoint id="np_870" playOrder="870">
+        <navLabel>
+          <text>资料来源</text>
+        </navLabel>
+        <content src="Text/part0857.xhtml"/>
+      </navPoint>
+      <navPoint id="np_871" playOrder="871">
+        <navLabel>
+          <text>译名对照表</text>
+        </navLabel>
+        <content src="Text/part0858.xhtml"/>
+      </navPoint>
+      <navPoint id="np_872" playOrder="872">
+        <navLabel>
+          <text>译者说明</text>
+        </navLabel>
+        <content src="Text/part0859.xhtml"/>
+      </navPoint>
+      <navPoint id="np_873" playOrder="873">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0860.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_874" playOrder="874">
+      <navLabel>
+        <text>资本之都：21世纪德里的美好与野蛮</text>
+      </navLabel>
+      <content src="Text/part0861.xhtml"/>
+      <navPoint id="np_875" playOrder="875">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0862.xhtml"/>
+      </navPoint>
+      <navPoint id="np_876" playOrder="876">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0863.xhtml"/>
+      </navPoint>
+      <navPoint id="np_877" playOrder="877">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0864.xhtml"/>
+      </navPoint>
+      <navPoint id="np_878" playOrder="878">
+        <navLabel>
+          <text>作者说明</text>
+        </navLabel>
+        <content src="Text/part0867.xhtml"/>
+      </navPoint>
+      <navPoint id="np_879" playOrder="879">
+        <navLabel>
+          <text>风景画</text>
+        </navLabel>
+        <content src="Text/part0869.xhtml"/>
+        <navPoint id="np_880" playOrder="880">
+          <navLabel>
+            <text>一 “从围城到世界之城”</text>
+          </navLabel>
+          <content src="Text/part0870.xhtml"/>
+        </navPoint>
+        <navPoint id="np_881" playOrder="881">
+          <navLabel>
+            <text>二 1991——拥抱自由开放</text>
+          </navLabel>
+          <content src="Text/part0871.xhtml"/>
+        </navPoint>
+        <navPoint id="np_882" playOrder="882">
+          <navLabel>
+            <text>三 印度式全球主义</text>
+          </navLabel>
+          <content src="Text/part0872.xhtml"/>
+        </navPoint>
+        <navPoint id="np_883" playOrder="883">
+          <navLabel>
+            <text>四 离乡背井的波西米亚</text>
+          </navLabel>
+          <content src="Text/part0873.xhtml"/>
+        </navPoint>
+        <navPoint id="np_884" playOrder="884">
+          <navLabel>
+            <text>五 时髦的私立医院</text>
+          </navLabel>
+          <content src="Text/part0874.xhtml"/>
+        </navPoint>
+        <navPoint id="np_885" playOrder="885">
+          <navLabel>
+            <text>六 婚姻的分崩离析</text>
+          </navLabel>
+          <content src="Text/part0875.xhtml"/>
+        </navPoint>
+        <navPoint id="np_886" playOrder="886">
+          <navLabel>
+            <text>七 男性的焦虑和女性的挣扎</text>
+          </navLabel>
+          <content src="Text/part0876.xhtml"/>
+        </navPoint>
+        <navPoint id="np_887" playOrder="887">
+          <navLabel>
+            <text>八 1857——消逝的沙贾汉纳巴德</text>
+          </navLabel>
+          <content src="Text/part0877.xhtml"/>
+        </navPoint>
+        <navPoint id="np_888" playOrder="888">
+          <navLabel>
+            <text>九 1911——英国人的新德里</text>
+          </navLabel>
+          <content src="Text/part0878.xhtml"/>
+        </navPoint>
+        <navPoint id="np_889" playOrder="889">
+          <navLabel>
+            <text>十 1947——迈向独立</text>
+          </navLabel>
+          <content src="Text/part0879.xhtml"/>
+        </navPoint>
+        <navPoint id="np_890" playOrder="890">
+          <navLabel>
+            <text>十一 旁遮普的商业帝国</text>
+          </navLabel>
+          <content src="Text/part0880.xhtml"/>
+        </navPoint>
+        <navPoint id="np_891" playOrder="891">
+          <navLabel>
+            <text>十二 巴尔斯瓦的垃圾山</text>
+          </navLabel>
+          <content src="Text/part0881.xhtml"/>
+        </navPoint>
+        <navPoint id="np_892" playOrder="892">
+          <navLabel>
+            <text>十三 经济难民的痛苦深渊</text>
+          </navLabel>
+          <content src="Text/part0882.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_893" playOrder="893">
+        <navLabel>
+          <text>缩影</text>
+        </navLabel>
+        <content src="Text/part0883.xhtml"/>
+        <navPoint id="np_894" playOrder="894">
+          <navLabel>
+            <text>十四 1984——甘地之死</text>
+          </navLabel>
+          <content src="Text/part0884.xhtml"/>
+        </navPoint>
+        <navPoint id="np_895" playOrder="895">
+          <navLabel>
+            <text>十五 印度精英的新帝国主义</text>
+          </navLabel>
+          <content src="Text/part0885.xhtml"/>
+        </navPoint>
+        <navPoint id="np_896" playOrder="896">
+          <navLabel>
+            <text>十六 上师与富人</text>
+          </navLabel>
+          <content src="Text/part0886.xhtml"/>
+        </navPoint>
+        <navPoint id="np_897" playOrder="897">
+          <navLabel>
+            <text>十七 中产阶级的焦虑</text>
+          </navLabel>
+          <content src="Text/part0887.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_898" playOrder="898">
+        <navLabel>
+          <text>抽象画</text>
+        </navLabel>
+        <content src="Text/part0888.xhtml"/>
+      </navPoint>
+      <navPoint id="np_899" playOrder="899">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0889.xhtml"/>
+      </navPoint>
+      <navPoint id="np_900" playOrder="900">
+        <navLabel>
+          <text>许可声明</text>
+        </navLabel>
+        <content src="Text/part0890.xhtml"/>
+      </navPoint>
+      <navPoint id="np_901" playOrder="901">
+        <navLabel>
+          <text>索引</text>
+        </navLabel>
+        <content src="Text/part0891.xhtml"/>
+      </navPoint>
+      <navPoint id="np_902" playOrder="902">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0892.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_903" playOrder="903">
+      <navLabel>
+        <text>回访历史：新东欧之旅</text>
+      </navLabel>
+      <content src="Text/part0893.xhtml"/>
+      <navPoint id="np_904" playOrder="904">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0894.xhtml"/>
+      </navPoint>
+      <navPoint id="np_905" playOrder="905">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0895.xhtml"/>
+      </navPoint>
+      <navPoint id="np_906" playOrder="906">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0896.xhtml"/>
+      </navPoint>
+      <navPoint id="np_907" playOrder="907">
+        <navLabel>
+          <text>前言</text>
+        </navLabel>
+        <content src="Text/part0898.xhtml"/>
+      </navPoint>
+      <navPoint id="np_908" playOrder="908">
+        <navLabel>
+          <text>第一章 波兰（上）</text>
+        </navLabel>
+        <content src="Text/part0899.xhtml"/>
+      </navPoint>
+      <navPoint id="np_909" playOrder="909">
+        <navLabel>
+          <text>第二章 波兰（下）</text>
+        </navLabel>
+        <content src="Text/part0900.xhtml"/>
+      </navPoint>
+      <navPoint id="np_910" playOrder="910">
+        <navLabel>
+          <text>第三章 捷克（斯洛伐克）</text>
+        </navLabel>
+        <content src="Text/part0901.xhtml"/>
+      </navPoint>
+      <navPoint id="np_911" playOrder="911">
+        <navLabel>
+          <text>第四章 匈牙利</text>
+        </navLabel>
+        <content src="Text/part0902.xhtml"/>
+      </navPoint>
+      <navPoint id="np_912" playOrder="912">
+        <navLabel>
+          <text>第五章 罗马尼亚</text>
+        </navLabel>
+        <content src="Text/part0903.xhtml"/>
+      </navPoint>
+      <navPoint id="np_913" playOrder="913">
+        <navLabel>
+          <text>第六章 保加利亚</text>
+        </navLabel>
+        <content src="Text/part0904.xhtml"/>
+      </navPoint>
+      <navPoint id="np_914" playOrder="914">
+        <navLabel>
+          <text>后记</text>
+        </navLabel>
+        <content src="Text/part0905.xhtml"/>
+      </navPoint>
+      <navPoint id="np_915" playOrder="915">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0906.xhtml"/>
+      </navPoint>
+      <navPoint id="np_916" playOrder="916">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0907.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_917" playOrder="917">
+      <navLabel>
+        <text>克里米亚战争：被遗忘的帝国博弈</text>
+      </navLabel>
+      <content src="Text/part0908.xhtml"/>
+      <navPoint id="np_918" playOrder="918">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0909.xhtml"/>
+      </navPoint>
+      <navPoint id="np_919" playOrder="919">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0910.xhtml"/>
+      </navPoint>
+      <navPoint id="np_920" playOrder="920">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0912.xhtml"/>
+      </navPoint>
+      <navPoint id="np_921" playOrder="921">
+        <navLabel>
+          <text>地图列表</text>
+        </navLabel>
+        <content src="Text/part0914.xhtml"/>
+      </navPoint>
+      <navPoint id="np_922" playOrder="922">
+        <navLabel>
+          <text>日期及专有名词说明</text>
+        </navLabel>
+        <content src="Text/part0915.xhtml"/>
+      </navPoint>
+      <navPoint id="np_923" playOrder="923">
+        <navLabel>
+          <text>序言</text>
+        </navLabel>
+        <content src="Text/part0916.xhtml"/>
+      </navPoint>
+      <navPoint id="np_924" playOrder="924">
+        <navLabel>
+          <text>第一章 宗教战争</text>
+        </navLabel>
+        <content src="Text/part0917.xhtml"/>
+      </navPoint>
+      <navPoint id="np_925" playOrder="925">
+        <navLabel>
+          <text>第二章 东方问题</text>
+        </navLabel>
+        <content src="Text/part0918.xhtml"/>
+      </navPoint>
+      <navPoint id="np_926" playOrder="926">
+        <navLabel>
+          <text>第三章 俄国威胁</text>
+        </navLabel>
+        <content src="Text/part0919.xhtml"/>
+      </navPoint>
+      <navPoint id="np_927" playOrder="927">
+        <navLabel>
+          <text>第四章 欧洲和平的终结</text>
+        </navLabel>
+        <content src="Text/part0920.xhtml"/>
+      </navPoint>
+      <navPoint id="np_928" playOrder="928">
+        <navLabel>
+          <text>第五章 虚张声势</text>
+        </navLabel>
+        <content src="Text/part0921.xhtml"/>
+      </navPoint>
+      <navPoint id="np_929" playOrder="929">
+        <navLabel>
+          <text>第六章 土耳其人首尝胜果</text>
+        </navLabel>
+        <content src="Text/part0922.xhtml"/>
+      </navPoint>
+      <navPoint id="np_930" playOrder="930">
+        <navLabel>
+          <text>第七章 阿尔马</text>
+        </navLabel>
+        <content src="Text/part0923.xhtml"/>
+      </navPoint>
+      <navPoint id="np_931" playOrder="931">
+        <navLabel>
+          <text>第八章 秋天的塞瓦斯托波尔</text>
+        </navLabel>
+        <content src="Text/part0924.xhtml"/>
+      </navPoint>
+      <navPoint id="np_932" playOrder="932">
+        <navLabel>
+          <text>第九章 一月将军和二月将军</text>
+        </navLabel>
+        <content src="Text/part0925.xhtml"/>
+      </navPoint>
+      <navPoint id="np_933" playOrder="933">
+        <navLabel>
+          <text>第十章 炮灰</text>
+        </navLabel>
+        <content src="Text/part0926.xhtml"/>
+      </navPoint>
+      <navPoint id="np_934" playOrder="934">
+        <navLabel>
+          <text>第十一章 塞瓦斯托波尔的陷落</text>
+        </navLabel>
+        <content src="Text/part0927.xhtml"/>
+      </navPoint>
+      <navPoint id="np_935" playOrder="935">
+        <navLabel>
+          <text>第十二章 巴黎与新秩序</text>
+        </navLabel>
+        <content src="Text/part0928.xhtml"/>
+      </navPoint>
+      <navPoint id="np_936" playOrder="936">
+        <navLabel>
+          <text>结语 有关克里米亚战争的神话与记忆</text>
+        </navLabel>
+        <content src="Text/part0929.xhtml"/>
+      </navPoint>
+      <navPoint id="np_937" playOrder="937">
+        <navLabel>
+          <text>缩略语说明</text>
+        </navLabel>
+        <content src="Text/part0930.xhtml"/>
+      </navPoint>
+      <navPoint id="np_938" playOrder="938">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0931.xhtml"/>
+      </navPoint>
+      <navPoint id="np_939" playOrder="939">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part0932.xhtml"/>
+      </navPoint>
+      <navPoint id="np_940" playOrder="940">
+        <navLabel>
+          <text>译后记</text>
+        </navLabel>
+        <content src="Text/part0933.xhtml"/>
+      </navPoint>
+      <navPoint id="np_941" playOrder="941">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0934.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_942" playOrder="942">
+      <navLabel>
+        <text>拉丁美洲被切开的血管</text>
+      </navLabel>
+      <content src="Text/part0935.xhtml"/>
+      <navPoint id="np_943" playOrder="943">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0936.xhtml"/>
+      </navPoint>
+      <navPoint id="np_944" playOrder="944">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0937.xhtml"/>
+      </navPoint>
+      <navPoint id="np_945" playOrder="945">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0938.xhtml"/>
+      </navPoint>
+      <navPoint id="np_946" playOrder="946">
+        <navLabel>
+          <text>导读 以挑战的姿态执笔</text>
+        </navLabel>
+        <content src="Text/part0939.xhtml"/>
+      </navPoint>
+      <navPoint id="np_947" playOrder="947">
+        <navLabel>
+          <text>序言 暴风雪中的一亿两千万儿童</text>
+        </navLabel>
+        <content src="Text/part0941.xhtml"/>
+      </navPoint>
+      <navPoint id="np_948" playOrder="948">
+        <navLabel>
+          <text>第一部分 地球的富有造成人类的贫困</text>
+        </navLabel>
+        <content src="Text/part0942.xhtml"/>
+        <navPoint id="np_949" playOrder="949">
+          <navLabel>
+            <text>黄金和白银热</text>
+          </navLabel>
+          <content src="Text/part0942.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_950" playOrder="950">
+          <navLabel>
+            <text>蔗糖国王和其他的农业君主</text>
+          </navLabel>
+          <content src="Text/part0943.xhtml"/>
+        </navPoint>
+        <navPoint id="np_951" playOrder="951">
+          <navLabel>
+            <text>权力的地下源泉</text>
+          </navLabel>
+          <content src="Text/part0944.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_952" playOrder="952">
+        <navLabel>
+          <text>第二部分 发展是遇难者多于航行者的航行</text>
+        </navLabel>
+        <content src="Text/part0945.xhtml"/>
+        <navPoint id="np_953" playOrder="953">
+          <navLabel>
+            <text>早夭史</text>
+          </navLabel>
+          <content src="Text/part0945.xhtml#id_1"/>
+        </navPoint>
+        <navPoint id="np_954" playOrder="954">
+          <navLabel>
+            <text>掠夺的现代结构</text>
+          </navLabel>
+          <content src="Text/part0946.xhtml"/>
+        </navPoint>
+        <navPoint id="np_955" playOrder="955">
+          <navLabel>
+            <text>七年之后</text>
+          </navLabel>
+          <content src="Text/part0947.xhtml"/>
+        </navPoint>
+      </navPoint>
+      <navPoint id="np_956" playOrder="956">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part0949.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_957" playOrder="957">
+      <navLabel>
+        <text>不敢懈怠：曼德拉的总统岁月</text>
+      </navLabel>
+      <content src="Text/part0950.xhtml"/>
+      <navPoint id="np_958" playOrder="958">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0951.xhtml"/>
+      </navPoint>
+      <navPoint id="np_959" playOrder="959">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0952.xhtml"/>
+      </navPoint>
+      <navPoint id="np_960" playOrder="960">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0953.xhtml"/>
+      </navPoint>
+      <navPoint id="np_961" playOrder="961">
+        <navLabel>
+          <text>前言</text>
+        </navLabel>
+        <content src="Text/part0956.xhtml"/>
+      </navPoint>
+      <navPoint id="np_962" playOrder="962">
+        <navLabel>
+          <text>致读者</text>
+        </navLabel>
+        <content src="Text/part0957.xhtml"/>
+      </navPoint>
+      <navPoint id="np_963" playOrder="963">
+        <navLabel>
+          <text>序</text>
+        </navLabel>
+        <content src="Text/part0958.xhtml"/>
+      </navPoint>
+      <navPoint id="np_964" playOrder="964">
+        <navLabel>
+          <text>第一章 自由的挑战</text>
+        </navLabel>
+        <content src="Text/part0959.xhtml"/>
+      </navPoint>
+      <navPoint id="np_965" playOrder="965">
+        <navLabel>
+          <text>第二章 以谈判实现民主</text>
+        </navLabel>
+        <content src="Text/part0960.xhtml"/>
+      </navPoint>
+      <navPoint id="np_966" playOrder="966">
+        <navLabel>
+          <text>第三章 自由公平的选举</text>
+        </navLabel>
+        <content src="Text/part0961.xhtml"/>
+      </navPoint>
+      <navPoint id="np_967" playOrder="967">
+        <navLabel>
+          <text>第四章 进入总统府</text>
+        </navLabel>
+        <content src="Text/part0962.xhtml"/>
+      </navPoint>
+      <navPoint id="np_968" playOrder="968">
+        <navLabel>
+          <text>第五章 民族的团结</text>
+        </navLabel>
+        <content src="Text/part0963.xhtml"/>
+      </navPoint>
+      <navPoint id="np_969" playOrder="969">
+        <navLabel>
+          <text>第六章 总统与宪法</text>
+        </navLabel>
+        <content src="Text/part0964.xhtml"/>
+      </navPoint>
+      <navPoint id="np_970" playOrder="970">
+        <navLabel>
+          <text>第七章 议会</text>
+        </navLabel>
+        <content src="Text/part0965.xhtml"/>
+      </navPoint>
+      <navPoint id="np_971" playOrder="971">
+        <navLabel>
+          <text>第八章 传统领袖与民主</text>
+        </navLabel>
+        <content src="Text/part0966.xhtml"/>
+      </navPoint>
+      <navPoint id="np_972" playOrder="972">
+        <navLabel>
+          <text>第九章 国家转型</text>
+        </navLabel>
+        <content src="Text/part0967.xhtml"/>
+      </navPoint>
+      <navPoint id="np_973" playOrder="973">
+        <navLabel>
+          <text>第十章 和解</text>
+        </navLabel>
+        <content src="Text/part0968.xhtml"/>
+      </navPoint>
+      <navPoint id="np_974" playOrder="974">
+        <navLabel>
+          <text>第十一章 社会与经济转型</text>
+        </navLabel>
+        <content src="Text/part0969.xhtml"/>
+      </navPoint>
+      <navPoint id="np_975" playOrder="975">
+        <navLabel>
+          <text>第十二章 与媒体交锋</text>
+        </navLabel>
+        <content src="Text/part0970.xhtml"/>
+      </navPoint>
+      <navPoint id="np_976" playOrder="976">
+        <navLabel>
+          <text>第十三章 在非洲和世界舞台上</text>
+        </navLabel>
+        <content src="Text/part0971.xhtml"/>
+      </navPoint>
+      <navPoint id="np_977" playOrder="977">
+        <navLabel>
+          <text>结语</text>
+        </navLabel>
+        <content src="Text/part0972.xhtml"/>
+      </navPoint>
+      <navPoint id="np_978" playOrder="978">
+        <navLabel>
+          <text>附录一 组织机构缩略语</text>
+        </navLabel>
+        <content src="Text/part0973.xhtml"/>
+      </navPoint>
+      <navPoint id="np_979" playOrder="979">
+        <navLabel>
+          <text>附录二 人物、地点与事件</text>
+        </navLabel>
+        <content src="Text/part0974.xhtml"/>
+      </navPoint>
+      <navPoint id="np_980" playOrder="980">
+        <navLabel>
+          <text>附录三 大事年表（1990—1999）</text>
+        </navLabel>
+        <content src="Text/part0975.xhtml"/>
+      </navPoint>
+      <navPoint id="np_981" playOrder="981">
+        <navLabel>
+          <text>附录四 南非地图，1996</text>
+        </navLabel>
+        <content src="Text/part0976.xhtml"/>
+      </navPoint>
+      <navPoint id="np_982" playOrder="982">
+        <navLabel>
+          <text>注释</text>
+        </navLabel>
+        <content src="Text/part0977.xhtml"/>
+      </navPoint>
+      <navPoint id="np_983" playOrder="983">
+        <navLabel>
+          <text>致谢</text>
+        </navLabel>
+        <content src="Text/part0978.xhtml"/>
+      </navPoint>
+      <navPoint id="np_984" playOrder="984">
+        <navLabel>
+          <text>索引</text>
+        </navLabel>
+        <content src="Text/part0979.xhtml"/>
+      </navPoint>
+      <navPoint id="np_985" playOrder="985">
+        <navLabel>
+          <text>插图</text>
+        </navLabel>
+        <content src="Text/part0980.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_986" playOrder="986">
+      <navLabel>
+        <text>圣经与利剑：英国和巴勒斯坦——从青铜时代到贝尔福宣言</text>
+      </navLabel>
+      <content src="Text/part0982.xhtml"/>
+      <navPoint id="np_987" playOrder="987">
+        <navLabel>
+          <text>版权信息</text>
+        </navLabel>
+        <content src="Text/part0983.xhtml"/>
+      </navPoint>
+      <navPoint id="np_988" playOrder="988">
+        <navLabel>
+          <text>目录</text>
+        </navLabel>
+        <content src="Text/part0984.xhtml"/>
+      </navPoint>
+      <navPoint id="np_989" playOrder="989">
+        <navLabel>
+          <text>理想国译丛序</text>
+        </navLabel>
+        <content src="Text/part0985.xhtml"/>
+      </navPoint>
+      <navPoint id="np_990" playOrder="990">
+        <navLabel>
+          <text>序言（1983—1984年版）</text>
+        </navLabel>
+        <content src="Text/part0988.xhtml"/>
+      </navPoint>
+      <navPoint id="np_991" playOrder="991">
+        <navLabel>
+          <text>前言</text>
+        </navLabel>
+        <content src="Text/part0989.xhtml"/>
+      </navPoint>
+      <navPoint id="np_992" playOrder="992">
+        <navLabel>
+          <text>第1章 起源：公认的神话</text>
+        </navLabel>
+        <content src="Text/part0990.xhtml"/>
+      </navPoint>
+      <navPoint id="np_993" playOrder="993">
+        <navLabel>
+          <text>第2章 不列颠的使徒：亚利马太的约瑟</text>
+        </navLabel>
+        <content src="Text/part0991.xhtml"/>
+      </navPoint>
+      <navPoint id="np_994" playOrder="994">
+        <navLabel>
+          <text>第3章 “耶路撒冷啊，我们站在了你的大门内”：朝圣的浪潮</text>
+        </navLabel>
+        <content src="Text/part0992.xhtml"/>
+      </navPoint>
+      <navPoint id="np_995" playOrder="995">
+        <navLabel>
+          <text>第4章 十字军东征</text>
+        </navLabel>
+        <content src="Text/part0993.xhtml"/>
+      </navPoint>
+      <navPoint id="np_996" playOrder="996">
+        <navLabel>
+          <text>第5章 英译《圣经》</text>
+        </navLabel>
+        <content src="Text/part0994.xhtml"/>
+      </navPoint>
+      <navPoint id="np_997" playOrder="997">
+        <navLabel>
+          <text>第6章 黎凡特的商业冒险家</text>
+        </navLabel>
+        <content src="Text/part0995.xhtml"/>
+      </navPoint>
+      <navPoint id="np_998" playOrder="998">
+        <navLabel>
+          <text>第7章 几乎成真的预言：清教徒的英格兰和以色列的希望</text>
+        </navLabel>
+        <content src="Text/part0996.xhtml"/>
+      </navPoint>
+      <navPoint id="np_999" playOrder="999">
+        <navLabel>
+          <text>第8章 宗教低潮期：世俗智者的统治</text>
+        </navLabel>
+        <content src="Text/part0997.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1000" playOrder="1000">
+        <navLabel>
+          <text>第9章 东方问题：叙利亚的帝国之争</text>
+        </navLabel>
+        <content src="Text/part0998.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1001" playOrder="1001">
+        <navLabel>
+          <text>第10章 沙夫茨伯里伯爵的愿景：信奉英国国教的以色列</text>
+        </navLabel>
+        <content src="Text/part0999.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1002" playOrder="1002">
+        <navLabel>
+          <text>第11章 帝国航线上的巴勒斯坦</text>
+        </navLabel>
+        <content src="Text/part1000.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1003" playOrder="1003">
+        <navLabel>
+          <text>第12章 犹太人登场：“我不为己，谁来为我？”</text>
+        </navLabel>
+        <content src="Text/part1001.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1004" playOrder="1004">
+        <navLabel>
+          <text>第13章 涌入圣地</text>
+        </navLabel>
+        <content src="Text/part1002.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1005" playOrder="1005">
+        <navLabel>
+          <text>第14章 迫近：迪斯累里、苏伊士、塞浦路斯</text>
+        </navLabel>
+        <content src="Text/part1003.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1006" playOrder="1006">
+        <navLabel>
+          <text>第15章 秃鹰合围：土耳其苏丹的困境</text>
+        </navLabel>
+        <content src="Text/part1004.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1007" playOrder="1007">
+        <navLabel>
+          <text>第16章 赫茨尔和张伯伦：第一份领土许诺</text>
+        </navLabel>
+        <content src="Text/part1005.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1008" playOrder="1008">
+        <navLabel>
+          <text>第17章 结局：贝尔福宣言和巴勒斯坦托管</text>
+        </navLabel>
+        <content src="Text/part1006.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1009" playOrder="1009">
+        <navLabel>
+          <text>后记：梦想的破灭</text>
+        </navLabel>
+        <content src="Text/part1007.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1010" playOrder="1010">
+        <navLabel>
+          <text>参考文献</text>
+        </navLabel>
+        <content src="Text/part1008.xhtml"/>
+      </navPoint>
+      <navPoint id="np_1011" playOrder="1011">
+        <navLabel>
+          <text>封底</text>
+        </navLabel>
+        <content src="Text/part1009.xhtml"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

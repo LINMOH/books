@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5316608</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 06X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586853</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>5188D11D1D485C201BF440817C971F47</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C16638B13396093ACCF0FE93A6FE1A35</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:0487a764-4174-4bfd-b278-d761a541008c</string>
+		<key>unique-id</key>
+		<integer>-7764797594055129957</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;紧迫的第六卷！&lt;/p&gt;
+&lt;p&gt;学园都市迎来了「一端览祭」。&lt;/p&gt;
+&lt;p&gt;人们欢快的喧嚣声和热闹的踩踏声回荡着。&lt;/p&gt;
+&lt;p&gt;与此同时，街道背后发生的事件开始了。&lt;/p&gt;
+&lt;p&gt;亚雷斯塔的大本营「没有窗户的大楼」中，不死少女芙罗兰彷徨而出，怪物们围绕着她集结。&lt;/p&gt;
+&lt;p&gt;魔法与科学混合组织「格雷姆林」派出灵装制造者玛丽安和雷神托尔。&lt;/p&gt;
+&lt;p&gt;从魔法阵营出发的是「圣人」布伦希尔德和席薇娅。&lt;/p&gt;
+&lt;p&gt;来自学园都市的是「超能力者」</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 06X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:33Z</date>
+</dict>
+</plist>

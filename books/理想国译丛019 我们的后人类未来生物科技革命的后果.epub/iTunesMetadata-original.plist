@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[美]弗朗西斯·福山(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>26E3A71F9A3FD3B9DED14F0A22FAEAC5</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00178.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>9D5403ADD024ECFDA94E1AEAD625ECAF</string>
+		<key>publisher-unique-id</key>
+		<string>3032542216</string>
+		<key>unique-id</key>
+		<integer>4728599846918917238</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛019 · 我们的后人类未来：生物科技革命的后果</string>
+	<key>playlistName</key>
+	<string>理想国译丛019 · 我们的后人类未来：生物科技革命的后果</string>
+	<key>releaseDate</key>
+	<string>2017-02-12T16:00:00+00:00</string>
+</dict>
+</plist>

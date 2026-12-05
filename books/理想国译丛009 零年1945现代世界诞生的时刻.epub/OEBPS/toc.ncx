@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="457144882" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛009 · 零年：1945现代世界诞生的时刻</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0000.xhtml#filepos243"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>导读 历史的暧昧角落</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#filepos1858"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#filepos15393"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#filepos39845"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>第一部分 解放心态</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#filepos41380"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第一章 欢腾</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#filepos41491"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第二章 饥饿</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#filepos140750"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第三章 复仇</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#filepos192017"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第二部分 清理废墟</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#filepos323008"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第四章 回家</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#filepos323119"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第五章 沥干毒药</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#filepos418453"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第六章 法治</text>
+    </navLabel>
+    <content src="Text/part0041.xhtml#filepos503408"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第三部分 绝不让历史重演</text>
+    </navLabel>
+    <content src="Text/part0042.xhtml#filepos590125"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第七章 明媚、自信的早晨</text>
+    </navLabel>
+    <content src="Text/part0043.xhtml#filepos590245"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第八章 教化野蛮人</text>
+    </navLabel>
+    <content src="Text/part0044.xhtml#filepos669271"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第九章 同一个世界</text>
+    </navLabel>
+    <content src="Text/part0045.xhtml#filepos744509"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>跋</text>
+    </navLabel>
+    <content src="Text/part0046.xhtml#filepos808555"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0047.xhtml#filepos814631"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>鸣谢</text>
+    </navLabel>
+    <content src="Text/part0048.xhtml#filepos876862"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>索引</text>
+    </navLabel>
+    <content src="Text/part0049.xhtml#filepos879220"/>
+    </navPoint>
+  </navMap>
+</ncx>

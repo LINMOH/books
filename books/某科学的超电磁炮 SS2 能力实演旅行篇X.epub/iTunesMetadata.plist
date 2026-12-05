@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5570560</integer>
+	<key>BKDisplayName</key>
+	<string>某科学的超电磁炮 SS2 能力实演旅行篇X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586850</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>5C37D65B5847290CCA47F682D6193561</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>2D32922647EB75CDC8B0AC3DD9619D87</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:1368426c-604c-4132-af00-cf99b9a128fb</string>
+		<key>unique-id</key>
+		<integer>7028746675212757114</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某科学的超电磁炮 SS2 能力实演旅行篇X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:30Z</date>
+</dict>
+</plist>

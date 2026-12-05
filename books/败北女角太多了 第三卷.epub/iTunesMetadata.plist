@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5656576</integer>
+	<key>BKDisplayName</key>
+	<string>败北女角太多了！ 第三卷 - 雨森たきび</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586869</integer>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>CE86B7DB333F44362537CC110726C61C</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/172944.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CBBD1D4F46209CBDE012270819BE847E</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:eced44e9-7357-11ef-81f2-5def7e77f4a8</string>
+		<key>unique-id</key>
+		<integer>1418338550969006244</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>十月，我们一年级生首次的园游会──石蕗祭已近。
+结束后三年级生就会退出，由剩下的我们继承社团。文艺社的展览和社刊，再加上班级的活动让我们忙于准备时，被指名为下届社长的小鞠似乎不太对劲……？甚至连学生会成员和姬宫华恋都缠上我，原本只是个背景路人的我，这下高中生活会变成什么样子啊──啊，八奈见今天也很有精神。胃口还是很好。真让人莫名安心。
+超人气确定败北恋爱喜剧，第 3 集──那是一封，感谢与道别的情书。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>败北女角太多了！ 第三卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:49Z</date>
+</dict>
+</plist>

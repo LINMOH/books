@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2990080</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第七卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586841</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>3FBA648F9D0DB03DB2A5567C88507747</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/121996.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>5CF9FB60E6BDF08402F827DBE9D455CD</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:9326c05d-e44d-11ef-81fb-a793d5a3e9a5</string>
+		<key>unique-id</key>
+		<integer>2937791260817736670</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「未来就是要未知才好。」
+
+某个地方有一名魔女，她的名字叫伊蕾娜。
+她没有特定目的，随波逐流自由自在地旅行。
+这次她遇见旧书店的老婆婆、穿着时髦的魔女与强盗集团、遭到国王追杀的年轻男女、被石膏像整得团团转的魔女们、只有美女的秘密村庄的村长、苏醒的古龙与英雄魔女，以及以拉特利塔学园为舞台，崭新的邂逅与离别──
+被能够回溯时间的神奇怀表魅惑，两位少女将编织出「爱上魔法师的故事」。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第七卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:21Z</date>
+</dict>
+</plist>

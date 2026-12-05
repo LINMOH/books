@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3805184</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女孩 10 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586870</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>4AD3DEC1172E025CFEF3F60CEF0F6ACC</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>7A0A31054798F4D5C6E1276AE3D54B4C</string>
+		<key>unique-id</key>
+		<integer>8793895121140118741</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>帛帛制作，请勿拆解重制
+当有一天我们成为大人的时候…...
+想起在樱花庄度过的每一天，我们又会作何感想呢
+大家会不会感到『我们还有如此懵懂的时候呢』而一笑置之呢。
+还是说，想起以前热闹愉快的每一天，觉得非常怀念呢。
+如果要说两边都有的话，那也难怪啊。
+总之，在这里度过的每一天，都是我们至高无上的宝物。
+以聚集了学园问题儿童的『樱花庄』为舞台描绘出的，变态与天才与凡人交织的青春学园物语，终于迎来感动的完结。空太他们选择的『未来的颜色』，还请大家见证到最后一刻。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 10</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:50Z</date>
+</dict>
+</plist>

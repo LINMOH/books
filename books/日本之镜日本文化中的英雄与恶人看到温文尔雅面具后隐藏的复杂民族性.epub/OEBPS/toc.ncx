@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ncx version="2005-1" xml:lang="zho" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <meta content="57dbe090-beb1-4bca-9474-26ee36ab8e16" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (3.23.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>日本之镜：日本文化中的英雄与恶人（看到温文尔雅面具后隐藏的复杂民族性）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="Text/part0002.html#1T140-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="Text/part0003.html#2RHM0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="Text/part0004.html#3Q280-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>导读　日本：有容乃大的“亚”文化与社会</text>
+      </navLabel>
+      <content src="Text/part0005.html#4OIQ0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>新版序言</text>
+      </navLabel>
+      <content src="Text/part0006.html#5N3C0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>初版序言</text>
+      </navLabel>
+      <content src="Text/part0007.html#6LJU0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="6">
+      <navLabel>
+        <text>第一章　神之镜</text>
+      </navLabel>
+      <content src="Text/part0008.html#7K4G0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>第二章　永恒的母亲</text>
+      </navLabel>
+      <content src="Text/part0009.html#8IL20-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_9" playOrder="8">
+      <navLabel>
+        <text>第三章　神圣的婚姻</text>
+      </navLabel>
+      <content src="Text/part0010.html#9H5K0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="9">
+      <navLabel>
+        <text>第四章　恶女</text>
+      </navLabel>
+      <content src="Text/part0011.html#AFM60-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_11" playOrder="10">
+      <navLabel>
+        <text>第五章　活的艺术品</text>
+      </navLabel>
+      <content src="Text/part0012.html#BE6O0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_12" playOrder="11">
+      <navLabel>
+        <text>第六章　卖身的艺术</text>
+      </navLabel>
+      <content src="Text/part0013.html#CCNA0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_13" playOrder="12">
+      <navLabel>
+        <text>第七章　第三种性别</text>
+      </navLabel>
+      <content src="Text/part0014.html#DB7S0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_14" playOrder="13">
+      <navLabel>
+        <text>第八章　硬派</text>
+      </navLabel>
+      <content src="Text/part0015.html#E9OE0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_15" playOrder="14">
+      <navLabel>
+        <text>第九章　忠心的家臣</text>
+      </navLabel>
+      <content src="Text/part0016.html#F8900-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_16" playOrder="15">
+      <navLabel>
+        <text>第十章　黑帮和虚无主义者</text>
+      </navLabel>
+      <content src="Text/part0017.html#G6PI0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="16">
+      <navLabel>
+        <text>第十一章　取笑父亲</text>
+      </navLabel>
+      <content src="Text/part0018.html#H5A40-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_18" playOrder="17">
+      <navLabel>
+        <text>第十二章　漂泊的灵魂</text>
+      </navLabel>
+      <content src="Text/part0019.html#I3QM0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_19" playOrder="18">
+      <navLabel>
+        <text>第十三章　结语：一个温文尔雅的民族</text>
+      </navLabel>
+      <content src="Text/part0020.html#J2B80-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_20" playOrder="19">
+      <navLabel>
+        <text>注释</text>
+      </navLabel>
+      <content src="Text/part0021.html#K0RQ0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_21" playOrder="20">
+      <navLabel>
+        <text>索引</text>
+      </navLabel>
+      <content src="Text/part0022.html#KVCC0-ac2ff8932ac348228eea98c00f13dcb5"/>
+    </navPoint>
+  </navMap>
+</ncx>

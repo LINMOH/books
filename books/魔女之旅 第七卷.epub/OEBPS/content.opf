@@ -1,0 +1,113 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0" prefix="calibre: https://calibre-ebook.com">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id">魔女之旅 第七卷</dc:title>
+    <dc:creator id="id-2">白石定規</dc:creator>
+    <dc:identifier>calibre:218</dc:identifier>
+    <dc:identifier>uuid:4f70aa84-d484-4797-bf5e-e6899106559c</dc:identifier>
+    <dc:identifier id="BookId">urn:uuid:9326c05d-e44d-11ef-81fb-a793d5a3e9a5</dc:identifier>
+    <dc:source>https://www.wenku8.cc/book/2255.htm</dc:source>
+    <dc:language>zh</dc:language>
+    <dc:contributor id="id-1">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:description>「未来就是要未知才好。」
+
+某个地方有一名魔女，她的名字叫伊蕾娜。
+她没有特定目的，随波逐流自由自在地旅行。
+这次她遇见旧书店的老婆婆、穿着时髦的魔女与强盗集团、遭到国王追杀的年轻男女、被石膏像整得团团转的魔女们、只有美女的秘密村庄的村长、苏醒的古龙与英雄魔女，以及以拉特利塔学园为舞台，崭新的邂逅与离别──
+被能够回溯时间的神奇怀表魅惑，两位少女将编织出「爱上魔法师的故事」。</dc:description>
+    <dc:publisher>GA文库</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#id" property="title-type">main</opf:meta>
+    <opf:meta refines="#id" property="file-as">魔女之旅 第七卷</opf:meta>
+    <meta name="cover" content="img121996.jpg"/>
+    <meta property="dcterms:modified">2025-02-06T00:00:00Z</meta>
+    <opf:meta property="calibre:user_metadata">{
+  "#ill": {
+    "#extra#": null,
+    "#value#": null,
+    "category_sort": "value",
+    "colnum": 1,
+    "column": "value",
+    "datatype": "text",
+    "display": {
+      "description": "",
+      "use_decorations": false
+    },
+    "is_category": true,
+    "is_csp": false,
+    "is_custom": true,
+    "is_editable": true,
+    "is_multiple": null,
+    "is_multiple2": {},
+    "kind": "field",
+    "label": "ill",
+    "link_column": "value",
+    "name": "Illust",
+    "rec_index": 22,
+    "search_terms": [
+      "#ill"
+    ],
+    "table": "custom_column_1"
+  }
+}</opf:meta>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-2" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-2" property="file-as">白石定規</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-3">魔女之旅</opf:meta>
+    <opf:meta refines="#id-3" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-3" property="group-position">7</opf:meta>
+  </metadata>
+  <manifest>
+    <item href="Text/Cover.xhtml" id="Cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter0.xhtml" id="chapter0.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter1.xhtml" id="chapter1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter2.xhtml" id="chapter2.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter3.xhtml" id="chapter3.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter4.xhtml" id="chapter4.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter5.xhtml" id="chapter5.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter6.xhtml" id="chapter6.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter7.xhtml" id="chapter7.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter8.xhtml" id="chapter8.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter9.xhtml" id="chapter9.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter10.xhtml" id="chapter10.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter11.xhtml" id="chapter11.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter12.xhtml" id="chapter12.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Credits.xhtml" id="Credits.xhtml" media-type="application/xhtml+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncxuks" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/121996.jpg" id="img121996.jpg" media-type="image/jpeg"/>
+    <item href="Images/121997.jpg" id="img121997.jpg" media-type="image/jpeg"/>
+    <item href="Images/121998.jpg" id="img121998.jpg" media-type="image/jpeg"/>
+    <item href="Images/121999.jpg" id="img121999.jpg" media-type="image/jpeg"/>
+    <item href="Images/122000.jpg" id="img122000.jpg" media-type="image/jpeg"/>
+    <item href="Images/122001_1.jpg" id="img122001_1.jpg" media-type="image/jpeg"/>
+    <item href="Images/122001.jpg" id="img122001.jpg" media-type="image/jpeg"/>
+    <item href="Images/122002.jpg" id="img122002.jpg" media-type="image/jpeg"/>
+    <item href="Images/122003.jpg" id="img122003.jpg" media-type="image/jpeg"/>
+    <item href="Images/122004.jpg" id="img122004.jpg" media-type="image/jpeg"/>
+    <item href="Images/122005.jpg" id="img122005.jpg" media-type="image/jpeg"/>
+    <item href="Images/122006.jpg" id="img122006.jpg" media-type="image/jpeg"/>
+    <item href="Images/122007.jpg" id="img122007.jpg" media-type="image/jpeg"/>
+    <item href="Images/122008.jpg" id="img122008.jpg" media-type="image/jpeg"/>
+    <item href="Images/122009.jpg" id="img122009.jpg" media-type="image/jpeg"/>
+    <item href="Images/122010.jpg" id="img122010.jpg" media-type="image/jpeg"/>
+    <item href="Images/122011.jpg" id="img122011.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncxuks">
+    <itemref idref="Cover.xhtml"/>
+    <itemref idref="chapter0.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="chapter5.xhtml"/>
+    <itemref idref="chapter6.xhtml"/>
+    <itemref idref="chapter7.xhtml"/>
+    <itemref idref="chapter8.xhtml"/>
+    <itemref idref="chapter9.xhtml"/>
+    <itemref idref="chapter10.xhtml"/>
+    <itemref idref="chapter11.xhtml"/>
+    <itemref idref="chapter12.xhtml"/>
+    <itemref idref="Credits.xhtml"/>
+  </spine>
+</package>

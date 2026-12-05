@@ -1,0 +1,168 @@
+@charset "UTF-8";
+
+.hide{
+	display:none;
+	}
+
+/*封底*/
+div#back{
+	text-align:center;
+	margin:0 auto;
+	width:100%;
+	}
+div#back img{
+	max-width:100%;
+	max-height:100%;
+	}
+
+
+/*內文*/
+p {
+	font-family:Serif;
+	line-height:1.6em;
+	margin:0;
+	text-indent:2em;
+	}
+p:last-child{
+	margin-bottom:0;
+	}
+
+
+
+
+/*標題*/
+h1 {
+	font-family:Sans-Serif;
+	font-size:1.6em;
+	text-align:center;
+	margin-top:3em;
+	padding:0.5em;
+	}
+.num {
+	color:#35c3b5;
+	display:block;
+	font-size:0.6em;
+	}
+h2 {
+	border-left:3px solid #35c3b5;
+	color:#687560;
+	font-family:Sans-Serif;
+	font-size:1.4em;
+	margin-top:1em;
+	margin-bottom:2em;
+	padding-left:0.5em;
+	}
+.mb0 {
+	margin-bottom:0;
+	}
+h3 {
+	color:#107e73;
+	font-family:Sans-Serif;
+	font-size:1.2em;
+	margin-top:2em;
+	margin-bottom:0.5em;
+	}
+h4 {
+	color:#186885;
+	font-family:Sans-Serif;
+	font-size:1em;
+	margin-top:2em;
+	margin-bottom:0.5em;
+	}
+
+
+/*段落標記*/
+/*作者*/
+.author {
+	font-size:0.9em;
+	text-align:right;
+	margin-top:0.5em;
+	margin-bottom:2em;
+	}
+
+/*填空格底線*/
+.blankline {
+	border-bottom:1px solid #272727;
+	padding-bottom:0.25em;
+	}
+
+/*Box*/
+.boxop {
+	border-top:1px dotted #8e8e8e;
+	border-bottom:1px dotted #8e8e8e;
+	margin:0 1em 2em 1em;
+	}
+.boxop p {
+	font-size:0.9em;
+	text-indent:0em;
+	}
+.boxend {
+	background:#eaefe7;
+	border:1px solid #687560;
+	border-radius:7px;
+	font-size:0.9em;
+	margin:1.5em 1em;
+	padding:0.3em 0.7em 0.7em 0.7em;
+	}
+
+/*置中*/
+.center {
+	text-align:center;
+	text-indent:0em;
+	}
+
+/*首行不縮排*/
+.noindent {
+	text-indent:0em;
+	}
+
+/*黑體字上色*/
+.color-up {
+	color:#107e73;
+	font-family:"標楷體", "BiauKai", "Lucida Grande", Serif;
+	}
+.color-up p {
+	font-family:"標楷體", "BiauKai", "Lucida Grande", Serif;
+	}
+
+/*隨文註*/
+.notein {
+	color:#8e8e8e;
+	font-size:0.8em;
+	margin:0 0 1.5em auto;
+	text-align:left;
+	text-indent:0em;
+	}
+
+/*分段符號*/
+.sec {
+	color:#35c3b5;
+	margin-top:2em;
+	margin-bottom:2em;
+	text-align:center;
+	text-indent:0em;
+	}
+
+/*隨文註星號*/
+.star {
+	color:#35c3b5;
+	font-size:1.2em;
+	}
+
+
+
+/*列點*/
+ul {
+	margin:1.5em auto;
+	}
+ol {
+	margin:1.5em auto;
+	}
+li {
+	line-height:1.5em;
+	margin:0.25em auto;
+	}
+.s-note {
+	font-size:0.9em;
+	margin-top:0;
+	}

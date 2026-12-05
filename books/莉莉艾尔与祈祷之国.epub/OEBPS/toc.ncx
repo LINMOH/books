@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+"http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta content="urn:uuid:2fbcdd5d-e44d-11ef-b8cb-e729a9beebc4" name="dtb:uid" />
+        <meta content="0" name="dtb:depth" />
+        <meta content="0" name="dtb:totalPageCount" />
+        <meta content="0" name="dtb:maxPageNumber" />
+    </head>
+    <docTitle>
+        <text>魔女之旅</text>
+    </docTitle>
+    <docAuthor>
+        <text>白石定規</text>
+    </docAuthor>
+    <navMap>
+        <navPoint id="Cover" playOrder="1">
+            <navLabel>
+                <text>封面</text>
+            </navLabel>
+            <content src="Text/Cover.xhtml" />
+        </navPoint>
+        <navPoint id="chapter0" playOrder="2">
+<navLabel>
+<text>插图</text>
+</navLabel>
+<content src="Text/chapter0.xhtml"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="3">
+<navLabel>
+<text>PROLOGUE 序章</text>
+</navLabel>
+<content src="Text/chapter1.xhtml"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="4">
+<navLabel>
+<text>第一章 莉莉艾尔与戒祈之屋</text>
+</navLabel>
+<content src="Text/chapter2.xhtml"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="5">
+<navLabel>
+<text>第二章 灰之魔女</text>
+</navLabel>
+<content src="Text/chapter3.xhtml"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="6">
+<navLabel>
+<text>第三章 绅士怪盗</text>
+</navLabel>
+<content src="Text/chapter4.xhtml"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="7">
+<navLabel>
+<text>第四章 莉莉艾尔的日常</text>
+</navLabel>
+<content src="Text/chapter5.xhtml"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="8">
+<navLabel>
+<text>第五章 面具少女</text>
+</navLabel>
+<content src="Text/chapter6.xhtml"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="9">
+<navLabel>
+<text>第六章 梦魔的恋慕</text>
+</navLabel>
+<content src="Text/chapter7.xhtml"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="10">
+<navLabel>
+<text>第七章 公主的祈祷</text>
+</navLabel>
+<content src="Text/chapter8.xhtml"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="11">
+<navLabel>
+<text>EPILOGUE 结尾</text>
+</navLabel>
+<content src="Text/chapter9.xhtml"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="12">
+<navLabel>
+<text>后记</text>
+</navLabel>
+<content src="Text/chapter10.xhtml"/>
+</navPoint>
+<navPoint id="Credits" playOrder="13">
+<navLabel>
+<text>制作人员</text>
+</navLabel>
+<content src="Text/Credits.xhtml"/>
+</navPoint>
+    </navMap>
+</ncx>

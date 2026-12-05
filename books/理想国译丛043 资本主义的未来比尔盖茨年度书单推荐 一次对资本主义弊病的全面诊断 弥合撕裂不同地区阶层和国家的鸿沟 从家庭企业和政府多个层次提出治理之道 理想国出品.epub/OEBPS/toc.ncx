@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="1815210709" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛043 资本主义的未来（比尔·盖茨年度书单推荐 一次对资本主义弊病的全面诊断 弥合撕裂不同地区、阶层和国家的鸿沟 从家庭、企业和政府多个层次提出治理之道 理想国出品）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>第一部分 危机</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml"/>
+      <navPoint id="np_5" playOrder="5">
+      <navLabel>
+      <text>第一章 新的焦虑</text>
+      </navLabel>
+      <content src="Text/part0007.xhtml#id_1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第二部分 重建道德</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml"/>
+      <navPoint id="np_7" playOrder="7">
+      <navLabel>
+      <text>第二章 道德的基础：从自私的基因到道德的团体</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#id_1"/>
+      </navPoint>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第三章 道德的国家</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第四章 道德的企业</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第五章 道德的家庭</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第六章 道德的世界</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第三部分 重建包容性社会</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml"/>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第七章 地域分化：繁荣的大都市，破败的普通城市</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#id_1"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第八章 阶层分化：享有一切的家庭，分崩离析的家庭</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第九章 全球分化：赢家和落后群体</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第四部分 重建包容性政治</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml"/>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第十章 战胜极端派</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#id_1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

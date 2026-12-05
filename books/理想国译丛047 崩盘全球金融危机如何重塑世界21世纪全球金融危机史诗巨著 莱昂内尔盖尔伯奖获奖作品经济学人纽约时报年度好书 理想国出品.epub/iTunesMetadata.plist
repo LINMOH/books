@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>8314880</integer>
+	<key>BKDisplayName</key>
+	<string>崩盘：全球金融危机如何重塑世界</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586835</integer>
+	<key>artistName</key>
+	<string>[英] 亚当·图兹</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8437BEED6E6142AD5988029ECD925A00</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/00064.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>621A5DE2333BFEF008CE9B120A86BE95</string>
+		<key>publisher-unique-id</key>
+		<string>eee5238f-0732-4194-be7e-91fe95ea09cc</string>
+		<key>unique-id</key>
+		<integer>-2770987421224148361</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛047 崩盘：全球金融危机如何重塑世界（21世纪全球金融危机史诗巨著 莱昂内尔•盖尔伯奖获奖作品、《经济学人》《纽约时报》年度好书 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:15Z</date>
+</dict>
+</plist>

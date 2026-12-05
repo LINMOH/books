@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>9891840</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到兔女郎学姊 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586867</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>DDAF37DE22B599D7B78396C2E5B2BB49</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8F1DA7B177B36D667F7ACE0B3DF56454</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>图书馆没有兔女郎栖息。梓川咲太颠覆这个常识，遇见了野生的兔女郎。而且她不是普通的兔女郎，是咲太就读高中的高年级生，目前停止演艺活动的当红艺人樱岛麻衣学姊。几天前，她身边的人们开始看不见她，她似乎正在图书馆验证这个现象。
+这难道和网络上流传的神秘现象「思春期症候群」有关？咲太以查明原因为名目接近麻衣试着解谜，事态却朝着意外的方向演变——？
+在天空与大海围绕的这座城镇，我与她的恋爱故事开始了。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到兔女郎学姊</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:47Z</date>
+</dict>
+</plist>

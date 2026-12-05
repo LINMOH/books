@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[美]唐纳德·基恩(著),曾小楚、伍秋玉(译)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>AE4C31BE99A2822209B79907E2C17357</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>F62FAB8F40BEB362F480296C7987ACB9</string>
+		<key>publisher-unique-id</key>
+		<string>215023af-6cd5-4cf8-8cb1-989c525b5a29</string>
+		<key>unique-id</key>
+		<integer>2997467296091822187</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>明治天皇：1852—1912（纪念碑式的传记伟作，一幅栩栩如生的明治天皇丰满肖像） (理想国译丛)</string>
+	<key>playlistName</key>
+	<string>明治天皇：1852—1912（纪念碑式的传记伟作，一幅栩栩如生的明治天皇丰满肖像） (理想国译丛)</string>
+	<key>releaseDate</key>
+	<string>2018-07-19T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>[美]唐纳德·基恩(著),曾小楚、伍秋玉(译)</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

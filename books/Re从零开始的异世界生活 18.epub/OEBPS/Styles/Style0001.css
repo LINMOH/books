@@ -1,0 +1,136 @@
+h1{font-size: 1.5em;text-align: center;line-height: 1.2em;font-weight: bold;margin:0.8em 0;}
+
+h2{font-size: 1.2em;text-align: center;line-height: 1.2em;font-weight: bold;margin:1.6em 0;}
+
+p {
+	text-indent:2em;line-height: 1.3em;margin-top: 0.4em;margin-bottom: 0.4em;}
+
+a{
+	text-decoration:none;
+}
+
+img{
+	width:100%;
+}
+
+.center{
+	text-align:center;
+}
+
+.left{
+	text-align:left;
+}
+
+.right{
+	text-align:right;
+}
+
+.fl{
+	float:left;
+}
+
+.fr{
+	float:right;
+}
+
+.em05{
+	font-size:50%;
+}
+
+.em06{
+	font-size:60%;
+}
+
+.em07{
+	font-size:70%;
+}
+
+.em08{
+	font-size:80%;
+}
+
+.em09{
+	font-size:90%;
+}
+
+.em10{
+	font-size:100%;
+}
+
+.em11{
+	font-size:110%;
+}
+
+.em12{
+	font-size:120%;
+}
+
+.em13{
+	font-size:130%;
+}
+
+.em14{
+	font-size:140%;
+}
+
+.em15{
+	font-size:150%;
+}
+
+.em20{
+	font-size:200%;
+}
+
+.em25{
+	font-size:250%;
+}
+
+.em30{
+	font-size:300%;
+}
+
+.em35{
+	font-size:350%;
+}
+
+.em45{
+	font-size:450%;
+}
+
+.lh160{
+	line-height:160%;
+}
+
+.co-bai{
+	color:#ffffff;
+}
+
+.bold{
+	font-weight:bold;
+}
+
+/*彩页*/
+.pilixila{
+	color:#e62324;
+}
+
+.caiyuemao{
+	color:#f1a535;
+}
+
+.feilisi{
+	color:#6ec5e0;
+}
+
+/*转载信息*/
+.message
+{text-align: justify;text-indent:0em;line-height:100%;font-size:0.9em}
+
+/*目录*/
+.colorcont{color:#000000}
+.cont1{text-align: center;}
+.cont2{text-align: center;margin-top:0.4em; margin-bottom:0.8em;}
+
+/*正文*/
+.xbt {font-size: 1.2em;line-height: 1.2;margin-top: 1em;margin-bottom: 1.2em;font-weight: bold;text-align: center !important;}
+.kuan{duokan-bleed:leftright}

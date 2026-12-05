@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6537216</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女孩 5 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586870</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BD91BCB7B1602CB84FF0E21E0FA3D7FC</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>B7098BEA8F82484ADFB5EEE5C04E9EFB</string>
+		<key>unique-id</key>
+		<integer>-5257517250432055222</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>在这个各怀心事的圣诞节结束后，樱花庄迎来了冬休。于是乎我带着真白、七海、美咲先辈、回到了福冈的老家——呃、这究竟是神马状况！?　而且不知为何妹妹优子看上去堆真白燃起了迷之对抗心、真白也很自然应邀参战了……。
+　然后在这个假期、我的游戏企划的演说，仁的大学考试，七海的声优事务所试演，这样的的黎明也等待着我们。自从圣诞以来关系变得别扭的美咲先辈和仁、真白也总是对情人节在意的不得了啊。我的第三学期果然可以好好休息了，才没有这回事……。
+
+　变态与天才与凡人编织的青春校园纯爱喜剧！　电撃G's绝赞连载中  ！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女孩 5</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:50Z</date>
+</dict>
+</plist>

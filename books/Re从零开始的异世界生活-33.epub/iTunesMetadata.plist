@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6369280</integer>
+	<key>BKDisplayName</key>
+	<string>Re：从零开始的异世界生活-33</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>804791866</integer>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>B6499472DACE4623C40A6D190436062D</string>
+		<key>cover-image-path</key>
+		<string>EPUB/EPUB/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>220EBE061561FBA52D839CB7E5DBE46B</string>
+		<key>publisher-unique-id</key>
+		<string>Re从零开始的异世界生活 第三十三卷-长月达平</string>
+		<key>unique-id</key>
+		<integer>-3576794480618785674</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活-33</string>
+	<key>updateDate</key>
+	<date>2026-07-03T17:17:46Z</date>
+</dict>
+</plist>

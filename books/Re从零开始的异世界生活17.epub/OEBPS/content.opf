@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>Re：从零开始的异世界生活17</dc:title>
+    <dc:creator opf:file-as="no3body" opf:role="aut">长月达平</dc:creator>
+    <dc:language>zh</dc:language>
+    <dc:description />
+    <dc:date opf:event="modification">2018-12-19</dc:date>
+    <meta content="0.9.7" name="Sigil version" />
+    <meta name="cover" content="cover.jpg" />
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="Style0001.css" href="Styles/Style0001.css" media-type="text/css"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents2.xhtml" href="Text/contents2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji.xhtml" href="Text/houji.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages01.xhtml" href="Text/colorpages01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages02.xhtml" href="Text/colorpages02.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages03.xhtml" href="Text/colorpages03.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages04.xhtml" href="Text/colorpages04.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji3.xhtml" href="Text/houji3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji2.jpg" href="Images/houji2.jpg" media-type="image/jpeg"/>
+    <item id="houji3.jpg" href="Images/houji3.jpg" media-type="image/jpeg"/>
+    <item id="x01.jpg" href="Images/01.jpg" media-type="image/jpeg"/>
+    <item id="x02.jpg" href="Images/02.jpg" media-type="image/jpeg"/>
+    <item id="x03.jpg" href="Images/03.jpg" media-type="image/jpeg"/>
+    <item id="x04.jpg" href="Images/04.jpg" media-type="image/jpeg"/>
+    <item id="x05.jpg" href="Images/05.jpg" media-type="image/jpeg"/>
+    <item id="x06.jpg" href="Images/06.jpg" media-type="image/jpeg"/>
+    <item id="x07.jpg" href="Images/07.jpg" media-type="image/jpeg"/>
+    <item id="x08.jpg" href="Images/08.jpg" media-type="image/jpeg"/>
+    <item id="x09.jpg" href="Images/09.jpg" media-type="image/jpeg"/>
+    <item id="x10.jpg" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="content.jpg" href="Images/content.jpg" media-type="image/jpeg"/>
+    <item id="c01.jpg" href="Images/c01.jpg" media-type="image/jpeg"/>
+    <item id="c02.jpg" href="Images/c02.jpg" media-type="image/jpeg"/>
+    <item id="c03.jpg" href="Images/c03.jpg" media-type="image/jpeg"/>
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="c04.jpg" href="Images/c04.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="colorpages01.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="colorpages02.xhtml"/>
+    <itemref idref="colorpages03.xhtml"/>
+    <itemref idref="colorpages04.xhtml"/>
+    <itemref idref="contents.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="contents2.xhtml"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
+    <itemref idref="Section0004.xhtml"/>
+    <itemref idref="Section0005.xhtml"/>
+    <itemref idref="houji.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="houji3.xhtml" properties="duokan-page-fitwindow"/>
+  </spine>
+  <guide>
+  </guide>
+</package>

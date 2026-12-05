@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2162688</integer>
+	<key>BKDisplayName</key>
+	<string>印尼Etc-[英]伊丽莎白·皮萨尼</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586825</integer>
+	<key>artistName</key>
+	<string>伊丽莎白·皮萨尼</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8FEFEE0B6BCB5462F071BF47E87A5AE2</string>
+		<key>cover-image-path</key>
+		<string>images/00014.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>27661A1B2D53B362EFC6DEDADA7FFDF0</string>
+		<key>publisher-unique-id</key>
+		<string>6fa32013-014f-467f-a928-36e0b6d03584</string>
+		<key>unique-id</key>
+		<integer>3228202836418708829</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>印尼Etc：众神遗落的珍珠（一部深刻隽永且充满趣味的旅游纪实 《华尔街日报》年度好书 理想国出品）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:05Z</date>
+</dict>
+</plist>

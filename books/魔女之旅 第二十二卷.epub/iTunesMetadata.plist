@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2527232</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第二十二卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586841</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>D99942BEA784889DD7DCDDAC212ED8AA</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/197859.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>60302AF1103E4D1DB2B7BA76FD4BC710</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:cbfc9905-e451-11ef-9590-8f538efb1db2</string>
+		<key>unique-id</key>
+		<integer>-7961815020613260837</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「你知道吗？做坏事很好玩喔。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+这次她资金不足，努力赚取旅费。
+而她挑战的工作有……
+见证「魔王」与徒弟的决斗，协助厨师在美食大赛中夺得优胜，化身恋爱咨商师帮助烦恼的青年大变身，担任营运顾问复兴历史数据馆，以及替大罪人寻找新家的搬家工。
+旅途中的遭遇总是难以预料，
+伊蕾娜异想天开的日子将继续下去。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第二十二卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:21Z</date>
+</dict>
+</plist>

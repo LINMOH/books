@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4788224</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 21X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586857</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>A10F407EFA75387C81300737B902BF35</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>B5298E6AD5F79C9C862534348F968930</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:683e5d75-0f07-4fda-a394-4bd101a9ef46</string>
+		<key>unique-id</key>
+		<integer>2399872536227731735</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;俄罗斯篇紧迫！三名少年寸步不让的战斗继续着！&lt;/p&gt;
+&lt;p&gt;十月三十日。距离第三次世界大战开幕，已经过去了十一天。三个少年各怀心事，在燃烧的俄罗斯奔走。&lt;/p&gt;
+&lt;p&gt;前「道具」成员滨面仕上为了治疗泷壶理后而四处奔波，但仍未找到线索。关键在于与前「神之右席」的圣人水的相遇。&lt;/p&gt;
+&lt;p&gt;最强超能力者</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 21X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:37Z</date>
+</dict>
+</plist>

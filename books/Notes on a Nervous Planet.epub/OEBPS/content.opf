@@ -1,0 +1,326 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="isbn" version="2.0">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>Notes on a Nervous Planet</dc:title>
+<dc:creator>Matt Haig</dc:creator>
+<dc:language>en-US</dc:language>
+<dc:rights>Copyright © Matt Haig, 2018</dc:rights>
+<dc:publisher>Canongate Books</dc:publisher>
+<dc:identifier id="isbn">9781786892683</dc:identifier>
+<meta content="cover-image" name="cover"/>
+<description xmlns="http://purl.org/dc/elements/1.1/">THE NUMBER ONE SUNDAY TIMES BESTSELLER The world is messing with our minds. Rates of stress and anxiety are rising. A fast, nervous planet is creating fast and nervous lives. We are more connected, yet feel more alone. And we are encouraged to worry about everything from world politics to our body mass index. &amp;#8211; How can we stay sane on a planet that makes us mad? &amp;#8211; How do we stay human in a technological world? &amp;#8211; How do we feel happy when we are encouraged to be anxious? After experiencing years of anxiety and panic attacks, these questions became urgent matters of life and death for Matt Haig. And he began to look for the link between what he felt and the world around him. Notes on a Nervous Planet is a personal and vital look at how to feel happy, human and whole in the twenty-first century.</description>
+</metadata>
+<manifest>
+<item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+<item href="ebook_style.css" id="stylesheet" media-type="text/css"/>
+<item href="images/cover.jpg" id="cover-image" media-type="image/jpeg"/>
+<item href="images/half.jpg" id="half.jpgs" media-type="image/jpeg"/>
+<item href="images/title.jpg" id="title1" media-type="image/jpeg"/>
+<item href="000_Cover.xhtml" id="Cover" media-type="application/xhtml+xml"/>
+<item href="001_Half.xhtml" id="Half" media-type="application/xhtml+xml"/>
+<item href="002_Also.xhtml" id="Also" media-type="application/xhtml+xml"/>
+<item href="003_Title.xhtml" id="Title" media-type="application/xhtml+xml"/>
+<item href="004_Copy.xhtml" id="Copy" media-type="application/xhtml+xml"/>
+<item href="005_Dedi.xhtml" id="Dedi" media-type="application/xhtml+xml"/>
+<item href="006_Contents.xhtml" id="Contents" media-type="application/xhtml+xml"/>
+<item href="007_Front.xhtml" id="Front" media-type="application/xhtml+xml"/>
+<item href="008_Part_01.xhtml" id="Part_01" media-type="application/xhtml+xml"/>
+<item href="009_Chapter_001.xhtml" id="Chapter_001" media-type="application/xhtml+xml"/>
+<item href="010_Chapter_002.xhtml" id="Chapter_002" media-type="application/xhtml+xml"/>
+<item href="011_Chapter_003.xhtml" id="Chapter_003" media-type="application/xhtml+xml"/>
+<item href="012_Chapter_004.xhtml" id="Chapter_004" media-type="application/xhtml+xml"/>
+<item href="013_Chapter_005.xhtml" id="Chapter_005" media-type="application/xhtml+xml"/>
+<item href="014_Chapter_006.xhtml" id="Chapter_006" media-type="application/xhtml+xml"/>
+<item href="015_Chapter_007.xhtml" id="Chapter_007" media-type="application/xhtml+xml"/>
+<item href="016_Chapter_008.xhtml" id="Chapter_008" media-type="application/xhtml+xml"/>
+<item href="017_Chapter_009.xhtml" id="Chapter_009" media-type="application/xhtml+xml"/>
+<item href="018_Chapter_010.xhtml" id="Chapter_010" media-type="application/xhtml+xml"/>
+<item href="019_Chapter_011.xhtml" id="Chapter_011" media-type="application/xhtml+xml"/>
+<item href="020_Chapter_012.xhtml" id="Chapter_012" media-type="application/xhtml+xml"/>
+<item href="021_Chapter_013.xhtml" id="Chapter_013" media-type="application/xhtml+xml"/>
+<item href="022_Chapter_014.xhtml" id="Chapter_014" media-type="application/xhtml+xml"/>
+<item href="023_Chapter_015.xhtml" id="Chapter_015" media-type="application/xhtml+xml"/>
+<item href="024_Part_02.xhtml" id="Part_02" media-type="application/xhtml+xml"/>
+<item href="025_Chapter_016.xhtml" id="Chapter_016" media-type="application/xhtml+xml"/>
+<item href="026_Chapter_017.xhtml" id="Chapter_017" media-type="application/xhtml+xml"/>
+<item href="027_Chapter_018.xhtml" id="Chapter_018" media-type="application/xhtml+xml"/>
+<item href="028_Chapter_019.xhtml" id="Chapter_019" media-type="application/xhtml+xml"/>
+<item href="029_Chapter_020.xhtml" id="Chapter_020" media-type="application/xhtml+xml"/>
+<item href="030_Chapter_021.xhtml" id="Chapter_021" media-type="application/xhtml+xml"/>
+<item href="031_Part_03.xhtml" id="Part_03" media-type="application/xhtml+xml"/>
+<item href="032_Chapter_022.xhtml" id="Chapter_022" media-type="application/xhtml+xml"/>
+<item href="033_Chapter_023.xhtml" id="Chapter_023" media-type="application/xhtml+xml"/>
+<item href="034_Chapter_024.xhtml" id="Chapter_024" media-type="application/xhtml+xml"/>
+<item href="035_Chapter_025.xhtml" id="Chapter_025" media-type="application/xhtml+xml"/>
+<item href="036_Part_04.xhtml" id="Part_04" media-type="application/xhtml+xml"/>
+<item href="037_Chapter_026.xhtml" id="Chapter_026" media-type="application/xhtml+xml"/>
+<item href="038_Chapter_027.xhtml" id="Chapter_027" media-type="application/xhtml+xml"/>
+<item href="039_Chapter_028.xhtml" id="Chapter_028" media-type="application/xhtml+xml"/>
+<item href="040_Chapter_029.xhtml" id="Chapter_029" media-type="application/xhtml+xml"/>
+<item href="041_Chapter_030.xhtml" id="Chapter_030" media-type="application/xhtml+xml"/>
+<item href="042_Part_05.xhtml" id="Part_05" media-type="application/xhtml+xml"/>
+<item href="043_Chapter_031.xhtml" id="Chapter_031" media-type="application/xhtml+xml"/>
+<item href="044_Chapter_032.xhtml" id="Chapter_032" media-type="application/xhtml+xml"/>
+<item href="045_Chapter_033.xhtml" id="Chapter_033" media-type="application/xhtml+xml"/>
+<item href="046_Chapter_034.xhtml" id="Chapter_034" media-type="application/xhtml+xml"/>
+<item href="047_Part_06.xhtml" id="Part_06" media-type="application/xhtml+xml"/>
+<item href="048_Chapter_035.xhtml" id="Chapter_035" media-type="application/xhtml+xml"/>
+<item href="049_Chapter_036.xhtml" id="Chapter_036" media-type="application/xhtml+xml"/>
+<item href="050_Chapter_037.xhtml" id="Chapter_037" media-type="application/xhtml+xml"/>
+<item href="051_Chapter_038.xhtml" id="Chapter_038" media-type="application/xhtml+xml"/>
+<item href="052_Chapter_039.xhtml" id="Chapter_039" media-type="application/xhtml+xml"/>
+<item href="053_Chapter_040.xhtml" id="Chapter_040" media-type="application/xhtml+xml"/>
+<item href="054_Chapter_041.xhtml" id="Chapter_041" media-type="application/xhtml+xml"/>
+<item href="055_Chapter_042.xhtml" id="Chapter_042" media-type="application/xhtml+xml"/>
+<item href="056_Chapter_043.xhtml" id="Chapter_043" media-type="application/xhtml+xml"/>
+<item href="057_Chapter_044.xhtml" id="Chapter_044" media-type="application/xhtml+xml"/>
+<item href="058_Chapter_045.xhtml" id="Chapter_045" media-type="application/xhtml+xml"/>
+<item href="059_Chapter_046.xhtml" id="Chapter_046" media-type="application/xhtml+xml"/>
+<item href="060_Chapter_047.xhtml" id="Chapter_047" media-type="application/xhtml+xml"/>
+<item href="061_Chapter_048.xhtml" id="Chapter_048" media-type="application/xhtml+xml"/>
+<item href="062_Chapter_049.xhtml" id="Chapter_049" media-type="application/xhtml+xml"/>
+<item href="063_Part_07.xhtml" id="Part_07" media-type="application/xhtml+xml"/>
+<item href="064_Chapter_050.xhtml" id="Chapter_050" media-type="application/xhtml+xml"/>
+<item href="065_Chapter_051.xhtml" id="Chapter_051" media-type="application/xhtml+xml"/>
+<item href="066_Chapter_052.xhtml" id="Chapter_052" media-type="application/xhtml+xml"/>
+<item href="067_Chapter_053.xhtml" id="Chapter_053" media-type="application/xhtml+xml"/>
+<item href="068_Chapter_054.xhtml" id="Chapter_054" media-type="application/xhtml+xml"/>
+<item href="069_Part_08.xhtml" id="Part_08" media-type="application/xhtml+xml"/>
+<item href="070_Chapter_055.xhtml" id="Chapter_055" media-type="application/xhtml+xml"/>
+<item href="071_Chapter_056.xhtml" id="Chapter_056" media-type="application/xhtml+xml"/>
+<item href="072_Part_09.xhtml" id="Part_09" media-type="application/xhtml+xml"/>
+<item href="073_Chapter_057.xhtml" id="Chapter_057" media-type="application/xhtml+xml"/>
+<item href="074_Chapter_058.xhtml" id="Chapter_058" media-type="application/xhtml+xml"/>
+<item href="075_Chapter_059.xhtml" id="Chapter_059" media-type="application/xhtml+xml"/>
+<item href="076_Part_10.xhtml" id="Part_10" media-type="application/xhtml+xml"/>
+<item href="077_Chapter_060.xhtml" id="Chapter_060" media-type="application/xhtml+xml"/>
+<item href="078_Chapter_061.xhtml" id="Chapter_061" media-type="application/xhtml+xml"/>
+<item href="079_Chapter_062.xhtml" id="Chapter_062" media-type="application/xhtml+xml"/>
+<item href="080_Chapter_063.xhtml" id="Chapter_063" media-type="application/xhtml+xml"/>
+<item href="081_Chapter_064.xhtml" id="Chapter_064" media-type="application/xhtml+xml"/>
+<item href="082_Part_11.xhtml" id="Part_11" media-type="application/xhtml+xml"/>
+<item href="083_Chapter_065.xhtml" id="Chapter_065" media-type="application/xhtml+xml"/>
+<item href="084_Chapter_066.xhtml" id="Chapter_066" media-type="application/xhtml+xml"/>
+<item href="085_Chapter_067.xhtml" id="Chapter_067" media-type="application/xhtml+xml"/>
+<item href="086_Chapter_068.xhtml" id="Chapter_068" media-type="application/xhtml+xml"/>
+<item href="087_Chapter_069.xhtml" id="Chapter_069" media-type="application/xhtml+xml"/>
+<item href="088_Chapter_070.xhtml" id="Chapter_070" media-type="application/xhtml+xml"/>
+<item href="089_Chapter_071.xhtml" id="Chapter_071" media-type="application/xhtml+xml"/>
+<item href="090_Chapter_072.xhtml" id="Chapter_072" media-type="application/xhtml+xml"/>
+<item href="091_Chapter_073.xhtml" id="Chapter_073" media-type="application/xhtml+xml"/>
+<item href="092_Part_12.xhtml" id="Part_12" media-type="application/xhtml+xml"/>
+<item href="093_Chapter_074.xhtml" id="Chapter_074" media-type="application/xhtml+xml"/>
+<item href="094_Chapter_075.xhtml" id="Chapter_075" media-type="application/xhtml+xml"/>
+<item href="095_Chapter_076.xhtml" id="Chapter_076" media-type="application/xhtml+xml"/>
+<item href="096_Chapter_077.xhtml" id="Chapter_077" media-type="application/xhtml+xml"/>
+<item href="097_Part_13.xhtml" id="Part_13" media-type="application/xhtml+xml"/>
+<item href="098_Chapter_078.xhtml" id="Chapter_078" media-type="application/xhtml+xml"/>
+<item href="099_Chapter_079.xhtml" id="Chapter_079" media-type="application/xhtml+xml"/>
+<item href="100_Chapter_080.xhtml" id="Chapter_080" media-type="application/xhtml+xml"/>
+<item href="101_Chapter_081.xhtml" id="Chapter_081" media-type="application/xhtml+xml"/>
+<item href="102_Part_14.xhtml" id="Part_14" media-type="application/xhtml+xml"/>
+<item href="103_Chapter_082.xhtml" id="Chapter_082" media-type="application/xhtml+xml"/>
+<item href="104_Chapter_083.xhtml" id="Chapter_083" media-type="application/xhtml+xml"/>
+<item href="105_Chapter_084.xhtml" id="Chapter_084" media-type="application/xhtml+xml"/>
+<item href="106_Chapter_085.xhtml" id="Chapter_085" media-type="application/xhtml+xml"/>
+<item href="107_Chapter_086.xhtml" id="Chapter_086" media-type="application/xhtml+xml"/>
+<item href="108_Chapter_087.xhtml" id="Chapter_087" media-type="application/xhtml+xml"/>
+<item href="109_Chapter_088.xhtml" id="Chapter_088" media-type="application/xhtml+xml"/>
+<item href="110_Chapter_089.xhtml" id="Chapter_089" media-type="application/xhtml+xml"/>
+<item href="111_Part_15.xhtml" id="Part_15" media-type="application/xhtml+xml"/>
+<item href="112_Chapter_090.xhtml" id="Chapter_090" media-type="application/xhtml+xml"/>
+<item href="113_Chapter_091.xhtml" id="Chapter_091" media-type="application/xhtml+xml"/>
+<item href="114_Part_16.xhtml" id="Part_16" media-type="application/xhtml+xml"/>
+<item href="115_Chapter_092.xhtml" id="Chapter_092" media-type="application/xhtml+xml"/>
+<item href="116_Chapter_093.xhtml" id="Chapter_093" media-type="application/xhtml+xml"/>
+<item href="117_Chapter_094.xhtml" id="Chapter_094" media-type="application/xhtml+xml"/>
+<item href="118_Chapter_095.xhtml" id="Chapter_095" media-type="application/xhtml+xml"/>
+<item href="119_Part_17.xhtml" id="Part_17" media-type="application/xhtml+xml"/>
+<item href="120_Chapter_096.xhtml" id="Chapter_096" media-type="application/xhtml+xml"/>
+<item href="121_Chapter_097.xhtml" id="Chapter_097" media-type="application/xhtml+xml"/>
+<item href="122_Chapter_098.xhtml" id="Chapter_098" media-type="application/xhtml+xml"/>
+<item href="123_Chapter_099.xhtml" id="Chapter_099" media-type="application/xhtml+xml"/>
+<item href="124_Chapter_100.xhtml" id="Chapter_100" media-type="application/xhtml+xml"/>
+<item href="125_Chapter_101.xhtml" id="Chapter_101" media-type="application/xhtml+xml"/>
+<item href="126_Chapter_102.xhtml" id="Chapter_102" media-type="application/xhtml+xml"/>
+<item href="127_Chapter_103.xhtml" id="Chapter_103" media-type="application/xhtml+xml"/>
+<item href="128_Chapter_104.xhtml" id="Chapter_104" media-type="application/xhtml+xml"/>
+<item href="129_Chapter_105.xhtml" id="Chapter_105" media-type="application/xhtml+xml"/>
+<item href="130_Part_18.xhtml" id="Part_18" media-type="application/xhtml+xml"/>
+<item href="131_Chapter_106.xhtml" id="Chapter_106" media-type="application/xhtml+xml"/>
+<item href="132_Chapter_107.xhtml" id="Chapter_107" media-type="application/xhtml+xml"/>
+<item href="133_Chapter_108.xhtml" id="Chapter_108" media-type="application/xhtml+xml"/>
+<item href="134_Chapter_109.xhtml" id="Chapter_109" media-type="application/xhtml+xml"/>
+<item href="135_Chapter_110.xhtml" id="Chapter_110" media-type="application/xhtml+xml"/>
+<item href="136_Chapter_111.xhtml" id="Chapter_111" media-type="application/xhtml+xml"/>
+<item href="137_Chapter_112.xhtml" id="Chapter_112" media-type="application/xhtml+xml"/>
+<item href="138_Chapter_113.xhtml" id="Chapter_113" media-type="application/xhtml+xml"/>
+</manifest>
+<spine toc="ncx">
+<itemref idref="Cover" linear="yes"/>
+<itemref idref="Half" linear="yes"/>
+<itemref idref="Also" linear="yes"/>
+<itemref idref="Title" linear="yes"/>
+<itemref idref="Copy" linear="yes"/>
+<itemref idref="Dedi" linear="yes"/>
+<itemref idref="Contents" linear="yes"/>
+<itemref idref="Front" linear="yes"/>
+<itemref idref="Part_01" linear="yes"/>
+<itemref idref="Chapter_001" linear="yes"/>
+<itemref idref="Chapter_002" linear="yes"/>
+<itemref idref="Chapter_003" linear="yes"/>
+<itemref idref="Chapter_004" linear="yes"/>
+<itemref idref="Chapter_005" linear="yes"/>
+<itemref idref="Chapter_006" linear="yes"/>
+<itemref idref="Chapter_007" linear="yes"/>
+<itemref idref="Chapter_008" linear="yes"/>
+<itemref idref="Chapter_009" linear="yes"/>
+<itemref idref="Chapter_010" linear="yes"/>
+<itemref idref="Chapter_011" linear="yes"/>
+<itemref idref="Chapter_012" linear="yes"/>
+<itemref idref="Chapter_013" linear="yes"/>
+<itemref idref="Chapter_014" linear="yes"/>
+<itemref idref="Chapter_015" linear="yes"/>
+<itemref idref="Part_02" linear="yes"/>
+<itemref idref="Chapter_016" linear="yes"/>
+<itemref idref="Chapter_017" linear="yes"/>
+<itemref idref="Chapter_018" linear="yes"/>
+<itemref idref="Chapter_019" linear="yes"/>
+<itemref idref="Chapter_020" linear="yes"/>
+<itemref idref="Chapter_021" linear="yes"/>
+<itemref idref="Part_03" linear="yes"/>
+<itemref idref="Chapter_022" linear="yes"/>
+<itemref idref="Chapter_023" linear="yes"/>
+<itemref idref="Chapter_024" linear="yes"/>
+<itemref idref="Chapter_025" linear="yes"/>
+<itemref idref="Part_04" linear="yes"/>
+<itemref idref="Chapter_026" linear="yes"/>
+<itemref idref="Chapter_027" linear="yes"/>
+<itemref idref="Chapter_028" linear="yes"/>
+<itemref idref="Chapter_029" linear="yes"/>
+<itemref idref="Chapter_030" linear="yes"/>
+<itemref idref="Part_05" linear="yes"/>
+<itemref idref="Chapter_031" linear="yes"/>
+<itemref idref="Chapter_032" linear="yes"/>
+<itemref idref="Chapter_033" linear="yes"/>
+<itemref idref="Chapter_034" linear="yes"/>
+<itemref idref="Part_06" linear="yes"/>
+<itemref idref="Chapter_035" linear="yes"/>
+<itemref idref="Chapter_036" linear="yes"/>
+<itemref idref="Chapter_037" linear="yes"/>
+<itemref idref="Chapter_038" linear="yes"/>
+<itemref idref="Chapter_039" linear="yes"/>
+<itemref idref="Chapter_040" linear="yes"/>
+<itemref idref="Chapter_041" linear="yes"/>
+<itemref idref="Chapter_042" linear="yes"/>
+<itemref idref="Chapter_043" linear="yes"/>
+<itemref idref="Chapter_044" linear="yes"/>
+<itemref idref="Chapter_045" linear="yes"/>
+<itemref idref="Chapter_046" linear="yes"/>
+<itemref idref="Chapter_047" linear="yes"/>
+<itemref idref="Chapter_048" linear="yes"/>
+<itemref idref="Chapter_049" linear="yes"/>
+<itemref idref="Part_07" linear="yes"/>
+<itemref idref="Chapter_050" linear="yes"/>
+<itemref idref="Chapter_051" linear="yes"/>
+<itemref idref="Chapter_052" linear="yes"/>
+<itemref idref="Chapter_053" linear="yes"/>
+<itemref idref="Chapter_054" linear="yes"/>
+<itemref idref="Part_08" linear="yes"/>
+<itemref idref="Chapter_055" linear="yes"/>
+<itemref idref="Chapter_056" linear="yes"/>
+<itemref idref="Part_09" linear="yes"/>
+<itemref idref="Chapter_057" linear="yes"/>
+<itemref idref="Chapter_058" linear="yes"/>
+<itemref idref="Chapter_059" linear="yes"/>
+<itemref idref="Part_10" linear="yes"/>
+<itemref idref="Chapter_060" linear="yes"/>
+<itemref idref="Chapter_061" linear="yes"/>
+<itemref idref="Chapter_062" linear="yes"/>
+<itemref idref="Chapter_063" linear="yes"/>
+<itemref idref="Chapter_064" linear="yes"/>
+<itemref idref="Part_11" linear="yes"/>
+<itemref idref="Chapter_065" linear="yes"/>
+<itemref idref="Chapter_066" linear="yes"/>
+<itemref idref="Chapter_067" linear="yes"/>
+<itemref idref="Chapter_068" linear="yes"/>
+<itemref idref="Chapter_069" linear="yes"/>
+<itemref idref="Chapter_070" linear="yes"/>
+<itemref idref="Chapter_071" linear="yes"/>
+<itemref idref="Chapter_072" linear="yes"/>
+<itemref idref="Chapter_073" linear="yes"/>
+<itemref idref="Part_12" linear="yes"/>
+<itemref idref="Chapter_074" linear="yes"/>
+<itemref idref="Chapter_075" linear="yes"/>
+<itemref idref="Chapter_076" linear="yes"/>
+<itemref idref="Chapter_077" linear="yes"/>
+<itemref idref="Part_13" linear="yes"/>
+<itemref idref="Chapter_078" linear="yes"/>
+<itemref idref="Chapter_079" linear="yes"/>
+<itemref idref="Chapter_080" linear="yes"/>
+<itemref idref="Chapter_081" linear="yes"/>
+<itemref idref="Part_14" linear="yes"/>
+<itemref idref="Chapter_082" linear="yes"/>
+<itemref idref="Chapter_083" linear="yes"/>
+<itemref idref="Chapter_084" linear="yes"/>
+<itemref idref="Chapter_085" linear="yes"/>
+<itemref idref="Chapter_086" linear="yes"/>
+<itemref idref="Chapter_087" linear="yes"/>
+<itemref idref="Chapter_088" linear="yes"/>
+<itemref idref="Chapter_089" linear="yes"/>
+<itemref idref="Part_15" linear="yes"/>
+<itemref idref="Chapter_090" linear="yes"/>
+<itemref idref="Chapter_091" linear="yes"/>
+<itemref idref="Part_16" linear="yes"/>
+<itemref idref="Chapter_092" linear="yes"/>
+<itemref idref="Chapter_093" linear="yes"/>
+<itemref idref="Chapter_094" linear="yes"/>
+<itemref idref="Chapter_095" linear="yes"/>
+<itemref idref="Part_17" linear="yes"/>
+<itemref idref="Chapter_096" linear="yes"/>
+<itemref idref="Chapter_097" linear="yes"/>
+<itemref idref="Chapter_098" linear="yes"/>
+<itemref idref="Chapter_099" linear="yes"/>
+<itemref idref="Chapter_100" linear="yes"/>
+<itemref idref="Chapter_101" linear="yes"/>
+<itemref idref="Chapter_102" linear="yes"/>
+<itemref idref="Chapter_103" linear="yes"/>
+<itemref idref="Chapter_104" linear="yes"/>
+<itemref idref="Chapter_105" linear="yes"/>
+<itemref idref="Part_18" linear="yes"/>
+<itemref idref="Chapter_106" linear="yes"/>
+<itemref idref="Chapter_107" linear="yes"/>
+<itemref idref="Chapter_108" linear="yes"/>
+<itemref idref="Chapter_109" linear="yes"/>
+<itemref idref="Chapter_110" linear="yes"/>
+<itemref idref="Chapter_111" linear="yes"/>
+<itemref idref="Chapter_112" linear="yes"/>
+<itemref idref="Chapter_113" linear="yes"/>
+</spine>
+<guide>
+<reference href="000_Cover.xhtml" title="Cover" type="cover"/>
+<reference href="003_Title.xhtml" title="Title Page" type="text"/>
+<reference href="004_Copy.xhtml" title="Copyright" type="x00002"/>
+<reference href="005_Dedi.xhtml" title="Dedication" type="x00003"/>
+<reference href="006_Contents.xhtml" title="Contents" type="toc"/>
+<reference href="008_Part_01.xhtml" title="1. A stressed-out mind in a stressed-out world" type="x00005"/>
+<reference href="024_Part_02.xhtml" title="2. The big picture" type="x00006"/>
+<reference href="031_Part_03.xhtml" title="3. A feeling is not your face" type="x00007"/>
+<reference href="036_Part_04.xhtml" title="4. Notes on time" type="x00008"/>
+<reference href="042_Part_05.xhtml" title="5. Life overload" type="x00009"/>
+<reference href="047_Part_06.xhtml" title="6. Internet anxieties" type="x00010"/>
+<reference href="063_Part_07.xhtml" title="7. Shock of the news" type="x00011"/>
+<reference href="069_Part_08.xhtml" title="8. A small section on sleep" type="x00012"/>
+<reference href="072_Part_09.xhtml" title="9. Priorities" type="x00013"/>
+<reference href="076_Part_10.xhtml" title="10. Phone fears" type="x00014"/>
+<reference href="082_Part_11.xhtml" title="11. The detective of despair" type="x00015"/>
+<reference href="092_Part_12.xhtml" title="12. The thinking body" type="x00016"/>
+<reference href="097_Part_13.xhtml" title="13. The end of reality" type="x00017"/>
+<reference href="102_Part_14.xhtml" title="14. Wanting" type="x00018"/>
+<reference href="111_Part_15.xhtml" title="15. Two lists about work" type="x00019"/>
+<reference href="114_Part_16.xhtml" title="16. Shaping the future" type="x00020"/>
+<reference href="119_Part_17.xhtml" title="17. The song of you" type="x00021"/>
+<reference href="130_Part_18.xhtml" title="18. Everything you are is enough" type="x00022"/>
+<reference href="138_Chapter_113.xhtml" title="People I’d like to thank" type="x00023"/>
+<reference href="002_Also.xhtml" title="Also by Matt Haig" type="x00024"/>
+</guide>
+</package>

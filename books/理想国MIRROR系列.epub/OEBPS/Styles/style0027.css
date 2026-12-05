@@ -1,0 +1,410 @@
+a{
+	text-decoration:none;
+}
+.front{
+	
+	font-size:2em;
+	text-align: center; 
+	margin-top:2em;
+	margin-bottom:1em;
+}
+.front1{
+	
+	font-size:1em;
+	text-align: center; 
+	margin-top:2em;
+	margin-bottom:1em;
+}
+.front2{
+	
+	font-size:1em;
+	text-align: center; 
+	margin-top:2em;
+	margin-bottom:1em;
+}
+
+/* 版权信息页标题 */
+.copyrightpage-title { 
+	
+	font-size:1.2em;
+	font-weight: normal; 
+	text-align: left; 
+	border-style: none none dotted none;
+	border-width: 1.5px;
+	margin:1em 0em 1em 0em;
+}
+/* 版权信息页正文 */
+p.copyright-bodytext {
+	margin-top:0.5em;
+	font-size:1em;
+	text-indent: 0em;
+}
+/*---------段内字号---------*/
+/*小于1倍字号*/
+.fontsize{
+	font-size:0.8em;
+}
+/*大于1倍字号*/
+.fontsize1{
+	font-size:2em;
+}
+
+
+/*---------段内字体---------*/
+/*段内楷体*/
+.kaiti
+{
+	
+}
+
+/*段内仿宋*/
+.fangsong
+{
+	
+}
+.heiti
+{
+	
+}
+/* 封面图像居中 */
+img.img-height100{
+	height:100%;
+}
+/* 图像居中 */
+div.img-center{
+	text-align:center;
+	margin:0em 0em 0em 0em;
+	padding:0em;
+}
+/* 目录标题 */
+h1.contents-title {
+	
+	font-weight: normal;
+	border-style: none none dotted none;
+	border-width: 1.5px;
+	margin:1em 0em 1em 0em;
+	text-align:left;
+	text-indent: 0em;
+    duokan-text-indent: 0em;
+}
+
+/* 目录页标题-一级 */
+div.contents-chapter-1 {
+	font-weight: bold;
+	margin-left:0.5em;
+}
+/* 目录页标题-二级 */
+div.contents-chapter-2 {
+	
+	list-style-type:none;
+	font-weight: normal;
+	margin-left:2em;
+}
+/* 目录页标题-三级 */
+div.contents-chapter-3 {
+	
+	list-style-type:none;
+	font-weight: normal;
+	margin-left:3em;
+}
+/* 居右（签名图片）文字落款 */
+.right{
+	
+	text-align:right;
+}
+/* 一级标题 */
+h1{
+	
+	text-align: center;
+	font-size:2em;
+	color: #0468bb;
+	font-weight: normal;
+	margin-top: 2.5em;
+	margin-bottom: 2.5em;
+}
+/* 二级标题 */
+h2{
+	
+	text-align: center;
+	font-size:1.5em;
+	color: #0468bb;
+	font-weight: normal;
+	margin-top: 2em;
+	margin-bottom: 1.2em;
+}
+/* 三级标题 */
+h3{
+	
+	text-align: left;
+	font-size:1.2em;
+	color: #0468bb;
+	font-weight: normal;
+	margin-top: 2em;
+	margin-bottom: 1.2em;
+	
+
+}
+/* 四级标题 */
+h4{
+	
+	font-weight: normal;
+	text-indent: 0em;
+	margin-top: 2em;
+	margin-bottom: 1.2em;
+	color: #0468bb;
+}
+/* 文内五级标题 */
+h5{
+	font-size:100%;
+	
+	font-weight: normal;
+	text-indent: 0em;
+
+	text-align: center;
+	color: #0468bb;
+	margin-bottom: 1.3em;
+}
+/* 文内六级标题 */
+h6{
+	font-size:100%;
+	
+
+	text-indent: 0em;
+	text-align: left;
+	margin-top: 1em;
+	margin-bottom: 1.2em;
+	margin-left: 0em;
+	color: #0468bb;
+}
+/* 正文 */
+p.bodytext {
+	margin-top:0.5em;
+	text-indent:2em;
+	font-size:1em;
+}
+
+/* 正文顶格 */
+p.bodytext0 {
+	
+	text-align:left;
+	text-indent:0em;
+	margin-left:2em;
+	margin-right:0%;
+}
+
+
+
+/* 文内引文 */
+p.yinwen{
+	
+    text-indent: 2em;
+	margin:0em;
+
+}
+/* 文内引文0 */
+p.yinwen0{
+	
+    text-indent: 0em;
+	margin-bottom:1em;
+	margin-top:0em;
+}
+
+/*p中 */
+p.center{
+	font-size:100%;
+	
+	text-align:center;
+
+	margin-top: 1em;
+	margin-botom: 1em;
+
+}
+/*加粗 */
+span.jiacu{
+	font-weight:bold;
+	color: #0468bb;
+}
+/*注释标题*/
+.noteTitle {
+	
+	font-size:80%;
+	line-height:1.5em;
+	font-weight:bold;
+	text-align:left;
+	text-indent:0;
+	letter-spacing:auto;
+} 
+/*注释内容*/
+.noteContent {
+	
+	font-size:80%;
+	line-height:1.5em;
+	text-align:left;
+	text-indent:2em;
+	letter-spacing:auto;
+} 
+/* p图注左 */
+p.tuzhu-left{
+	
+	font-size:0.8em;
+	text-align:left;
+}
+/* p图注中 */
+p.tuzhu-center{
+color: #0468bb;
+	
+	font-size:0.8em;
+	text-align:center;
+	font-weight:bold;
+}
+
+/* p图注副标 */
+p.tuzhu-fu{
+	
+	font-size:0.8em;
+	text-align:center;
+}
+b{
+	
+	font-weight:normal;
+}
+
+/* 图片-无图注 */
+img.image-wuzhu{
+	width:100%;
+}
+/* 图片-有图注 */
+img.image-tuzhu{
+	width:100%;
+	margin-bottom:0.3em;
+}
+/* div图片左40% */
+div.zuo{
+	width:50%;
+}
+/* div图片中80% */
+div.zhong{
+	width:80%;
+	margin:1em auto;
+}
+/* div图片中60% */
+div.zhong1{
+	width:50%;
+	margin:1em auto;
+}
+/* div图片中30% */
+div.zhong2{
+	width:30%;
+	margin:1em auto;
+}
+/* div图片右40% */
+div.you{
+	width:50%;
+	margin:1em 0em 1em auto;
+}
+/* div图片左-环绕40% */
+div.float-left{
+	float:left;
+	width:50%;
+	margin-right:0.5em;
+}
+/* div图片右-环绕40% */
+div.float-right{
+	float:right;
+	width:50%;
+	margin-left:0.5em;
+}
+
+
+/* 落款 */
+p.bodytext-right {
+	
+	text-align:right;
+}
+
+/* 造字 */
+img.zaozi{
+	height:1em;
+	vertical-align:top;
+}
+img.zaozi2{
+	height:2em;
+	vertical-align:top;
+}
+/* 公式 */
+img.gongshi{
+	height:2em;
+	vertical-align:middle;
+}
+
+/* 上标字体 */
+span.math-super {
+	font-size: 0.7em;
+	vertical-align: super;
+}
+
+/* 下划线 */
+span.underline{
+	text-decoration: underline;
+}
+
+/* 着重号 */
+span.o{
+	border-bottom:4px black dotted;
+	padding:0 2px;
+}
+/* 颜色强调 */
+span.c{
+	padding: 2px 4px;
+	font-size: 90%;
+	color: #0468bb;
+	background-color: #f9f2f4;
+	border-radius: 4px;
+}
+/* 反色强调 */
+span.f{
+	padding: 2px 4px;
+	font-size: 90%;
+	color: white;
+	background-color: #0468bb;
+	border-radius: 4px;
+}
+
+/* 斜体 */
+span.xieti{
+    font-style: italic;
+}
+
+/* 代码块 */
+pre {
+	border-top:1px gray solid;
+	border-bottom:1px gray solid;
+	padding:0.5em;
+	line-height:1em;
+	margin:1.5em 0;
+}
+/* 线框 */
+div.kx {
+	margin: 1em 2em;
+	padding:0.5em;
+	font-size: 1em;
+	line-height: 1em;
+	
+	word-break: break-all;
+	word-wrap: break-word;
+	border: 1px solid #0468bb;
+	border-radius: 4px;
+}
+/* 背景框 */
+div.kb {
+	margin: 1em 2em;
+	padding:0.5em;
+	font-size: 1em;
+	line-height: 1em;
+	
+	word-break: break-all;
+	word-wrap: break-word;
+	background-color: #f5f5f5;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}

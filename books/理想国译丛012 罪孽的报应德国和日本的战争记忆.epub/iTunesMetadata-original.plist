@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[荷]伊恩·布鲁玛(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>83F6E916BED0B8E9F7E1EDCB7A18FB4D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00196.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8271800041C1A9D6BBF8EEB8C20160BD</string>
+		<key>publisher-unique-id</key>
+		<string>2042607931</string>
+		<key>unique-id</key>
+		<integer>-5991377248807772041</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛012 · 罪孽的报应：德国和日本的战争记忆</string>
+	<key>playlistName</key>
+	<string>理想国译丛012 · 罪孽的报应：德国和日本的战争记忆</string>
+	<key>releaseDate</key>
+	<string>2015-08-31T16:00:00+00:00</string>
+</dict>
+</plist>

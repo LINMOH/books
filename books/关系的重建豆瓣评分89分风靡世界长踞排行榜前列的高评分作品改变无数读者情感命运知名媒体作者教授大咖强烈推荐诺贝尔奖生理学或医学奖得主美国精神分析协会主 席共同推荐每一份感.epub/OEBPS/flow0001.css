@@ -1,0 +1,550 @@
+/*封面*/
+@charset "utf-8";
+/* CSS Document */
+.Cover {
+    text-align: center;
+    border: 0;
+	height: 100%;
+}
+
+ /*版权标题*/
+h1.CopyRight {
+    font-family: '';
+    font-size: 1.5em;
+    line-height: 2em;
+    text-align: left;
+    text-indent: 0;
+    color: #000;
+    margin: 1em 0 1em 0;
+    letter-spacing: auto;
+}
+
+ /*一级标题*/
+h1.OneTitle {
+    font-family: '';
+    font-size: 1.5em;
+    line-height: 1.5em;
+    text-align: center;
+    text-indent: 0;
+    color: #000;
+    margin: 0.8em 0 5em 0;
+    letter-spacing: auto;
+}
+
+h1.OneTitle1 {
+    font-family: '';
+    font-size: 1.5em;
+    line-height: 1.5em;
+    text-align: center;
+    text-indent: 0;
+    color: #000;
+    margin: 35% 0 1em 0;
+    letter-spacing: auto;
+}
+
+  /*二级标题*/
+h2.TwoTitle {
+    font-family: '';
+    font-size: 1.4em;
+    line-height: 1.5em;
+    text-align: center;
+    text-indent: 0;
+    color: #000;
+    margin: 1em 0 3em 0;
+    letter-spacing: auto;
+}
+
+  /*三级标题*/
+h3.ThreeTitle {
+    font-family: '';
+    font-size: 1.2em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 0em;
+    color: #000;
+    margin: 0.8em 0 0.8em 0;
+    letter-spacing: auto;
+}
+
+ /*四级标题*/
+h4.FourTitle {
+    font-family: '';
+    font-size: 1.1em;
+    line-height: 1.3em;
+    text-align: left;
+    color: #000;
+    text-indent: 0;
+    margin: 0.5em 0 0.5em 0;
+    letter-spacing: auto;
+}
+
+/*五级标题*/
+h5.FiveTitle {
+    font-family: '';
+    font-size: 1em;
+    color: #000;
+    line-height: 1.3em;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0 0.5em 0;
+    letter-spacing: auto;
+}
+
+  /*六级标题*/
+h6.SixTitle {
+    font-family: '';
+    font-size: 1em;
+    line-height: 1.3em;
+    color: #000;
+    text-align: left;
+    text-indent: 0;
+    margin: 0.5em 0 0.5em 0;
+    letter-spacing: auto;
+}
+
+/*副标题*/
+p.SubHead {
+    text-align: right;
+    font-family: '';
+    font-size: 1.2em;
+    margin: -0.5em 0 1em 0;
+}
+
+/*正文内容*/
+p.Text {
+    font-family: '';
+    font-size: 1em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 0.6em 0;
+    letter-spacing: auto;
+}
+
+ /*一页只有一段文字*/
+.SinglePara {
+    margin-top: 10em;
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+}
+
+/*首字下沉*/
+span.DropCaps {
+    float: left;
+    margin-bottom: 0.1em;
+    margin-left: 0.1em;
+    margin-right: 0.1em;
+    dd-drop-cap-lines: 2;
+}
+
+/*作者日期*/
+p.DateAuthor {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 1em;
+    line-height: 1.5em;
+    text-align: right;
+    margin: 0.5em 0 1em 0;
+    letter-spacing: auto;
+}
+
+ /*索引*/
+.Index {
+    list-style: square outside;
+    color: #000;
+}
+
+/*书信称谓*/
+p.LetterAddress {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 1em;
+    text-align: left;
+    text-indent: 0em;
+    line-height: 1.5em;
+    letter-spacing: auto;
+    margin: 1em 0 0.5em 0;
+}
+
+ /*书信内容*/
+p.TextLetter {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 0.9em;
+    text-align: left;
+    text-indent: 2.0em;
+    line-height: 1.4em;
+    letter-spacing: auto;
+    font-style: italic;
+    margin: 0.2em 0 0 0;
+}
+
+/*引文标题*/
+p.QuotationTitle {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 1em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 1em 0 0.5em 0;
+    font-weight: bold;
+    letter-spacing: auto;
+}
+
+/*引文内容*/
+p.Quotation {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 0.9em;
+    line-height: 1.4em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 0.5em 1em 0.1em 1em;
+    letter-spacing: auto;
+}
+
+li.Quotation {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 0.9em;
+    line-height: 1.4em;
+    text-align: left;
+    text-indent: 0em;
+    margin: 0.5em 0em 0.1em 0em;
+    letter-spacing: auto;
+}
+
+ /*诗歌标题*/
+p.PoetryTitle {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 1.0em;
+    text-align: center;
+    line-height: 1.5em;
+    font-weight: bold;
+    letter-spacing: auto;
+    margin: 1em 0 1em 0;
+}
+
+ /*诗歌作者*/
+p.PoetryAuthor {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 0.8em;
+    text-align: center;
+    line-height: 1.5em;
+    letter-spacing: auto;
+    margin: 0.3em 0 0.5em 0;
+}
+
+/*诗歌正文*/
+p.PoetryText {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 0.9em;
+    text-align: center;
+    line-height: 1.4em;
+    margin: 0.3em 0 0 0;
+    letter-spacing: auto;
+}
+
+/*插图、表格截图（不含图片标题或图片说明）*/
+p.Illustration {
+    text-align: center;
+    margin: 1em 0;
+}
+
+ /*插图、表格截图（含图片标题或图片说明）*/
+div.Illustration {
+    text-align: center;
+    margin: 1em 0 0 0;
+}
+
+ /*图片标题*/
+p.TableTitle {
+    font-family: '';
+    font-size: 0.9em;
+    line-height: 1.4em;
+    text-align: center;
+    text-indent: 0;
+    color: #000;
+    letter-spacing: auto;
+    margin: 0.5em 0 0 0;
+}
+
+/*图片说明*/
+p.IllustrationTitle {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+    font-size: 0.8em;
+    line-height: 1.2em;
+    text-align: center;
+    margin: 0.5em 0 0.8em 0;
+    text-indent: 0;
+    color: #000;
+    letter-spacing: auto;
+}
+
+ 
+/*生僻字截图*/
+.RareFont {
+    height: 1em;
+}
+
+.tp {
+    width: 70%;
+}
+
+.bg {
+    width: 95%;
+}
+
+/*边框*/
+div.Border {
+    border: 2px solid #bbbbbb;
+    border-radius: 15px;
+    padding: 1em;
+}
+
+/*边框-行内默认样式用在span中*/
+div.BorderLine {
+    border: 2px solid #bbbbbb;
+    border-radius: 0.33em;
+    padding: 0.1em 0;
+}
+
+/*右下角签名图片*/
+p.SignImg {
+    text-align: right;
+    font-size: 0%;
+}
+
+ /*数字上标*/
+span.super {
+    font-size: 0.7em;
+    vertical-align: super;
+}
+
+ /*数字下标*/
+span.sub {
+    font-size: 0.7em;
+    vertical-align: sub;
+}
+
+/*粗体行内*/
+span.Bold {
+    font-weight: bold;
+}
+
+/*粗体行*/
+p.Bold {
+    font-weight: bold;
+    text-indent: 2em;
+}
+
+p.Bold1 {
+    font-weight: bold;
+    text-indent: 0em;
+}
+
+p.bold {
+    font-weight: bold;
+    text-indent: 0em;
+}
+
+/*粗体版权T*/
+span.BoldT {
+    font-weight: bold;
+    padding: 0 0em 0 0;
+}
+
+/*粗体版权F*/
+p.BoldF {
+    font-weight: bold;
+    font-size: 0.85em;
+    text-indent: 2.3em;
+}
+
+/*斜体*/
+span.TextItalic {
+    font-style: italic;
+}
+
+/*下划线*/
+span.Emphasis {
+    text-decoration: Underline;
+}
+
+/*删除线*/
+span.LineThrough {
+    text-decoration: LineThrough;
+}
+
+/*左对齐*/
+p.Left {
+    text-align: left;
+    text-indent: 0;
+}
+
+/*居中对齐*/
+p.Center {
+    text-align: center;
+    text-indent: 0;
+}
+
+/*居中加粗*/
+p.CenterBold {
+    text-align: center;
+    text-indent: 0;
+	font-weight: bold;
+}
+
+/*居中加粗*/
+p.Center {
+    text-align: center;
+    text-indent: 0;
+}
+
+/*右对齐*/
+p.Right {
+    text-align: right;
+    text-indent: 0;
+}
+
+/*文字缩进2个字符*/
+.IndentS {
+    text-indent: 2em;
+    margin: 5pt 0;
+}
+
+/*文字缩进3个字符*/
+.IndentT {
+    text-indent: 3em;
+    margin: 5pt 0;
+}
+
+/*文字缩进4个字符*/
+.IndentF {
+    text-indent: 4em;
+    margin: 5pt 0;
+}
+
+/*小一号字*/
+span.SmallOne {
+    font-size: 0.75em;
+}
+
+/*大一号字*/
+span.BigOne {
+    font-size: 1.15em;
+}
+
+/*网址链接*/
+span.conLink {
+    color: #000;
+}
+
+/*自定义字体*/
+.Fonts {
+    font-family: 'FZKTK--GBK1-0','FZKT--GB1-4','STKaiti-SC-Regular','STKAITI''楷体';
+}
+
+/*大图自动缩为85%*/
+div.width-85 {
+    text-align: center;
+    width: 85%;
+    margin: 0 auto;
+}
+
+/*特殊文本块设置用div*,请先忽略*/
+.dd-yinwen {
+}
+
+.dd-poem {
+}
+
+.dd-letter {
+}
+
+/*兼容旧样式部分开始*/
+ /*附注*/
+.noteTitle {
+    font-family: '';
+    font-size: 1em;
+    line-height: 1.5em;
+    font-weight: bold;
+    text-align: left;
+    text-indent: 0;
+    letter-spacing: auto;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+/*附注说明*/
+.noteContent {
+    font-family: '';
+    font-size: 0.9em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    letter-spacing: auto;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+ 
+ /*作者*/
+p.author {
+    font-family: '';
+    font-size: 1em;
+    line-height: 1.5em;
+    letter-spacing: auto;
+}
+
+/*跳转注标*/
+.subScript {
+    font-size: 0.6em;
+    vertical-align: super;
+}
+
+/*诗词作者*/
+p.poemAuthor {
+    font-family: '';
+    font-size: 1em;
+    text-align: right;
+    line-height: 1.5em;
+    padding-right: 4em;
+    letter-spacing: auto;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+ 
+.notNaturalParagraph {
+    font-size: 0.85em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+}
+
+/*段落文字下沉效果*/
+span.dyfirst {
+    font-family: '';
+    font-size: 1em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 0em;
+    margin: 0.6em 0;
+    letter-spacing: auto;
+}
+
+/*首行文字下沉效果*/
+span.dyfirstLetter {
+    float: left;
+    font-size: 3em;
+    font-weight: bold;
+    line-height: 1em;
+    text-transform: uppercase;
+}
+
+p.bodyContent {
+    font-family: '';
+    font-size: 0.85em;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 0.6em 0;
+    letter-spacing: auto;
+}
+
+/*兼容旧样式部分结束*/

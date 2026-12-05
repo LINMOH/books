@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>9310208</integer>
+	<key>BKDisplayName</key>
+	<string>政治秩序与政治衰败-[美]弗朗西斯·福山</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586838</integer>
+	<key>artistName</key>
+	<string>[美]弗朗西斯·福山(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>54CC41B4AD30BF357DBEB6821BD79FC2</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00427.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>25CE74C25839ADC8402A3A7C62F2CB3F</string>
+		<key>publisher-unique-id</key>
+		<string>1292734297</string>
+		<key>unique-id</key>
+		<integer>8733774821794305364</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛011 · 政治秩序与政治衰败：从工业革命到民主全球化</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:18Z</date>
+</dict>
+</plist>

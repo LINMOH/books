@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1507328</integer>
+	<key>BKDisplayName</key>
+	<string>愚者的片尾 - 米泽穗信</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586876</integer>
+	<key>artistName</key>
+	<string>米泽穗信</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>212546ECF4FE0B83BBD51A4DC0E7C03B</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>573A4F3968CD65C0316C2DE326EB3287</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>在高一暑假的最后一个星期，千反田邀了奉太郎、里志和摩耶花一起去看了一部高二学长拍摄的电影。
+一个少年被砍断手臂死在上锁的废墟密室中，凶手究竟是不知潜伏在何处的杀人魔？
+或是和少年一同前往废墟探险的五人之一？
+正当众人期待真相水落石出时，电影却突然结束了。
+
+「因为编剧没写完剧本就病倒了，没人知道凶手和犯案手法。」
+奉太郎这才知道神山高中「女帝」·入须冬实的真正目的，竟然是要他从仅有的电影画面中找出凶手和犯案手法，好让这部电影不致无疾而终。
+面对这个突如其来的要求，奉太郎能够找到让女帝满意的答案吗？
+
+—个谜团，能有几种真相？
+又或是真相从不存在于世上，只存在各人心里？</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>愚者的片尾</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:56Z</date>
+</dict>
+</plist>

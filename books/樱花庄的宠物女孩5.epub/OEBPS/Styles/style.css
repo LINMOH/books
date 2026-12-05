@@ -1,0 +1,305 @@
+﻿body {
+	/*padding: 0%;
+	margin-top: 0%;
+	margin-bottom: 0%;
+	margin-left: 1%;
+	margin-right: 1%;*/
+	text-align: justify;
+}
+.indent
+{
+	text-indent:2em;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+.noindent
+{
+	text-indent:0em;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+.titleleft
+{
+	font-size: 1.5em;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 15px;
+	margin-bottom: 7px;
+}
+.separator
+{
+	text-indent:0em;
+	text-align: left;
+	font-weight: 900;
+	margin-top: 17px;
+	margin-bottom: 7px;
+}
+.center
+{
+	text-indent:0em;
+	text-align: center;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+.right
+{
+	text-indent:0em;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	text-align: right;
+}
+.boldfont
+{
+	font-size: 1.2em;
+	font-weight: bold;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+.nounder
+{
+	text-decoration: none;
+}
+
+svg
+{
+	width: 100%;
+	height: 98%;
+}
+.image
+{
+	margin-top:7.5px;
+	margin-bottom:7.5px;
+	text-align: center;
+}
+.imageright
+{
+	margin-top:7.5px;
+	margin-bottom:7.5px;
+	text-align: right;
+}
+.imageleft
+{
+	margin:0.0px;
+	margin-top:5px;
+	margin-bottom:5px;
+	text-align: left;
+}
+.imagefp
+{
+	margin:0.0px;
+	text-align: center;
+	height: 98%;
+}
+.imagefpw
+{
+	margin:0.0px;
+	text-align: center;
+	width: 100%;
+}
+.littleimg{
+	float: right;
+	margin-top:7.5px;
+	margin-bottom:7.5px;
+}
+.halfwidth
+{
+	width:50%;
+	height:1px;
+	border:none;
+	border-top:1px dashed gray;
+}
+hr.blackline{
+	height:1px;
+	border:none;
+	border-top:1px solid black;
+}
+
+h1 {
+	font-size: 1.7em;
+	text-indent: 0em;
+	font-weight: 900;
+	text-align: center;
+	margin-top: 15px;
+	margin-bottom: 7px;
+}
+
+h1.big-title{
+	color: #449805;
+}
+
+.small-title{
+	font-size: 1.2em;
+	font-weight: 900;
+	border:1px solid #449805;
+	border-radius: 6px;
+	background-color: #449805;
+	color: #FEFD0C;
+	padding-left: 0.3em;
+	padding-right: 0.3em;
+	text-shadow: 2px 2px 0 black;
+}
+
+.volumn{
+	font-size: 1.2em;
+	text-indent:0em;
+	text-align: center;
+	font-weight: 900;
+	margin-top: 7px;
+	margin-bottom: 7px;
+}
+.subtitle{
+	font-size: 1.2em;
+	text-indent: 0em;
+	font-weight: 900;
+	text-align: center;
+	margin-top: 0px;
+	margin-bottom: 7px;
+	color: #007000;
+}
+.subtitle-small{
+	font-size: 0.9em;
+	text-indent: 0em;
+	text-align: center;
+	margin-top: 15px;
+	margin-bottom: 0px;
+	color: #007000;
+}
+.special{
+	color: #821C18;
+}
+h2 {
+	font-size: 1.5em;
+	text-align: center;
+	text-indent: 0em;
+	font-weight: 900;
+	margin-top: 5px;
+	margin-bottom: 7px;
+}
+.chapter{
+	font-size: 0.7em;
+}
+
+/* 特殊样式 */
+.author {
+	font-size: 1.2em;
+	font-weight: 900;
+	text-indent:0em;
+	text-align: center;
+	margin-top: 5px;
+	margin-bottom: 7px;
+}
+
+.author-others {
+	font-size: 1.0em;
+	font-weight: 900;
+	text-indent:0em;
+	text-align: center;
+	margin-top: 5px;
+	margin-bottom: 7px;
+}
+
+ul.center
+{
+	text-indent:0em;
+	text-align: center;
+	list-style-type: none;
+}
+
+li.groups
+{
+	font-weight: 900;
+	font-size: 1.5em;
+	text-indent: 0;
+	text-align: left;
+	list-style-type: none;
+}
+li.others{
+	font-weight: bold;
+	text-align: left;
+	list-style-type: none;
+}
+
+li.baseball-groups
+{
+	font-weight: 900;
+	font-size: 1.2em;
+	text-indent: 0;
+	text-align: left;
+	list-style-type: none;
+}
+
+ul.characters
+{
+	padding-left: 1em;
+	list-style-type: none;
+}
+
+li.name{
+	font-size: 1.2em;
+	font-weight: 900;
+}
+
+.author-in-summary{
+	font-size: 1.2em;
+	font-weight: 900;
+	text-indent:0em;
+	text-align: center;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	clear: both;
+}
+
+.summary-title{
+	font-size: 0.9em;
+	font-weight: bold;
+	text-indent:0em;
+	text-align: center;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	clear: both;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+}
+
+.artical{
+	background-color: #D9D9D9;
+}
+
+.artical-title{
+	font-size: 1.2em;
+	text-align: center;
+	text-indent: 0em;
+	font-weight: 900;
+	margin-top: 5px;
+	margin-bottom: 7px;
+}
+
+.chapter-name
+{
+	text-indent:0em;
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 7px;
+}
+
+.comment
+{
+	text-indent:2em;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	color: #404040;
+}
+
+h2.protitle{
+	margin-top: 15px;
+	margin-bottom: 10px;
+	color: #D65085;
+	margin-bottom: 1em;
+}
+
+h2.right-title{
+	text-indent: 0em;
+	text-align: left;
+}

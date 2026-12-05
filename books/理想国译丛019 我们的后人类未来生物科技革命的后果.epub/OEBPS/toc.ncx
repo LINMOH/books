@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="3032542216" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛019 · 我们的后人类未来：生物科技革命的后果</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#UGI1-eeabc8882aac4d21aabf3330d9e38e6f"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#1T141-eeabc8882aac4d21aabf3330d9e38e6f"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#a004"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 用政治“锁死”科技？</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#a006"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#7K4G1-eeabc8882aac4d21aabf3330d9e38e6f"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>序言</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#a010"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一部分 通往未来的路径</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#a011"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第1章 两部反乌托邦小说</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#b001"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第2章 大脑科学</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#b002"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第3章 神经药理学与行为的控制</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#b003"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第4章 寿命的延长</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#b004"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第5章 基因工程</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#b005"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第6章 我们为什么应该担忧</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#b006"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第二部分 人之为人</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#a012"/>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第7章 人的权利</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#b007"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第8章 人的本性</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#b008"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第9章 人的尊严</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#b009"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第三部分 怎么办？</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#a013"/>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第10章 生物技术的政治管制</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#b010"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第11章 当前生物技术是如何被管制的？</text>
+      </navLabel>
+      <content src="Text/part0024.xhtml#b011"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>第12章 未来的政策</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#b012"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#a014"/>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>理想国译丛</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml#PNV61-eeabc8882aac4d21aabf3330d9e38e6f"/>
+    </navPoint>
+    <navPoint id="np_24" playOrder="24">
+    <navLabel>
+    <text>弗朗西斯·福山作品</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml#QMFO1-eeabc8882aac4d21aabf3330d9e38e6f"/>
+    </navPoint>
+    <navPoint id="np_25" playOrder="25">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#RL0A1-eeabc8882aac4d21aabf3330d9e38e6f"/>
+    </navPoint>
+  </navMap>
+</ncx>

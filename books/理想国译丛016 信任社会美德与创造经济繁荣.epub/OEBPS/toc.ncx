@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="1909841408" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛016 · 信任：社会美德与创造经济繁荣</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#a002"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#2RHM1-b7392d19112a4e13a35f4ae48c71d632"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#3Q281-b7392d19112a4e13a35f4ae48c71d632"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 福山的慧眼：社会资本的积累与自发社会的力量</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#a006"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#7K4G1-b7392d19112a4e13a35f4ae48c71d632"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>序言</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#a010"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一部分 信任之理念</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#a011"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第1章 历史终结处的人类处境</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#b001"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第2章 “百分之二十”解决方案</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#b002"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第3章 规模与信任</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#b003"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第4章 善与恶的语言</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#b004"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第5章 社会美德</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#b005"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第6章 世界各地的结社之道</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#b006"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第二部分 低信任社会与家庭价值观的悖论</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#a012"/>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第7章 通往社会性的坦途和弯路</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#b007"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第8章 一盘散沙</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#b008"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第9章 “布登勃洛克”现象</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#b009"/>
+      </navPoint>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>第10章 意大利的儒家主义</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#b010"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第11章 法国：面对面</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#b011"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第12章 韩国：骨子里的中国式企业</text>
+      </navLabel>
+      <content src="Text/part0024.xhtml#b012"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>第三部分 高信任社会与延续社会性的挑战</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#a013"/>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>第13章 无摩擦经济</text>
+      </navLabel>
+      <content src="Text/part0026.xhtml#b013"/>
+      </navPoint>
+      <navPoint id="np_23" playOrder="23">
+      <navLabel>
+      <text>第14章 坚如磐石</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#b014"/>
+      </navPoint>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第15章 儿子与陌生人</text>
+      </navLabel>
+      <content src="Text/part0028.xhtml#b015"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>第16章 终身雇用制</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#b016"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>第17章 财团</text>
+      </navLabel>
+      <content src="Text/part0030.xhtml#b017"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+      <navLabel>
+      <text>第18章 德国巨人</text>
+      </navLabel>
+      <content src="Text/part0031.xhtml#b018"/>
+      </navPoint>
+      <navPoint id="np_28" playOrder="28">
+      <navLabel>
+      <text>第19章 韦伯与泰勒</text>
+      </navLabel>
+      <content src="Text/part0032.xhtml#b019"/>
+      </navPoint>
+      <navPoint id="np_29" playOrder="29">
+      <navLabel>
+      <text>第20章 团队中的信任</text>
+      </navLabel>
+      <content src="Text/part0033.xhtml#b020"/>
+      </navPoint>
+      <navPoint id="np_30" playOrder="30">
+      <navLabel>
+      <text>第21章 局内人与局外人</text>
+      </navLabel>
+      <content src="Text/part0034.xhtml#b021"/>
+      </navPoint>
+      <navPoint id="np_31" playOrder="31">
+      <navLabel>
+      <text>第22章 高信任的工厂</text>
+      </navLabel>
+      <content src="Text/part0035.xhtml#b022"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>第四部分 美国社会与信任危机</text>
+    </navLabel>
+    <content src="Text/part0036.xhtml#a014"/>
+      <navPoint id="np_33" playOrder="33">
+      <navLabel>
+      <text>第23章 “鹰隼不群”——果真？</text>
+      </navLabel>
+      <content src="Text/part0037.xhtml#b023"/>
+      </navPoint>
+      <navPoint id="np_34" playOrder="34">
+      <navLabel>
+      <text>第24章 循道合群</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#b024"/>
+      </navPoint>
+      <navPoint id="np_35" playOrder="35">
+      <navLabel>
+      <text>第25章 美国的黑人和亚裔人</text>
+      </navLabel>
+      <content src="Text/part0039.xhtml#b025"/>
+      </navPoint>
+      <navPoint id="np_36" playOrder="36">
+      <navLabel>
+      <text>第26章 正在消失的中间层</text>
+      </navLabel>
+      <content src="Text/part0040.xhtml#b026"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_37" playOrder="37">
+    <navLabel>
+    <text>第五部分 丰富信任</text>
+    </navLabel>
+    <content src="Text/part0041.xhtml#a015"/>
+      <navPoint id="np_38" playOrder="38">
+      <navLabel>
+      <text>第27章 后起之秀</text>
+      </navLabel>
+      <content src="Text/part0042.xhtml#b027"/>
+      </navPoint>
+      <navPoint id="np_39" playOrder="39">
+      <navLabel>
+      <text>第28章 重返规模</text>
+      </navLabel>
+      <content src="Text/part0043.xhtml#b028"/>
+      </navPoint>
+      <navPoint id="np_40" playOrder="40">
+      <navLabel>
+      <text>第29章 奇迹迭出</text>
+      </navLabel>
+      <content src="Text/part0044.xhtml#b029"/>
+      </navPoint>
+      <navPoint id="np_41" playOrder="41">
+      <navLabel>
+      <text>第30章 社会工程终结之后</text>
+      </navLabel>
+      <content src="Text/part0045.xhtml#b030"/>
+      </navPoint>
+      <navPoint id="np_42" playOrder="42">
+      <navLabel>
+      <text>第31章 经济生活的精神化</text>
+      </navLabel>
+      <content src="Text/part0046.xhtml#b031"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_43" playOrder="43">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0047.xhtml#a016"/>
+    </navPoint>
+    <navPoint id="np_44" playOrder="44">
+    <navLabel>
+    <text>理想国译丛</text>
+    </navLabel>
+    <content src="Text/part0048.xhtml#a018"/>
+    </navPoint>
+    <navPoint id="np_45" playOrder="45">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0050.xhtml#1ENBI1-b7392d19112a4e13a35f4ae48c71d632"/>
+    </navPoint>
+  </navMap>
+</ncx>

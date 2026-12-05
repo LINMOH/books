@@ -1,0 +1,143 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="uuid_id">
+  <metadata xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata">
+    <dc:title>Digital Minimalism</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="Newport, Cal">Cal Newport</dc:creator>
+    <dc:contributor opf:role="bkp">calibre (5.9.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:publisher>Penguin</dc:publisher>
+    <dc:identifier id="uuid_id" opf:scheme="uuid">4447461d-cbcd-468b-91b7-b007a082182c</dc:identifier>
+    <dc:date>2019-02-05T08:00:00+00:00</dc:date>
+    <dc:rights>Copyright © 2019 by Calvin C. Newport</dc:rights>
+    <dc:description>A New York Times, Wall Street Journal, Publishers Weekly, and USA Today bestseller  "Newport is making a bid to be the Marie Kondo of technology: someone with an actual plan for helping you realize the digital pursuits that do, and don't, bring value to your life."--Ezra Klein, Vox  Minimalism is the art of knowing how much is just enough. Digital minimalism applies this idea to our personal technology. It's the key to living a focused life in an increasingly noisy world.  In this timely and enlightening book, the bestselling author of Deep Work introduces a philosophy for technology use that has already improved countless lives.  Digital minimalists are all around us. They're the calm, happy people who can hold long conversations without furtive glances at their phones. They can get lost in a good book, a woodworking project, or a leisurely morning run. They can have fun with friends and family without the obsessive urge to document the experience. They stay informed about the news of the day, but don't feel overwhelmed by it. They don't experience "fear of missing out" because they already know which activities provide them meaning and satisfaction.  Now, Newport gives us a name for this quiet movement, and makes a persuasive case for its urgency in our tech-saturated world. Common sense tips, like turning off notifications, or occasional rituals like observing a digital sabbath, don't go far enough in helping us take back control of our technological lives, and attempts to unplug completely are complicated by the demands of family, friends and work. What we need instead is a thoughtful method to decide what tools to use, for what purposes, and under what conditions.  Drawing on a diverse array of real-life examples, from Amish farmers to harried parents to Silicon Valley programmers, Newport identifies the common practices of digital minimalists and the ideas that underpin them. He shows how digital minimalists are rethinking their relationship to social media, rediscovering the pleasures of the offline world, and reconnecting with their inner selves through regular periods of solitude. He then shares strategies for integrating these practices into your life, starting with a thirty-day "digital declutter" process that has already helped thousands feel less overwhelmed and more in control.  Technology is intrinsically neither good nor bad. The key is using it to support your goals and values, rather than letting it use you. This book shows the way.</dc:description>
+    <dc:subject>technology</dc:subject>
+    <dc:subject>self-help</dc:subject>
+    <dc:subject>personal growth</dc:subject>
+    <dc:language>en</dc:language>
+    <dc:identifier opf:scheme="calibre">4447461d-cbcd-468b-91b7-b007a082182c</dc:identifier>
+    <dc:identifier opf:scheme="MOBI-ASIN">B07DBRBP7G</dc:identifier>
+    <dc:identifier opf:scheme="GOOGLE">1eGCDwAAQBAJ</dc:identifier>
+    <dc:identifier opf:scheme="ISBN">9780525536512</dc:identifier>
+    <meta name="calibre:timestamp" content="2021-01-10T22:11:49.288984+00:00"/>
+    <meta name="calibre:title_sort" content="Digital Minimalism"/>
+    <meta name="cover" content="cover"/>
+    <meta name="primary-writing-mode" content="horizontal-lr"/>
+    <meta name="calibre:author_link_map" content="{&quot;Cal Newport&quot;: &quot;&quot;}"/>
+  </metadata>
+  <manifest>
+    <item id="titlepage" href="titlepage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id11" href="text/part0000.html" media-type="application/xhtml+xml"/>
+    <item id="id12" href="text/part0001.html" media-type="application/xhtml+xml"/>
+    <item id="id13" href="text/part0002.html" media-type="application/xhtml+xml"/>
+    <item id="id14" href="text/part0003.html" media-type="application/xhtml+xml"/>
+    <item id="id15" href="text/part0004.html" media-type="application/xhtml+xml"/>
+    <item id="id162" href="text/part0005_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id161" href="text/part0005_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id172" href="text/part0006_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id171" href="text/part0006_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id182" href="text/part0007_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id181" href="text/part0007_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id192" href="text/part0008_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id191" href="text/part0008_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id202" href="text/part0009_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id201" href="text/part0009_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id212" href="text/part0010_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id211" href="text/part0010_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id222" href="text/part0011_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id221" href="text/part0011_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id232" href="text/part0012_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id231" href="text/part0012_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id242" href="text/part0013_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id241" href="text/part0013_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id25" href="text/part0014.html" media-type="application/xhtml+xml"/>
+    <item id="id26" href="text/part0015.html" media-type="application/xhtml+xml"/>
+    <item id="id27" href="text/part0016.html" media-type="application/xhtml+xml"/>
+    <item id="id282" href="text/part0017_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id281" href="text/part0017_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id29" href="text/part0018.html" media-type="application/xhtml+xml"/>
+    <item id="id30" href="text/part0019.html" media-type="application/xhtml+xml"/>
+    <item id="id312" href="text/part0020_split_000.html" media-type="application/xhtml+xml"/>
+    <item id="id311" href="text/part0020_split_001.html" media-type="application/xhtml+xml"/>
+    <item id="id32" href="text/part0021.html" media-type="application/xhtml+xml"/>
+    <item id="id33" href="text/part0022.html" media-type="application/xhtml+xml"/>
+    <item id="id34" href="text/part0023.html" media-type="application/xhtml+xml"/>
+    <item id="id35" href="text/part0024.html" media-type="application/xhtml+xml"/>
+    <item id="id36" href="text/part0025.html" media-type="application/xhtml+xml"/>
+    <item id="id37" href="text/part0026.html" media-type="application/xhtml+xml"/>
+    <item id="id38" href="text/part0027.html" media-type="application/xhtml+xml"/>
+    <item id="id39" href="text/part0028.html" media-type="application/xhtml+xml"/>
+    <item id="id40" href="text/part0029.html" media-type="application/xhtml+xml"/>
+    <item id="id41" href="text/part0030.html" media-type="application/xhtml+xml"/>
+    <item id="id42" href="text/part0031.html" media-type="application/xhtml+xml"/>
+    <item id="id43" href="text/part0032.html" media-type="application/xhtml+xml"/>
+    <item id="id44" href="text/part0033.html" media-type="application/xhtml+xml"/>
+    <item id="id45" href="text/part0034.html" media-type="application/xhtml+xml"/>
+    <item id="id46" href="text/part0035.html" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="page_css" href="page_styles.css" media-type="text/css"/>
+    <item id="page_css1" href="page_styles1.css" media-type="text/css"/>
+    <item id="css" href="stylesheet.css" media-type="text/css"/>
+    <item id="cover" href="cover.jpeg" media-type="image/jpeg"/>
+    <item id="id1" href="images/00001.jpeg" media-type="image/jpeg"/>
+    <item id="id2" href="images/00002.jpeg" media-type="image/jpeg"/>
+    <item id="id3" href="images/00003.jpeg" media-type="image/jpeg"/>
+    <item id="id4" href="images/00004.jpeg" media-type="image/jpeg"/>
+    <item id="id5" href="images/00005.jpeg" media-type="image/jpeg"/>
+    <item id="id6" href="images/00006.jpeg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="titlepage"/>
+    <itemref idref="id11"/>
+    <itemref idref="id12"/>
+    <itemref idref="id13"/>
+    <itemref idref="id14"/>
+    <itemref idref="id15"/>
+    <itemref idref="id162"/>
+    <itemref idref="id161"/>
+    <itemref idref="id172"/>
+    <itemref idref="id171"/>
+    <itemref idref="id182"/>
+    <itemref idref="id181"/>
+    <itemref idref="id192"/>
+    <itemref idref="id191"/>
+    <itemref idref="id202"/>
+    <itemref idref="id201"/>
+    <itemref idref="id212"/>
+    <itemref idref="id211"/>
+    <itemref idref="id222"/>
+    <itemref idref="id221"/>
+    <itemref idref="id232"/>
+    <itemref idref="id231"/>
+    <itemref idref="id242"/>
+    <itemref idref="id241"/>
+    <itemref idref="id25"/>
+    <itemref idref="id26"/>
+    <itemref idref="id27"/>
+    <itemref idref="id282"/>
+    <itemref idref="id281"/>
+    <itemref idref="id29"/>
+    <itemref idref="id30"/>
+    <itemref idref="id312"/>
+    <itemref idref="id311"/>
+    <itemref idref="id32"/>
+    <itemref idref="id33"/>
+    <itemref idref="id34"/>
+    <itemref idref="id35"/>
+    <itemref idref="id36"/>
+    <itemref idref="id37"/>
+    <itemref idref="id38"/>
+    <itemref idref="id39"/>
+    <itemref idref="id40"/>
+    <itemref idref="id41"/>
+    <itemref idref="id42"/>
+    <itemref idref="id43"/>
+    <itemref idref="id44"/>
+    <itemref idref="id45"/>
+    <itemref idref="id46"/>
+  </spine>
+  <guide>
+    <reference type="copyright-page" href="text/part0001.html#x9780525536543_EPUB-2" title="Copyright"/>
+    <reference type="text" href="text/part0004.html#x9780525536543_EPUB-5" title="Start"/>
+    <reference type="toc" href="text/part0003.html#_idParaDest-4" title="Table of Contents"/>
+    <reference type="cover" href="titlepage.xhtml" title="Cover"/>
+  </guide>
+</package>

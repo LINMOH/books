@@ -1,0 +1,363 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="4284512151" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛018 · 活着回来的男人：一个普通日本兵的二战及战后生命史</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#UGI1-1f68f0ed8da24d95a37c2fe540db3e00"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#1T141-1f68f0ed8da24d95a37c2fe540db3e00"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#a004"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 一个普通人的常识</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#a006"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#5N3C1-1f68f0ed8da24d95a37c2fe540db3e00"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>国际版序</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#a009"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一章 入伍之前</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#a010"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>一、从北海道到东京</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#c001"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>二、谦二的小学记忆</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#c002"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>三、升学时代来临</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#c003"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>四、走向统制经济与爱国教育</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#c004"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>五、战时就职</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#c005"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>六、我出发了</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#c006"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第二章 前往战俘营</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#a011"/>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>一、那种事我办得到吗？</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#c007"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>二、没跟着原部队走是我的幸运</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#c008"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>三、赤塔流放地</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#c009"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第三章 西伯利亚</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#a012"/>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>一、每个人的生存能力不一样</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#c010"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>二、国家应负起的责任</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#c011"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>三、饭盒是活命的基础</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#c012"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>四、对某位青年的追忆</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#c013"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>第四章 民主运动</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#a013"/>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>一、不同的管理体制</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#c014"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>二、《日本新闻》与壁报新闻</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#c015"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>三、气氛改变了</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#c016"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+      <navLabel>
+      <text>四、检举反动分子</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#c017"/>
+      </navPoint>
+      <navPoint id="np_28" playOrder="28">
+      <navLabel>
+      <text>五、归国竟然就是这么回事吗？</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#c018"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_29" playOrder="29">
+    <navLabel>
+    <text>第五章 辗转的生活</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#a014"/>
+      <navPoint id="np_30" playOrder="30">
+      <navLabel>
+      <text>一、西伯利亚归国者的处境</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#c019"/>
+      </navPoint>
+      <navPoint id="np_31" playOrder="31">
+      <navLabel>
+      <text>二、滚石般的日子</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#c020"/>
+      </navPoint>
+      <navPoint id="np_32" playOrder="32">
+      <navLabel>
+      <text>三、无论如何都希望能知道真相</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#c021"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>第六章 结核病疗养所</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#a015"/>
+      <navPoint id="np_34" playOrder="34">
+      <navLabel>
+      <text>一、失去一半的肺叶</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#c022"/>
+      </navPoint>
+      <navPoint id="np_35" playOrder="35">
+      <navLabel>
+      <text>二、最难熬的时期</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#c023"/>
+      </navPoint>
+      <navPoint id="np_36" playOrder="36">
+      <navLabel>
+      <text>三、无能为力的小市民</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#c024"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_37" playOrder="37">
+    <navLabel>
+    <text>第七章 经济高速增长</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#a016"/>
+      <navPoint id="np_38" playOrder="38">
+      <navLabel>
+      <text>一、下层的下层</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#c025"/>
+      </navPoint>
+      <navPoint id="np_39" playOrder="39">
+      <navLabel>
+      <text>二、最重要的是判断谁有权限</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#c026"/>
+      </navPoint>
+      <navPoint id="np_40" playOrder="40">
+      <navLabel>
+      <text>三、当时就是可以卖出这些商品的时代</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#c027"/>
+      </navPoint>
+      <navPoint id="np_41" playOrder="41">
+      <navLabel>
+      <text>四、搬入都营住宅</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#c028"/>
+      </navPoint>
+      <navPoint id="np_42" playOrder="42">
+      <navLabel>
+      <text>五、结婚生子</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#c029"/>
+      </navPoint>
+      <navPoint id="np_43" playOrder="43">
+      <navLabel>
+      <text>六、自立门户</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#c030"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_44" playOrder="44">
+    <navLabel>
+    <text>第八章 战争的记忆</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#a017"/>
+      <navPoint id="np_45" playOrder="45">
+      <navLabel>
+      <text>一、“一亿总中流”的社会想象</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#c031"/>
+      </navPoint>
+      <navPoint id="np_46" playOrder="46">
+      <navLabel>
+      <text>二、安定还是停滞？</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#c032"/>
+      </navPoint>
+      <navPoint id="np_47" playOrder="47">
+      <navLabel>
+      <text>三、是战争我就讨厌</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#c033"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_48" playOrder="48">
+    <navLabel>
+    <text>第九章 战后赔偿审判</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml#a018"/>
+      <navPoint id="np_49" playOrder="49">
+      <navLabel>
+      <text>一、社会性活动时代</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c034"/>
+      </navPoint>
+      <navPoint id="np_50" playOrder="50">
+      <navLabel>
+      <text>二、非战兵士之会</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c035"/>
+      </navPoint>
+      <navPoint id="np_51" playOrder="51">
+      <navLabel>
+      <text>三、重访赤塔</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c036"/>
+      </navPoint>
+      <navPoint id="np_52" playOrder="52">
+      <navLabel>
+      <text>四、只抚慰、不赔偿</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c037"/>
+      </navPoint>
+      <navPoint id="np_53" playOrder="53">
+      <navLabel>
+      <text>五、殖民地征兵问题</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c038"/>
+      </navPoint>
+      <navPoint id="np_54" playOrder="54">
+      <navLabel>
+      <text>六、我完全不在意别人的评价</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c039"/>
+      </navPoint>
+      <navPoint id="np_55" playOrder="55">
+      <navLabel>
+      <text>七、国民的良心</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c040"/>
+      </navPoint>
+      <navPoint id="np_56" playOrder="56">
+      <navLabel>
+      <text>八、只要还有希望，人就能活下去</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#c041"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_57" playOrder="57">
+    <navLabel>
+    <text>后记</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#a019"/>
+    </navPoint>
+    <navPoint id="np_58" playOrder="58">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0032.xhtml#TI1E1-1f68f0ed8da24d95a37c2fe540db3e00"/>
+    </navPoint>
+  </navMap>
+</ncx>

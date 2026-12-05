@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <clipPath id="avatar-clip">
+      <circle cx="300" cy="580" r="60"/>
+    </clipPath>
+  </defs>
+  <rect width="600" height="900" fill="#D9DEE4"/>
+  <path d="M 0 540 C 120 540 180 620 300 620 C 420 620 480 540 600 540 L 600 0 L 0 0 Z" fill="#3E5C76"/>
+  <text x="56" y="156" text-anchor="start" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="56" font-weight="700" letter-spacing="0.5">批判性思维（原书</text>
+  <text x="56" y="228" text-anchor="start" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="56" font-weight="700" letter-spacing="0.5">第4版） 第 1 - 168</text>
+  <text x="56" y="300" text-anchor="start" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="56" font-weight="700" letter-spacing="0.5">章</text>
+  <circle cx="300" cy="580" r="66" fill="#ffffff"/>
+  <circle cx="300" cy="580" r="60" fill="#eef0f2"/>
+  <text x="300" y="590.8" text-anchor="middle" fill="#3a3a3a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="66" font-weight="700">Q</text>
+  <text x="300" y="830" text-anchor="middle" fill="#2b2b2b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="600" letter-spacing="1">QQ阅读用户</text>
+</svg>

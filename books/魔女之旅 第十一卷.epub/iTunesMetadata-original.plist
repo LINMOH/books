@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F13355A6FAA2427F048F39E89FFEBE02</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/141004.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>679D0E59BF652F3DD3F1D9403BA2A6BB</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:898f1d0d-e44e-11ef-b139-1980ed70a217</string>
+		<key>unique-id</key>
+		<integer>6702961993049951652</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>魔女之旅 第十一卷</string>
+	<key>playlistName</key>
+	<string>魔女之旅 第十一卷</string>
+</dict>
+</plist>

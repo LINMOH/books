@@ -1,0 +1,112 @@
+.bodycontent {
+    display: block;
+    font-size: 1em;
+    line-height: 1.5em;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 1em 0
+    }
+.bodydivpic {
+    display: block;
+    width: 400px;
+    margin: 0 auto
+    }
+.bodydivpic1 {
+    display: block;
+    margin: 0 auto
+    }
+.bodydivpic2 {
+    display: block;
+    width: 651px;
+    margin: 0 auto
+    }
+.bold {
+    font-weight: 700
+    }
+.calibre {
+    display: block;
+    font-family: 宋体;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    height: auto;
+    width: auto
+    }
+.calibre2 {
+    text-decoration: none
+    }
+.calibre3 {
+    display: block;
+    height: 1em;
+    margin: 0;
+    border: currentColor none 0
+    }
+.center {
+    display: block;
+    text-align: center;
+    text-indent: 0;
+    margin: 1em 0
+    }
+.chaptercaption {
+    display: block;
+    font-size: 2em;
+    font-weight: 800;
+    line-height: 1.5em;
+    text-align: center;
+    margin: 0.67em 0
+    }
+.conquot {
+    font-size: 0.75em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 5pt 0
+    }
+.conquot1 {
+    display: block;
+    font-size: 0.75em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 5pt 0
+    }
+.indents {
+    display: block;
+    text-indent: 2em;
+    margin: 5pt 0
+    }
+.indentt {
+    display: block;
+    text-indent: 3em;
+    margin: 5pt 0
+    }
+.notecontent {
+    display: block;
+    font-size: 0.75em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 1em 0
+    }
+.sectionheading {
+    display: block;
+    font-size: 1.41667em;
+    font-weight: 800;
+    line-height: 1.5em;
+    text-align: center;
+    margin: 0.83em 0
+    }
+.subscript {
+    font-size: 0.75em;
+    vertical-align: super
+    }
+.subscript1 {
+    font-size: 0.77778em;
+    vertical-align: super
+    }

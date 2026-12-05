@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>2C91753B616BC60F7A093046AE760932</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/001.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>B20D07B3CE5D183DC6D42A11E4B06688</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:22302cbf-8b1e-499a-9ea3-d83fd6f1f294</string>
+		<key>unique-id</key>
+		<integer>-8302568697372265828</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>从零开始的异世界生活19</string>
+	<key>playlistName</key>
+	<string>从零开始的异世界生活19</string>
+	<key>releaseDate</key>
+	<string>2020-08-12</string>
+</dict>
+</plist>

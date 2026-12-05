@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>井上坚二</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>BF02DE47F7DC30C7C2A5B1339DBF44F2</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>package-file-hash</key>
+		<string>A260ED7A31D83F2B40F4DA9BF2C795E3</string>
+		<key>unique-id</key>
+		<integer>-6746131132722954453</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>笨蛋，测验，召唤兽 9</string>
+	<key>playlistName</key>
+	<string>笨蛋，测验，召唤兽 9</string>
+	<key>releaseDate</key>
+	<string>2011-02-22</string>
+</dict>
+</plist>

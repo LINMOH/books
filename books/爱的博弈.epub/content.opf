@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+  <metadata xmlns:calibre="http://calibre.kovidgoyal.net/2009/metadata" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:opf="http://www.idpf.org/2007/opf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <dc:title>爱的博弈</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="约翰•戈特曼；娜恩•西尔弗">约翰•戈特曼；娜恩•西尔弗</dc:creator>
+    <dc:identifier id="uuid_id" opf:scheme="uuid">bc7d257e-1208-4c84-88ae-f3e151f0fe18</dc:identifier>
+    <dc:contributor opf:role="bkp">calibre (3.22.1) [https://calibre-ebook.com]</dc:contributor>
+    <dc:date>2014-01-31T16:00:00+00:00</dc:date>
+    <dc:publisher>浙江人民出版社</dc:publisher>
+    <dc:language>zh</dc:language>
+    <dc:identifier opf:scheme="calibre">ecdd991b-638a-493f-a765-abd0437387fc</dc:identifier>
+    <dc:identifier opf:scheme="MOBI-ASIN">B00JLA1WPC</dc:identifier>
+    <meta name="calibre:title_sort" content="爱的博弈"/>
+    <meta name="cover" content="cover"/>
+    <meta name="calibre:timestamp" content="2018-04-27T23:36:18.826000+00:00"/>
+    <meta content="horizontal-lr" name="primary-writing-mode"/>
+    <meta name="calibre:author_link_map" content="{&quot;约翰•戈特曼；娜恩•西尔弗&quot;: &quot;&quot;}"/>
+  </metadata>
+  <manifest>
+    <item href="titlepage.xhtml" id="titlepage" media-type="application/xhtml+xml"/>
+    <item href="text/part0000.html" id="id46" media-type="application/xhtml+xml"/>
+    <item href="text/part0001.html" id="id47" media-type="application/xhtml+xml"/>
+    <item href="text/part0002.html" id="id48" media-type="application/xhtml+xml"/>
+    <item href="text/part0003.html" id="id49" media-type="application/xhtml+xml"/>
+    <item href="text/part0005_split_000.html" id="id516" media-type="application/xhtml+xml"/>
+    <item href="text/part0005_split_001.html" id="id515" media-type="application/xhtml+xml"/>
+    <item href="text/part0005_split_002.html" id="id514" media-type="application/xhtml+xml"/>
+    <item href="text/part0005_split_003.html" id="id513" media-type="application/xhtml+xml"/>
+    <item href="text/part0005_split_004.html" id="id512" media-type="application/xhtml+xml"/>
+    <item href="text/part0005_split_005.html" id="id511" media-type="application/xhtml+xml"/>
+    <item href="text/part0006_split_000.html" id="id524" media-type="application/xhtml+xml"/>
+    <item href="text/part0006_split_001.html" id="id523" media-type="application/xhtml+xml"/>
+    <item href="text/part0006_split_002.html" id="id522" media-type="application/xhtml+xml"/>
+    <item href="text/part0006_split_003.html" id="id521" media-type="application/xhtml+xml"/>
+    <item href="text/part0007_split_000.html" id="id535" media-type="application/xhtml+xml"/>
+    <item href="text/part0007_split_001.html" id="id534" media-type="application/xhtml+xml"/>
+    <item href="text/part0007_split_002.html" id="id533" media-type="application/xhtml+xml"/>
+    <item href="text/part0007_split_003.html" id="id532" media-type="application/xhtml+xml"/>
+    <item href="text/part0007_split_004.html" id="id531" media-type="application/xhtml+xml"/>
+    <item href="text/part0008_split_000.html" id="id543" media-type="application/xhtml+xml"/>
+    <item href="text/part0008_split_001.html" id="id542" media-type="application/xhtml+xml"/>
+    <item href="text/part0008_split_002.html" id="id541" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_000.html" id="id5512" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_001.html" id="id5511" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_002.html" id="id5510" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_003.html" id="id559" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_004.html" id="id558" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_005.html" id="id557" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_006.html" id="id556" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_007.html" id="id555" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_008.html" id="id554" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_009.html" id="id553" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_010.html" id="id552" media-type="application/xhtml+xml"/>
+    <item href="text/part0009_split_011.html" id="id551" media-type="application/xhtml+xml"/>
+    <item href="text/part0010_split_000.html" id="id563" media-type="application/xhtml+xml"/>
+    <item href="text/part0010_split_001.html" id="id562" media-type="application/xhtml+xml"/>
+    <item href="text/part0010_split_002.html" id="id561" media-type="application/xhtml+xml"/>
+    <item href="text/part0011_split_000.html" id="id575" media-type="application/xhtml+xml"/>
+    <item href="text/part0011_split_001.html" id="id574" media-type="application/xhtml+xml"/>
+    <item href="text/part0011_split_002.html" id="id573" media-type="application/xhtml+xml"/>
+    <item href="text/part0011_split_003.html" id="id572" media-type="application/xhtml+xml"/>
+    <item href="text/part0011_split_004.html" id="id571" media-type="application/xhtml+xml"/>
+    <item href="text/part0012_split_000.html" id="id585" media-type="application/xhtml+xml"/>
+    <item href="text/part0012_split_001.html" id="id584" media-type="application/xhtml+xml"/>
+    <item href="text/part0012_split_002.html" id="id583" media-type="application/xhtml+xml"/>
+    <item href="text/part0012_split_003.html" id="id582" media-type="application/xhtml+xml"/>
+    <item href="text/part0012_split_004.html" id="id581" media-type="application/xhtml+xml"/>
+    <item href="text/part0013_split_000.html" id="id596" media-type="application/xhtml+xml"/>
+    <item href="text/part0013_split_001.html" id="id595" media-type="application/xhtml+xml"/>
+    <item href="text/part0013_split_002.html" id="id594" media-type="application/xhtml+xml"/>
+    <item href="text/part0013_split_003.html" id="id593" media-type="application/xhtml+xml"/>
+    <item href="text/part0013_split_004.html" id="id592" media-type="application/xhtml+xml"/>
+    <item href="text/part0013_split_005.html" id="id591" media-type="application/xhtml+xml"/>
+    <item href="text/part0014_split_000.html" id="id605" media-type="application/xhtml+xml"/>
+    <item href="text/part0014_split_001.html" id="id604" media-type="application/xhtml+xml"/>
+    <item href="text/part0014_split_002.html" id="id603" media-type="application/xhtml+xml"/>
+    <item href="text/part0014_split_003.html" id="id602" media-type="application/xhtml+xml"/>
+    <item href="text/part0014_split_004.html" id="id601" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_000.html" id="id618" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_001.html" id="id617" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_002.html" id="id616" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_003.html" id="id615" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_004.html" id="id614" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_005.html" id="id613" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_006.html" id="id612" media-type="application/xhtml+xml"/>
+    <item href="text/part0015_split_007.html" id="id611" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_000.html" id="id628" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_001.html" id="id627" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_002.html" id="id626" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_003.html" id="id625" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_004.html" id="id624" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_005.html" id="id623" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_006.html" id="id622" media-type="application/xhtml+xml"/>
+    <item href="text/part0016_split_007.html" id="id621" media-type="application/xhtml+xml"/>
+    <item href="text/part0017_split_000.html" id="id635" media-type="application/xhtml+xml"/>
+    <item href="text/part0017_split_001.html" id="id634" media-type="application/xhtml+xml"/>
+    <item href="text/part0017_split_002.html" id="id633" media-type="application/xhtml+xml"/>
+    <item href="text/part0017_split_003.html" id="id632" media-type="application/xhtml+xml"/>
+    <item href="text/part0017_split_004.html" id="id631" media-type="application/xhtml+xml"/>
+    <item href="text/part0018.html" id="id64" media-type="application/xhtml+xml"/>
+    <item href="text/part0019.html" id="id65" media-type="application/xhtml+xml"/>
+    <item href="text/part0020.html" id="id66" media-type="application/xhtml+xml"/>
+    <item href="text/part0021_split_000.html" id="id674" media-type="application/xhtml+xml"/>
+    <item href="text/part0021_split_001.html" id="id673" media-type="application/xhtml+xml"/>
+    <item href="text/part0021_split_002.html" id="id672" media-type="application/xhtml+xml"/>
+    <item href="text/part0021_split_003.html" id="id671" media-type="application/xhtml+xml"/>
+    <item href="text/part0022.html" id="id68" media-type="application/xhtml+xml"/>
+    <item href="text/part0023.html" id="id69" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="page_styles.css" id="page_css" media-type="text/css"/>
+    <item href="stylesheet.css" id="css" media-type="text/css"/>
+    <item href="cover.jpeg" id="cover" media-type="image/jpeg"/>
+    <item href="images/00001.jpeg" id="id1" media-type="image/jpeg"/>
+    <item href="images/00002.jpeg" id="id2" media-type="image/jpeg"/>
+    <item href="images/00003.jpeg" id="id3" media-type="image/jpeg"/>
+    <item href="images/00004.jpeg" id="id4" media-type="image/jpeg"/>
+    <item href="images/00005.jpeg" id="id5" media-type="image/jpeg"/>
+    <item href="images/00006.jpeg" id="id6" media-type="image/jpeg"/>
+    <item href="images/00007.jpeg" id="id7" media-type="image/jpeg"/>
+    <item href="images/00008.jpeg" id="id8" media-type="image/jpeg"/>
+    <item href="images/00009.jpeg" id="id9" media-type="image/jpeg"/>
+    <item href="images/00010.jpeg" id="id10" media-type="image/jpeg"/>
+    <item href="images/00011.jpeg" id="id11" media-type="image/jpeg"/>
+    <item href="images/00013.jpeg" id="id12" media-type="image/jpeg"/>
+    <item href="images/00014.jpeg" id="id13" media-type="image/jpeg"/>
+    <item href="images/00017.jpeg" id="id16" media-type="image/jpeg"/>
+    <item href="images/00018.jpeg" id="id17" media-type="image/jpeg"/>
+    <item href="images/00019.jpeg" id="id18" media-type="image/jpeg"/>
+    <item href="images/00020.jpeg" id="id19" media-type="image/jpeg"/>
+    <item href="images/00021.jpeg" id="id20" media-type="image/jpeg"/>
+    <item href="images/00022.jpeg" id="id21" media-type="image/jpeg"/>
+    <item href="images/00023.jpeg" id="id22" media-type="image/jpeg"/>
+    <item href="images/00024.jpeg" id="id23" media-type="image/jpeg"/>
+    <item href="images/00025.jpeg" id="id24" media-type="image/jpeg"/>
+    <item href="images/00026.jpeg" id="id25" media-type="image/jpeg"/>
+    <item href="images/00027.jpeg" id="id26" media-type="image/jpeg"/>
+    <item href="images/00028.jpeg" id="id27" media-type="image/jpeg"/>
+    <item href="images/00029.jpeg" id="id28" media-type="image/jpeg"/>
+    <item href="images/00030.jpeg" id="id29" media-type="image/jpeg"/>
+    <item href="images/00031.jpeg" id="id30" media-type="image/jpeg"/>
+    <item href="images/00032.jpeg" id="id31" media-type="image/jpeg"/>
+    <item href="images/00033.jpeg" id="id32" media-type="image/jpeg"/>
+    <item href="images/00034.png" id="id33" media-type="image/png"/>
+    <item href="images/00035.jpeg" id="id34" media-type="image/jpeg"/>
+    <item href="images/00036.jpeg" id="id35" media-type="image/jpeg"/>
+    <item href="images/00037.jpeg" id="id36" media-type="image/jpeg"/>
+    <item href="images/00038.jpeg" id="id37" media-type="image/jpeg"/>
+    <item href="images/00039.jpeg" id="id38" media-type="image/jpeg"/>
+    <item href="images/00040.jpeg" id="id39" media-type="image/jpeg"/>
+    <item href="images/00041.jpeg" id="id40" media-type="image/jpeg"/>
+    <item href="images/00042.jpeg" id="id41" media-type="image/jpeg"/>
+    <item href="images/00043.jpeg" id="id42" media-type="image/jpeg"/>
+    <item href="images/00044.jpeg" id="id43" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="titlepage"/>
+    <itemref idref="id46"/>
+    <itemref idref="id47"/>
+    <itemref idref="id48"/>
+    <itemref idref="id49"/>
+    <itemref idref="id516"/>
+    <itemref idref="id515"/>
+    <itemref idref="id514"/>
+    <itemref idref="id513"/>
+    <itemref idref="id512"/>
+    <itemref idref="id511"/>
+    <itemref idref="id524"/>
+    <itemref idref="id523"/>
+    <itemref idref="id522"/>
+    <itemref idref="id521"/>
+    <itemref idref="id535"/>
+    <itemref idref="id534"/>
+    <itemref idref="id533"/>
+    <itemref idref="id532"/>
+    <itemref idref="id531"/>
+    <itemref idref="id543"/>
+    <itemref idref="id542"/>
+    <itemref idref="id541"/>
+    <itemref idref="id5512"/>
+    <itemref idref="id5511"/>
+    <itemref idref="id5510"/>
+    <itemref idref="id559"/>
+    <itemref idref="id558"/>
+    <itemref idref="id557"/>
+    <itemref idref="id556"/>
+    <itemref idref="id555"/>
+    <itemref idref="id554"/>
+    <itemref idref="id553"/>
+    <itemref idref="id552"/>
+    <itemref idref="id551"/>
+    <itemref idref="id563"/>
+    <itemref idref="id562"/>
+    <itemref idref="id561"/>
+    <itemref idref="id575"/>
+    <itemref idref="id574"/>
+    <itemref idref="id573"/>
+    <itemref idref="id572"/>
+    <itemref idref="id571"/>
+    <itemref idref="id585"/>
+    <itemref idref="id584"/>
+    <itemref idref="id583"/>
+    <itemref idref="id582"/>
+    <itemref idref="id581"/>
+    <itemref idref="id596"/>
+    <itemref idref="id595"/>
+    <itemref idref="id594"/>
+    <itemref idref="id593"/>
+    <itemref idref="id592"/>
+    <itemref idref="id591"/>
+    <itemref idref="id605"/>
+    <itemref idref="id604"/>
+    <itemref idref="id603"/>
+    <itemref idref="id602"/>
+    <itemref idref="id601"/>
+    <itemref idref="id618"/>
+    <itemref idref="id617"/>
+    <itemref idref="id616"/>
+    <itemref idref="id615"/>
+    <itemref idref="id614"/>
+    <itemref idref="id613"/>
+    <itemref idref="id612"/>
+    <itemref idref="id611"/>
+    <itemref idref="id628"/>
+    <itemref idref="id627"/>
+    <itemref idref="id626"/>
+    <itemref idref="id625"/>
+    <itemref idref="id624"/>
+    <itemref idref="id623"/>
+    <itemref idref="id622"/>
+    <itemref idref="id621"/>
+    <itemref idref="id635"/>
+    <itemref idref="id634"/>
+    <itemref idref="id633"/>
+    <itemref idref="id632"/>
+    <itemref idref="id631"/>
+    <itemref idref="id64"/>
+    <itemref idref="id65"/>
+    <itemref idref="id66"/>
+    <itemref idref="id674"/>
+    <itemref idref="id673"/>
+    <itemref idref="id672"/>
+    <itemref idref="id671"/>
+    <itemref idref="id68"/>
+    <itemref idref="id69"/>
+  </spine>
+  <guide>
+    <reference href="text/part0005_split_000.html#a006" title="start" type="text"/>
+    <reference href="titlepage.xhtml" title="Cover" type="cover"/>
+    <reference href="text/part0003.html#2RHM1-3d5d471d44a04c8db471be7acefb9796" title="目录" type="toc"/>
+  </guide>
+</package>

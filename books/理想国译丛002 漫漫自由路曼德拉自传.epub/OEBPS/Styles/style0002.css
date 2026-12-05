@@ -1,0 +1,88 @@
+.bodycontent {
+    display: block;
+    font-size: 1em;
+    line-height: 1.5em;
+    text-align: justify;
+    text-indent: 2em;
+    margin: 1em 0
+    }
+.bodypic {
+    display: block;
+    font-size: 2em;
+    line-height: 1.2;
+    text-align: center;
+    margin: 20px 0 1em
+    }
+.bold {
+    font-weight: 700
+    }
+.calibre {
+    display: block;
+    font-family: 宋体;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    text-decoration: none
+    }
+.calibre2 {
+    height: auto;
+    width: auto
+    }
+.center {
+    display: block;
+    text-align: center;
+    text-indent: 0;
+    margin: 1em 0
+    }
+.conquot {
+    font-size: 0.75em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 48px;
+    margin: 5pt 0
+    }
+.imgdescript {
+    display: block;
+    font-size: 0.75em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 0;
+    margin: 20px 30px
+    }
+.indents {
+    display: block;
+    text-indent: 2em;
+    margin: 5pt 0
+    }
+.notecontent {
+    display: block;
+    font-size: 0.58333em;
+    letter-spacing: auto;
+    line-height: 1.5em;
+    text-align: left;
+    text-indent: 2em;
+    margin: 1em 0
+    }
+.right {
+    display: block;
+    text-align: right;
+    text-indent: 0;
+    margin: 1em 0
+    }
+.sequence {
+    display: block;
+    font-size: 2em;
+    font-weight: 800;
+    line-height: 1.5em;
+    text-align: center;
+    margin: 0.67em 0
+    }
+.subscript {
+    font-size: 0.75em;
+    vertical-align: super
+    }

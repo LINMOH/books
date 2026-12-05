@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>Re：从零开始的异世界生活11</dc:title>
+    <dc:creator opf:file-as="no3body" opf:role="aut">长月达平</dc:creator>
+    <dc:language>zh</dc:language>
+    <dc:description>跨越「试炼」，整理好对留在原本世界的双亲的心情后，菜月‧昴要支持爱蜜莉雅，救醒雷姆——就在为这新的决心做好四处奔走的觉悟时，昴又再度于熟悉的痛苦中殒命，然后「死亡回归」。
+
+与「掏肠者」艾尔莎——在异世界中第一个杀死昴的杀手再会。
+
+与强敌再战而感到战栗的昴，利用「死亡回归」摸索最佳策略。可是，第二次的「圣域」轮回却走上跟昴的记忆完全不同的发展——
+
+「本大爷啊——不准公主殿下以外的人挑战『试炼』。就只有你，绝对不准。」
+
+超受欢迎的网路小说，波涛汹涌又浑沌不明的第十一集。——螺旋的齿轮开始错位。</dc:description>
+    <dc:date opf:event="modification">2018-01-08</dc:date>
+    <meta content="0.9.7" name="Sigil version" />
+    <meta name="cover" content="x08038610-1a42-42c8-b18a-bc427de46398" />
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="Style0001.css" href="Styles/Style0001.css" media-type="text/css"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents2.xhtml" href="Text/contents2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji.xhtml" href="Text/houji.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages01.xhtml" href="Text/colorpages01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x1.jpg" href="Images/1.jpg" media-type="image/jpeg"/>
+    <item id="x2.jpg" href="Images/2.jpg" media-type="image/jpeg"/>
+    <item id="x3.jpg" href="Images/3.jpg" media-type="image/jpeg"/>
+    <item id="x4.jpg" href="Images/4.jpg" media-type="image/jpeg"/>
+    <item id="x5.jpg" href="Images/5.jpg" media-type="image/jpeg"/>
+    <item id="x6.jpg" href="Images/6.jpg" media-type="image/jpeg"/>
+    <item id="x7.jpg" href="Images/7.jpg" media-type="image/jpeg"/>
+    <item id="x8.jpg" href="Images/8.jpg" media-type="image/jpeg"/>
+    <item id="x9.jpg" href="Images/9.jpg" media-type="image/jpeg"/>
+    <item id="x10.jpg" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="x11.jpg" href="Images/11.jpg" media-type="image/jpeg"/>
+    <item id="x12.jpg" href="Images/12.jpg" media-type="image/jpeg"/>
+    <item id="x13.jpg" href="Images/13.jpg" media-type="image/jpeg"/>
+    <item id="x14.jpg" href="Images/14.jpg" media-type="image/jpeg"/>
+    <item id="x15.jpg" href="Images/15.jpg" media-type="image/jpeg"/>
+    <item id="x16.jpg" href="Images/16.jpg" media-type="image/jpeg"/>
+    <item id="x17.jpg" href="Images/17.jpg" media-type="image/jpeg"/>
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="colorpages02.xhtml" href="Text/colorpages02.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages03.xhtml" href="Text/colorpages03.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages04.xhtml" href="Text/colorpages04.xhtml" media-type="application/xhtml+xml"/>
+    <item id="colorpages05.xhtml" href="Text/colorpages05.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji2.xhtml" href="Text/houji2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="houji3.xhtml" href="Text/houji3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x18.jpg" href="Images/18.jpg" media-type="image/jpeg"/>
+    <item id="x02.jpg" href="Images/02.jpg" media-type="image/jpeg"/>
+    <item id="x03.jpg" href="Images/03.jpg" media-type="image/jpeg"/>
+    <item id="x07.jpg" href="Images/07.jpg" media-type="image/jpeg"/>
+    <item id="x08.jpg" href="Images/08.jpg" media-type="image/jpeg"/>
+    <item id="x09.jpg" href="Images/09.jpg" media-type="image/jpeg"/>
+    <item id="xf66ed91f-9948-46a6-a2b3-95c56e046435" href="Images/10.jpg" media-type="image/jpeg"/>
+    <item id="xd15cd4b2-4503-44d3-a7a5-950e0f9bc305" href="Images/11.jpg" media-type="image/jpeg"/>
+    <item id="xef46486a-ef02-426f-875f-151e48deae1d" href="Images/12.jpg" media-type="image/jpeg"/>
+    <item id="x11158836-aeb0-42c6-8c81-9aa9eb8962f2" href="Images/13.jpg" media-type="image/jpeg"/>
+    <item id="x8f216d79-3790-47d8-a08e-0f8f43134393" href="Images/14.jpg" media-type="image/jpeg"/>
+    <item id="x047ae865-fa2c-4911-be8d-57c3edbb323c" href="Images/15.jpg" media-type="image/jpeg"/>
+    <item id="xf8d71a38-8945-4cd1-8327-c9a960752a04" href="Images/16.jpg" media-type="image/jpeg"/>
+    <item id="x21dbf5fa-d0d8-4008-9b7c-a70bd1e9a542" href="Images/18.jpg" media-type="image/jpeg"/>
+    <item id="jianjie.xhtml" href="Text/jianjie.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0006.xhtml" href="Text/Section0006.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x06.jpg" href="Images/06.jpg" media-type="image/jpeg"/>
+    <item id="x01.jpg" href="Images/01.jpg" media-type="image/jpeg"/>
+    <item id="x08038610-1a42-42c8-b18a-bc427de46398" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="x04.jpg" href="Images/04.jpg" media-type="image/jpeg"/>
+    <item id="x05.jpg" href="Images/05.jpg" media-type="image/jpeg"/>
+    <item id="xc77882de-540f-4f9f-b572-b9ed6e15574f" href="Images/17.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="jianjie.xhtml"/>
+    <itemref idref="colorpages01.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="colorpages02.xhtml"/>
+    <itemref idref="colorpages03.xhtml"/>
+    <itemref idref="colorpages04.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="colorpages05.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="contents.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="contents2.xhtml"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
+    <itemref idref="Section0004.xhtml"/>
+    <itemref idref="Section0005.xhtml"/>
+    <itemref idref="Section0006.xhtml"/>
+    <itemref idref="houji.xhtml"/>
+    <itemref idref="houji2.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="houji3.xhtml"/>
+  </spine>
+  <guide>
+  </guide>
+</package>

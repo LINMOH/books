@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>249A5447D89D3374EDAF70D99DAB496F</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/134319.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>774CABD3F004AC65FA2CD80E806D7E06</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:022a42a1-e44e-11ef-9d51-cbf5695d24a1</string>
+		<key>unique-id</key>
+		<integer>-87557772439213706</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>魔女之旅 第九卷</string>
+	<key>playlistName</key>
+	<string>魔女之旅 第九卷</string>
+</dict>
+</plist>

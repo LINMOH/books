@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>761856</integer>
+	<key>BKDisplayName</key>
+	<string>创造日本-[荷]伊恩·布鲁玛</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586829</integer>
+	<key>artistName</key>
+	<string>[荷] 伊恩·布鲁玛</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F196FCA42CD11550BC4B298680CA53FF</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00085.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8F008F9A4CA66784BB3F5B99050B60A2</string>
+		<key>publisher-unique-id</key>
+		<string>0</string>
+		<key>unique-id</key>
+		<integer>-3473083983811222033</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛024·创造日本：1853—1964（重新解读“日本成为现在的日本”的过程）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:09Z</date>
+</dict>
+</plist>

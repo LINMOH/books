@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5128192</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 05X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586857</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>687FBDE4EFD8E73293473FAE4C6DF2A1</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>92E45E41FF69F2BA4C9D86F578DC33E8</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:bf839fbf-2aae-43b4-a276-4944e53c6502</string>
+		<key>unique-id</key>
+		<integer>-8256268249246128269</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;「新约」系列，进入新展开！&lt;/p&gt;
+&lt;p&gt;11月。超巨大文化祭「一端览祭」的季节来临了。&lt;/p&gt;
+&lt;p&gt;在这样的时刻，终于回到学园都市的上条当麻。在因俄罗斯爆发的第三次世界大战而引发的「对格雷姆林远征」之后，他与茵蒂克丝和御坂美琴之间那种温馨平稳的日常生活终于回归──。本以为可以快乐地享受这一切，但意外人物的出现让他的愿望化为泡影？！出现在他面前的最强「敌人」究竟是谁？&lt;/p&gt;
+&lt;p&gt;作为路痴芙蕾梅亚的监护人，在学园都市内四处奔波的滨面、一如既往地照顾最后之作的</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 05X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:37Z</date>
+</dict>
+</plist>

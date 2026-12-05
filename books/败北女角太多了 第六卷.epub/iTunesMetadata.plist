@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4734976</integer>
+	<key>BKDisplayName</key>
+	<string>败北女角太多了！ 第六卷 - 雨森たきび</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586869</integer>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1411E383620C6A919BB83CB4AF36743A</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/188194.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>0082ED58CFB270B11E26BA7C8ACC173B</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:0850d29e-7359-11ef-8ae2-8f0aaf6bf86a</string>
+		<key>unique-id</key>
+		<integer>6368878128882405433</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>春天，学长姐们毕业在即。烧盐悄悄对我耳语：「阿温，和我去约会吧？」…… 没想到自己的高中生活居然会发生这种事件。竹岛水族馆的初次约会、与麻烦女生们的攻防。然而，这时候的我还不晓得──烧盐抱持的烦恼、心中的动摇。最意外的是，我竟要「赌上退出社团」和烧盐比赛百米短跑──
+超人气确定败北恋爱喜剧第 6 弹──小麦色少女所掀起的，春日风暴。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>败北女角太多了！ 第六卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:49Z</date>
+</dict>
+</plist>

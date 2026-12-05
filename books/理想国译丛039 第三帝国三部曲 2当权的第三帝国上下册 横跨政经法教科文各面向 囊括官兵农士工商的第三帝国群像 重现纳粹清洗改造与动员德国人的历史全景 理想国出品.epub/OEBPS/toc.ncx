@@ -1,0 +1,279 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="3180700823" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛039 第三帝国三部曲 2：当权的第三帝国（上下册 横跨政经法教科文各面向 囊括官兵农士工商的第三帝国群像 重现纳粹清洗、改造与动员德国人的历史全景 理想国出品）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#aid-1T141"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#aid-2RHM1"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>M译从序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#aid-3Q281"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>图片列表与版权信息</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#aid-6LJU1"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>地图目录</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#aid-7K4G1"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>序言</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#aid-8IL21"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>序幕</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-9H5K1"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第一章 警察国家</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#aid-AFM61"/>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第一节“长刀之夜”</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#sigil_toc_id_8"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第二节 镇压和反抗</text>
+      </navLabel>
+      <content src="Text/part0012.xhtml#aid-BE6O1"/>
+      </navPoint>
+      <navPoint id="np_11" playOrder="11">
+      <navLabel>
+      <text>第三节 “人民公敌”</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#aid-CCNA1"/>
+      </navPoint>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第四节 恐怖手腕</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#aid-DB7S1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第二章 精神动员</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#aid-E9OE1"/>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第一节 启蒙人民</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#sigil_toc_id_9"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第二节 为德国而写作</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#aid-F8901"/>
+      </navPoint>
+      <navPoint id="np_16" playOrder="16">
+      <navLabel>
+      <text>第三节 视角问题</text>
+      </navLabel>
+      <content src="Text/part0017.xhtml#aid-G6PI1"/>
+      </navPoint>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第四节 从不协到协和</text>
+      </navLabel>
+      <content src="Text/part0018.xhtml#aid-H5A41"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第三章 灵魂改造</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#aid-I3QM1"/>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第一节 信仰问题</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#sigil_toc_id_10"/>
+      </navPoint>
+      <navPoint id="np_20" playOrder="20">
+      <navLabel>
+      <text>第二节 天主教徒和异教徒</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#aid-J2B81"/>
+      </navPoint>
+      <navPoint id="np_21" playOrder="21">
+      <navLabel>
+      <text>第三节 青年就是未来</text>
+      </navLabel>
+      <content src="Text/part0021.xhtml#aid-K0RQ1"/>
+      </navPoint>
+      <navPoint id="np_22" playOrder="22">
+      <navLabel>
+      <text>第四节 “反智斗争”</text>
+      </navLabel>
+      <content src="Text/part0022.xhtml#aid-KVCC1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>第四章 繁荣和掠夺</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#aid-LTSU1"/>
+      <navPoint id="np_24" playOrder="24">
+      <navLabel>
+      <text>第一节 “战胜失业”</text>
+      </navLabel>
+      <content src="Text/part0023.xhtml#sigil_toc_id_11"/>
+      </navPoint>
+      <navPoint id="np_25" playOrder="25">
+      <navLabel>
+      <text>第二节 商业、政治和战争</text>
+      </navLabel>
+      <content src="Text/part0024.xhtml#aid-MSDG1"/>
+      </navPoint>
+      <navPoint id="np_26" playOrder="26">
+      <navLabel>
+      <text>第三节 经济的雅利安化</text>
+      </navLabel>
+      <content src="Text/part0025.xhtml#aid-NQU21"/>
+      </navPoint>
+      <navPoint id="np_27" playOrder="27">
+      <navLabel>
+      <text>第四节 分赃</text>
+      </navLabel>
+      <content src="Text/part0026.xhtml#aid-OPEK1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_28" playOrder="28">
+    <navLabel>
+    <text>第五章 建立人民共同体</text>
+    </navLabel>
+    <content src="Text/part0027.xhtml#aid-PNV61"/>
+      <navPoint id="np_29" playOrder="29">
+      <navLabel>
+      <text>第一节 血与土</text>
+      </navLabel>
+      <content src="Text/part0027.xhtml#sigil_toc_id_12"/>
+      </navPoint>
+      <navPoint id="np_30" playOrder="30">
+      <navLabel>
+      <text>第二节 中产阶级的命运</text>
+      </navLabel>
+      <content src="Text/part0028.xhtml#aid-QMFO1"/>
+      </navPoint>
+      <navPoint id="np_31" playOrder="31">
+      <navLabel>
+      <text>第三节 驯服无产阶级</text>
+      </navLabel>
+      <content src="Text/part0029.xhtml#aid-RL0A1"/>
+      </navPoint>
+      <navPoint id="np_32" playOrder="32">
+      <navLabel>
+      <text>第四节 承诺与现实</text>
+      </navLabel>
+      <content src="Text/part0030.xhtml#aid-SJGS1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>第六章 走向种族乌托邦</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml#aid-TI1E1"/>
+      <navPoint id="np_34" playOrder="34">
+      <navLabel>
+      <text>第一节 以科学精神的名义</text>
+      </navLabel>
+      <content src="Text/part0031.xhtml#sigil_toc_id_13"/>
+      </navPoint>
+      <navPoint id="np_35" playOrder="35">
+      <navLabel>
+      <text>第二节 纽伦堡法案</text>
+      </navLabel>
+      <content src="Text/part0032.xhtml#aid-UGI01"/>
+      </navPoint>
+      <navPoint id="np_36" playOrder="36">
+      <navLabel>
+      <text>第三节 “犹太人必须滚出欧洲”</text>
+      </navLabel>
+      <content src="Text/part0033.xhtml#aid-VF2I1"/>
+      </navPoint>
+      <navPoint id="np_37" playOrder="37">
+      <navLabel>
+      <text>第四节 碎玻璃之夜</text>
+      </navLabel>
+      <content src="Text/part0034.xhtml#aid-10DJ41"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_38" playOrder="38">
+    <navLabel>
+    <text>第七章 通向战争之路</text>
+    </navLabel>
+    <content src="Text/part0035.xhtml#aid-11C3M1"/>
+      <navPoint id="np_39" playOrder="39">
+      <navLabel>
+      <text>第一节 从弱小到强大</text>
+      </navLabel>
+      <content src="Text/part0035.xhtml#sigil_toc_id_14"/>
+      </navPoint>
+      <navPoint id="np_40" playOrder="40">
+      <navLabel>
+      <text>第二节 建立大德意志</text>
+      </navLabel>
+      <content src="Text/part0036.xhtml#aid-12AK81"/>
+      </navPoint>
+      <navPoint id="np_41" playOrder="41">
+      <navLabel>
+      <text>第三节 强取捷克斯洛伐克</text>
+      </navLabel>
+      <content src="Text/part0037.xhtml#aid-1394Q1"/>
+      </navPoint>
+      <navPoint id="np_42" playOrder="42">
+      <navLabel>
+      <text>第四节 进军东方</text>
+      </navLabel>
+      <content src="Text/part0038.xhtml#aid-147LC1"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_43" playOrder="43">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0039.xhtml#aid-1565U1"/>
+    </navPoint>
+    <navPoint id="np_44" playOrder="44">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0040.xhtml#aid-164MG1"/>
+    </navPoint>
+  </navMap>
+</ncx>

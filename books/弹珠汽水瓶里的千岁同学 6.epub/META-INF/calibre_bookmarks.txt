@@ -1,0 +1,4 @@
+encoding=json+base64:
+W3sicG9zIjogImVwdWJjZmkoLzIvMi80LzJANDkuOTQ6NDkuOTMpIiwgInBvc190eXBlIjogImVwdWJj
+ZmkiLCAidGltZXN0YW1wIjogIjIwMjUtMDgtMjRUMDU6MjE6MDIuNzMzNzUxKzAwOjAwIiwgInR5cGUi
+OiAibGFzdC1yZWFkIn1d

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>18923520</integer>
+	<key>BKDisplayName</key>
+	<string>模型思维</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>814121511</integer>
+	<key>artistName</key>
+	<string>斯科特·佩奇</string>
+	<key>book-info</key>
+	<dict>
+		<key>publication-version</key>
+		<real>0.0</real>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>模型思维</string>
+	<key>pageCount</key>
+	<integer>1</integer>
+	<key>updateDate</key>
+	<date>2026-10-19T16:51:51Z</date>
+</dict>
+</plist>

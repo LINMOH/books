@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7000064</integer>
+	<key>BKDisplayName</key>
+	<string>创约 某魔法的禁书目录 06X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586859</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>63ED907D89B0A54DBB69561C4D069A3A</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/GT06_Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C7243B4F3D0AAA3CB7752EDE517930C2</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:7eadc0bc-d9b7-4928-b075-0b5116d65ba5</string>
+		<key>unique-id</key>
+		<integer>7153626201006195999</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;拥有破格力量的大姐姐们竟在学园都市之外的涩谷展开了上条争夺战！？&lt;/p&gt;
+&lt;p&gt;十二月三十一日。&lt;/p&gt;
+&lt;p&gt;可靠的前辈云川芹亚竟邀请身无长物的不幸少年上条当麻前往涩谷打工？！&lt;/p&gt;
+&lt;p&gt;可是，这座相对学园都市来说显得极为客场的城市中，「那个」爱丽丝的同伴，想来就极端强大的魔女阿拉迪娅陡然袭来。对方的目的是取走上条的性命——！！&lt;/p&gt;
+&lt;p&gt;喧闹的涩谷大街上，阿拉迪娅的右手在刹那间就破坏了少年的身体，彻底地杀掉了上条当麻……本应如此发展时，超性感大姐姐博洛尼魅魔对上条伸出了援手？！于是，上条牵住大姐姐的手，开始了地狱般的逃亡之路！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 06X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:39Z</date>
+</dict>
+</plist>

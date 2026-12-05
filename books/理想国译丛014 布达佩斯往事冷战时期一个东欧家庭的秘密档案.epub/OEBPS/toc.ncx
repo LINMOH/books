@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="109530002" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛014 · 布达佩斯往事：冷战时期一个东欧家庭的秘密档案</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#a002"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#2RHM1-bcedb9588d6d46dcbea34c0174431c91"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#3Q281-bcedb9588d6d46dcbea34c0174431c91"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读 见证冷战历史的家庭故事</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#a006"/>
+      <navPoint id="np_5" playOrder="5">
+      <navLabel>
+      <text>一、恐怖与暴力</text>
+      </navLabel>
+      <content src="Text/part0006.xhtml#b001"/>
+      </navPoint>
+      <navPoint id="np_6" playOrder="6">
+      <navLabel>
+      <text>二、无处不在的“告密者”</text>
+      </navLabel>
+      <content src="Text/part0007.xhtml#b002"/>
+      </navPoint>
+      <navPoint id="np_7" playOrder="7">
+      <navLabel>
+      <text>三、极权统治下的“勇敢”和“人性”</text>
+      </navLabel>
+      <content src="Text/part0008.xhtml#b003"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>中文版自序 送给我的中国读者</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#a007"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#7K4G1-bcedb9588d6d46dcbea34c0174431c91"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>引言</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#a010"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第一章 从热战到冷战</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#a011"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第二章 幸福的童年</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#a012"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第三章 妈妈和爸爸</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#a013"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第四章 美国人</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#a014"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第五章 罪上加罪</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#a015"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第六章 缓刑</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#a016"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第七章 童年的终止</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#a017"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第八章 囚犯</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#a018"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>第九章 我们仨</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#a019"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>第十章 可怕的夏天</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#a020"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>第十一章 父亲的屈服</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#a021"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>第十二章 我们的新家庭</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#a022"/>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>第十三章 父母的审判</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#a023"/>
+    </navPoint>
+    <navPoint id="np_24" playOrder="24">
+    <navLabel>
+    <text>第十四章 大洋彼岸</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#a024"/>
+    </navPoint>
+    <navPoint id="np_25" playOrder="25">
+    <navLabel>
+    <text>第十五章 重聚</text>
+    </navLabel>
+    <content src="Text/part0027.xhtml#a025"/>
+    </navPoint>
+    <navPoint id="np_26" playOrder="26">
+    <navLabel>
+    <text>第十六章 革命</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml#a026"/>
+    </navPoint>
+    <navPoint id="np_27" playOrder="27">
+    <navLabel>
+    <text>第十七章 美国</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml#a027"/>
+    </navPoint>
+    <navPoint id="np_28" playOrder="28">
+    <navLabel>
+    <text>第十八章 “花”</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#a028"/>
+    </navPoint>
+    <navPoint id="np_29" playOrder="29">
+    <navLabel>
+    <text>第十九章 往返布达佩斯</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml#a029"/>
+    </navPoint>
+    <navPoint id="np_30" playOrder="30">
+    <navLabel>
+    <text>第二十章 又一惊奇</text>
+    </navLabel>
+    <content src="Text/part0032.xhtml#a030"/>
+    </navPoint>
+    <navPoint id="np_31" playOrder="31">
+    <navLabel>
+    <text>尾声</text>
+    </navLabel>
+    <content src="Text/part0033.xhtml#a031"/>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0034.xhtml#a032"/>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>译名对照表</text>
+    </navLabel>
+    <content src="Text/part0035.xhtml#a033"/>
+    </navPoint>
+    <navPoint id="np_34" playOrder="34">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0036.xhtml#VF2I1-bcedb9588d6d46dcbea34c0174431c91"/>
+    </navPoint>
+  </navMap>
+</ncx>

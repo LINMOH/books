@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2584576</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十六卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586842</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>8CE3EE8F52B1934884666EF7729BD0E5</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/162379.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>D378E3B8919F616F2FA56EEA28436277</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:4f23a732-e450-11ef-b752-a729e38cec24</string>
+		<key>unique-id</key>
+		<integer>-453338366043147212</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>某个地方有一名魔女，她的名字叫做伊蕾娜。
+她为了看见世界，认识自己而旅行。
+而她这次在旅途中将会邂逅……
+不停追寻传说的菜鸟冒险者、
+义愤填膺的「炭之魔女」、
+身穿骑士打扮的感情融洽的「姐妹」、
+神出鬼没的连环杀人魔、
+为了遭到抛弃的雨伞东奔西走的「扫帚」、
+以及守护国家，持续讨伐亡者的魔女──
+旅行魔女笔下的故事将会继续下去。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十六卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:22Z</date>
+</dict>
+</plist>

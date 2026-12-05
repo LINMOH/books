@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>7770112</integer>
+	<key>BKDisplayName</key>
+	<string>青春猪头少年不会梦到正义护理师 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586865</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>D1A0906D9FDE29F508DC7EE81B161801</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/001.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>76CBF759C3B5B27BD7D2728E884EA691</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:48dc1fa4-f640-45b4-aef1-67378bb98ee1</string>
+		<key>unique-id</key>
+		<integer>-5125789845928260563</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到正义护理师</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:45Z</date>
+</dict>
+</plist>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ncx PUBLIC
+     "-//NISO//DTD ncx 2005-1//EN"
+     "http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx version="2005-1"
+     xml:lang="en-US"
+     xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <!-- The following four metadata items are required for all
+        NCX documents, including those conforming to the relaxed
+        constraints of OPS 2.0 -->
+    <meta name="dtb:uid" content="51037e82-03ff-11dd-9fbb-0018f369440e"/>
+    <meta name="dtb:depth" content="1"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+    <meta name="provider" content="www.cnepub.com"/>
+    <meta name="builder" content="epubBuilder present by www.cnepub.com"/>
+    <meta name="right" content="该文档由epubBuilder生成。epubBuilder为掌上书苑（www.cnepub.com)提供的epub制作工具，仅供个人交流与学习使用。在未获得掌上书苑的商业授权前，不得用于任何商业用途。"/>
+  </head>
+<docTitle><text> 笨蛋，测验，召唤兽 10 </text></docTitle>
+<docAuthor><text> 井上坚二 </text></docAuthor>
+<navMap>
+<navPoint id="coverpage" playOrder="0">
+<navLabel><text>封面</text></navLabel>
+<content src="coverpage.html"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="1">
+<navLabel><text>翻译信息</text></navLabel>
+<content src="chapter2.html"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="2">
+<navLabel><text>作者简介</text></navLabel>
+<content src="chapter4.html"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="3">
+<navLabel><text>彩页漫画</text></navLabel>
+<content src="chapter3.html"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="4">
+<navLabel><text>雄二与翔子的对话</text></navLabel>
+<content src="chapter1.html"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="5">
+<navLabel><text>【第一问】</text></navLabel>
+<content src="chapter5.html"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="6">
+<navLabel><text>【第二问】</text></navLabel>
+<content src="chapter6.html"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="7">
+<navLabel><text>【第三问】</text></navLabel>
+<content src="chapter7.html"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="8">
+<navLabel><text>【第四问】</text></navLabel>
+<content src="chapter8.html"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="9">
+<navLabel><text>【第五问】</text></navLabel>
+<content src="chapter9.html"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="10">
+<navLabel><text>【第六问】</text></navLabel>
+<content src="chapter10.html"/>
+</navPoint>
+<navPoint id="chapter11" playOrder="11">
+<navLabel><text>【第七问】</text></navLabel>
+<content src="chapter11.html"/>
+</navPoint>
+<navPoint id="chapter13" playOrder="12">
+<navLabel><text>【最终问题】</text></navLabel>
+<content src="chapter13.html"/>
+</navPoint>
+<navPoint id="chapter12" playOrder="13">
+<navLabel><text>后记</text></navLabel>
+<content src="chapter12.html"/>
+</navPoint>
+<navPoint id="chapter14" playOrder="14">
+<navLabel><text>插画后记</text></navLabel>
+<content src="chapter14.html"/>
+</navPoint>
+</navMap>
+</ncx>

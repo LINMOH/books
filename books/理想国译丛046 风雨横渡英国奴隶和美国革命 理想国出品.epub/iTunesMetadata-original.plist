@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[英]西蒙·沙玛</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>987D8FDF92FCA7BEAAE62230ACFD1FBA</string>
+		<key>cover-image-path</key>
+		<string>cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>37990F6CB03051970C673C088B649490</string>
+		<key>publisher-unique-id</key>
+		<string>e3f1ad93-283c-4ee8-9e53-00b7b9b14ca0</string>
+		<key>unique-id</key>
+		<integer>2568209894624764234</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛046 风雨横渡：英国、奴隶和美国革命（ 理想国出品）</string>
+	<key>playlistName</key>
+	<string>理想国译丛046 风雨横渡：英国、奴隶和美国革命（ 理想国出品）</string>
+	<key>releaseDate</key>
+	<string>2020-11-30T16:00:00+00:00</string>
+	<key>sort-artist</key>
+	<string>[英]西蒙·沙玛</string>
+	<key>sort-artist-status</key>
+	<integer>3</integer>
+</dict>
+</plist>

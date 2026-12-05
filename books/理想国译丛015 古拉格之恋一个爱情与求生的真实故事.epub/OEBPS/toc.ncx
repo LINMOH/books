@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta content="3182707895" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛015 · 古拉格之恋：一个爱情与求生的真实故事</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>中文版序言</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#toc_id_3"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>中文版自序</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#toc_id_4"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>序言 一千封信</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#toc_id_5"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>一 乱世情缘</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#toc_id_6"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>二 从纳粹集中营到苏联劳改营</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#toc_id_7"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>三 高墙内外的守望</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#toc_id_8"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>四 信是托命的船</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#toc_id_9"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>五 秘密信使网络</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#toc_id_10"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>六 历尽艰险的秘会</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#toc_id_11"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>七 再次冒险相会</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#toc_id_12"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>八 三进虎穴探监</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#toc_id_13"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>九 同是天涯沦落人</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#toc_id_14"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>十 劳改营的衰落</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#toc_id_15"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>十一 出狱在即的筹划</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#toc_id_16"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>十二 终成眷属</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#toc_id_17"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>尾声 历史的见证</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#toc_id_18"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>鸣谢</text>
+    </navLabel>
+    <content src="Text/part0027.xhtml#toc_id_19"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>“纪念碑”按语</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml#toc_id_20"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>资料来源</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml#toc_id_21"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>专有名词对照表</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#toc_id_25"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml#toc_id_26"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0032.xhtml#UGI01-8b1da82d6fa2459c8ed1042e0006005e"/>
+    </navPoint>
+  </navMap>
+</ncx>

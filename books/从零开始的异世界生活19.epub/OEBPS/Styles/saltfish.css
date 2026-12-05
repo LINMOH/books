@@ -1,0 +1,67 @@
+/*** 换页 ***/
+.page-break {
+    page-break-after: always;
+}
+
+/*** 图片 -- 此类名是为了兼容多看阅读器，使图片能够点击放大 ***/
+.duokan-image-single {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.duokan-image-single img {
+    width: 100%;
+}
+
+
+/*** 分割线 ***/
+.divider {
+    border-style: solid;
+    border-width: 1px;
+    margin: 1em 0;
+    padding: 0;
+    width: 100%;
+    height: 0;
+}
+
+.divider-black {
+    border-color: black;
+}
+
+.divider-red {
+    border-color: red;
+}
+
+
+/*** 文字 ***/
+p {
+    text-indent: 2em;
+    word-wrap: break-word;
+    word-break: break-all;
+    line-height: 1.3em;
+    margin: .5em 0;
+    padding: 0;
+}
+
+h2 {
+    text-indent: 0;
+    font-weight: bold;
+    font-size: 1.5em;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.nav {
+    margin: 1em 0;
+    padding: 0;
+    text-indent: 1em;
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3588096</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 10X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586855</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>159AA921F0AA1CDA3782A42A3C0C448E</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>3CA0AFBD712978D7A0135704A9B5DD92</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:dc7d488e-4049-4151-a9ba-fc9381f0556d</string>
+		<key>unique-id</key>
+		<integer>1277756006187527458</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;「使徒十字」在「大霸星祭」掀起了波澜。那是破坏人们梦想的存在……！当科学与魔法交汇之时，上条当麻的故事就从此开始——！&lt;/p&gt;
+&lt;p&gt;为期七天的「大霸星祭」。&lt;/p&gt;
+&lt;p&gt;那是由运营委员吹寄制理和穿着啦啦队服装的月咏小萌、名门大小姐学校的御坂美琴等，学园都市所有师生齐心协力参与的超大规模活动。&lt;/p&gt;
+&lt;p&gt;「使徒十字」在「大霸星祭」掀起了波澜。&lt;/p&gt;
+&lt;p&gt;这个被称作「使徒十字」的存在，会毫不留情地摧毁上条当麻重要之人的梦想……！&lt;/p&gt;
+&lt;p&gt;上条当麻开始行动。&lt;/p&gt;
+&lt;p&gt;为了夺回每个人都期待并享受着的「大霸星祭」。&lt;/p&gt;
+&lt;p&gt;当科学与魔法交汇之时，故事就从此开始——！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 10X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:35Z</date>
+</dict>
+</plist>

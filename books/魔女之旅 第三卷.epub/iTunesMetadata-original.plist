@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7B7A1FD6DE2AC5A2E43986CD9D9C1F30</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/108131.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>5D9E1C843809B876F08009964D667076</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:347f9982-e44c-11ef-b031-5bf96716eeaf</string>
+		<key>unique-id</key>
+		<integer>-7421638812425548133</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>魔女之旅 第三卷</string>
+	<key>playlistName</key>
+	<string>魔女之旅 第三卷</string>
+	<key>releaseDate</key>
+	<string>2025-08-20T16:00:00+00:00</string>
+</dict>
+</plist>

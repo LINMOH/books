@@ -1,0 +1,157 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>果然我的青春恋爱喜剧搞错了。 4</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="kid">渡航</dc:creator>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</dc:identifier>
+    <dc:publisher>kid</dc:publisher>
+    <dc:date>2016-06-17T16:00:00+00:00</dc:date>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh</dc:language>
+    <dc:identifier opf:scheme="calibre">0748ede1-8b58-4d3d-a1d8-7ef5bd3039e7</dc:identifier>
+    <meta content="0.8.7" name="Sigil version"/>
+    <meta name="cover" content="cover.jpg"/>
+    <meta name="calibre:title_sort" content="果然我的青春恋爱喜剧搞错了。 4"/>
+    <meta name="calibre:series" content="我的青春恋爱物语果然有问题"/>
+    <meta name="calibre:series_index" content="1.0"/>
+  </metadata>
+  <manifest>
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/title.xhtml" id="title.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/message.xhtml" id="message.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Summary.xhtml" id="Summary.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus1.xhtml" id="Illus1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus2.xhtml" id="Illus2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus2-1.xhtml" id="Illus2-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus3.xhtml" id="Illus3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus3-1.xhtml" id="Illus3-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus4.xhtml" id="Illus4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus4-1.xhtml" id="Illus4-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/contents1.xhtml" id="contents1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/contents.xhtml" id="contents.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus5.xhtml" id="Illus5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Illus5-1.xhtml" id="Illus5-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Paper1.xhtml" id="Paper1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Paper2.xhtml" id="Paper2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section001.xhtml" id="Section001.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section002.xhtml" id="Section002.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section002-1.xhtml" id="Section002-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section002-2.xhtml" id="Section002-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section003.xhtml" id="Section003.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section003-1.xhtml" id="Section003-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section003-2.xhtml" id="Section003-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section003-3.xhtml" id="Section003-3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section004.xhtml" id="Section004.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section004-1.xhtml" id="Section004-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section004-2.xhtml" id="Section004-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section005.xhtml" id="Section005.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section005-1.xhtml" id="Section005-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section005-2.xhtml" id="Section005-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section006.xhtml" id="Section006.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section006-1.xhtml" id="Section006-1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section006-2.xhtml" id="Section006-2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section007.xhtml" id="Section007.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section008.xhtml" id="Section008.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section009.xhtml" id="Section009.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/backcover.xhtml" id="backcover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/0001.jpg" id="x0001.jpg" media-type="image/jpeg"/>
+    <item href="Images/0002-0003.jpg" id="x0002-0003.jpg" media-type="image/jpeg"/>
+    <item href="Images/0004-0005.jpg" id="x0004-0005.jpg" media-type="image/jpeg"/>
+    <item href="Images/0006-0007.jpg" id="x0006-0007.jpg" media-type="image/jpeg"/>
+    <item href="Images/a1.png" id="a1.png" media-type="image/png"/>
+    <item href="Images/back.jpg" id="back.jpg" media-type="image/jpeg"/>
+    <item href="Images/contents.jpg" id="contents.jpg" media-type="image/jpeg"/>
+    <item href="Images/contents1.jpg" id="contents1.jpg" media-type="image/jpeg"/>
+    <item href="Images/cover.jpg" id="cover.jpg" media-type="image/jpeg"/>
+    <item href="Images/note.png" id="note.png" media-type="image/png"/>
+    <item href="Images/p0003.jpg" id="p0003.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0004-0005.jpg" id="p0004-0005.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0025.jpg" id="p0025.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0047.jpg" id="p0047.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0054-0055.jpg" id="p0054-0055.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0081.jpg" id="p0081.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0090-0091.jpg" id="p0090-0091.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0093.jpg" id="p0093.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0131.jpg" id="p0131.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0137.jpg" id="p0137.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0141.jpg" id="p0141.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0153.jpg" id="p0153.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0158-0159.jpg" id="p0158-0159.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0181.jpg" id="p0181.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0195.jpg" id="p0195.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0217.jpg" id="p0217.jpg" media-type="image/jpeg"/>
+    <item href="Images/p0245.jpg" id="p0245.jpg" media-type="image/jpeg"/>
+    <item href="Images/p1.png" id="p1.png" media-type="image/png"/>
+    <item href="Images/p2.png" id="p2.png" media-type="image/png"/>
+    <item href="Images/p3.png" id="p3.png" media-type="image/png"/>
+    <item href="Images/s1.png" id="s1.png" media-type="image/png"/>
+    <item href="Images/s2.png" id="s2.png" media-type="image/png"/>
+    <item href="Images/s3.png" id="s3.png" media-type="image/png"/>
+    <item href="Images/s4.png" id="s4.png" media-type="image/png"/>
+    <item href="Images/s5.png" id="s5.png" media-type="image/png"/>
+    <item href="Images/s6.png" id="s6.png" media-type="image/png"/>
+    <item href="Images/s7.png" id="s7.png" media-type="image/png"/>
+    <item href="Images/s8.png" id="s8.png" media-type="image/png"/>
+    <item href="Fonts/char1.ttf" id="char1.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/cont1.ttf" id="cont1.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/cont2.ttf" id="cont2.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/illus-char.ttf" id="illus-char.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/illus-name.ttf" id="illus-name.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/illus1.ttf" id="illus1.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/paper.ttf" id="paper.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/set1.ttf" id="set1.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/set2.ttf" id="set2.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/set4.ttf" id="set4.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/title.ttf" id="title.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/tt1.ttf" id="tt1.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/tt2.ttf" id="tt2.ttf" media-type="application/x-font-ttf"/>
+    <item href="Misc/notereplace.js" id="notereplace.js" media-type="text/plain"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="Summary.xhtml"/>
+    <itemref idref="Illus1.xhtml"/>
+    <itemref idref="Illus2.xhtml"/>
+    <itemref idref="Illus2-1.xhtml"/>
+    <itemref idref="Illus3.xhtml"/>
+    <itemref idref="Illus3-1.xhtml"/>
+    <itemref idref="Illus4.xhtml"/>
+    <itemref idref="Illus4-1.xhtml"/>
+    <itemref idref="contents1.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="Illus5.xhtml"/>
+    <itemref idref="Illus5-1.xhtml"/>
+    <itemref idref="Paper1.xhtml"/>
+    <itemref idref="Paper2.xhtml"/>
+    <itemref idref="Section001.xhtml"/>
+    <itemref idref="Section002.xhtml"/>
+    <itemref idref="Section002-1.xhtml"/>
+    <itemref idref="Section002-2.xhtml"/>
+    <itemref idref="Section003.xhtml"/>
+    <itemref idref="Section003-1.xhtml"/>
+    <itemref idref="Section003-2.xhtml"/>
+    <itemref idref="Section003-3.xhtml"/>
+    <itemref idref="Section004.xhtml"/>
+    <itemref idref="Section004-1.xhtml"/>
+    <itemref idref="Section004-2.xhtml"/>
+    <itemref idref="Section005.xhtml"/>
+    <itemref idref="Section005-1.xhtml"/>
+    <itemref idref="Section005-2.xhtml"/>
+    <itemref idref="Section006.xhtml"/>
+    <itemref idref="Section006-1.xhtml"/>
+    <itemref idref="Section006-2.xhtml"/>
+    <itemref idref="Section007.xhtml"/>
+    <itemref idref="Section008.xhtml"/>
+    <itemref idref="Section009.xhtml"/>
+    <itemref idref="backcover.xhtml"/>
+  </spine>
+  <guide>
+    <reference href="Text/contents.xhtml" title="Table Of Contents" type="toc"/>
+    <reference href="Text/cover.xhtml" title="封面" type="cover"/>
+  </guide>
+</package>

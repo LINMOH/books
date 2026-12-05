@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="10f2b8ed-ff9c-4404-9075-4975f796c448" name="dtb:uid"/>
+    <meta content="3" name="dtb:depth"/>
+    <meta content="calibre (4.20.0)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>理想译丛049 美国的反智传统（美国政坛问题的指南之作，洞悉美国历史与当下政治态势的不二之选 普利策非虚构类图书奖 理想国出品）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>扉页</text>
+      </navLabel>
+      <content src="text/part0000.html#0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>版权页</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html#2RHM0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html#3Q280-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>导读 反智的炼成/任剑涛</text>
+      </navLabel>
+      <content src="text/part0006.html#5N3C0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>序言</text>
+      </navLabel>
+      <content src="text/part0007.html#6LJU0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="1">
+      <navLabel>
+        <text>第一部分 绪论</text>
+      </navLabel>
+      <content src="text/part0008.html#sigil_toc_id_1"/>
+      <navPoint class="chapter" id="num_8" playOrder="7">
+        <navLabel>
+          <text>第一章 我们时代的反智现象</text>
+        </navLabel>
+        <content src="text/part0009.html#8IL20-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_9" playOrder="8">
+        <navLabel>
+          <text>第二章 智识不受欢迎</text>
+        </navLabel>
+        <content src="text/part0010.html#9H5K0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="2">
+      <navLabel>
+        <text>第二部分 感性的信仰方式</text>
+      </navLabel>
+      <content src="text/part0011.html#sigil_toc_id_2"/>
+      <navPoint class="chapter" id="num_11" playOrder="10">
+        <navLabel>
+          <text>第三章 福音运动的冲击</text>
+        </navLabel>
+        <content src="text/part0012.html#BE6O0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_12" playOrder="11">
+        <navLabel>
+          <text>第四章 福音主义与奋兴派</text>
+        </navLabel>
+        <content src="text/part0013.html#CCNA0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_13" playOrder="12">
+        <navLabel>
+          <text>第五章 对现代性的反抗</text>
+        </navLabel>
+        <content src="text/part0014.html#DB7S0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_14" playOrder="3">
+      <navLabel>
+        <text>第三部分 民主政治</text>
+      </navLabel>
+      <content src="text/part0015.html#sigil_toc_id_3"/>
+      <navPoint class="chapter" id="num_15" playOrder="14">
+        <navLabel>
+          <text>第六章 绅士的没落</text>
+        </navLabel>
+        <content src="text/part0016.html#F8900-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_16" playOrder="15">
+        <navLabel>
+          <text>第七章 改革者的命运</text>
+        </navLabel>
+        <content src="text/part0017.html#G6PI0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_17" playOrder="16">
+        <navLabel>
+          <text>第八章 专家的兴起</text>
+        </navLabel>
+        <content src="text/part0018.html#H5A40-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_18" playOrder="4">
+      <navLabel>
+        <text>第四部分 社会文化</text>
+      </navLabel>
+      <content src="text/part0019.html#sigil_toc_id_4"/>
+      <navPoint class="chapter" id="num_19" playOrder="18">
+        <navLabel>
+          <text>第九章 商业与智识</text>
+        </navLabel>
+        <content src="text/part0020.html#J2B80-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_20" playOrder="19">
+        <navLabel>
+          <text>第十章 白手起家与励志型信仰的出现</text>
+        </navLabel>
+        <content src="text/part0021.html#K0RQ0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_21" playOrder="20">
+        <navLabel>
+          <text>第十一章 其他领域的智识无用论</text>
+        </navLabel>
+        <content src="text/part0022.html#KVCC0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_22" playOrder="5">
+      <navLabel>
+        <text>第五部分 民主社会与教育</text>
+      </navLabel>
+      <content src="text/part0023.html#sigil_toc_id_5"/>
+      <navPoint class="chapter" id="num_23" playOrder="22">
+        <navLabel>
+          <text>第十二章 学校与老师</text>
+        </navLabel>
+        <content src="text/part0024.html#MSDG0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_24" playOrder="23">
+        <navLabel>
+          <text>第十三章 适应生活的高中教育</text>
+        </navLabel>
+        <content src="text/part0025.html#NQU20-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+      <navPoint class="chapter" id="num_25" playOrder="24">
+        <navLabel>
+          <text>第十四章 儿童与他们将面对的世界</text>
+        </navLabel>
+        <content src="text/part0026.html#OPEK0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_26" playOrder="6">
+      <navLabel>
+        <text>第六部分 结论</text>
+      </navLabel>
+      <content src="text/part0027.html#sigil_toc_id_6"/>
+      <navPoint class="chapter" id="num_27" playOrder="26">
+        <navLabel>
+          <text>第十五章 知识分子：与社会疏离或被同化</text>
+        </navLabel>
+        <content src="text/part0028.html#QMFO0-59b8b78858c142fca7f6a49b037df90a"/>
+      </navPoint>
+    </navPoint>
+    <navPoint class="chapter" id="num_28" playOrder="27">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0029.html#RL0A0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_29" playOrder="28">
+      <navLabel>
+        <text>注释</text>
+      </navLabel>
+      <content src="text/part0030.html#SJGS0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_30" playOrder="29">
+      <navLabel>
+        <text>理想国·imaginist</text>
+      </navLabel>
+      <content src="text/part0032.html#UGI00-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_31" playOrder="30">
+      <navLabel>
+        <text>封底</text>
+      </navLabel>
+      <content src="text/part0033.html#VF2I0-59b8b78858c142fca7f6a49b037df90a"/>
+    </navPoint>
+  </navMap>
+</ncx>

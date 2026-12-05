@@ -1,0 +1,227 @@
+.block_ {
+    color: black;
+    display: block;
+    font-size: 1.66667em;
+    font-weight: bold;
+    line-height: 2.41;
+    page-break-after: avoid;
+    page-break-inside: avoid;
+    text-align: justify;
+    padding: 0;
+    margin: 17pt 0 16.5pt
+    }
+.block_1 {
+    color: black;
+    display: block;
+    line-height: 1.2;
+    text-align: justify;
+    text-indent: 2em;
+    padding: 0;
+    margin: 0
+    }
+.block_2 {
+    color: black;
+    display: block;
+    font-family: serif;
+    font-size: 0.58333em;
+    text-align: justify;
+    text-indent: 2em;
+    padding: 0;
+    margin: 0
+    }
+.block_3 {
+    color: black;
+    display: block;
+    line-height: 1.2;
+    text-align: left;
+    padding: 0;
+    margin: 0
+    }
+.block_4 {
+    color: black;
+    display: block;
+    font-family: serif;
+    line-height: 1.2;
+    text-align: justify;
+    text-indent: 2em;
+    padding: 0;
+    margin: 0
+    }
+.block_5 {
+    color: black;
+    display: block;
+    font-family: "楷体", monospace;
+    font-size: 0.75em;
+    text-align: justify;
+    text-indent: 2em;
+    padding: 0;
+    margin: 0
+    }
+.block_6 {
+    color: black;
+    display: block;
+    font-family: serif;
+    font-size: 0.58333em;
+    text-align: justify;
+    padding: 0;
+    margin: 0
+    }
+.block_7 {
+    color: black;
+    display: block;
+    line-height: 1.2;
+    text-align: right;
+    text-indent: 2em;
+    padding: 0;
+    margin: 0
+    }
+.block_8 {
+    display: block;
+    font-size: 2em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0.67em 0
+    }
+.calibre {
+    display: block;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre1 {
+    display: block;
+    text-align: center;
+    margin: 1em 0
+    }
+.calibre2 {
+    height: auto;
+    width: auto
+    }
+.calibre3 {
+    font-size: 1.41667em;
+    font-weight: bold;
+    line-height: 1.2
+    }
+.calibre4 {
+    display: block;
+    margin: 1em 0
+    }
+.calibre5 {
+    display: block
+    }
+.calibre6 {
+    display: block;
+    text-align: left;
+    margin: 1em 0
+    }
+.calibre7 {
+    font-weight: bold
+    }
+.calibre8 {
+    font-size: 1.41667em;
+    line-height: 1.2
+    }
+.calibre9 {
+    display: block;
+    line-height: 1.2
+    }
+.calibre10 {
+    color: #333;
+    display: block;
+    font-family: "Calibri", sans-serif;
+    font-size: 1em;
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 5pt
+    }
+.calibre11 {
+    font-size: 1em;
+    line-height: 1.2;
+    text-indent: 2em
+    }
+.calibre12 {
+    display: inline;
+    font-size: 0.75em;
+    line-height: normal;
+    list-style-type: disc;
+    margin-bottom: 1em;
+    margin-right: 0;
+    margin-top: 1em;
+    vertical-align: super
+    }
+.calibre13 {
+    white-space: pre-wrap
+    }
+.calibre14 {
+    font-size: 1em
+    }
+.calibre15 {
+    text-indent: 2em
+    }
+.calibre16 {
+    font-size: 1em;
+    line-height: 1.2
+    }
+.calibre17 {
+    line-height: 1.2;
+    white-space: pre-wrap
+    }
+.calibre18 {
+    display: inline;
+    font-size: 1em;
+    line-height: 1.2;
+    list-style-type: disc;
+    margin-bottom: 1em;
+    margin-right: 0;
+    margin-top: 1em;
+    text-indent: 2em;
+    vertical-align: super
+    }
+.calibre19 {
+    display: block;
+    margin-left: 40px
+    }
+.calibre20 {
+    display: block;
+    font-size: 1.41667em;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0.83em 0
+    }
+.calibre21 {
+    display: block;
+    list-style-type: disc;
+    margin: 1em 0
+    }
+.calibre22 {
+    display: list-item;
+    list-style-type: none
+    }
+.calibre23 {
+    text-decoration: none
+    }
+.noteref {
+    font-family: "MS Mincho", monospace;
+    font-size: 1em;
+    line-height: 1.2;
+    text-indent: 2em;
+    vertical-align: super
+    }
+.noteref1 {
+    font-size: 1em;
+    line-height: 1.2;
+    text-indent: 2em;
+    vertical-align: super
+    }
+.text_ {
+    font-family: "Calibri", sans-serif;
+    line-height: 1.2
+    }
+.text_1 {
+    font-family: "MS Mincho", monospace;
+    line-height: 1.2
+    }
+.pcalibre:hover {
+    color: red
+    }

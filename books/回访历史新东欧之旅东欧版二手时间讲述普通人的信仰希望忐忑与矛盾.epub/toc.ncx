@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="80e4de79-c7fc-4e9a-8aff-74f1d54a2174" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (3.33.1)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>回访历史：新东欧之旅（东欧版《二手时间》，讲述普通人的信仰、希望、忐忑与矛盾）</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html#2RHM0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html#3Q280-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>前言</text>
+      </navLabel>
+      <content src="text/part0006.html#5N3C0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>第一章 波兰（上）</text>
+      </navLabel>
+      <content src="text/part0007.html#6LJU0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>第二章 波兰（下）</text>
+      </navLabel>
+      <content src="text/part0008.html#7K4G0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="6">
+      <navLabel>
+        <text>第三章 捷克（斯洛伐克）</text>
+      </navLabel>
+      <content src="text/part0009.html#8IL20-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>第四章 匈牙利</text>
+      </navLabel>
+      <content src="text/part0010.html#9H5K0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_9" playOrder="8">
+      <navLabel>
+        <text>第五章 罗马尼亚</text>
+      </navLabel>
+      <content src="text/part0011.html#AFM60-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="9">
+      <navLabel>
+        <text>第六章 保加利亚</text>
+      </navLabel>
+      <content src="text/part0012.html#BE6O0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_11" playOrder="10">
+      <navLabel>
+        <text>后记</text>
+      </navLabel>
+      <content src="text/part0013.html#CCNA0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_12" playOrder="11">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0014.html#DB7S0-e85554e029ea40dfa7805708a370edf7"/>
+    </navPoint>
+  </navMap>
+</ncx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>70D5B4C65FD0782CF5A9167922347D43</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/embed0014_HD.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>48A2E22844EDE87A68EBC733BCDB6951</string>
+		<key>publisher-unique-id</key>
+		<string>
+   B0DJ24HT6B
+  </string>
+		<key>unique-id</key>
+		<integer>1930898157351719159</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>青春猪头少年不会梦到亲爱朋友</string>
+	<key>playlistName</key>
+	<string>青春猪头少年不会梦到亲爱朋友</string>
+	<key>releaseDate</key>
+	<string>2024-10-10T00:00:00+00:00</string>
+</dict>
+</plist>

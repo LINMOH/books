@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[爱尔兰]康纳·奥克莱利(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7FBD54E053D232871FF9743DCF7BF277</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00242.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>445236E21A3079BADE65049FE1309521</string>
+		<key>publisher-unique-id</key>
+		<string>58386692</string>
+		<key>unique-id</key>
+		<integer>-957518553017569375</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛007 · 苏联的最后一天：莫斯科，1991年12月25日</string>
+	<key>playlistName</key>
+	<string>理想国译丛007 · 苏联的最后一天：莫斯科，1991年12月25日</string>
+	<key>releaseDate</key>
+	<string>2018-03-30T16:00:00+00:00</string>
+</dict>
+</plist>

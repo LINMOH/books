@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="f4ec9258-65a8-41fd-bb0c-a47846c2e5f9"/>
+    <meta name="dtb:depth" content="3"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+  </head>
+<docTitle>
+  <text>Deep Work 深度工作力：淺薄時代，個人成功的關鍵能力</text>
+</docTitle>
+<navMap>
+  <navPoint id="navPoint1">
+    <navLabel>
+      <text>各界好評</text>
+    </navLabel>
+    <content src="Text/Review.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint2">
+    <navLabel>
+      <text>推薦序　學習深度工作，當更好的工作人和經理人</text>
+    </navLabel>
+    <content src="Text/Foreword1.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint3">
+    <navLabel>
+      <text>推薦序　這一年來我所期待的一本書</text>
+    </navLabel>
+    <content src="Text/Foreword2.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint4">
+    <navLabel>
+      <text>推薦序　自我精進，為每一個今天加油</text>
+    </navLabel>
+    <content src="Text/Foreword3.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint5">
+    <navLabel>
+      <text>推薦序　深度工作力，時間管理的最佳心法</text>
+    </navLabel>
+    <content src="Text/Foreword4.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint6">
+    <navLabel>
+      <text>推薦序　在專業生涯開始前最好知道的事</text>
+    </navLabel>
+    <content src="Text/Foreword5.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint7">
+    <navLabel>
+      <text>前言　深度工作vs.淺薄工作</text>
+    </navLabel>
+    <content src="Text/Introduction.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint8">
+    <navLabel>
+      <text>PART ONE　概念</text>
+    </navLabel>
+    <content src="Text/Part1.xhtml"/>
+    <navPoint id="navPoint9">
+      <navLabel>
+        <text>CHAPTER 1　深度工作力，創造價值的關鍵能力</text>
+      </navLabel>
+      <content src="Text/Chapter1-1.xhtml"/>
+      <navPoint id="navPoint10">
+        <navLabel>
+          <text>成為新經濟中的贏家</text>
+        </navLabel>
+        <content src="Text/Chapter1-1.xhtml#sigil_toc_id_1"/>
+      </navPoint>
+      <navPoint id="navPoint11">
+        <navLabel>
+          <text>深度工作力協助你快速學習</text>
+        </navLabel>
+        <content src="Text/Chapter1-1.xhtml#sigil_toc_id_2"/>
+      </navPoint>
+      <navPoint id="navPoint12">
+        <navLabel>
+          <text>深度工作力協助你達成高水準的生產</text>
+        </navLabel>
+        <content src="Text/Chapter1-1.xhtml#sigil_toc_id_3"/>
+      </navPoint>
+      <navPoint id="navPoint13">
+        <navLabel>
+          <text>為什麼有些經常分心的人，表現卻很傑出？</text>
+        </navLabel>
+        <content src="Text/Chapter1-1.xhtml#sigil_toc_id_4"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint14">
+      <navLabel>
+        <text>CHAPTER 2　當「深度」越稀有，就越值得你投入</text>
+      </navLabel>
+      <content src="Text/Chapter1-2.xhtml"/>
+      <navPoint id="navPoint15">
+        <navLabel>
+          <text>擁抱分心的原因1—度量黑洞</text>
+        </navLabel>
+        <content src="Text/Chapter1-2.xhtml#sigil_toc_id_5"/>
+      </navPoint>
+      <navPoint id="navPoint16">
+        <navLabel>
+          <text>擁抱分心的原因2—最小阻力原則</text>
+        </navLabel>
+        <content src="Text/Chapter1-2.xhtml#sigil_toc_id_6"/>
+      </navPoint>
+      <navPoint id="navPoint17">
+        <navLabel>
+          <text>擁抱分心的原因3—以忙碌代表生產力</text>
+        </navLabel>
+        <content src="Text/Chapter1-2.xhtml#sigil_toc_id_7"/>
+      </navPoint>
+      <navPoint id="navPoint18">
+        <navLabel>
+          <text>擁抱分心的原因4—網際網路狂熱教派</text>
+        </navLabel>
+        <content src="Text/Chapter1-2.xhtml#sigil_toc_id_8"/>
+      </navPoint>
+      <navPoint id="navPoint19">
+        <navLabel>
+          <text>深度工作就是你的機會</text>
+        </navLabel>
+        <content src="Text/Chapter1-2.xhtml#sigil_toc_id_9"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint20">
+      <navLabel>
+        <text>CHAPTER 3　深度工作力，美好生活的必要條件</text>
+      </navLabel>
+      <content src="Text/Chapter1-3.xhtml"/>
+      <navPoint id="navPoint21">
+        <navLabel>
+          <text>支持深度的論證1—從神經學來看</text>
+        </navLabel>
+        <content src="Text/Chapter1-3.xhtml#sigil_toc_id_10"/>
+      </navPoint>
+      <navPoint id="navPoint22">
+        <navLabel>
+          <text>支持深度的論證2—從心理學來看</text>
+        </navLabel>
+        <content src="Text/Chapter1-3.xhtml#sigil_toc_id_11"/>
+      </navPoint>
+      <navPoint id="navPoint23">
+        <navLabel>
+          <text>支持深度的論證3—從哲學思考</text>
+        </navLabel>
+        <content src="Text/Chapter1-3.xhtml#sigil_toc_id_12"/>
+      </navPoint>
+      <navPoint id="navPoint24">
+        <navLabel>
+          <text>深度生活就是好生活，不管你從什麼角度看</text>
+        </navLabel>
+        <content src="Text/Chapter1-3.xhtml#sigil_toc_id_13"/>
+      </navPoint>
+    </navPoint>
+  </navPoint>
+  <navPoint id="navPoint25">
+    <navLabel>
+      <text>PART TWO　原則</text>
+    </navLabel>
+    <content src="Text/Part2.xhtml"/>
+    <navPoint id="navPoint26">
+      <navLabel>
+        <text>RULE 1　培養深度工作力</text>
+      </navLabel>
+      <content src="Text/Chapter2-1.xhtml"/>
+      <navPoint id="navPoint27">
+        <navLabel>
+          <text>策略1—確立你的工作哲學</text>
+        </navLabel>
+        <content src="Text/Chapter2-1.xhtml#sigil_toc_id_14"/>
+      </navPoint>
+      <navPoint id="navPoint28">
+        <navLabel>
+          <text>策略2—建立深度工作的儀式</text>
+        </navLabel>
+        <content src="Text/Chapter2-1.xhtml#sigil_toc_id_19"/>
+      </navPoint>
+      <navPoint id="navPoint29">
+        <navLabel>
+          <text>策略3—大動作投入深度工作</text>
+        </navLabel>
+        <content src="Text/Chapter2-1.xhtml#sigil_toc_id_20"/>
+      </navPoint>
+      <navPoint id="navPoint30">
+        <navLabel>
+          <text>策略4—別獨自工作</text>
+        </navLabel>
+        <content src="Text/Chapter2-1.xhtml#sigil_toc_id_21"/>
+      </navPoint>
+      <navPoint id="navPoint31">
+        <navLabel>
+          <text>策略5—像經營企業般執行</text>
+        </navLabel>
+        <content src="Text/Chapter2-1.xhtml#sigil_toc_id_22"/>
+      </navPoint>
+      <navPoint id="navPoint32">
+        <navLabel>
+          <text>策略6—要懶惰</text>
+        </navLabel>
+        <content src="Text/Chapter2-1.xhtml#sigil_toc_id_27"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint33">
+      <navLabel>
+        <text>RULE 2　學會擁抱無聊</text>
+      </navLabel>
+      <content src="Text/Chapter2-2.xhtml"/>
+      <navPoint id="navPoint34">
+        <navLabel>
+          <text>策略1—安排分心的時間</text>
+        </navLabel>
+        <content src="Text/Chapter2-2.xhtml#sigil_toc_id_31"/>
+      </navPoint>
+      <navPoint id="navPoint35">
+        <navLabel>
+          <text>策略2—像老羅斯福那樣工作</text>
+        </navLabel>
+        <content src="Text/Chapter2-2.xhtml#sigil_toc_id_35"/>
+      </navPoint>
+      <navPoint id="navPoint36">
+        <navLabel>
+          <text>策略3—練習生產性冥想</text>
+        </navLabel>
+        <content src="Text/Chapter2-2.xhtml#sigil_toc_id_36"/>
+      </navPoint>
+      <navPoint id="navPoint37">
+        <navLabel>
+          <text>策略4—練習記憶一副牌</text>
+        </navLabel>
+        <content src="Text/Chapter2-2.xhtml#sigil_toc_id_39"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint38">
+      <navLabel>
+        <text>RULE 3　拒絕任何好處心態</text>
+      </navLabel>
+      <content src="Text/Chapter2-3.xhtml"/>
+      <navPoint id="navPoint39">
+        <navLabel>
+          <text>策略1—根據「重要少數法則」選擇網路工具</text>
+        </navLabel>
+        <content src="Text/Chapter2-3.xhtml#sigil_toc_id_40"/>
+      </navPoint>
+      <navPoint id="navPoint40">
+        <navLabel>
+          <text>策略2—利用「斷線實驗」篩選社群媒體</text>
+        </navLabel>
+        <content src="Text/Chapter2-3.xhtml#sigil_toc_id_41"/>
+      </navPoint>
+      <navPoint id="navPoint41">
+        <navLabel>
+          <text>策略3—別用網際網路來娛樂自己</text>
+        </navLabel>
+        <content src="Text/Chapter2-3.xhtml#sigil_toc_id_42"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint42">
+      <navLabel>
+        <text>RULE 4　排除淺薄事務</text>
+      </navLabel>
+      <content src="Text/Chapter2-4.xhtml"/>
+      <navPoint id="navPoint43">
+        <navLabel>
+          <text>策略1—安排工作日的每一分鐘</text>
+        </navLabel>
+        <content src="Text/Chapter2-4.xhtml#sigil_toc_id_43"/>
+      </navPoint>
+      <navPoint id="navPoint44">
+        <navLabel>
+          <text>策略2—量化每一種活動的深度</text>
+        </navLabel>
+        <content src="Text/Chapter2-4.xhtml#sigil_toc_id_44"/>
+      </navPoint>
+      <navPoint id="navPoint45">
+        <navLabel>
+          <text>策略3—確認淺薄工作的時間比率</text>
+        </navLabel>
+        <content src="Text/Chapter2-4.xhtml#sigil_toc_id_45"/>
+      </navPoint>
+      <navPoint id="navPoint46">
+        <navLabel>
+          <text>策略4—在五點半前結束你的工作</text>
+        </navLabel>
+        <content src="Text/Chapter2-4.xhtml#sigil_toc_id_46"/>
+      </navPoint>
+      <navPoint id="navPoint47">
+        <navLabel>
+          <text>策略5—讓自己難以連絡</text>
+        </navLabel>
+        <content src="Text/Chapter2-4.xhtml#sigil_toc_id_47"/>
+      </navPoint>
+    </navPoint>
+  </navPoint>
+  <navPoint id="navPoint48">
+    <navLabel>
+      <text>結語</text>
+    </navLabel>
+    <content src="Text/Conclusion.xhtml"/>
+  </navPoint>
+  <navPoint id="navPoint49">
+    <navLabel>
+      <text>附註</text>
+    </navLabel>
+    <content src="Text/Notes.xhtml"/>
+  </navPoint>
+</navMap>
+</ncx>

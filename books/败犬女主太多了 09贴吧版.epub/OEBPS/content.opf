@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>败犬女主太多了！ 09【贴吧版】</dc:title>
+    <dc:creator>雨森たきび</dc:creator>
+    <dc:language>zh</dc:language>
+    <dc:description>本翻译版本由败吧贴吧尝鲜组翻译</dc:description>
+    <dc:identifier opf:scheme="UUID" id="BookId">urn:uuid:2d4fdb56-43ef-42b6-87c9-a0454e1fa26e</dc:identifier>
+    <meta name="cover" content="i-000a.jpg"/>
+    <dc:date opf:event="modification" xmlns:opf="http://www.idpf.org/2007/opf">2026-07-17</dc:date>
+    <meta name="Sigil version" content="2.4.2"/>
+  </metadata>
+  <manifest>
+    <item id="Section0001.xhtml" href="Text/title.xhtml" media-type="application/xhtml+xml"/>
+    <item id="font.css" href="Styles/style.css" media-type="text/css"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="x9704cc4a-2ff8-46a2-ade1-982285bd8374" href="Text/illus01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x2ce981f6-8014-4520-9c6d-632a2298ad53" href="Text/chara.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x826cbf6b-d45a-4df3-aa16-26fa002b991e" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="note.png" href="Images/note.png" media-type="image/png"/>
+    <item id="x84b0ddba-4b6d-42ad-9c37-9a7b9242c57f" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-000a.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="i-0002-0003_01.jpg" href="Images/illus01.jpg" media-type="image/jpeg"/>
+    <item id="xcf7fb9db-e0ca-4817-aee6-95e4331a173e" href="Text/illus02.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-0004-0005_01.jpg" href="Images/illus02.jpg" media-type="image/jpeg"/>
+    <item id="xf28dae56-9543-4263-8573-4bd9a6d51106" href="Text/illus03.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-0006-0007_01.jpg" href="Images/illus03.jpg" media-type="image/jpeg"/>
+    <item id="xc140316c-c599-4ca3-8020-f4544acd89d8" href="Text/illusCover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-0001_01.jpg" href="Images/illusCover.jpg" media-type="image/jpeg"/>
+    <item id="x05c636cb-d492-4533-978f-9f19d0c26625" href="Text/illusChara.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-0010_01.jpg" href="Images/illusChara.jpg" media-type="image/jpeg"/>
+    <item id="icon9-1.png" href="Images/icon9-1.png" media-type="image/png"/>
+    <item id="icon9-2.png" href="Images/icon9-2.png" media-type="image/png"/>
+    <item id="icon9-3.png" href="Images/icon9-3.png" media-type="image/png"/>
+    <item id="xeeb1083c-6cb8-4095-942e-d8adecea0f84" href="Text/illusContents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-0008_01.jpg" href="Images/illusContents.jpg" media-type="image/jpeg"/>
+    <item id="x57bee3ad-1bef-441b-85df-92ba2bd8b039" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x0e988ad7-e9b6-41bd-8067-5cac3aa25bda" href="Text/summary.xhtml" media-type="application/xhtml+xml"/>
+    <item id="mianzeshengming.png" href="Images/declare.png" media-type="image/png"/>
+    <item id="Section0002.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x10715420-b780-4925-b869-5972374cb328" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0006.xhtml" href="Text/Section0006.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0007.xhtml" href="Text/Section0007.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0008.xhtml" href="Text/Section0008.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0009.xhtml" href="Text/illusMono.xhtml" media-type="application/xhtml+xml"/>
+    <item id="i-0009_01.jpg" href="Images/illusMono.jpg" media-type="image/jpeg"/>
+    <item id="x1a839ab4-7594-41b8-8bde-a3d3f092102e" href="Text/before.xhtml" media-type="application/xhtml+xml"/>
+    <item id="xe4acb326-6c62-45a2-8f60-f7245656c8d4" href="Text/afterWord.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x2b305cb8-5478-4887-a51f-7d78c72e7251" href="Text/addedSS.xhtml" media-type="application/xhtml+xml"/>
+    <item id="xd7ba4a5e-d9ad-4e27-a3f4-aaa600e1d8d9" href="Text/extra01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="xaff8f922-1b17-48bf-a4fc-a2e59ae59235" href="Text/extra04.xhtml" media-type="application/xhtml+xml"/>
+    <item id="x0679cdd0-3866-4a24-8280-a32e59a6b8ff" href="Text/extra06.xhtml" media-type="application/xhtml+xml"/>
+    <item id="NotoSans.ttf" href="Fonts/NotoSans.ttf" media-type="font/ttf"/>
+    <item id="NotoSerif.ttf" href="Fonts/NotoSerif.ttf" media-type="font/ttf"/>
+    <item id="Shangtu.ttf" href="Fonts/Shangtu.ttf" media-type="font/ttf"/>
+    <item id="ZhuziHei.ttf" href="Fonts/ZhuziHei.ttf" media-type="font/ttf"/>
+    <item id="ZhuziMing.ttf" href="Fonts/ZhuziMing.ttf" media-type="font/ttf"/>
+    <item id="x1.jpg" href="Images/mono01.jpg" media-type="image/jpeg"/>
+    <item id="x2.jpg" href="Images/mono02.jpg" media-type="image/jpeg"/>
+    <item id="Inter1.jpg" href="Images/mono03.jpg" media-type="image/jpeg"/>
+    <item id="x3.jpg" href="Images/mono04.jpg" media-type="image/jpeg"/>
+    <item id="x4.jpg" href="Images/mono05.jpg" media-type="image/jpeg"/>
+    <item id="x5.jpg" href="Images/mono06.jpg" media-type="image/jpeg"/>
+    <item id="x6.jpg" href="Images/mono07.jpg" media-type="image/jpeg"/>
+    <item id="x7.jpg" href="Images/mono08.jpg" media-type="image/jpeg"/>
+    <item id="x8.jpg" href="Images/mono09.jpg" media-type="image/jpeg"/>
+    <item id="x9.jpg" href="Images/mono10.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="x84b0ddba-4b6d-42ad-9c37-9a7b9242c57f"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="x57bee3ad-1bef-441b-85df-92ba2bd8b039"/>
+    <itemref idref="x0e988ad7-e9b6-41bd-8067-5cac3aa25bda"/>
+    <itemref idref="xc140316c-c599-4ca3-8020-f4544acd89d8"/>
+    <itemref idref="x9704cc4a-2ff8-46a2-ade1-982285bd8374"/>
+    <itemref idref="xcf7fb9db-e0ca-4817-aee6-95e4331a173e"/>
+    <itemref idref="xf28dae56-9543-4263-8573-4bd9a6d51106"/>
+    <itemref idref="x05c636cb-d492-4533-978f-9f19d0c26625"/>
+    <itemref idref="x2ce981f6-8014-4520-9c6d-632a2298ad53"/>
+    <itemref idref="xeeb1083c-6cb8-4095-942e-d8adecea0f84"/>
+    <itemref idref="x826cbf6b-d45a-4df3-aa16-26fa002b991e"/>
+    <itemref idref="Section0009.xhtml"/>
+    <itemref idref="x1a839ab4-7594-41b8-8bde-a3d3f092102e"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
+    <itemref idref="x10715420-b780-4925-b869-5972374cb328"/>
+    <itemref idref="Section0004.xhtml"/>
+    <itemref idref="Section0005.xhtml"/>
+    <itemref idref="Section0006.xhtml"/>
+    <itemref idref="Section0007.xhtml"/>
+    <itemref idref="Section0008.xhtml"/>
+    <itemref idref="xe4acb326-6c62-45a2-8f60-f7245656c8d4"/>
+    <itemref idref="x2b305cb8-5478-4887-a51f-7d78c72e7251"/>
+    <itemref idref="xd7ba4a5e-d9ad-4e27-a3f4-aaa600e1d8d9"/>
+    <itemref idref="xaff8f922-1b17-48bf-a4fc-a2e59ae59235"/>
+    <itemref idref="x0679cdd0-3866-4a24-8280-a32e59a6b8ff"/>
+  </spine>
+</package>

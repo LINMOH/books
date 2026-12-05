@@ -1,0 +1,86 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>弹珠汽水瓶里的千岁同学 6</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="kid">裕梦</dc:creator>
+    <dc:date>2023-03-13T16:00:00+00:00</dc:date>
+    <dc:source>轻之国度</dc:source>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:63adf839-bed4-41a5-9b05-76f5defd5688</dc:identifier>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">cc37cdb6-d40b-4b21-8619-48045ef85519</dc:identifier>
+    <meta content="LH_Paranoid" name="epub制作"/>
+    <meta content="0.6.2" name="Sigil version"/>
+    <meta name="cover" content="cover.jpg"/>
+    <meta name="calibre:title_sort" content="弹珠汽水瓶里的千岁同学 6"/>
+    <meta name="calibre:series" content="弹珠汽水瓶里的千岁同学"/>
+    <meta name="calibre:series_index" content="1.0"/>
+  </metadata>
+  <manifest>
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/title.xhtml" id="title.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/message.xhtml" id="message.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/author.xhtml" id="author.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus1.xhtml" id="illus1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus2.xhtml" id="illus2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus3.xhtml" id="illus3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus4.xhtml" id="illus4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/contents.xhtml" id="contents.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/intro.xhtml" id="intro.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section000.xhtml" id="Section000.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section001.xhtml" id="Section001.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section002.xhtml" id="Section002.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section003.xhtml" id="Section003.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section004.xhtml" id="Section004.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section005.xhtml" id="Section005.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section006.xhtml" id="Section006.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/backcover.xhtml" id="backcover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/001.jpg" id="x001.jpg" media-type="image/jpeg"/>
+    <item href="Images/002.jpg" id="x002.jpg" media-type="image/jpeg"/>
+    <item href="Images/003.jpg" id="x003.jpg" media-type="image/jpeg"/>
+    <item href="Images/004.jpg" id="x004.jpg" media-type="image/jpeg"/>
+    <item href="Images/005.jpg" id="x005.jpg" media-type="image/jpeg"/>
+    <item href="Images/006.jpg" id="x006.jpg" media-type="image/jpeg"/>
+    <item href="Images/007.jpg" id="x007.jpg" media-type="image/jpeg"/>
+    <item href="Images/008.jpg" id="x008.jpg" media-type="image/jpeg"/>
+    <item href="Images/009.jpg" id="x009.jpg" media-type="image/jpeg"/>
+    <item href="Images/010.jpg" id="x010.jpg" media-type="image/jpeg"/>
+    <item href="Images/bc.jpg" id="bc.jpg" media-type="image/jpeg"/>
+    <item href="Images/co1.jpg" id="co1.jpg" media-type="image/jpeg"/>
+    <item href="Images/co2.jpg" id="co2.jpg" media-type="image/jpeg"/>
+    <item href="Images/co3.jpg" id="co3.jpg" media-type="image/jpeg"/>
+    <item href="Images/co4.jpg" id="co4.jpg" media-type="image/jpeg"/>
+    <item href="Images/co5.jpg" id="co5.jpg" media-type="image/jpeg"/>
+    <item href="Images/cover.jpg" id="cover.jpg" media-type="image/jpeg"/>
+    <item href="Images/note.png" id="note.png" media-type="image/png"/>
+    <item href="Images/t1.png" id="t1.png" media-type="image/png"/>
+    <item href="Fonts/illus1.TTF" id="illus1.TTF" media-type="font/ttf"/>
+    <item href="Fonts/title.ttf" id="title.ttf" media-type="application/x-font-ttf"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="author.xhtml"/>
+    <itemref idref="illus1.xhtml"/>
+    <itemref idref="illus2.xhtml"/>
+    <itemref idref="illus3.xhtml"/>
+    <itemref idref="illus4.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="intro.xhtml"/>
+    <itemref idref="Section000.xhtml"/>
+    <itemref idref="Section001.xhtml"/>
+    <itemref idref="Section002.xhtml"/>
+    <itemref idref="Section003.xhtml"/>
+    <itemref idref="Section004.xhtml"/>
+    <itemref idref="Section005.xhtml"/>
+    <itemref idref="Section006.xhtml"/>
+    <itemref idref="backcover.xhtml"/>
+  </spine>
+  <guide>
+    <reference href="Text/cover.xhtml" title="封面" type="cover"/>
+  </guide>
+</package>

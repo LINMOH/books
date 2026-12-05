@@ -1,0 +1,84 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="BookId">
+  <metadata xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title>青春猪头少年不会梦到红书包女孩</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="鸭志田一">鸭志田一</dc:creator>
+    <dc:identifier opf:scheme="UUID" id="BookId">urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</dc:identifier>
+    <dc:rights>Star_of_Africa</dc:rights>
+    <dc:description>进入三月，第三学期也剩下一个月。麻衣的毕业典礼这一天终于来临。
+「叔叔，你是谁？」
+咲太在七里滨海岸等待麻衣时，酷似童星时代的麻衣的小学生出现在他面前？
+另一方面，花枫事件之后就分开住的咲太父亲来电……
+「你妈妈说，她想见花枫一面。」
+无法接受花枫发生的事件而长年住院的母亲传达「想见她一面」的心愿……
+家人的羁绊，新思春期症候群的征兆——剧情急转直下的青春猪头少年系列第九弹！</dc:description>
+    <dc:source>轻之国度ePub工作组</dc:source>
+    <dc:publisher>轻之国度ePub工作组</dc:publisher>
+    <dc:date>2018-02-12T16:00:00+00:00</dc:date>
+    <dc:date opf:event="modification">2020-07-11</dc:date>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh</dc:language>
+    <dc:identifier opf:scheme="calibre">64e45ae8-3a1e-4590-829d-2cd87ef56666</dc:identifier>
+    <meta name="Sigil version" content="0.9.12"/>
+    <meta name="cover" content="cover.jpg"/>
+    <meta name="calibre:title_sort" content="青春猪头少年不会梦到红书包女孩"/>
+    <meta name="calibre:series" content="青春猪头少年"/>
+    <meta name="calibre:series_index" content="9.0"/>
+  </metadata>
+  <manifest>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="title.xhtml" href="Text/title.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="logo.xhtml" href="Text/logo.xhtml" media-type="application/xhtml+xml"/>
+    <item id="introduction.xhtml" href="Text/introduction.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration1.xhtml" href="Text/illustration1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration2.xhtml" href="Text/illustration2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illustration3.xhtml" href="Text/illustration3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents-illu.xhtml" href="Text/contents-illu.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents.xhtml" href="Text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter0.xhtml" href="Text/chapter0.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1.xhtml" href="Text/chapter1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2.xhtml" href="Text/chapter2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3.xhtml" href="Text/chapter3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4.xhtml" href="Text/chapter4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter5.xhtml" href="Text/chapter5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="postscript.xhtml" href="Text/postscript.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="style.css" href="Styles/style.css" media-type="text/css"/>
+    <item id="x001.jpg" href="Images/001.jpg" media-type="image/jpeg"/>
+    <item id="x002.jpg" href="Images/002.jpg" media-type="image/jpeg"/>
+    <item id="x003.jpg" href="Images/003.jpg" media-type="image/jpeg"/>
+    <item id="x004.jpg" href="Images/004.jpg" media-type="image/jpeg"/>
+    <item id="x005.jpg" href="Images/005.jpg" media-type="image/jpeg"/>
+    <item id="x006.jpg" href="Images/006.jpg" media-type="image/jpeg"/>
+    <item id="x007.jpg" href="Images/007.jpg" media-type="image/jpeg"/>
+    <item id="x008.jpg" href="Images/008.jpg" media-type="image/jpeg"/>
+    <item id="contents.jpg" href="Images/contents.jpg" media-type="image/jpeg"/>
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="LK-logo.png" href="Images/LK-logo.png" media-type="image/png"/>
+    <item id="zhu.png" href="Images/zhu.png" media-type="image/png"/>
+    <item id="RodinNTLGProL.ttf" href="Fonts/RodinNTLGProL.ttf" media-type="application/x-font-ttf"/>
+    <item id="TsukuGoProU.ttf" href="Fonts/TsukuGoProU.ttf" media-type="application/x-font-ttf"/>
+    <item id="xinyalan.ttf" href="Fonts/xinyalan.ttf" media-type="application/x-font-ttf"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="logo.xhtml"/>
+    <itemref idref="introduction.xhtml"/>
+    <itemref idref="illustration1.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illustration2.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illustration3.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="contents-illu.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="chapter0.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="chapter5.xhtml"/>
+    <itemref idref="postscript.xhtml"/>
+  </spine>
+</package>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>82B41D84D0FB1ED3ADBE3CE4E6E629AF</string>
+		<key>publisher-unique-id</key>
+		<string>Re从零开始的异世界生活 第三十四卷-长月达平</string>
+		<key>unique-id</key>
+		<integer>4049500099998070107</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活-34</string>
+	<key>playlistName</key>
+	<string>Re：从零开始的异世界生活-34</string>
+</dict>
+</plist>

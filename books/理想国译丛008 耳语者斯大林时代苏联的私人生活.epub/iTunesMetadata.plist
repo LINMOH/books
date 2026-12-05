@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>9359360</integer>
+	<key>BKDisplayName</key>
+	<string>耳语者-[英]奥兰多·费吉斯</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586824</integer>
+	<key>artistName</key>
+	<string>[英]奥兰多·费吉斯(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>9F9F649307B426FD8B151BDE83E040C7</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00532.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>FF16AC9D795F7536657A1CDC6E6E278C</string>
+		<key>publisher-unique-id</key>
+		<string>1569884850</string>
+		<key>unique-id</key>
+		<integer>2850891801398707202</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛008 · 耳语者：斯大林时代苏联的私人生活</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:04Z</date>
+</dict>
+</plist>

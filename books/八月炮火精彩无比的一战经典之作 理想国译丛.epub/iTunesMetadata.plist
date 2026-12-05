@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>2859008</integer>
+	<key>BKDisplayName</key>
+	<string>八月炮火-[美] 巴巴拉· 塔奇曼</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586828</integer>
+	<key>artistName</key>
+	<string>著者：[美]巴巴拉·塔奇曼 译者：张岱云 等</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>AA54DBB436AB84D291EA2CB80684DB9D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00374.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>051B81862C081CCA0C706DAA1A0B12A3</string>
+		<key>publisher-unique-id</key>
+		<string>217269940</string>
+		<key>unique-id</key>
+		<integer>-188331968127770554</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>八月炮火（精彩无比的一战经典之作） (理想国译丛)</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:08Z</date>
+</dict>
+</plist>

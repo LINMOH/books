@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zho">
+  <head>
+    <meta content="24d52e46-933b-41fe-98f7-b2bd9addeaa4" name="dtb:uid"/>
+    <meta content="2" name="dtb:depth"/>
+    <meta content="calibre (3.33.1)" name="dtb:generator"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>克里米亚战争：被遗忘的帝国博弈（两次世界大战前的序曲，欧洲与中东近代历史的拐点） (理想国译丛)</text>
+  </docTitle>
+  <navMap>
+    <navPoint class="chapter" id="num_1" playOrder="0">
+      <navLabel>
+        <text>版权信息</text>
+      </navLabel>
+      <content src="text/part0002.html#1T140-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_2" playOrder="1">
+      <navLabel>
+        <text>目录</text>
+      </navLabel>
+      <content src="text/part0003.html#2RHM0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_3" playOrder="2">
+      <navLabel>
+        <text>理想国译丛序</text>
+      </navLabel>
+      <content src="text/part0004.html#3Q280-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_4" playOrder="3">
+      <navLabel>
+        <text>地图列表</text>
+      </navLabel>
+      <content src="text/part0006.html#5N3C0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_5" playOrder="4">
+      <navLabel>
+        <text>日期及专有名词说明</text>
+      </navLabel>
+      <content src="text/part0007.html#6LJU0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_6" playOrder="5">
+      <navLabel>
+        <text>序言</text>
+      </navLabel>
+      <content src="text/part0008.html#7K4G0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_7" playOrder="6">
+      <navLabel>
+        <text>第一章 宗教战争</text>
+      </navLabel>
+      <content src="text/part0009.html#8IL20-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_8" playOrder="7">
+      <navLabel>
+        <text>第二章 东方问题</text>
+      </navLabel>
+      <content src="text/part0010.html#9H5K0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_9" playOrder="8">
+      <navLabel>
+        <text>第三章 俄国威胁</text>
+      </navLabel>
+      <content src="text/part0011.html#AFM60-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_10" playOrder="9">
+      <navLabel>
+        <text>第四章 欧洲和平的终结</text>
+      </navLabel>
+      <content src="text/part0012.html#BE6O0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_11" playOrder="10">
+      <navLabel>
+        <text>第五章 虚张声势</text>
+      </navLabel>
+      <content src="text/part0013.html#CCNA0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_12" playOrder="11">
+      <navLabel>
+        <text>第六章 土耳其人首尝胜果</text>
+      </navLabel>
+      <content src="text/part0014.html#DB7S0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_13" playOrder="12">
+      <navLabel>
+        <text>第七章 阿尔马</text>
+      </navLabel>
+      <content src="text/part0015.html#E9OE0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_14" playOrder="13">
+      <navLabel>
+        <text>第八章 秋天的塞瓦斯托波尔</text>
+      </navLabel>
+      <content src="text/part0016.html#F8900-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_15" playOrder="14">
+      <navLabel>
+        <text>第九章 一月将军和二月将军</text>
+      </navLabel>
+      <content src="text/part0017.html#G6PI0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_16" playOrder="15">
+      <navLabel>
+        <text>第十章 炮灰</text>
+      </navLabel>
+      <content src="text/part0018.html#H5A40-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_17" playOrder="16">
+      <navLabel>
+        <text>第十一章 塞瓦斯托波尔的陷落</text>
+      </navLabel>
+      <content src="text/part0019.html#I3QM0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_18" playOrder="17">
+      <navLabel>
+        <text>第十二章 巴黎与新秩序</text>
+      </navLabel>
+      <content src="text/part0020.html#J2B80-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_19" playOrder="18">
+      <navLabel>
+        <text>结语 有关克里米亚战争的神话与记忆</text>
+      </navLabel>
+      <content src="text/part0021.html#K0RQ0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_20" playOrder="19">
+      <navLabel>
+        <text>缩略语说明</text>
+      </navLabel>
+      <content src="text/part0022.html#KVCC0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_21" playOrder="20">
+      <navLabel>
+        <text>致谢</text>
+      </navLabel>
+      <content src="text/part0023.html#LTSU0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_22" playOrder="21">
+      <navLabel>
+        <text>参考文献</text>
+      </navLabel>
+      <content src="text/part0024.html#MSDG0-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+    <navPoint class="chapter" id="num_23" playOrder="22">
+      <navLabel>
+        <text>译后记</text>
+      </navLabel>
+      <content src="text/part0025_split_000.html#NQU20-f8d39d8950244ac3b6f9a63545beb574"/>
+    </navPoint>
+  </navMap>
+</ncx>

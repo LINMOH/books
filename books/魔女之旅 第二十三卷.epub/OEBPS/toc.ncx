@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="B0D75ZRLMQ" />
+    <meta name="dtb:depth" content="1" />
+    <meta name="dtb:totalPageCount" content="0" />
+    <meta name="dtb:maxPageNumber" content="0" />
+  </head>
+<docTitle>
+  <text>魔女の旅々２３</text>
+</docTitle>
+<navMap>
+<navPoint id="navPoint-1" playOrder="1">
+	<navLabel><text>目次</text></navLabel>
+	<content src="Text/part0009.xhtml" />
+</navPoint>
+<navPoint id="navPoint-2" playOrder="2">
+	<navLabel><text>第一章　とある職人について</text></navLabel>
+	<content src="Text/part0010.xhtml#toc-001" />
+</navPoint>
+<navPoint id="navPoint-3" playOrder="3">
+	<navLabel><text>第二章　とある国について</text></navLabel>
+	<content src="Text/part0011.xhtml#toc-002" />
+</navPoint>
+<navPoint id="navPoint-4" playOrder="4">
+	<navLabel><text>第三章　とある家について</text></navLabel>
+	<content src="Text/part0014.xhtml#toc-003" />
+</navPoint>
+<navPoint id="navPoint-5" playOrder="5">
+	<navLabel><text>第四章　亡霊手記</text></navLabel>
+	<content src="Text/part0017.xhtml#toc-004" />
+</navPoint>
+<navPoint id="navPoint-6" playOrder="6">
+	<navLabel><text>第五章　舞台の乙女</text></navLabel>
+	<content src="Text/part0020.xhtml#toc-005" />
+</navPoint>
+<navPoint id="navPoint-7" playOrder="7">
+	<navLabel><text>第六章　完璧な舞台</text></navLabel>
+	<content src="Text/part0021.xhtml#toc-006" />
+</navPoint>
+<navPoint id="navPoint-8" playOrder="8">
+	<navLabel><text>第七章　埋もれる記憶</text></navLabel>
+	<content src="Text/part0023.xhtml#toc-007" />
+</navPoint>
+<navPoint id="navPoint-9" playOrder="9">
+	<navLabel><text>第八章　記憶の悪魔</text></navLabel>
+	<content src="Text/part0024.xhtml#toc-008" />
+</navPoint>
+<navPoint id="navPoint-10" playOrder="10">
+	<navLabel><text>奥付</text></navLabel>
+	<content src="Text/part0029.xhtml" />
+</navPoint>
+
+</navMap>
+</ncx>

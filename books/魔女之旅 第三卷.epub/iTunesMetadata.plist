@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4173824</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第三卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586840</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>7B7A1FD6DE2AC5A2E43986CD9D9C1F30</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/108131.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>5D9E1C843809B876F08009964D667076</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:347f9982-e44c-11ef-b031-5bf96716eeaf</string>
+		<key>unique-id</key>
+		<integer>-7421638812425548133</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「接下来是那个国家呢──」
+
+某个地方魔女有个正在旅行，她的名字是伊蕾娜。
+她独自一人的旅行尚未结束。
+这次她遇见的是于梦中现身的恶魔、踩葡萄的少女、菜鸟旅人、一直等待妻子归来的丈夫、遭人遗弃的物品、自称的狼人（？）、回到过去的「薰衣魔女」、追捕刽子手的「暗夜魔女」、和怀念面孔重逢，以及与未知灰色魔女们的邂逅……
+每当造访各种形形色色的国家，她便与稀奇古怪的人们相遇，接二连三地卷进各种麻烦或悲伤的事件中。
+一如既往，为了新的邂逅与离别，伊蕾娜的旅途将平淡地继续下去。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第三卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:20Z</date>
+</dict>
+</plist>

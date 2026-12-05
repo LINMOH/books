@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>爱德华多·加莱亚诺</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>9C3067BAA7DECE414D8F04817B40931C</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00250.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>AE2357D21F54672C6DB5E4EA2EBCB4C5</string>
+		<key>publisher-unique-id</key>
+		<string>3612944499</string>
+		<key>unique-id</key>
+		<integer>-8087280660681406031</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>拉丁美洲被切开的血管</string>
+	<key>playlistName</key>
+	<string>拉丁美洲被切开的血管</string>
+	<key>releaseDate</key>
+	<string>2018-12-12</string>
+</dict>
+</plist>

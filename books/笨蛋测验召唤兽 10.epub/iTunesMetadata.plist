@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>井上坚二</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>918E37154AAA155A347BBC5C30D99653</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>4BA286FEA496FC2560C31CF49838AAF2</string>
+		<key>unique-id</key>
+		<integer>5450066927312895013</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>笨蛋，测验，召唤兽 10</string>
+	<key>playlistName</key>
+	<string>笨蛋，测验，召唤兽 10</string>
+	<key>releaseDate</key>
+	<string>2012-02-17</string>
+</dict>
+</plist>

@@ -1,0 +1,71 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="PrimaryID">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>笨蛋测验召唤兽11</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="井上坚二">井上坚二</dc:creator>
+    <dc:publisher>epub掌上书苑</dc:publisher>
+    <dc:description>笨蛋测验召唤兽 11
+著：井上坚二　　　绘：叶贺ユイ
+明久等人的F班在和A班一决胜负中被迎头泼了一盆冷水。而且这一次竟然是二年级VS三年级的试召战争！？抗议也没有结果，最终必须挑战三年级生的二年级生派出了各班代表展开作战会议……可是，一直把“卑鄙无耻只是败者的戏言”当作信条的F班在周围施加的巨大压力之下还没有得到主导权就迎来了试召战争开战的日子——
+“给我去死吧！PigMan！”“小明，来换衣服如何？”正所谓胜负难料！？剧情终于突入最高潮的第11卷！</dc:description>
+    <dc:coverage/>
+    <dc:source>http://www.cnepub.com</dc:source>
+    <dc:date>2013-06-28T16:00:00+00:00</dc:date>
+    <dc:rights>本电子书由epubBuilder制作生成，欢迎访问http://www.cnepub.com分享交流海量电子书。
+epubBuilder仅供交流使用，未经授权，不得用于商业用途。</dc:rights>
+    <dc:contributor/>
+    <dc:type>[type]</dc:type>
+    <dc:format/>
+    <dc:relation/>
+    <dc:builder>epubBuilder</dc:builder>
+    <dc:builder_version>3.1.08.28</dc:builder_version>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">6fb6c8eb-a218-4454-aa24-8adcdc7f82d7</dc:identifier>
+    <meta name="cover" content="cover-image"/>
+    <meta name="calibre:title_sort" content="笨蛋测验召唤兽11"/>
+    <meta name="calibre:series" content="笨蛋、测验、召唤兽"/>
+    <meta name="calibre:series_index" content="1.0"/>
+  </metadata>
+  <manifest>
+    <!-- Content Documents -->
+    <item id="main-css" href="css/main.css" media-type="text/css"/>
+    <item id="coverpage" href="coverpage.html" media-type="application/xhtml+xml"/>
+    <item id="chapter1" href="chapter1.html" media-type="application/xhtml+xml"/>
+    <item id="chapter2" href="chapter2.html" media-type="application/xhtml+xml"/>
+    <item id="chapter3" href="chapter3.html" media-type="application/xhtml+xml"/>
+    <item id="chapter4" href="chapter4.html" media-type="application/xhtml+xml"/>
+    <item id="chapter5" href="chapter5.html" media-type="application/xhtml+xml"/>
+    <item id="chapter6" href="chapter6.html" media-type="application/xhtml+xml"/>
+    <item id="chapter7" href="chapter7.html" media-type="application/xhtml+xml"/>
+    <item id="chapter8" href="chapter8.html" media-type="application/xhtml+xml"/>
+    <item id="chapter9" href="chapter9.html" media-type="application/xhtml+xml"/>
+    <item id="chapter10" href="chapter10.html" media-type="application/xhtml+xml"/>
+    <item id="chapter11" href="chapter11.html" media-type="application/xhtml+xml"/>
+    <item id="chapter12" href="chapter12.html" media-type="application/xhtml+xml"/>
+    <item id="chapter13" href="chapter13.html" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="fb.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="css" href="css/main.css" media-type="text/css"/>
+    <item id="cover-image" href="images/cover.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="coverpage" linear="yes"/>
+    <itemref idref="chapter1" linear="yes"/>
+    <itemref idref="chapter2" linear="yes"/>
+    <itemref idref="chapter3" linear="yes"/>
+    <itemref idref="chapter4" linear="yes"/>
+    <itemref idref="chapter5" linear="yes"/>
+    <itemref idref="chapter6" linear="yes"/>
+    <itemref idref="chapter7" linear="yes"/>
+    <itemref idref="chapter8" linear="yes"/>
+    <itemref idref="chapter9" linear="yes"/>
+    <itemref idref="chapter10" linear="yes"/>
+    <itemref idref="chapter11" linear="yes"/>
+    <itemref idref="chapter12" linear="yes"/>
+    <itemref idref="chapter13" linear="yes"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="coverpage.html"/>
+  </guide>
+</package>

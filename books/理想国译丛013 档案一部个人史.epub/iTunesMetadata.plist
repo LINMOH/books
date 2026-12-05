@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>716800</integer>
+	<key>BKDisplayName</key>
+	<string>档案-[英]蒂莫西·加顿艾什</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586827</integer>
+	<key>artistName</key>
+	<string>[英]蒂莫西·加顿艾什(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>B65B799CC85F28EF340AF39B6F3F8176</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00125.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>6EBC7C2644BDCB90B2BB367EC3767904</string>
+		<key>publisher-unique-id</key>
+		<string>1431526504</string>
+		<key>unique-id</key>
+		<integer>-8645463085467565248</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛013 · 档案：一部个人史</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:07Z</date>
+</dict>
+</plist>

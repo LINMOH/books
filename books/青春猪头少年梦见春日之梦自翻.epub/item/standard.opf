@@ -1,0 +1,88 @@
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bw-ecode" xml:lang="ja" prefix="ebpaj: http://www.ebpaj.jp/ fixed-layout-jp: http://www.digital-comic.jp/ kadokawa: http://www.kadokawa.co.jp/ access: http://www.access-company.com/2012/layout# ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="title">青春猪头少年梦见春日之梦（自翻）</dc:title>
+    <dc:creator id="id-1">鸭志田一</dc:creator>
+    <dc:identifier>calibre:48</dc:identifier>
+    <dc:identifier>uuid:f4f3e444-951c-498e-84d8-38890bfaf723</dc:identifier>
+    <dc:identifier id="bw-ecode">
+   04000000A16856500000
+  </dc:identifier>
+    <dc:language>ja</dc:language>
+    <dc:contributor id="id">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:publisher>株式会社ＫＡＤＯＫＡＷＡ</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#title" property="title-type">main</opf:meta>
+    <opf:meta refines="#title" property="file-as">青春猪头少年梦见春日之梦（自翻）</opf:meta>
+    <meta property="dcterms:modified">
+   2024-04-09T21:35:16Z
+  </meta>
+    <meta property="rendition:layout">
+   reflowable
+  </meta>
+    <meta property="rendition:orientation">
+   auto
+  </meta>
+    <meta property="rendition:spread">
+   auto
+  </meta>
+    <meta property="ebpaj:guide-version">
+   1.1.3
+  </meta>
+    <meta property="kadokawa:version">
+   1.3.1
+  </meta>
+    <meta property="kadokawa:reflow">
+   1.3.1
+  </meta>
+    <meta property="ibooks:specified-fonts">
+   true
+  </meta>
+    <meta name="Ripped By" content="AthK#0422"/>
+    <meta name="Sigil version" content="2.0.1.X1A"/>
+    <meta name="cover" content="cover"/>
+    <opf:meta refines="#id" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-1" property="file-as">鸭志田一</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-2">青春猪头少年</opf:meta>
+    <opf:meta refines="#id-2" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-2" property="group-position">17</opf:meta>
+  </metadata>
+  <manifest>
+    <item id="p-cover" href="xhtml/p-cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-titlepage" href="xhtml/p-titlepage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-caution" href="xhtml/p-caution.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-toc-001" href="xhtml/p-toc-001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-001" href="xhtml/p-001.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-002" href="xhtml/p-002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-003" href="xhtml/p-003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-allcover-001" href="xhtml/p-allcover-001.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="p-colophon" href="xhtml/p-colophon.xhtml" media-type="application/xhtml+xml"/>
+    <item id="p-bookwalker" href="xhtml/p-bookwalker.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="toc" href="navigation-documents.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="book-style" href="style/book-style.css" media-type="text/css"/>
+    <item id="fixed-layout-jp" href="style/fixed-layout-jp.css" media-type="text/css"/>
+    <item id="style-advance" href="style/style-advance.css" media-type="text/css"/>
+    <item id="style-check" href="style/style-check.css" media-type="text/css"/>
+    <item id="style-kadokawa" href="style/style-kadokawa.css" media-type="text/css"/>
+    <item id="style-karc" href="style/style-karc.css" media-type="text/css"/>
+    <item id="style-reset" href="style/style-reset.css" media-type="text/css"/>
+    <item id="style-standard" href="style/style-standard.css" media-type="text/css"/>
+    <item id="allcover-001" href="image/allcover-001.jpg" media-type="image/jpeg"/>
+    <item id="aniplex" href="image/aniplex.jpg" media-type="image/jpeg"/>
+    <item id="cover" href="image/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="i-bookwalker" href="image/i-bookwalker.jpg" media-type="image/jpeg"/>
+    <item id="tobira" href="image/tobira.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine>
+    <itemref idref="p-cover" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+    <itemref idref="p-titlepage" linear="yes" properties="page-spread-left"/>
+    <itemref idref="p-caution" linear="yes"/>
+    <itemref idref="p-toc-001" linear="yes"/>
+    <itemref idref="p-001" linear="yes" properties="rendition:layout-pre-paginated page-spread-left"/>
+    <itemref idref="p-002" linear="yes"/>
+    <itemref idref="p-003" linear="yes"/>
+    <itemref idref="p-allcover-001" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center access:scroll-both access:orientation-portrait"/>
+    <itemref idref="p-colophon" linear="yes" properties="page-spread-left"/>
+    <itemref idref="p-bookwalker" linear="yes" properties="rendition:layout-pre-paginated rendition:spread-none rendition:page-spread-center"/>
+  </spine>
+</package>

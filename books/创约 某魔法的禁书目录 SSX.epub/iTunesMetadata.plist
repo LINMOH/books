@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1617920</integer>
+	<key>BKDisplayName</key>
+	<string>创约 某魔法的禁书目录 SSX - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586862</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>290AF962E7DAF297FD884A38D7195D96</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>AA7D0BD97893DD876F724108E6482437</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:1ecbad12-87fd-46f5-98a2-1c30f5fa72e4</string>
+		<key>unique-id</key>
+		<integer>2677510288033873480</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 SSX</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:42Z</date>
+</dict>
+</plist>

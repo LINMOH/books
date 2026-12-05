@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en">
+<head>
+<meta content="0" name="dtb:uid"/>
+<meta content="2" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>战争、枪炮与选票(理想国译丛22 )（讨论“选票”与权力、族群政治和暴力冲突的关联）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>书名页</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#aid-11"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>版权页</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#aid-21"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#a004"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#aid-4V"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>导读 如何拯救世界？</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#b001"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>序言 危险地区的民主</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#b002"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一部分 否认现实：疯狂民主</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#a009"/>
+      <navPoint id="np_8" playOrder="8">
+      <navLabel>
+      <text>第一章 选票与暴力</text>
+      </navLabel>
+      <content src="Text/part0009.xhtml#b003"/>
+      </navPoint>
+      <navPoint id="np_9" playOrder="9">
+      <navLabel>
+      <text>第二章 族群政治</text>
+      </navLabel>
+      <content src="Text/part0010.xhtml#b004"/>
+      </navPoint>
+      <navPoint id="np_10" playOrder="10">
+      <navLabel>
+      <text>第三章 危局之中：冲突后协议</text>
+      </navLabel>
+      <content src="Text/part0011.xhtml#b005"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第二部分 面对现实：残酷、野蛮又漫长</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#a010"/>
+      <navPoint id="np_12" playOrder="12">
+      <navLabel>
+      <text>第四章 枪炮：火上浇油</text>
+      </navLabel>
+      <content src="Text/part0013.xhtml#b006"/>
+      </navPoint>
+      <navPoint id="np_13" playOrder="13">
+      <navLabel>
+      <text>第五章 战争：关于破坏的政治经济学</text>
+      </navLabel>
+      <content src="Text/part0014.xhtml#b007"/>
+      </navPoint>
+      <navPoint id="np_14" playOrder="14">
+      <navLabel>
+      <text>第六章 政变：不受控制的导弹</text>
+      </navLabel>
+      <content src="Text/part0015.xhtml#b008"/>
+      </navPoint>
+      <navPoint id="np_15" playOrder="15">
+      <navLabel>
+      <text>第七章 科特迪瓦的衰落</text>
+      </navLabel>
+      <content src="Text/part0016.xhtml#b009"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第三部分 改变现状：政府问责和安全防御</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#a011"/>
+      <navPoint id="np_17" playOrder="17">
+      <navLabel>
+      <text>第八章 国家体制建设与民族国家建设</text>
+      </navLabel>
+      <content src="Text/part0018.xhtml#b010"/>
+      </navPoint>
+      <navPoint id="np_18" playOrder="18">
+      <navLabel>
+      <text>第九章 宁死不吃救济粮？</text>
+      </navLabel>
+      <content src="Text/part0019.xhtml#b011"/>
+      </navPoint>
+      <navPoint id="np_19" playOrder="19">
+      <navLabel>
+      <text>第十章 改变现实</text>
+      </navLabel>
+      <content src="Text/part0020.xhtml#b012"/>
+      </navPoint>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#a012"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>附录 最底层10亿人的国家</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#a013"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#a014"/>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>封底</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#aid-JS"/>
+    </navPoint>
+  </navMap>
+</ncx>

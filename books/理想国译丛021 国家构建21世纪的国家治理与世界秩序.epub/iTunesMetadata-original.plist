@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>[美]弗朗西斯·福山(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>9B1E9327E84080F47234105261CC3F23</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00089.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>A54C3DFFA2A62E3B653C1AF4BD8DEBA3</string>
+		<key>publisher-unique-id</key>
+		<string>3809563869</string>
+		<key>unique-id</key>
+		<integer>1366176458795351090</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>理想国译丛021 · 国家构建：21世纪的国家治理与世界秩序</string>
+	<key>playlistName</key>
+	<string>理想国译丛021 · 国家构建：21世纪的国家治理与世界秩序</string>
+	<key>releaseDate</key>
+	<string>2017-07-31T16:00:00+00:00</string>
+</dict>
+</plist>

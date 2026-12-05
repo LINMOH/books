@@ -1,0 +1,115 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="duokan-book-id">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>青春猪头少年不会梦到正义护理师</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="鸭志田一">鸭志田一</dc:creator>
+    <dc:publisher>碧落无痕自制epub</dc:publisher>
+    <dc:type>轻小说</dc:type>
+    <dc:source>碧落无痕自制epub</dc:source>
+    <dc:date>2021-02-22T16:00:00+00:00</dc:date>
+    <dc:identifier id="duokan-book-id" opf:scheme="UUID">urn:uuid:48dc1fa4-f640-45b4-aef1-67378bb98ee1</dc:identifier>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">ce55fe2b-984f-433c-90c3-8eaedc120e74</dc:identifier>
+    <meta content="1.4.3" name="Sigil version"/>
+    <meta name="cover" content="x001.jpg"/>
+    <meta name="calibre:title_sort" content="青春猪头少年不会梦到正义护理师"/>
+    <meta name="calibre:series" content="青春猪头少年"/>
+    <meta name="calibre:series_index" content="11.0"/>
+  </metadata>
+  <manifest>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="title.xhtml" href="Text/title.xhtml" media-type="application/xhtml+xml"/>
+    <item id="message.xhtml" href="Text/message.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu1.xhtml" href="Text/illu1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu1-t.xhtml" href="Text/illu1-t.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu2.xhtml" href="Text/illu2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu2-t.xhtml" href="Text/illu2-t.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu3.xhtml" href="Text/illu3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu3-t.xhtml" href="Text/illu3-t.xhtml" media-type="application/xhtml+xml"/>
+    <item id="illu4.xhtml" href="Text/illu4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="TOC.xhtml" href="Text/TOC.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter0.xhtml" href="Text/chapter0.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1-1.xhtml" href="Text/chapter1-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1-2.xhtml" href="Text/chapter1-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1-3.xhtml" href="Text/chapter1-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1-4.xhtml" href="Text/chapter1-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter1-5.xhtml" href="Text/chapter1-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2-1.xhtml" href="Text/chapter2-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2-2.xhtml" href="Text/chapter2-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2-3.xhtml" href="Text/chapter2-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter2-4.xhtml" href="Text/chapter2-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3-1.xhtml" href="Text/chapter3-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3-2.xhtml" href="Text/chapter3-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3-3.xhtml" href="Text/chapter3-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3-4.xhtml" href="Text/chapter3-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter3-5.xhtml" href="Text/chapter3-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4-1.xhtml" href="Text/chapter4-1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4-2.xhtml" href="Text/chapter4-2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4-3.xhtml" href="Text/chapter4-3.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4-4.xhtml" href="Text/chapter4-4.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter4-5.xhtml" href="Text/chapter4-5.xhtml" media-type="application/xhtml+xml"/>
+    <item id="epilogue.xhtml" href="Text/epilogue.xhtml" media-type="application/xhtml+xml"/>
+    <item id="postscript.xhtml" href="Text/postscript.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="styles.css" href="Styles/styles.css" media-type="text/css"/>
+    <item id="x001.jpg" href="Images/001.jpg" media-type="image/jpeg"/>
+    <item id="x002.jpg" href="Images/002.jpg" media-type="image/jpeg"/>
+    <item id="x003.jpg" href="Images/003.jpg" media-type="image/jpeg"/>
+    <item id="x004.jpg" href="Images/004.jpg" media-type="image/jpeg"/>
+    <item id="x005.jpg" href="Images/005.jpg" media-type="image/jpeg"/>
+    <item id="x006.jpg" href="Images/006.jpg" media-type="image/jpeg"/>
+    <item id="x007.jpg" href="Images/007.jpg" media-type="image/jpeg"/>
+    <item id="x008.jpg" href="Images/008.jpg" media-type="image/jpeg"/>
+    <item id="x009.jpg" href="Images/009.jpg" media-type="image/jpeg"/>
+    <item id="x010.jpg" href="Images/010.jpg" media-type="image/jpeg"/>
+    <item id="x011.jpg" href="Images/011.jpg" media-type="image/jpeg"/>
+    <item id="FZBWKS.ttf" href="Fonts/FZBWKS.ttf" media-type="font/ttf"/>
+    <item id="FZZYSJ.ttf" href="Fonts/FZZYSJ.ttf" media-type="font/ttf"/>
+    <item id="MSYT.ttf" href="Fonts/MSYT.ttf" media-type="font/ttf"/>
+    <item id="RBSXT.ttf" href="Fonts/RBSXT.ttf" media-type="font/ttf"/>
+    <item id="simhei.ttf" href="Fonts/simhei.ttf" media-type="font/ttf"/>
+    <item id="SLKJ.ttf" href="Fonts/SLKJ.ttf" media-type="font/ttf"/>
+    <item id="YOUYUAN.ttf" href="Fonts/YOUYUAN.ttf" media-type="font/ttf"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" properties="duokan-page-fullscreen"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="illu1.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu1-t.xhtml"/>
+    <itemref idref="illu2.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu2-t.xhtml"/>
+    <itemref idref="illu3.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="illu3-t.xhtml"/>
+    <itemref idref="illu4.xhtml" properties="duokan-page-fitwindow"/>
+    <itemref idref="TOC.xhtml"/>
+    <itemref idref="chapter0.xhtml"/>
+    <itemref idref="chapter1-1.xhtml"/>
+    <itemref idref="chapter1-2.xhtml"/>
+    <itemref idref="chapter1-3.xhtml"/>
+    <itemref idref="chapter1-4.xhtml"/>
+    <itemref idref="chapter1-5.xhtml"/>
+    <itemref idref="chapter2-1.xhtml"/>
+    <itemref idref="chapter2-2.xhtml"/>
+    <itemref idref="chapter2-3.xhtml"/>
+    <itemref idref="chapter2-4.xhtml"/>
+    <itemref idref="chapter3-1.xhtml"/>
+    <itemref idref="chapter3-2.xhtml"/>
+    <itemref idref="chapter3-3.xhtml"/>
+    <itemref idref="chapter3-4.xhtml"/>
+    <itemref idref="chapter3-5.xhtml"/>
+    <itemref idref="chapter4-1.xhtml"/>
+    <itemref idref="chapter4-2.xhtml"/>
+    <itemref idref="chapter4-3.xhtml"/>
+    <itemref idref="chapter4-4.xhtml"/>
+    <itemref idref="chapter4-5.xhtml"/>
+    <itemref idref="epilogue.xhtml"/>
+    <itemref idref="postscript.xhtml"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="封面" href="Text/cover.xhtml"/>
+    <reference type="toc" title="目录" href="Text/TOC.xhtml"/>
+  </guide>
+</package>

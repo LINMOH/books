@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4276224</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586843</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E21F576DF3462E1A1B8976B4D5EA6996</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/126450.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>346F99A6E6E57CA50A7133ACB4EBFD1F</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:3227d60a-e44e-11ef-8db2-9384e559386d</string>
+		<key>unique-id</key>
+		<integer>-3856205533584212267</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「我从遇见你的那一刻开始，不就一直在这里了吗？」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+她与师父芙兰的旅行即将来到尾声。
+这时她遇见为恋爱烦恼的美人鱼与害羞的旅人、年轻的「星尘魔女」，她伤脑筋的师父以及乖僻的小说家、寻找新的故乡的姐妹和住在天空废城的魔法师、潜伏于书中的恶魔、扫帚与假扮成「灰之魔女」的魔法人偶，以及失去挚友而黯然神伤的「炭之魔女」……
+各式各样的事件像是要阻止旅途结束一般挽留两人──
+受到夜空中飞舞的无数光芒引导，少女们将引发仅限于一晚的奇迹。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:23Z</date>
+</dict>
+</plist>

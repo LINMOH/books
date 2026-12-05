@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>作者：長月達平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>B65964675DEDB51E972418F2958636DC</string>
+		<key>cover-image-path</key>
+		<string>item/image/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>2DAB375522411472F46A6D028F6C3774</string>
+		<key>page-progression-direction</key>
+		<string>ltr</string>
+		<key>unique-id</key>
+		<integer>3290784791510717554</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活-32</string>
+	<key>playlistName</key>
+	<string>Re：从零开始的异世界生活-32</string>
+	<key>releaseDate</key>
+	<string>2023-11-25T00:00:00+00:00</string>
+</dict>
+</plist>

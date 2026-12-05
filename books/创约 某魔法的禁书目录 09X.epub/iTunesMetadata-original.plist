@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>5658B71FF710ED4ADB8192D3404D8092</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/GT09_Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>6FCFDA4E61FFA444ABA1AEF41C6B7453</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:e1248f13-5898-4f3b-8a5d-4baa7ee0aedd</string>
+		<key>unique-id</key>
+		<integer>-5211004695924238447</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>创约 某魔法的禁书目录 09X</string>
+	<key>playlistName</key>
+	<string>创约 某魔法的禁书目录 09X</string>
+</dict>
+</plist>

@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="58386692" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛007 · 苏联的最后一天：莫斯科，1991年12月25日</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0000.xhtml#filepos227"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>导读：帝国末日的回忆/梁文道</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#filepos11597"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>序言</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#filepos22245"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>苏联/俄罗斯主要人物表</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#filepos30654"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>导论</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#filepos43077"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第1章 12月25日：破晓之前</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#filepos56554"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第2章 12月25日：黎明</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#filepos64720"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第3章 雇佣摧枯拉朽的“推土机”</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#filepos97384"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第4章 12月25日：早晨</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#filepos115921"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第5章 莫斯科的“暴风雨”</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#filepos135836"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第6章 12月25日：上午</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#filepos154245"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第7章 一身脏水</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#filepos168451"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第8章 12月25日：临近午时</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#filepos197635"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第9章 东山再起</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#filepos206222"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第10章 12月25日：正午</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#filepos235138"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第11章 “煤油过膝”</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#filepos259307"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第12章 12月25日：正午过后</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#filepos296110"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>第13章 专政采取攻势</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#filepos307112"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>第14章 12月25日：晌午</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#filepos348115"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>第15章 “劫持”芭芭拉·布什</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#filepos371664"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>第16章 12月25日：临近黄昏</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#filepos405694"/>
+    </navPoint>
+    <navPoint id="np_22" playOrder="22">
+    <navLabel>
+    <text>第17章 不忠、不法、行为不端之徒</text>
+    </navLabel>
+    <content src="Text/part0024.xhtml#filepos430207"/>
+    </navPoint>
+    <navPoint id="np_23" playOrder="23">
+    <navLabel>
+    <text>第18章 12月25日：黄昏</text>
+    </navLabel>
+    <content src="Text/part0025.xhtml#filepos479455"/>
+    </navPoint>
+    <navPoint id="np_24" playOrder="24">
+    <navLabel>
+    <text>第19章 分崩离析</text>
+    </navLabel>
+    <content src="Text/part0026.xhtml#filepos499063"/>
+    </navPoint>
+    <navPoint id="np_25" playOrder="25">
+    <navLabel>
+    <text>第20章 12月25日：日暮</text>
+    </navLabel>
+    <content src="Text/part0027.xhtml#filepos534748"/>
+    </navPoint>
+    <navPoint id="np_26" playOrder="26">
+    <navLabel>
+    <text>第21章 中央无以为继</text>
+    </navLabel>
+    <content src="Text/part0028.xhtml#filepos558224"/>
+    </navPoint>
+    <navPoint id="np_27" playOrder="27">
+    <navLabel>
+    <text>第22章 12月25日：傍晚</text>
+    </navLabel>
+    <content src="Text/part0029.xhtml#filepos615623"/>
+    </navPoint>
+    <navPoint id="np_28" playOrder="28">
+    <navLabel>
+    <text>第23章 核桃厅的交易</text>
+    </navLabel>
+    <content src="Text/part0030.xhtml#filepos627699"/>
+    </navPoint>
+    <navPoint id="np_29" playOrder="29">
+    <navLabel>
+    <text>第24章 12月25日：入夜</text>
+    </navLabel>
+    <content src="Text/part0031.xhtml#filepos665821"/>
+    </navPoint>
+    <navPoint id="np_30" playOrder="30">
+    <navLabel>
+    <text>第25章 12月25日：夜晚</text>
+    </navLabel>
+    <content src="Text/part0032.xhtml#filepos692161"/>
+    </navPoint>
+    <navPoint id="np_31" playOrder="31">
+    <navLabel>
+    <text>第26章 12月25日：深夜</text>
+    </navLabel>
+    <content src="Text/part0033.xhtml#filepos718072"/>
+    </navPoint>
+    <navPoint id="np_32" playOrder="32">
+    <navLabel>
+    <text>第27章 12月26日：第二天</text>
+    </navLabel>
+    <content src="Text/part0034.xhtml#filepos747658"/>
+    </navPoint>
+    <navPoint id="np_33" playOrder="33">
+    <navLabel>
+    <text>第28章 12月27日：掠夺者的胜利</text>
+    </navLabel>
+    <content src="Text/part0035.xhtml#filepos774681"/>
+    </navPoint>
+    <navPoint id="np_34" playOrder="34">
+    <navLabel>
+    <text>第29章 争斗的继续</text>
+    </navLabel>
+    <content src="Text/part0036.xhtml#filepos795668"/>
+    </navPoint>
+  </navMap>
+</ncx>

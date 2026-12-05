@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4923392</integer>
+	<key>BKDisplayName</key>
+	<string>关系的重建</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>814289295</integer>
+	<key>artistName</key>
+	<string>阿米尔•莱文</string>
+	<key>book-info</key>
+	<dict>
+		<key>publication-version</key>
+		<real>0.0</real>
+	</dict>
+	<key>bookDescription</key>
+	<string>这本书中的生活技巧、问卷和案例都十分丰富，通过扎实的研究和精妙的技巧，令人们“让美妙的爱情触手可及”，同时将现行的亲密关系经营得更好。</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>关系的重建</string>
+	<key>pageCount</key>
+	<integer>1</integer>
+	<key>updateDate</key>
+	<date>2026-10-19T17:08:18Z</date>
+</dict>
+</plist>

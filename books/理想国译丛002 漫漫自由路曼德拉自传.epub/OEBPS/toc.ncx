@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="3681506484" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛002 · 漫漫自由路：曼德拉自传</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0000.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>导读 光辉岁月</text>
+    </navLabel>
+    <content src="Text/part0001.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>译序 勇者曼德拉</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>影像集 自由之路（1918——2013）</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一部 乡村童年</text>
+    </navLabel>
+    <content src="Text/part0033.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第二部 约翰内斯堡</text>
+    </navLabel>
+    <content src="Text/part0034.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第三部 一个自由战士的诞生</text>
+    </navLabel>
+    <content src="Text/part0035.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第四部 斗争是我的生命</text>
+    </navLabel>
+    <content src="Text/part0036.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第五部 叛国罪</text>
+    </navLabel>
+    <content src="Text/part0037.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第六部 黑色的海绿花</text>
+    </navLabel>
+    <content src="Text/part0038.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第七部 利沃尼亚</text>
+    </navLabel>
+    <content src="Text/part0039.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第八部 罗本岛：黑暗的岁月</text>
+    </navLabel>
+    <content src="Text/part0040.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>第九部 罗本岛：希望的曙光</text>
+    </navLabel>
+    <content src="Text/part0041.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>第十部 与敌人对话</text>
+    </navLabel>
+    <content src="Text/part0042.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>第十一部 自由</text>
+    </navLabel>
+    <content src="Text/part0043.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>［译名对照表］</text>
+    </navLabel>
+    <content src="Text/part0044.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>［纳尔逊·曼德拉年表］</text>
+    </navLabel>
+    <content src="Text/part0045.xhtml#calibre_pb_0"/>
+    </navPoint>
+  </navMap>
+</ncx>

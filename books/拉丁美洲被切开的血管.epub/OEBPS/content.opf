@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>拉丁美洲被切开的血管</dc:title>
+<dc:language>zh</dc:language>
+<dc:identifier id="uid">3612944499</dc:identifier>
+<dc:creator>爱德华多·加莱亚诺</dc:creator>
+<dc:publisher>南京大学出版社</dc:publisher>
+<dc:identifier opf:scheme="ISBN">978-7-3052-0997-0</dc:identifier>
+<dc:date opf:event="publication">2018-12-12</dc:date>
+<!-- Extra MetaData from RESC
+<meta name="Sigil version" content="0.8.5"/>
+-->
+<meta name="cover" content="x_cover.jpg" />
+<meta name="output encoding" content="utf-8" />
+<meta name="primary-writing-mode" content="horizontal-lr" />
+<!-- BEGIN INFORMATION ONLY 
+<meta name="Cover ThumbNail Image" content="Images/image00252.jpeg" />
+<meta name="Drm Ebookbase Book Id" content="0006012535983" />
+<meta name="ASIN" content="B07L9Q96VJ" />
+<meta name="Container_Id" content="MwW9" />
+<meta name="Creator-Major-Version" content="2" />
+<meta name="MetadataResourceURI" content="kindle:embed:0006" />
+<meta name="Clipping-Limit" content="100" />
+<meta name="Compression-Upgraded" content="Source-Target:c1-c2 KT_Version:2.9 Build:0000-kdevbld" />
+<meta name="cdeType" content="EBOK" />
+<meta name="Embedded-Record-Count" content="7" />
+<meta name="Watermark_(hex)" content="6174763a6b696e3a323a384d4648487872364a6244577739696d53517171444933782b34492f5248342f30337055454a774961472b7a6b2b66452b36494a4e53625663445576466258425237576e64414942375559643163657850664362766a6574554366652f6657737730326f373853695a4646596778514c584855526c6f5a45614153646b7063753979552b6d625a30375a2b7972303833563652324b716a57797832755770564f775a544670626a506f6665477546367a74647979522b4179482b6a66666967583a323455445279584151614b4249527a5479616d5041797a483641773d" />
+<meta name="Unknown_(407)_(hex)" content="0000000000000000" />
+<meta name="Metadata-Record-Offset" content="4294967295" />
+<meta name="Creator-Software" content="201" />
+<meta name="Ownership-Type_(hex)" content="00" />
+<meta name="HasFakeCover" content="0" />
+<meta name="override-kindle-fonts" content="false" />
+<meta name="Content-Language-Tag" content="zh" />
+<meta name="Updated_Title" content="拉丁美洲被切开的血管（掀开拉美百年孤独的历史真相 了解拉美的必读之作 ） (理想国译丛)" />
+<meta name="Amazon_Creator_Info" content="kjw" />
+<meta name="547 (hex)" content="496e4d656d6f7279" />
+<meta name="Rental-Expiration-Time" content="0000000000000000" />
+<meta name="StartOffset" content="4294967295" />
+<meta name="Mobi8-Boundary-Section" content="240" />
+<meta name="Unknown_(403)_(hex)" content="00" />
+<meta name="548 (hex)" content="496e4d656d6f7279" />
+<meta name="sample" content="0" />
+<meta name="Creator-Build-Tag" content="0721-dedaf5" />
+<meta name="Creator-Minor-Version" content="9" />
+<meta name="Font-Signature_(hex)" content="4300000050040108100000000000008000200000000000000000000000000000ecbef4ed01bf01e701fa01b7068106a706830682409440984099409c409d40a240a642e042e142e242e345ef48e048e1608b60816082608a0158c2011dba014ec3021381037e8c037e9a037e88037e89" />
+<meta name="Text-to-Speech-Disabled" content="0" />
+<meta name="CDEContentKey" content="B07L9Q96VJ" />
+<meta name="Tamper-Proof-Keys_(hex)" content="01000000d000000001940000000191000000019500000001960000000197" />
+<meta name="Creator-Build-Number" content="0" />
+END INFORMATION ONLY -->
+</metadata>
+<manifest>
+<item id="x_cover.xhtml" media-type="application/xhtml+xml" href="Text/cover_page.xhtml" />
+<item id="x_logo.xhtml" media-type="application/xhtml+xml" href="Text/part0000.xhtml" />
+<item id="x_shumingye.xhtml" media-type="application/xhtml+xml" href="Text/part0001.xhtml" />
+<item id="x_copyright.xhtml" media-type="application/xhtml+xml" href="Text/part0002.xhtml" />
+<item id="x_contents.xhtml" media-type="application/xhtml+xml" href="Text/part0003.xhtml" />
+<item id="x_foreword1.xhtml" media-type="application/xhtml+xml" href="Text/part0004.xhtml" />
+<item id="x_foreword2.xhtml" media-type="application/xhtml+xml" href="Text/part0005.xhtml" />
+<item id="x_foreword3.xhtml" media-type="application/xhtml+xml" href="Text/part0006.xhtml" />
+<item id="x_chapter1.xhtml" media-type="application/xhtml+xml" href="Text/part0007.xhtml" />
+<item id="x_chapter2.xhtml" media-type="application/xhtml+xml" href="Text/part0008.xhtml" />
+<item id="x_chapter3.xhtml" media-type="application/xhtml+xml" href="Text/part0009.xhtml" />
+<item id="x_chapter4.xhtml" media-type="application/xhtml+xml" href="Text/part0010.xhtml" />
+<item id="x_chapter5.xhtml" media-type="application/xhtml+xml" href="Text/part0011.xhtml" />
+<item id="x_chapter6.xhtml" media-type="application/xhtml+xml" href="Text/part0012.xhtml" />
+<item id="x_xuanchuanye.xhtml" media-type="application/xhtml+xml" href="Text/part0013.xhtml" />
+<item id="x_fengdi.xhtml" media-type="application/xhtml+xml" href="Text/part0014.xhtml" />
+<item id="item16" media-type="text/css" href="Styles/style0001.css" />
+<item id="item17" media-type="image/jpeg" href="Images/image00246.jpeg" />
+<item id="item18" media-type="image/jpeg" href="Images/image00247.jpeg" />
+<item id="item19" media-type="image/jpeg" href="Images/image00248.jpeg" />
+<item id="item20" media-type="image/jpeg" href="Images/image00249.jpeg" />
+<item id="x_cover.jpg" media-type="image/jpeg" href="Images/cover00250.jpeg" />
+<item id="ncx" media-type="application/x-dtbncx+xml" href="toc.ncx" />
+</manifest>
+<spine toc="ncx">
+<itemref idref="x_cover.xhtml" linear="no"/>
+<itemref idref="x_logo.xhtml"/>
+<itemref idref="x_shumingye.xhtml"/>
+<itemref idref="x_copyright.xhtml"/>
+<itemref idref="x_contents.xhtml"/>
+<itemref idref="x_foreword1.xhtml"/>
+<itemref idref="x_foreword2.xhtml"/>
+<itemref idref="x_foreword3.xhtml"/>
+<itemref idref="x_chapter1.xhtml"/>
+<itemref idref="x_chapter2.xhtml"/>
+<itemref idref="x_chapter3.xhtml"/>
+<itemref idref="x_chapter4.xhtml"/>
+<itemref idref="x_chapter5.xhtml"/>
+<itemref idref="x_chapter6.xhtml"/>
+<itemref idref="x_xuanchuanye.xhtml"/>
+<itemref idref="x_fengdi.xhtml"/>
+</spine>
+<tours>
+</tours>
+<guide>
+<reference type="toc" title="contents" href="Text/part0003.xhtml" />
+<reference type="cover" title="Cover" href="Text/cover_page.xhtml" />
+</guide>
+</package>

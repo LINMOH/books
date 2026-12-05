@@ -1,0 +1,1514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+   <head>
+      <meta name="dtb:uid" content="bookid"/>
+      <meta name="dtb:depth" content="0"/>
+      <meta name="dtb:totalPageCount" content="0"/>
+      <meta name="dtb:maxPageNumber" content="0"/>
+   </head>
+   <docTitle>
+      <text>UnKnown</text>
+   </docTitle>
+   <navMap>
+     <navPoint id="id1" playOrder="1">
+       <navLabel>
+         <text>内容提要</text>
+       </navLabel>
+       <content src="text00000.html#Preface1_00001"/>
+     </navPoint>
+     <navPoint id="id2" playOrder="2">
+       <navLabel>
+         <text>主编简介</text>
+       </navLabel>
+       <content src="text00001.html#Preface2_00001"/>
+     </navPoint>
+     <navPoint id="id3" playOrder="3">
+       <navLabel>
+         <text>序一：译丛新序</text>
+       </navLabel>
+       <content src="text00002.html#Preface3_00001"/>
+     </navPoint>
+     <navPoint id="id4" playOrder="4">
+       <navLabel>
+         <text>序二：译丛序</text>
+       </navLabel>
+       <content src="text00003.html#Preface4_00001"/>
+     </navPoint>
+     <navPoint id="id5" playOrder="5">
+       <navLabel>
+         <text>序三：英文版序</text>
+       </navLabel>
+       <content src="text00004.html#Preface5_00001"/>
+     </navPoint>
+     <navPoint id="id6" playOrder="6">
+       <navLabel>
+         <text>序四：作者序</text>
+       </navLabel>
+       <content src="text00005.html#Preface6_00001"/>
+     </navPoint>
+     <navPoint id="id7" playOrder="7">
+       <navLabel>
+         <text>序五：中文版序</text>
+       </navLabel>
+       <content src="text00006.html#Preface7_00001"/>
+     </navPoint>
+     <navPoint id="id8" playOrder="8">
+       <navLabel>
+         <text>目录</text>
+       </navLabel>
+       <content src="text00007.html#Content_00001"/>
+     </navPoint>
+     <navPoint id="id9" playOrder="9">
+       <navLabel>
+         <text>第1章 人际关系的构成</text>
+       </navLabel>
+       <content src="text00008.html#Chapter1_00001"/>
+     <navPoint id="id10" playOrder="10">
+       <navLabel>
+         <text>亲密关系的性质和重要性</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_1"/>
+     <navPoint id="id11" playOrder="11">
+       <navLabel>
+         <text>亲密关系的性质</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_2"/>
+     </navPoint>
+     <navPoint id="id12" playOrder="12">
+       <navLabel>
+         <text>归属需要</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_3"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id13" playOrder="13">
+       <navLabel>
+         <text>文化的影响</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_4"/>
+     <navPoint id="id14" playOrder="14">
+       <navLabel>
+         <text>亲密关系变化的根源</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_5"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id15" playOrder="15">
+       <navLabel>
+         <text>个人经历的影响</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_6"/>
+     </navPoint>
+     <navPoint id="id16" playOrder="16">
+       <navLabel>
+         <text>个体差异的影响</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_7"/>
+     <navPoint id="id17" playOrder="17">
+       <navLabel>
+         <text>性别差异</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_8"/>
+     </navPoint>
+     <navPoint id="id18" playOrder="18">
+       <navLabel>
+         <text>性认同差异</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_9"/>
+     </navPoint>
+     <navPoint id="id19" playOrder="19">
+       <navLabel>
+         <text>人格</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_10"/>
+     </navPoint>
+     <navPoint id="id20" playOrder="20">
+       <navLabel>
+         <text>自尊</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_11"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id21" playOrder="21">
+       <navLabel>
+         <text>人类本性的影响</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_12"/>
+     </navPoint>
+     <navPoint id="id22" playOrder="22">
+       <navLabel>
+         <text>人际互动的影响</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_13"/>
+     </navPoint>
+     <navPoint id="id23" playOrder="23">
+       <navLabel>
+         <text>人际关系的消极面</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_14"/>
+     </navPoint>
+     <navPoint id="id24" playOrder="24">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00008.html#sigil_toc_id_15"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id25" playOrder="25">
+       <navLabel>
+         <text>第2章 研究方法</text>
+       </navLabel>
+       <content src="text00009.html#Chapter2_00001"/>
+     <navPoint id="id26" playOrder="26">
+       <navLabel>
+         <text>关系科学研究简史</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_16"/>
+     </navPoint>
+     <navPoint id="id27" playOrder="27">
+       <navLabel>
+         <text>问题的提出</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_17"/>
+     </navPoint>
+     <navPoint id="id28" playOrder="28">
+       <navLabel>
+         <text>参与者的选取</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_18"/>
+     </navPoint>
+     <navPoint id="id29" playOrder="29">
+       <navLabel>
+         <text>研究的设计</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_19"/>
+     <navPoint id="id30" playOrder="30">
+       <navLabel>
+         <text>相关设计</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_20"/>
+     </navPoint>
+     <navPoint id="id31" playOrder="31">
+       <navLabel>
+         <text>实验设计</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_21"/>
+     </navPoint>
+     <navPoint id="id32" playOrder="32">
+       <navLabel>
+         <text>发展性研究设计</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_22"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id33" playOrder="33">
+       <navLabel>
+         <text>场景的选择</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_23"/>
+     </navPoint>
+     <navPoint id="id34" playOrder="34">
+       <navLabel>
+         <text>数据的性质</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_24"/>
+     <navPoint id="id35" playOrder="35">
+       <navLabel>
+         <text>自我报告</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_25"/>
+     </navPoint>
+     <navPoint id="id36" playOrder="36">
+       <navLabel>
+         <text>观察法</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_26"/>
+     </navPoint>
+     <navPoint id="id37" playOrder="37">
+       <navLabel>
+         <text>生理测量</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_27"/>
+     </navPoint>
+     <navPoint id="id38" playOrder="38">
+       <navLabel>
+         <text>档案材料</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_28"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id39" playOrder="39">
+       <navLabel>
+         <text>研究应遵循的道德规范</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_29"/>
+     </navPoint>
+     <navPoint id="id40" playOrder="40">
+       <navLabel>
+         <text>结果的解释和整合</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_30"/>
+     </navPoint>
+     <navPoint id="id41" playOrder="41">
+       <navLabel>
+         <text>最后要点</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_31"/>
+     </navPoint>
+     <navPoint id="id42" playOrder="42">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00009.html#sigil_toc_id_32"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id43" playOrder="43">
+       <navLabel>
+         <text>第3章 吸引力</text>
+       </navLabel>
+       <content src="text00010.html#Chapter3_00001"/>
+     <navPoint id="id44" playOrder="44">
+       <navLabel>
+         <text>吸引力的基础：一种奖赏</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_33"/>
+     </navPoint>
+     <navPoint id="id45" playOrder="45">
+       <navLabel>
+         <text>临近：喜欢身边的人</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_34"/>
+     <navPoint id="id46" playOrder="46">
+       <navLabel>
+         <text>方便：远亲不如近邻</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_35"/>
+     </navPoint>
+     <navPoint id="id47" playOrder="47">
+       <navLabel>
+         <text>熟识：重复接触</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_36"/>
+     </navPoint>
+     <navPoint id="id48" playOrder="48">
+       <navLabel>
+         <text>临近的作用</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_37"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id49" playOrder="49">
+       <navLabel>
+         <text>长相吸引力：喜欢那些可爱的人</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_38"/>
+     <navPoint id="id50" playOrder="50">
+       <navLabel>
+         <text>对美丽的偏见：“美的就是好的”</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_39"/>
+     </navPoint>
+     <navPoint id="id51" playOrder="51">
+       <navLabel>
+         <text>吸引力的秘密</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_40"/>
+     </navPoint>
+     <navPoint id="id52" playOrder="52">
+       <navLabel>
+         <text>长相吸引力的演化观</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_41"/>
+     </navPoint>
+     <navPoint id="id53" playOrder="53">
+       <navLabel>
+         <text>文化也起作用</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_42"/>
+     </navPoint>
+     <navPoint id="id54" playOrder="54">
+       <navLabel>
+         <text>长相的重要性</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_43"/>
+     </navPoint>
+     <navPoint id="id55" playOrder="55">
+       <navLabel>
+         <text>美丽：交织着的代价与收益</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_44"/>
+     </navPoint>
+     <navPoint id="id56" playOrder="56">
+       <navLabel>
+         <text>长相吸引力的匹配</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_45"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id57" playOrder="57">
+       <navLabel>
+         <text>礼尚往来：喜欢那些喜欢我们的人</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_46"/>
+     </navPoint>
+     <navPoint id="id58" playOrder="58">
+       <navLabel>
+         <text>相似性：喜欢与我们相像的人</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_47"/>
+     <navPoint id="id59" playOrder="59">
+       <navLabel>
+         <text>有吸引力的相像种类</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_48"/>
+     </navPoint>
+     <navPoint id="id60" playOrder="60">
+       <navLabel>
+         <text>相异并不相吸</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_49"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id61" playOrder="61">
+       <navLabel>
+         <text>障碍：得不到的就喜欢</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_50"/>
+     </navPoint>
+     <navPoint id="id62" playOrder="62">
+       <navLabel>
+         <text>男女两性期望的理想伴侣</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_51"/>
+     </navPoint>
+     <navPoint id="id63" playOrder="63">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00010.html#sigil_toc_id_52"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id64" playOrder="64">
+       <navLabel>
+         <text>第4章 社会认知</text>
+       </navLabel>
+       <content src="text00011.html#Chapter4_00001"/>
+     <navPoint id="id65" playOrder="65">
+       <navLabel>
+         <text>第一印象及其影响</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_53"/>
+     </navPoint>
+     <navPoint id="id66" playOrder="66">
+       <navLabel>
+         <text>知觉的力量</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_54"/>
+     <navPoint id="id67" playOrder="67">
+       <navLabel>
+         <text>伴侣的理想化</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_55"/>
+     </navPoint>
+     <navPoint id="id68" playOrder="68">
+       <navLabel>
+         <text>归因过程</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_56"/>
+     </navPoint>
+     <navPoint id="id69" playOrder="69">
+       <navLabel>
+         <text>记忆</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_57"/>
+     </navPoint>
+     <navPoint id="id70" playOrder="70">
+       <navLabel>
+         <text>关系信念</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_58"/>
+     </navPoint>
+     <navPoint id="id71" playOrder="71">
+       <navLabel>
+         <text>期望</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_59"/>
+     </navPoint>
+     <navPoint id="id72" playOrder="72">
+       <navLabel>
+         <text>自我知觉</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_60"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id73" playOrder="73">
+       <navLabel>
+         <text>印象管理</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_61"/>
+     <navPoint id="id74" playOrder="74">
+       <navLabel>
+         <text>印象管理策略</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_62"/>
+     </navPoint>
+     <navPoint id="id75" playOrder="75">
+       <navLabel>
+         <text>亲密关系中的印象管理</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_63"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id76" playOrder="76">
+       <navLabel>
+         <text>我们了解伴侣的程度</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_64"/>
+     <navPoint id="id77" playOrder="77">
+       <navLabel>
+         <text>了解</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_65"/>
+     </navPoint>
+     <navPoint id="id78" playOrder="78">
+       <navLabel>
+         <text>动机</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_66"/>
+     </navPoint>
+     <navPoint id="id79" playOrder="79">
+       <navLabel>
+         <text>伴侣的易理解性</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_67"/>
+     </navPoint>
+     <navPoint id="id80" playOrder="80">
+       <navLabel>
+         <text>知觉者的能力</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_68"/>
+     </navPoint>
+     <navPoint id="id81" playOrder="81">
+       <navLabel>
+         <text>危险的知觉</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_69"/>
+     </navPoint>
+     <navPoint id="id82" playOrder="82">
+       <navLabel>
+         <text>知觉者的影响</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_70"/>
+     </navPoint>
+     <navPoint id="id83" playOrder="83">
+       <navLabel>
+         <text>小结</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_71"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id84" playOrder="84">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00011.html#sigil_toc_id_72"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id85" playOrder="85">
+       <navLabel>
+         <text>第5章 沟通</text>
+       </navLabel>
+       <content src="text00012.html#Chapter5_00001"/>
+     <navPoint id="id86" playOrder="86">
+       <navLabel>
+         <text>非言语沟通</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_73"/>
+     <navPoint id="id87" playOrder="87">
+       <navLabel>
+         <text>非言语沟通的组成</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_74"/>
+     </navPoint>
+     <navPoint id="id88" playOrder="88">
+       <navLabel>
+         <text>非言语的敏感性</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_75"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id89" playOrder="89">
+       <navLabel>
+         <text>言语沟通</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_76"/>
+     <navPoint id="id90" playOrder="90">
+       <navLabel>
+         <text>自我表露</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_77"/>
+     </navPoint>
+     <navPoint id="id91" playOrder="91">
+       <navLabel>
+         <text>言语沟通中的性别差异</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_78"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id92" playOrder="92">
+       <navLabel>
+         <text>沟通障碍及其应对</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_79"/>
+     <navPoint id="id93" playOrder="93">
+       <navLabel>
+         <text>沟通不良</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_80"/>
+     </navPoint>
+     <navPoint id="id94" playOrder="94">
+       <navLabel>
+         <text>精确表述</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_81"/>
+     </navPoint>
+     <navPoint id="id95" playOrder="95">
+       <navLabel>
+         <text>积极倾听</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_82"/>
+     </navPoint>
+     <navPoint id="id96" playOrder="96">
+       <navLabel>
+         <text>守礼而镇定</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_83"/>
+     </navPoint>
+     <navPoint id="id97" playOrder="97">
+       <navLabel>
+         <text>尊重和确认的力量</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_84"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id98" playOrder="98">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00012.html#sigil_toc_id_85"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id99" playOrder="99">
+       <navLabel>
+         <text>第6章 相互依赖</text>
+       </navLabel>
+       <content src="text00013.html#Chapter6_00001"/>
+     <navPoint id="id100" playOrder="100">
+       <navLabel>
+         <text>社会交换</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_86"/>
+     <navPoint id="id101" playOrder="101">
+       <navLabel>
+         <text>奖赏和代价</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_87"/>
+     </navPoint>
+     <navPoint id="id102" playOrder="102">
+       <navLabel>
+         <text>人际关系的期望收益</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_88"/>
+     </navPoint>
+     <navPoint id="id103" playOrder="103">
+       <navLabel>
+         <text>人际关系的替代收益</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_89"/>
+     </navPoint>
+     <navPoint id="id104" playOrder="104">
+       <navLabel>
+         <text>人际关系的四种类型</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_90"/>
+     </navPoint>
+     <navPoint id="id105" playOrder="105">
+       <navLabel>
+         <text>与时俱变的比较水平</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_91"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id106" playOrder="106">
+       <navLabel>
+         <text>亲密关系的经济论</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_92"/>
+     <navPoint id="id107" playOrder="107">
+       <navLabel>
+         <text>奖赏的作用不同于代价</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_93"/>
+     </navPoint>
+     <navPoint id="id108" playOrder="108">
+       <navLabel>
+         <text>与时俱变的奖赏和代价</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_94"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id109" playOrder="109">
+       <navLabel>
+         <text>亲密关系中的贪婪</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_95"/>
+     <navPoint id="id110" playOrder="110">
+       <navLabel>
+         <text>相互依赖的实质</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_96"/>
+     </navPoint>
+     <navPoint id="id111" playOrder="111">
+       <navLabel>
+         <text>交换关系与共有关系</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_97"/>
+     </navPoint>
+     <navPoint id="id112" playOrder="112">
+       <navLabel>
+         <text>公平关系</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_98"/>
+     </navPoint>
+     <navPoint id="id113" playOrder="113">
+       <navLabel>
+         <text>小结</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_99"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id114" playOrder="114">
+       <navLabel>
+         <text>承诺的本质</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_100"/>
+     <navPoint id="id115" playOrder="115">
+       <navLabel>
+         <text>承诺引起的后果</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_101"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id116" playOrder="116">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00013.html#sigil_toc_id_102"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id117" playOrder="117">
+       <navLabel>
+         <text>第7章 友谊</text>
+       </navLabel>
+       <content src="text00014.html#Chapter7_00001"/>
+     <navPoint id="id118" playOrder="118">
+       <navLabel>
+         <text>友谊的本质</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_103"/>
+     <navPoint id="id119" playOrder="119">
+       <navLabel>
+         <text>友谊的属性</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_104"/>
+     </navPoint>
+     <navPoint id="id120" playOrder="120">
+       <navLabel>
+         <text>友谊的规则</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_105"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id121" playOrder="121">
+       <navLabel>
+         <text>友谊的毕生变化</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_106"/>
+     <navPoint id="id122" playOrder="122">
+       <navLabel>
+         <text>童年期</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_107"/>
+     </navPoint>
+     <navPoint id="id123" playOrder="123">
+       <navLabel>
+         <text>青少年期</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_108"/>
+     </navPoint>
+     <navPoint id="id124" playOrder="124">
+       <navLabel>
+         <text>成年早期</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_109"/>
+     </navPoint>
+     <navPoint id="id125" playOrder="125">
+       <navLabel>
+         <text>中年期</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_110"/>
+     </navPoint>
+     <navPoint id="id126" playOrder="126">
+       <navLabel>
+         <text>老年期</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_111"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id127" playOrder="127">
+       <navLabel>
+         <text>友谊的差异</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_112"/>
+     <navPoint id="id128" playOrder="128">
+       <navLabel>
+         <text>同性友谊中的性别差异</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_113"/>
+     </navPoint>
+     <navPoint id="id129" playOrder="129">
+       <navLabel>
+         <text>友谊的个体差异</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_114"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id130" playOrder="130">
+       <navLabel>
+         <text>友谊发展的障碍</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_115"/>
+     <navPoint id="id131" playOrder="131">
+       <navLabel>
+         <text>羞怯</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_116"/>
+     </navPoint>
+     <navPoint id="id132" playOrder="132">
+       <navLabel>
+         <text>孤独</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_117"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id133" playOrder="133">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00014.html#sigil_toc_id_118"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id134" playOrder="134">
+       <navLabel>
+         <text>第8章 爱情</text>
+       </navLabel>
+       <content src="text00015.html#Chapter8_00001"/>
+     <navPoint id="id135" playOrder="135">
+       <navLabel>
+         <text>爱情简史</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_119"/>
+     </navPoint>
+     <navPoint id="id136" playOrder="136">
+       <navLabel>
+         <text>爱情类型</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_120"/>
+     <navPoint id="id137" playOrder="137">
+       <navLabel>
+         <text>爱情三角理论</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_121"/>
+     </navPoint>
+     <navPoint id="id138" playOrder="138">
+       <navLabel>
+         <text>浪漫狂热之爱</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_122"/>
+     </navPoint>
+     <navPoint id="id139" playOrder="139">
+       <navLabel>
+         <text>相伴之爱</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_123"/>
+     </navPoint>
+     <navPoint id="id140" playOrder="140">
+       <navLabel>
+         <text>同情之爱</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_124"/>
+     </navPoint>
+     <navPoint id="id141" playOrder="141">
+       <navLabel>
+         <text>爱恋风格</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_125"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id142" playOrder="142">
+       <navLabel>
+         <text>爱情的个体和文化差异</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_126"/>
+     <navPoint id="id143" playOrder="143">
+       <navLabel>
+         <text>文化</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_127"/>
+     </navPoint>
+     <navPoint id="id144" playOrder="144">
+       <navLabel>
+         <text>依恋类型</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_128"/>
+     </navPoint>
+     <navPoint id="id145" playOrder="145">
+       <navLabel>
+         <text>年龄</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_129"/>
+     </navPoint>
+     <navPoint id="id146" playOrder="146">
+       <navLabel>
+         <text>性别</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_130"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id147" playOrder="147">
+       <navLabel>
+         <text>爱情能持久吗</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_131"/>
+     <navPoint id="id148" playOrder="148">
+       <navLabel>
+         <text>浪漫爱情为何难以持久</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_132"/>
+     </navPoint>
+     <navPoint id="id149" playOrder="149">
+       <navLabel>
+         <text>爱情的未来怎样</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_133"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id150" playOrder="150">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00015.html#sigil_toc_id_134"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id151" playOrder="151">
+       <navLabel>
+         <text>第9章 性爱</text>
+       </navLabel>
+       <content src="text00016.html#Chapter9_00001"/>
+     <navPoint id="id152" playOrder="152">
+       <navLabel>
+         <text>性态度</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_135"/>
+     <navPoint id="id153" playOrder="153">
+       <navLabel>
+         <text>对随意性行为的态度</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_136"/>
+     </navPoint>
+     <navPoint id="id154" playOrder="154">
+       <navLabel>
+         <text>对同性恋的态度</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_137"/>
+     </navPoint>
+     <navPoint id="id155" playOrder="155">
+       <navLabel>
+         <text>性态度上的文化差异</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_138"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id156" playOrder="156">
+       <navLabel>
+         <text>性行为</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_139"/>
+     <navPoint id="id157" playOrder="157">
+       <navLabel>
+         <text>第一次性行为</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_140"/>
+     </navPoint>
+     <navPoint id="id158" playOrder="158">
+       <navLabel>
+         <text>忠诚关系中的性行为</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_141"/>
+     </navPoint>
+     <navPoint id="id159" playOrder="159">
+       <navLabel>
+         <text>不贞</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_142"/>
+     </navPoint>
+     <navPoint id="id160" playOrder="160">
+       <navLabel>
+         <text>性欲望</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_143"/>
+     </navPoint>
+     <navPoint id="id161" playOrder="161">
+       <navLabel>
+         <text>安全而明智的性行为</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_144"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id162" playOrder="162">
+       <navLabel>
+         <text>性满足</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_145"/>
+     <navPoint id="id163" playOrder="163">
+       <navLabel>
+         <text>性沟通</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_146"/>
+     </navPoint>
+     <navPoint id="id164" playOrder="164">
+       <navLabel>
+         <text>性满足与关系满意度</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_147"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id165" playOrder="165">
+       <navLabel>
+         <text>性胁迫</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_148"/>
+     </navPoint>
+     <navPoint id="id166" playOrder="166">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00016.html#sigil_toc_id_149"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id167" playOrder="167">
+       <navLabel>
+         <text>第10章 压力与紧张</text>
+       </navLabel>
+       <content src="text00017.html#Chapter10_00001"/>
+     <navPoint id="id168" playOrder="168">
+       <navLabel>
+         <text>感知到的关系价值</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_150"/>
+     </navPoint>
+     <navPoint id="id169" playOrder="169">
+       <navLabel>
+         <text>感情创伤</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_151"/>
+     </navPoint>
+     <navPoint id="id170" playOrder="170">
+       <navLabel>
+         <text>伴侣排斥</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_152"/>
+     </navPoint>
+     <navPoint id="id171" playOrder="171">
+       <navLabel>
+         <text>嫉妒</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_153"/>
+     <navPoint id="id172" playOrder="172">
+       <navLabel>
+         <text>嫉妒的两种类型</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_154"/>
+     </navPoint>
+     <navPoint id="id173" playOrder="173">
+       <navLabel>
+         <text>容易嫉妒的人</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_155"/>
+     </navPoint>
+     <navPoint id="id174" playOrder="174">
+       <navLabel>
+         <text>让人嫉妒的人</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_156"/>
+     </navPoint>
+     <navPoint id="id175" playOrder="175">
+       <navLabel>
+         <text>让人嫉妒的事物</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_157"/>
+     </navPoint>
+     <navPoint id="id176" playOrder="176">
+       <navLabel>
+         <text>对嫉妒的反应</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_158"/>
+     </navPoint>
+     <navPoint id="id177" playOrder="177">
+       <navLabel>
+         <text>积极有效地应对嫉妒</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_159"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id178" playOrder="178">
+       <navLabel>
+         <text>欺骗和说谎</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_160"/>
+     <navPoint id="id179" playOrder="179">
+       <navLabel>
+         <text>亲密关系和普通关系中的说谎行为</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_161"/>
+     </navPoint>
+     <navPoint id="id180" playOrder="180">
+       <navLabel>
+         <text>谎言与说谎者</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_162"/>
+     </navPoint>
+     <navPoint id="id181" playOrder="181">
+       <navLabel>
+         <text>对伴侣欺骗行为的觉察</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_163"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id182" playOrder="182">
+       <navLabel>
+         <text>背叛</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_164"/>
+     <navPoint id="id183" playOrder="183">
+       <navLabel>
+         <text>背叛的个体差异</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_165"/>
+     </navPoint>
+     <navPoint id="id184" playOrder="184">
+       <navLabel>
+         <text>背叛的两面性</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_166"/>
+     </navPoint>
+     <navPoint id="id185" playOrder="185">
+       <navLabel>
+         <text>应对背叛</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_167"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id186" playOrder="186">
+       <navLabel>
+         <text>宽恕</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_168"/>
+     </navPoint>
+     <navPoint id="id187" playOrder="187">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00017.html#sigil_toc_id_169"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id188" playOrder="188">
+       <navLabel>
+         <text>第11章 冲突</text>
+       </navLabel>
+       <content src="text00018.html#Chapter11_00001"/>
+     <navPoint id="id189" playOrder="189">
+       <navLabel>
+         <text>冲突的性质</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_170"/>
+     <navPoint id="id190" playOrder="190">
+       <navLabel>
+         <text>冲突的定义</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_171"/>
+     </navPoint>
+     <navPoint id="id191" playOrder="191">
+       <navLabel>
+         <text>冲突的频率</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_172"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id192" playOrder="192">
+       <navLabel>
+         <text>冲突的过程</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_173"/>
+     <navPoint id="id193" playOrder="193">
+       <navLabel>
+         <text>激发事件</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_174"/>
+     </navPoint>
+     <navPoint id="id194" playOrder="194">
+       <navLabel>
+         <text>归因</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_175"/>
+     </navPoint>
+     <navPoint id="id195" playOrder="195">
+       <navLabel>
+         <text>介入和升级</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_176"/>
+     </navPoint>
+     <navPoint id="id196" playOrder="196">
+       <navLabel>
+         <text>要求/退避模式</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_177"/>
+     </navPoint>
+     <navPoint id="id197" playOrder="197">
+       <navLabel>
+         <text>协商和顺应</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_178"/>
+     </navPoint>
+     <navPoint id="id198" playOrder="198">
+       <navLabel>
+         <text>应对冲突：四类夫妻</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_179"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id199" playOrder="199">
+       <navLabel>
+         <text>冲突的结果</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_180"/>
+     <navPoint id="id200" playOrder="200">
+       <navLabel>
+         <text>冲突的结束</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_181"/>
+     </navPoint>
+     <navPoint id="id201" playOrder="201">
+       <navLabel>
+         <text>冲突的益处</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_182"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id202" playOrder="202">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00018.html#sigil_toc_id_183"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id203" playOrder="203">
+       <navLabel>
+         <text>第12章 权力和暴力</text>
+       </navLabel>
+       <content src="text00019.html#Chapter12_00001"/>
+     <navPoint id="id204" playOrder="204">
+       <navLabel>
+         <text>权力和相互依赖</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_184"/>
+     <navPoint id="id205" playOrder="205">
+       <navLabel>
+         <text>权力的来源</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_185"/>
+     </navPoint>
+     <navPoint id="id206" playOrder="206">
+       <navLabel>
+         <text>资源的类型</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_186"/>
+     </navPoint>
+     <navPoint id="id207" playOrder="207">
+       <navLabel>
+         <text>男女两性和资源的控制</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_187"/>
+     </navPoint>
+     <navPoint id="id208" playOrder="208">
+       <navLabel>
+         <text>权力的过程</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_188"/>
+     </navPoint>
+     <navPoint id="id209" playOrder="209">
+       <navLabel>
+         <text>权力的结果</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_189"/>
+     </navPoint>
+     <navPoint id="id210" playOrder="210">
+       <navLabel>
+         <text>权力的两面性</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_190"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id211" playOrder="211">
+       <navLabel>
+         <text>亲密关系中的暴力</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_191"/>
+     <navPoint id="id212" playOrder="212">
+       <navLabel>
+         <text>暴力的普遍性</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_192"/>
+     </navPoint>
+     <navPoint id="id213" playOrder="213">
+       <navLabel>
+         <text>伴侣暴力的种类</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_193"/>
+     </navPoint>
+     <navPoint id="id214" playOrder="214">
+       <navLabel>
+         <text>亲密关系暴力中的性别差异</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_194"/>
+     </navPoint>
+     <navPoint id="id215" playOrder="215">
+       <navLabel>
+         <text>暴力的相关因素</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_195"/>
+     </navPoint>
+     <navPoint id="id216" playOrder="216">
+       <navLabel>
+         <text>暴力的基本原理</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_196"/>
+     </navPoint>
+     <navPoint id="id217" playOrder="217">
+       <navLabel>
+         <text>受害者不离开的原因</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_197"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id218" playOrder="218">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00019.html#sigil_toc_id_198"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id219" playOrder="219">
+       <navLabel>
+         <text>第13章 亲密关系的解体与消亡</text>
+       </navLabel>
+       <content src="text00020.html#Chapter13_00001"/>
+     <navPoint id="id220" playOrder="220">
+       <navLabel>
+         <text>离婚率的变化</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_199"/>
+     <navPoint id="id221" playOrder="221">
+       <navLabel>
+         <text>离婚的普遍性</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_200"/>
+     </navPoint>
+     <navPoint id="id222" playOrder="222">
+       <navLabel>
+         <text>离婚率增加的原因</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_201"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id223" playOrder="223">
+       <navLabel>
+         <text>离婚的征兆</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_202"/>
+     <navPoint id="id224" playOrder="224">
+       <navLabel>
+         <text>障碍模型</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_203"/>
+     </navPoint>
+     <navPoint id="id225" playOrder="225">
+       <navLabel>
+         <text>脆弱—应激—适应模型</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_204"/>
+     </navPoint>
+     <navPoint id="id226" playOrder="226">
+       <navLabel>
+         <text>亲密关系适应过程（PAIR）项目结果</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_205"/>
+     </navPoint>
+     <navPoint id="id227" playOrder="227">
+       <navLabel>
+         <text>婚姻早期岁月（EYM）项目结果</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_206"/>
+     </navPoint>
+     <navPoint id="id228" playOrder="228">
+       <navLabel>
+         <text>婚姻问题的个体知觉</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_207"/>
+     </navPoint>
+     <navPoint id="id229" playOrder="229">
+       <navLabel>
+         <text>特定的离婚信号</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_208"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id230" playOrder="230">
+       <navLabel>
+         <text>分手</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_209"/>
+     <navPoint id="id231" playOrder="231">
+       <navLabel>
+         <text>与婚前伴侣的分手</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_210"/>
+     </navPoint>
+     <navPoint id="id232" playOrder="232">
+       <navLabel>
+         <text>离婚的步骤</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_211"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id233" playOrder="233">
+       <navLabel>
+         <text>分手的后果</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_212"/>
+     <navPoint id="id234" playOrder="234">
+       <navLabel>
+         <text>解体后的关系</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_213"/>
+     </navPoint>
+     <navPoint id="id235" playOrder="235">
+       <navLabel>
+         <text>克服消极情绪</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_214"/>
+     </navPoint>
+     <navPoint id="id236" playOrder="236">
+       <navLabel>
+         <text>离婚不同于恋人分手</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_215"/>
+     </navPoint>
+     <navPoint id="id237" playOrder="237">
+       <navLabel>
+         <text>父母离异的孩子</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_216"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id238" playOrder="238">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00020.html#sigil_toc_id_217"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id239" playOrder="239">
+       <navLabel>
+         <text>第14章 亲密关系的维持和修复</text>
+       </navLabel>
+       <content src="text00021.html#Chapter14_00001"/>
+     <navPoint id="id240" playOrder="240">
+       <navLabel>
+         <text>亲密关系的维持和提升</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_218"/>
+     <navPoint id="id241" playOrder="241">
+       <navLabel>
+         <text>保持忠诚</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_219"/>
+     </navPoint>
+     <navPoint id="id242" playOrder="242">
+       <navLabel>
+         <text>保持满足</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_220"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id243" playOrder="243">
+       <navLabel>
+         <text>修复关系</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_221"/>
+     <navPoint id="id244" playOrder="244">
+       <navLabel>
+         <text>自我实践</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_222"/>
+     </navPoint>
+     <navPoint id="id245" playOrder="245">
+       <navLabel>
+         <text>预防性维持</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_223"/>
+     </navPoint>
+     <navPoint id="id246" playOrder="246">
+       <navLabel>
+         <text>婚姻治疗</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_224"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id247" playOrder="247">
+       <navLabel>
+         <text>结语</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_225"/>
+     </navPoint>
+     <navPoint id="id248" playOrder="248">
+       <navLabel>
+         <text>请你思考</text>
+       </navLabel>
+       <content src="text00021.html#sigil_toc_id_226"/>
+     </navPoint>
+     </navPoint>
+     <navPoint id="id249" playOrder="249">
+       <navLabel>
+         <text>参考文献</text>
+       </navLabel>
+       <content src="text00022.html#Postscript1_00001"/>
+     </navPoint>
+     <navPoint id="id250" playOrder="250">
+       <navLabel>
+         <text>译者后记</text>
+       </navLabel>
+       <content src="text00023.html#Postscript2_00001"/>
+     </navPoint>
+   </navMap>
+</ncx>

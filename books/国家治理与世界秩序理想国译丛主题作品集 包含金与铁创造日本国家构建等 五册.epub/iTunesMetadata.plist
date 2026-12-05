@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>16936960</integer>
+	<key>BKDisplayName</key>
+	<string>国家治理与世界秩序：政治秩序的起源+金与铁+创造日本+国家构建+战争、枪炮与选票（共五册）</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586827</integer>
+	<key>artistName</key>
+	<string>弗朗西斯·福山</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>FB968F52955960F7DC07ECE1332C4EEC</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>69CFA84681534EF8C66335C76C753F99</string>
+		<key>publisher-unique-id</key>
+		<string>ed4f25d5-55cf-4269-8656-a66946c24520</string>
+		<key>unique-id</key>
+		<integer>4209632880230322413</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>国家治理与世界秩序（理想国译丛主题作品集 包含金与铁、创造日本、国家构建等 五册）</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:07Z</date>
+</dict>
+</plist>

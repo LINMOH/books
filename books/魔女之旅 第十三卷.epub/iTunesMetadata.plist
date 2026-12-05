@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3657728</integer>
+	<key>BKDisplayName</key>
+	<string>魔女之旅 第十三卷 - 白石定規</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586840</integer>
+	<key>artistName</key>
+	<string>白石定規</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>C0342A76F08ABBF950E4CD93BB5D12CD</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/139003.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>FDCA8118CE8F3BF81348BE5D67D0F7AF</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:07c49322-e44f-11ef-a26e-67a5c36cee92</string>
+		<key>unique-id</key>
+		<integer>-4877418579465828833</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>「包在我身上，我有个好办法。」
+
+某个地方有一名魔女，她的名字是伊蕾娜。
+她正漫无目的，随心所欲地环游世界。
+这次她在旅途中将会邂逅……
+努力用可疑方法赚钱又自由奔放的美女、渴望安乐死的青年与充满熟男魅力的神秘绅士、心怀烦恼的奴隶商人和他的前女友以及卧底调查官、柔顺娇柔的「碎石魔女」以及具有社交障碍的「常夏魔女」、移动旅馆的老板娘、遭到诅咒之剑囚禁的魔法师──
+她将接二连三被卷进与他们不寻常的麻烦事件中。</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>魔女之旅 第十三卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:20Z</date>
+</dict>
+</plist>

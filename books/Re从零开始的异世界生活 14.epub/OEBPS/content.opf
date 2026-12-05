@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:b7beadc5-fbe9-46cb-90a3-2c500a6355a0</dc:identifier>
+    <dc:title>Re：从零开始的异世界生活 14</dc:title>
+    <dc:creator opf:role="aut">长月达平</dc:creator>
+    <dc:language>zh-CN</dc:language>
+    <dc:date opf:event="modification">2018-10-12</dc:date>
+    <meta content="0.7.4" name="Sigil version" />
+    <meta name="cover" content="x800020_1_20170920171001.jpg" />
+  </metadata>
+  <manifest>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml" />
+    <item href="Images/800020_1_20170920171001.jpg" id="x800020_1_20170920171001.jpg" media-type="image/jpeg" />
+    <item href="Images/27.jpg" id="x27.jpg" media-type="image/jpeg" />
+    <item href="Images/26.jpg" id="x26.jpg" media-type="image/jpeg" />
+    <item href="Images/25.jpg" id="x25.jpg" media-type="image/jpeg" />
+    <item href="Images/24.jpg" id="x24.jpg" media-type="image/jpeg" />
+    <item href="Images/23.jpg" id="x23.jpg" media-type="image/jpeg" />
+    <item href="Images/22.jpg" id="x22.jpg" media-type="image/jpeg" />
+    <item href="Images/21.jpg" id="x21.jpg" media-type="image/jpeg" />
+    <item href="Images/20.jpg" id="x20.jpg" media-type="image/jpeg" />
+    <item href="Images/19.jpg" id="x19.jpg" media-type="image/jpeg" />
+    <item href="Images/18.jpg" id="x18.jpg" media-type="image/jpeg" />
+    <item href="Images/17.jpg" id="x17.jpg" media-type="image/jpeg" />
+    <item href="Images/16.jpg" id="x16.jpg" media-type="image/jpeg" />
+    <item href="Images/15.jpg" id="x15.jpg" media-type="image/jpeg" />
+    <item href="Images/14.jpg" id="x14.jpg" media-type="image/jpeg" />
+    <item href="Images/13.jpg" id="x13.jpg" media-type="image/jpeg" />
+    <item href="Images/12.jpg" id="x12.jpg" media-type="image/jpeg" />
+    <item href="Text/photo.xhtml" id="photo.xhtml" media-type="application/xhtml+xml" />
+    <item href="Misc/content" id="content" media-type="text/plain" />
+    <item href="Styles/sgc-toc.css" id="sgc-toc.css" media-type="text/css" />
+    <item href="Text/message.xhtml" id="message.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/catalog.xhtml" id="catalog.xhtml" media-type="application/xhtml+xml" />
+    <item href="Images/EMT.gif" id="EMT.gif" media-type="image/gif" />
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No1.xhtml" id="No1.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No2.xhtml" id="No2.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No3.xhtml" id="No3.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No4.xhtml" id="No4.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No5.xhtml" id="No5.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No6.xhtml" id="No6.xhtml" media-type="application/xhtml+xml" />
+    <item href="Text/No7.xhtml" id="No7.xhtml" media-type="application/xhtml+xml" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml" />
+    <itemref idref="message.xhtml" />
+    <itemref idref="photo.xhtml" />
+    <itemref idref="catalog.xhtml" />
+    <itemref idref="No1.xhtml" />
+    <itemref idref="No2.xhtml" />
+    <itemref idref="No3.xhtml" />
+    <itemref idref="No4.xhtml" />
+    <itemref idref="No5.xhtml" />
+    <itemref idref="No6.xhtml" />
+    <itemref idref="No7.xhtml" />
+  </spine>
+  <guide>
+    <reference href="Text/catalog.xhtml" title="Table Of Contents" type="toc" />
+  </guide>
+</package>

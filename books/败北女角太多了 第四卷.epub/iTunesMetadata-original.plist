@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>88EB7140DCA81F2A3400C9FB380EE7CE</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>3FA1AE7DA288E126A333B7F6C82F5992</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:4ec91763-7358-11ef-a2d7-cd90df9a23af</string>
+		<key>unique-id</key>
+		<integer>9077030874660114310</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>itemName</key>
+	<string>败北女角太多了！ 第四卷</string>
+	<key>playlistName</key>
+	<string>败北女角太多了！ 第四卷</string>
+</dict>
+</plist>

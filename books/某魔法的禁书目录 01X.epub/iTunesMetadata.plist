@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>3350528</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 01X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586851</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F00BA3DDF04F5247606E5E75FBAD67CC</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>B13A0201DFB0E367C5D0ED2B3C4C8588</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:e4b8a245-845d-439f-a66d-aeab6cdce40f</string>
+		<key>unique-id</key>
+		<integer>-72813942139410899</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;超能力与上条当麻，魔法与茵蒂克丝。当奇异之线交汇之时，故事就从此开始——！&lt;/p&gt;
+&lt;p&gt;一名白衣修女从天而降，落在了上条当麻的房间里。&lt;/p&gt;
+&lt;p&gt;「不可能」……&lt;/p&gt;
+&lt;p&gt;上条当麻喃喃自语，那个身穿修道服的少女却说她是从魔法世界逃出来的。&lt;/p&gt;
+&lt;p&gt;这里是「超能力」被认为是「普通科学」的，反超自然的学园都市。&lt;/p&gt;
+&lt;p&gt;上条对这个自称「茵蒂克丝」的少女的行为感到怀疑，但就在这时，真正的「魔法师」出现了——！&lt;/p&gt;
+&lt;p&gt;备受期待的新人带来的学园动作故事登场！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 01X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:31Z</date>
+</dict>
+</plist>

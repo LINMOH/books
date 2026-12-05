@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5189632</integer>
+	<key>BKDisplayName</key>
+	<string>败北女角太多了！ 第二卷 - 雨森たきび</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586869</integer>
+	<key>artistName</key>
+	<string>雨森たきび</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>83CABC83727DD914730371AC44B55C11</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>CF4494A98C8CFD6D0E3D299AF2DA2F9C</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:9107108c-7357-11ef-bcd8-cb44f8b2ef43</string>
+		<key>unique-id</key>
+		<integer>5264549519082577897</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>时至暑假后半。我和八奈见在咖啡厅闲聊时，偶然间目睹了惊人的情景。烧盐与她的心上人绫野两个人一同出游。随后，我们又撞见了绫野的女友──「胜利女角」朝云千早正偷偷地跟踪两人。「我怀疑光希同学与烧盐同学出轨了。」惊人发展接踵而来，我们就这么被卷入其中，和朝云一同探寻真相。虽然我觉得就烧盐的个性来看实在不可能。不过，她与绫野两人独处时，那张藏不住心意的脸庞──人气瞬间沸腾的确定败北恋爱喜剧，众所盼望的第 2 集！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>败北女角太多了！ 第二卷</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:49Z</date>
+</dict>
+</plist>

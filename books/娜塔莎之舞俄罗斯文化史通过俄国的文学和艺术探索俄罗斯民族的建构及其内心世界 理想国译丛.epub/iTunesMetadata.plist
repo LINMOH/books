@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>8880128</integer>
+	<key>BKDisplayName</key>
+	<string>娜塔莎之舞-[英]奥兰多·费吉斯</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586832</integer>
+	<key>artistName</key>
+	<string>[英] 奥兰多·费吉斯</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>71CA5E6ED6AADFE33BC89CC05F91CDEC</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00573.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>C7E88E84B0451C6323618B7460C70A7E</string>
+		<key>publisher-unique-id</key>
+		<string>2903725416</string>
+		<key>unique-id</key>
+		<integer>2131666596518138830</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>娜塔莎之舞：俄罗斯文化史（通过俄国的文学和艺术，探索俄罗斯民族的建构及其内心世界） (理想国译丛)</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:12Z</date>
+</dict>
+</plist>

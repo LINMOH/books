@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>理想国译丛041 耶路撒冷之前的艾希曼：平庸面具下的大屠杀刽子（艾希曼不是平庸，而是恶 颠覆半个世纪以来的错误认知，对阿伦特“平庸之恶”的有力反驳 理想国出品）</dc:title>
+<dc:language>zh</dc:language>
+<dc:identifier id="uid">3821369648</dc:identifier>
+<dc:creator opf:file-as="周全">[德]贝蒂娜·施汤内特</dc:creator>
+<dc:publisher>北京日报出版社</dc:publisher>
+<dc:source>calibre:e45b5fa0-2dde-433c-a3de-8bdc26f30fed</dc:source>
+<dc:identifier opf:scheme="ISBN">9787547736005</dc:identifier>
+<dc:date opf:event="publication">2020-03-31 16:00:00+00:00</dc:date>
+<!-- Extra MetaData from RESC
+<meta content="0.8.5" name="Sigil version"/>
+-->
+<meta name="cover" content="x_cover.jpg" />
+<meta name="output encoding" content="utf-8" />
+<meta name="primary-writing-mode" content="horizontal-lr" />
+<!-- BEGIN INFORMATION ONLY 
+<meta name="Cover ThumbNail Image" content="Images/image00489.jpeg" />
+<meta name="Drm Ebookbase Book Id" content="0006015142728" />
+<meta name="ASIN" content="B087BQQNBY" />
+<meta name="Compression-Upgraded" content="Source-Target:c1-c2 KT_Version:2.9 Build:0000-kdevbld" />
+<meta name="HasFakeCover" content="0" />
+<meta name="Updated_Title" content="理想国译丛041 耶路撒冷之前的艾希曼：平庸面具下的大屠杀刽子（艾希曼不是平庸，而是恶 颠覆半个世纪以来的错误认知，对阿伦特“平庸之恶”的有力反驳 理想国出品）" />
+<meta name="sample" content="0" />
+<meta name="StartOffset" content="4294967295" />
+<meta name="Clipping-Limit" content="100" />
+<meta name="548 (hex)" content="496e4d656d6f7279" />
+<meta name="Container_Id" content="J4t1" />
+<meta name="Creator-Minor-Version" content="9" />
+<meta name="Amazon_Creator_Info" content="dtc" />
+<meta name="Tamper-Proof-Keys_(hex)" content="01000000d000000001940000000191000000019500000001960000000197" />
+<meta name="Creator-Major-Version" content="2" />
+<meta name="Creator-Build-Number" content="0" />
+<meta name="Ownership-Type_(hex)" content="00" />
+<meta name="Creator-Software" content="201" />
+<meta name="547 (hex)" content="496e4d656d6f7279" />
+<meta name="Content-Language-Tag" content="zh" />
+<meta name="Unknown_(403)_(hex)" content="00" />
+<meta name="Embedded-Record-Count" content="9" />
+<meta name="Font-Signature_(hex)" content="0702000010040108100000000000008000200000000000000000000000000000bef4edec01fc01f601b701d602fb02c202e102d508b808c608c808b2409440984099409a409c409d40a040a140a642e042e142e242e348e048e1608b60826081608a0221a3011caa011dba016d84037e8c037e9a037e88037e89" />
+<meta name="cdeType" content="EBOK" />
+<meta name="Rental-Expiration-Time" content="0000000000000000" />
+<meta name="Metadata-Record-Offset" content="4294967295" />
+<meta name="Author-Pronunciation" content="周全" />
+<meta name="CDEContentKey" content="B087BQQNBY" />
+<meta name="Mobi8-Boundary-Section" content="455" />
+<meta name="Text-to-Speech-Disabled" content="0" />
+<meta name="MetadataResourceURI" content="kindle:embed:0008" />
+<meta name="Creator-Build-Tag" content="0721-dedaf5" />
+<meta name="Watermark_(hex)" content="6174763a6b696e3a323a64376d76596b555169775a5853494545687155784a4e797779776c7971464e2b52377731684252714c50666246576537326e786e6435397956385a72455a7851362b4877705561334967435055424e3731564f387a644377566d432b74785966344b756a515355582f6f686233736a3142565857566a533678386268463877752b597a67636949463543634c447375776444312f6d784f4b7642396363337241543359666c3436744f58685937743441495545432f6954546c4e2b5a356a334c3a4a6153346e484d364b66495557304c375150465347687467356e343d" />
+<meta name="override-kindle-fonts" content="false" />
+<meta name="Unknown_(407)_(hex)" content="0000000000000000" />
+END INFORMATION ONLY -->
+</metadata>
+<manifest>
+<item id="x_cover.xhtml" media-type="application/xhtml+xml" href="Text/cover_page.xhtml" />
+<item id="x_logo.xhtml" media-type="application/xhtml+xml" href="Text/part0000.xhtml" />
+<item id="x_shumingye.xhtml" media-type="application/xhtml+xml" href="Text/part0001.xhtml" />
+<item id="x_copyright.xhtml" media-type="application/xhtml+xml" href="Text/part0002.xhtml" />
+<item id="x_contents.xhtml" media-type="application/xhtml+xml" href="Text/part0003.xhtml" />
+<item id="x_chapter01.xhtml" media-type="application/xhtml+xml" href="Text/part0004.xhtml" />
+<item id="x_chapter02.xhtml" media-type="application/xhtml+xml" href="Text/part0005.xhtml" />
+<item id="x_chapter03.xhtml" media-type="application/xhtml+xml" href="Text/part0006.xhtml" />
+<item id="x_chapter04.xhtml" media-type="application/xhtml+xml" href="Text/part0007.xhtml" />
+<item id="x_chapter05.xhtml" media-type="application/xhtml+xml" href="Text/part0008.xhtml" />
+<item id="x_chapter06.xhtml" media-type="application/xhtml+xml" href="Text/part0009.xhtml" />
+<item id="x_chapter07.xhtml" media-type="application/xhtml+xml" href="Text/part0010.xhtml" />
+<item id="x_chapter08.xhtml" media-type="application/xhtml+xml" href="Text/part0011.xhtml" />
+<item id="x_chapter09.xhtml" media-type="application/xhtml+xml" href="Text/part0012.xhtml" />
+<item id="x_chapter10.xhtml" media-type="application/xhtml+xml" href="Text/part0013.xhtml" />
+<item id="x_chapter11.xhtml" media-type="application/xhtml+xml" href="Text/part0014.xhtml" />
+<item id="x_chapter12.xhtml" media-type="application/xhtml+xml" href="Text/part0015.xhtml" />
+<item id="x_chapter13.xhtml" media-type="application/xhtml+xml" href="Text/part0016.xhtml" />
+<item id="x_chapter14.xhtml" media-type="application/xhtml+xml" href="Text/part0017.xhtml" />
+<item id="x_chapter15.xhtml" media-type="application/xhtml+xml" href="Text/part0018.xhtml" />
+<item id="x_chapter16.xhtml" media-type="application/xhtml+xml" href="Text/part0019.xhtml" />
+<item id="x_xuanchuanye.xhtml" media-type="application/xhtml+xml" href="Text/part0020.xhtml" />
+<item id="x_fengdi.xhtml" media-type="application/xhtml+xml" href="Text/part0021.xhtml" />
+<item id="item23" media-type="text/css" href="Styles/style0001.css" />
+<item id="item24" media-type="image/jpeg" href="Images/image00481.jpeg" />
+<item id="item25" media-type="image/jpeg" href="Images/image00482.jpeg" />
+<item id="item26" media-type="image/jpeg" href="Images/image00483.jpeg" />
+<item id="item27" media-type="image/jpeg" href="Images/image00484.jpeg" />
+<item id="item28" media-type="image/jpeg" href="Images/image00485.jpeg" />
+<item id="item29" media-type="image/jpeg" href="Images/image00486.jpeg" />
+<item id="x_cover.jpg" media-type="image/jpeg" href="Images/cover00487.jpeg" />
+<item id="ncx" media-type="application/x-dtbncx+xml" href="toc.ncx" />
+</manifest>
+<spine toc="ncx">
+<itemref idref="x_cover.xhtml" linear="no"/>
+<itemref idref="x_logo.xhtml"/>
+<itemref idref="x_shumingye.xhtml"/>
+<itemref idref="x_copyright.xhtml"/>
+<itemref idref="x_contents.xhtml"/>
+<itemref idref="x_chapter01.xhtml"/>
+<itemref idref="x_chapter02.xhtml"/>
+<itemref idref="x_chapter03.xhtml"/>
+<itemref idref="x_chapter04.xhtml"/>
+<itemref idref="x_chapter05.xhtml"/>
+<itemref idref="x_chapter06.xhtml"/>
+<itemref idref="x_chapter07.xhtml"/>
+<itemref idref="x_chapter08.xhtml"/>
+<itemref idref="x_chapter09.xhtml"/>
+<itemref idref="x_chapter10.xhtml"/>
+<itemref idref="x_chapter11.xhtml"/>
+<itemref idref="x_chapter12.xhtml"/>
+<itemref idref="x_chapter13.xhtml"/>
+<itemref idref="x_chapter14.xhtml"/>
+<itemref idref="x_chapter15.xhtml"/>
+<itemref idref="x_chapter16.xhtml"/>
+<itemref idref="x_xuanchuanye.xhtml"/>
+<itemref idref="x_fengdi.xhtml"/>
+</spine>
+<tours>
+</tours>
+<guide>
+<reference type="toc" title="contents" href="Text/part0003.xhtml" />
+<reference type="cover" title="Cover" href="Text/cover_page.xhtml" />
+</guide>
+</package>

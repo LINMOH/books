@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6922240</integer>
+	<key>BKDisplayName</key>
+	<string>樱花庄的宠物女友 9 - 鸭志田一</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586870</integer>
+	<key>artistName</key>
+	<string>鸭志田一</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>F67DC69A3DAABD277BC6B5DD173F7D41</string>
+		<key>cover-image-path</key>
+		<string>OPS/images/cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip
+</string>
+		<key>package-file-hash</key>
+		<string>E7546BF216047071689FD93E6E30F7A5</string>
+		<key>unique-id</key>
+		<integer>-1777677265408855951</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>终于成为男女朋友关系的空太和真白，但是恋爱新手的两人，交往是什么样的感觉呢！？他们遇上了新的难题。
+另一方面，空太为了挑战“游戏营”，和龙之介一组，开始了游戏制作。空太作为企划，龙之介负责编程。剩下的就只有找到音乐制作和图片制作的同伴了。空太考虑要请伊织来担任音乐制作，正在这时，伊织为了救助从天桥摔下来的栞奈，手受伤了。
+在风波中迎来的暑假，炸弹女丽塔来到了樱花庄！慌慌忙忙的龙之介，高兴的真白，还有困扰的栞奈，还有非常兴奋的伊织，再加上美咲前辈。热闹的日常生活开始了。
+变态和天才还有凡人交织的青春学园物语，迎来高潮之前的第9弹！</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>樱花庄的宠物女友 9</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:50Z</date>
+</dict>
+</plist>

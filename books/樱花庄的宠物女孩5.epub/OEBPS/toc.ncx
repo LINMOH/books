@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?><!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN" "http://www.daisy.org/z3986/2005/ncx-2005-1.dtd"><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+<head>
+   <meta content="urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4" name="dtb:uid"/>
+   <meta content="0" name="dtb:depth"/>
+   <meta content="0" name="dtb:totalPageCount"/>
+   <meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+   <text>樱花庄的宠物女孩5.5</text><!--填写书名-->
+</docTitle>
+<docAuthor>
+   <text>鸭志田一</text><!--填写作者-->
+</docAuthor>
+<navMap>
+
+<!--一对navPoint标签代表一个章节，按需要设定（字母区分大小写）-->
+
+<navPoint id="cover" playOrder="0"><!--模板中设置好的前三章请不要改动-->
+  <navLabel>
+    <text>封面</text>
+  </navLabel>
+  <content src="Text/cover.xhtml"/>
+</navPoint>
+
+<navPoint id="summary" playOrder="1"><!--章节的ID、播放顺序-->
+  <navLabel>
+    <text>作者简介</text>
+  </navLabel>
+  <content src="Text/summary.xhtml"/>
+</navPoint>
+
+<navPoint id="message" playOrder="2">
+  <navLabel>
+    <text>信息</text>
+  </navLabel>
+  <content src="Text/message.xhtml"/>
+</navPoint>
+
+<navPoint id="illustrations" playOrder="3"><!--章节的ID、播放顺序-->
+  <navLabel>
+    <text>彩页</text>
+  </navLabel>
+  <content src="Text/illustrations.xhtml"/>
+</navPoint>
+
+<navPoint id="contents" playOrder="4">
+  <navLabel>
+    <text>CONTENTS</text>
+  </navLabel>
+  <content src="Text/contents.xhtml"/>
+</navPoint>
+
+<navPoint id="chapter01" playOrder="5">
+  <navLabel>
+    <text>神田空太日常的一天</text>
+  </navLabel>
+  <content src="Text/chapter01.xhtml"/>
+</navPoint>
+
+<navPoint id="chapter02" playOrder="6">
+  <navLabel>
+    <text>三鹰仁迈向成人的阶梯</text>
+  </navLabel>
+  <content src="Text/chapter02.xhtml"/>
+</navPoint>
+
+<navPoint id="chapter03" playOrder="7">
+  <navLabel>
+    <text>青山七海少女的圣诞节</text>
+  </navLabel>
+  <content src="Text/chapter03.xhtml"/>
+</navPoint>
+
+<navPoint id="chapter04" playOrder="8">
+  <navLabel>
+    <text>另一个圣诞夜</text>
+  </navLabel>
+  <content src="Text/chapter04.xhtml"/>
+</navPoint>
+
+<navPoint id="chapter05" playOrder="9">
+  <navLabel>
+    <text>住了就是好地方的樱花庄？</text>
+  </navLabel>
+  <content src="Text/chapter05.xhtml"/>
+</navPoint>
+
+<navPoint id="postscript" playOrder="10">
+  <navLabel>
+    <text>后记</text>
+  </navLabel>
+  <content src="Text/postscript.xhtml"/>
+</navPoint>
+
+<navPoint id="backcover" playOrder="11">
+  <navLabel>
+    <text>封底</text>
+  </navLabel>
+  <content src="Text/backcover.xhtml"/>
+</navPoint>
+
+</navMap>
+</ncx>

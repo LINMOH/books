@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="761159783" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛001 · 没有宽恕就没有未来</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>导读 修复未来</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#toc-anchor"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>中文版自序 过去的从来就没有过去</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#toc-anchor-1"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>第一章 转折点</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#toc-anchor-4"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>第三章 时机已到</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#toc-anchor-5"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>第四章 何谓正义？</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#toc-anchor-7"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>第五章 开始行动</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#toc-anchor-8"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第六章 受害者，抑或幸存者的国度？</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#toc-anchor-10"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第七章 “我们确想宽恕，但不知宽恕谁”</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#toc-anchor-12"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第八章 “我感到如重见光明一般”</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#toc-anchor-13"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第九章 我为什么做这份吃力不讨好的工作？</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#toc-anchor-14"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第十章 “我们原来不知道”</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#toc-anchor-15"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第十一章 没有宽恕，真的没有未来</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#toc-anchor-16"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>致 谢</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#toc-anchor-17"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>后记 吸尘器与洗碗机</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#toc-anchor-18"/>
+    </navPoint>
+  </navMap>
+</ncx>

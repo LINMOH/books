@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>1396736</integer>
+	<key>BKDisplayName</key>
+	<string>事实即颠覆-[英] 蒂莫西·加顿艾什</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586837</integer>
+	<key>artistName</key>
+	<string>[英]蒂莫西·加顿艾什(著)</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>1D8BC3822120227CBE535D129AD5829D</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/cover00222.jpeg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>4B6EFD17C56EBF6B120508FA58D90AF7</string>
+		<key>publisher-unique-id</key>
+		<string>242493888</string>
+		<key>unique-id</key>
+		<integer>6023833736594660751</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>理想国译丛006 · 事实即颠覆：无以名之的十年的政治写作</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:17Z</date>
+</dict>
+</plist>

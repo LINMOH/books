@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="2903725416" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>娜塔莎之舞：俄罗斯文化史（通过俄国的文学和艺术，探索俄罗斯民族的建构及其内心世界） (理想国译丛)</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml#aid-1T141"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>导读　“娜塔莎起舞”与俄罗斯文化之婆娑丽影</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>关于本书地图及文本的说明</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>导言</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>第一章　欧化的俄罗斯</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第二章　1812年的孩子</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第三章　莫斯科！莫斯科！</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第四章　与农民结合</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第五章　寻找俄罗斯灵魂</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第六章　成吉思汗的后裔</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第七章　透过苏维埃看俄罗斯</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第八章　俄罗斯在海外</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>注释</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>术语表</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>大事年表</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0020.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_19" playOrder="19">
+    <navLabel>
+    <text>版权许可</text>
+    </navLabel>
+    <content src="Text/part0021.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_20" playOrder="20">
+    <navLabel>
+    <text>延伸阅读</text>
+    </navLabel>
+    <content src="Text/part0022.xhtml#calibre_pb_0"/>
+    </navPoint>
+    <navPoint id="np_21" playOrder="21">
+    <navLabel>
+    <text>译名对照表</text>
+    </navLabel>
+    <content src="Text/part0023.xhtml#calibre_pb_0"/>
+    </navPoint>
+  </navMap>
+</ncx>

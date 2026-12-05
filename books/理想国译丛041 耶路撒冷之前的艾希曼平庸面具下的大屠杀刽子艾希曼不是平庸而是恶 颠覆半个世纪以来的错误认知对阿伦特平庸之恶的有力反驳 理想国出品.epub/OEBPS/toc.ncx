@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+<head>
+<meta content="3821369648" name="dtb:uid"/>
+<meta content="1" name="dtb:depth"/>
+<meta content="mobiunpack.py" name="dtb:generator"/>
+<meta content="0" name="dtb:totalPageCount"/>
+<meta content="0" name="dtb:maxPageNumber"/>
+</head>
+<docTitle>
+<text>理想国译丛041 耶路撒冷之前的艾希曼：平庸面具下的大屠杀刽子（艾希曼不是平庸，而是恶 颠覆半个世纪以来的错误认知，对阿伦特“平庸之恶”的有力反驳 理想国出品）</text>
+</docTitle>
+<navMap>
+    <navPoint id="np_1" playOrder="1">
+    <navLabel>
+    <text>版权信息</text>
+    </navLabel>
+    <content src="Text/part0002.xhtml"/>
+    </navPoint>
+    <navPoint id="np_2" playOrder="2">
+    <navLabel>
+    <text>目录</text>
+    </navLabel>
+    <content src="Text/part0003.xhtml"/>
+    </navPoint>
+    <navPoint id="np_3" playOrder="3">
+    <navLabel>
+    <text>理想国译丛序</text>
+    </navLabel>
+    <content src="Text/part0004.xhtml"/>
+    </navPoint>
+    <navPoint id="np_4" playOrder="4">
+    <navLabel>
+    <text>献词</text>
+    </navLabel>
+    <content src="Text/part0005.xhtml"/>
+    </navPoint>
+    <navPoint id="np_5" playOrder="5">
+    <navLabel>
+    <text>书中主要人物</text>
+    </navLabel>
+    <content src="Text/part0006.xhtml"/>
+    </navPoint>
+    <navPoint id="np_6" playOrder="6">
+    <navLabel>
+    <text>纳粹党卫队职阶名称</text>
+    </navLabel>
+    <content src="Text/part0007.xhtml"/>
+    </navPoint>
+    <navPoint id="np_7" playOrder="7">
+    <navLabel>
+    <text>导言</text>
+    </navLabel>
+    <content src="Text/part0008.xhtml"/>
+    </navPoint>
+    <navPoint id="np_8" playOrder="8">
+    <navLabel>
+    <text>第一章 “我的名字成了象征”</text>
+    </navLabel>
+    <content src="Text/part0009.xhtml"/>
+    </navPoint>
+    <navPoint id="np_9" playOrder="9">
+    <navLabel>
+    <text>第二章 间奏曲：在中东的虚假踪迹</text>
+    </navLabel>
+    <content src="Text/part0010.xhtml"/>
+    </navPoint>
+    <navPoint id="np_10" playOrder="10">
+    <navLabel>
+    <text>第三章 艾希曼在阿根廷</text>
+    </navLabel>
+    <content src="Text/part0011.xhtml"/>
+    </navPoint>
+    <navPoint id="np_11" playOrder="11">
+    <navLabel>
+    <text>第四章 所谓的萨森访谈</text>
+    </navLabel>
+    <content src="Text/part0012.xhtml"/>
+    </navPoint>
+    <navPoint id="np_12" playOrder="12">
+    <navLabel>
+    <text>第五章 虚假的安全感</text>
+    </navLabel>
+    <content src="Text/part0013.xhtml"/>
+    </navPoint>
+    <navPoint id="np_13" playOrder="13">
+    <navLabel>
+    <text>第六章 角色的转换：艾希曼在耶路撒冷</text>
+    </navLabel>
+    <content src="Text/part0014.xhtml"/>
+    </navPoint>
+    <navPoint id="np_14" playOrder="14">
+    <navLabel>
+    <text>第七章 余波荡漾</text>
+    </navLabel>
+    <content src="Text/part0015.xhtml"/>
+    </navPoint>
+    <navPoint id="np_15" playOrder="15">
+    <navLabel>
+    <text>缩略语</text>
+    </navLabel>
+    <content src="Text/part0016.xhtml"/>
+    </navPoint>
+    <navPoint id="np_16" playOrder="16">
+    <navLabel>
+    <text>致谢</text>
+    </navLabel>
+    <content src="Text/part0017.xhtml"/>
+    </navPoint>
+    <navPoint id="np_17" playOrder="17">
+    <navLabel>
+    <text>出处说明</text>
+    </navLabel>
+    <content src="Text/part0018.xhtml"/>
+    </navPoint>
+    <navPoint id="np_18" playOrder="18">
+    <navLabel>
+    <text>参考文献</text>
+    </navLabel>
+    <content src="Text/part0019.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

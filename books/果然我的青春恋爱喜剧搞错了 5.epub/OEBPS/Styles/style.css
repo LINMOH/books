@@ -1,0 +1,869 @@
+/*所有自定义css内容写最下方*/
+body {
+	padding: 0%;
+	margin-top: 0%;
+	margin-bottom: 0%;
+	margin-left: 1%;
+	margin-right: 1%;
+	line-height: 130%;
+	text-align: justify;
+}
+h1 {
+	line-height: 130%;
+	text-align: center;
+	font-weight: bold;
+	font-size: xxx-large;
+	margin-top: 0.2em;
+	margin-bottom: 0.3em;
+}
+h2 {
+	line-height: 130%;
+	text-align: center;
+	font-weight: bold;
+	font-size: x-large;
+	margin-top: 0.2em;
+	margin-bottom: 0.3em;
+}
+h2.subtitle {
+	font-size: 20px;
+}
+h3 {
+	font-size: large;
+	line-height: 130%;
+	text-align: center;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+}
+h4 {
+	font-size: 1.5em;
+	text-align: center;
+	line-height: 1.2em;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 1em;
+	margin-bottom: 1.5em;
+}
+div {
+	margin: 0px;
+	padding: 0px;
+	text-align: justify;
+}
+p {
+	text-indent: 2em;
+	display: block;
+	line-height: 1.3em;
+	margin-top: 0.4em;
+	margin-bottom: 0.4em;
+}
+ul.contents {
+	text-indent: 0em;
+	font-size: 1.06em;
+	font-weight: bold;
+}
+li.c-rules {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+	line-height: 1.1em;
+}
+li ul li.c-rules {
+	font-size: 15px;
+	margin-left: -1em;
+	line-height: 1.1em;
+	font-weight: normal;
+}
+.bb {
+	border-style: none solid none solid;
+	border-color: #000000;
+	border-width: 1px;
+}
+.biaoti {
+	font-size: 1.5em;
+	text-indent: 0em;
+	font-weight: bold;
+	text-align: center;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+}
+.biaoti-left {
+	font-size: 1.3em;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+.caiye {
+	text-indent: 0em;
+	font-size:1.2em;
+	font-weight:bold;
+}
+.cont {
+	text-indent: 2em;
+	font-size: 1.2em;
+	font-weight: bold;
+}
+.logo-img {
+	text-indent: 0em;
+	text-align: center;
+	margin-top: 35%;
+	margin-bottom: 0%;
+}
+.logo-maker {
+	border-bottom-style: solid;
+	border-color: #000000;
+	border-width: 0.1em;
+	font-size: 1.1em;
+	font-weight: bold;
+	text-indent: 0em;
+	text-align: right;
+	margin: 0% 2% 0% 32%;
+	padding-right: 6%;
+}
+dl.logo-maker > dt {
+	font-size: 15px;
+}
+.logo-width {
+	width:100%;
+}
+.cut-line {
+	text-indent: 0em;
+	line-height: 0%;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+}
+.cover {
+	margin: 0;
+	padding: 0px;
+	text-indent: 0;
+	text-align: center;
+}
+.dash-break {
+	word-break:break-all;
+	word-wrap:break-word;
+}
+.illus {
+	text-indent: 0;
+	text-align: center;
+}
+.left {
+	text-indent: 0em;
+	text-align: left;
+}
+.line-index {
+	width: 50%;
+	text-align: left;
+	margin-left: 1em;
+}
+.message {
+	text-indent: 0em;
+	line-height: 1.2em;
+	margin-top: 0.2em;
+	margin-bottom: 0.2em;
+}
+.meg {
+	font-size: 1.3em;
+	text-indent: 0em;
+	font-weight: bold;
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+.right {
+	text-align: right;
+}
+.stress {
+	font-weight: bold;
+	font-size: 1.1em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+}
+.title-main {
+	border-style: ridge groove none none;
+	border-color: #000000;
+	border-width: 6px;
+	margin: 12px;
+	padding: 8px;
+}
+.zuozhe {
+	font-size:1.2em;
+	text-align:right;
+	font-weight:bold;
+	font-style:italic;
+	margin-right: 1em;
+}
+.postil-b {
+	font-size: 0.8em;
+	vertical-align: super;
+	font-weight: bold;
+	color: #6b8e23;
+}
+.postil-od {
+	font-size: 0.9em;
+	text-indent: -1em;
+	line-height: 120%;
+	color: #2f4f4f;
+	padding-left: 1em;
+	margin: 0.6em 5% 0.6em 1.5em;
+	border-style: dotted solid dotted none;
+	border-color: #2f4f4f;
+	border-width: 1px;
+	border-right-width: 0.5em;
+}
+/*所有自定义css内容写该线下方*/
+.logo-font{
+    text-shadow: 1px 1px 7px #000000;
+	color: #8118D3;
+}
+.bc{
+	border-collapse: collapse;
+}
+.zin{
+    text-indent: 0em;
+}
+.zin1{
+    text-indent: 1em;
+}
+.zin2{
+    text-indent: 2em;
+}
+.zin3{
+    text-indent: 4em;
+}
+.bold{
+    font-weight:bold;
+}
+.center{
+    text-align: center;
+}
+.em05{
+    font-size: 0.5em;
+}
+.em06{
+    font-size: 0.6em;
+}
+.em07{
+    font-size: 0.7em;
+}
+.em08{
+    font-size: 0.8em;
+}
+.em09{
+    font-size: 0.9em;
+}
+.em11{
+    font-size: 1.1em;
+}
+.em12{
+    font-size: 1.2em;
+}
+.em13{
+    font-size: 1.3em;
+}
+.em14{
+    font-size: 1.4em;
+}
+.em15{
+    font-size: 1.5em;
+}
+.em16{
+    font-size: 1.6em;
+}
+.em17{
+    font-size: 1.7em;
+}
+.em18{
+    font-size: 1.8em;
+}
+.em18{
+    font-size: 1.9em;
+}
+.em20{
+    font-size: 2em;
+}
+.mululu{
+	text-indent: 0em;
+	text-align: left;
+    padding: 0.3em;
+	margin:0.7em;
+}
+.no-d{
+	text-decoration: none;
+}
+.title-margin{
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 10%;
+}
+.normal{
+	font-weight: normal;
+}
+.ita{
+	font-style: italic;
+}
+.box1 {
+    border: 2px solid #bcbcbc;
+    margin: 0.2em 0.3em 0.5em 0.2em;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius:6px;
+    background-color:#bcbcbc;
+}
+.box2 {
+    border: 2px solid #000000;
+    margin: 0.2em auto 0.5em auto;
+    padding-left: 6px;
+    padding-right: 6px;
+    background-color:white;
+	width:22em;
+}
+.box3 {
+    border: 2px solid white;
+    margin: 0.2em 0.3em 0.5em 0.2em;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius:6px;
+    background-color:white;
+}
+.box4 {
+    border: 2px solid white;
+    margin:  0.8em 12% 0px 8px;
+    padding-left:6px;
+    padding-right: 6px;
+    border-radius:6px;
+    background-color:white;
+    box-shadow: 0px 0.5px 0.5px 3px #D3D3CE;
+}
+.box5 {
+    border: 2px solid white;
+    margin: 0.8em 0.8em 0px 24%;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius:6px;
+    background-color:white;
+    box-shadow: 0px 0.5px 0.5px 3px #D3D3CE;
+}
+.box6 {
+   border-style: solid none solid none;
+   border-width:2px;
+   border-color:#a1a1a1;
+}
+.box7 {
+    border-style: none none solid none;
+   border-width:2px;
+   border-color:#a1a1a1;
+}
+.box1 {
+    border: 2px solid #bcbcbc;
+    margin: 0.2em 0.3em 0.5em 0.2em;
+    padding-left: 6px;
+    padding-right: 6px;
+    border-radius:6px;
+    background-color:#bcbcbc;
+}
+.co1{
+    color:#FF0000;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co2{
+    color:#0072E3;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co3{
+    color:#F75000;
+}
+.co4{
+    color:#000000;
+}
+.co5{
+    color:#90a7d3;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co6{
+    color:#edd889;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co7{
+    color:#e75a49;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co8{
+    color:#e85d48;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co9{
+    color:#bcbcbc;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co10{
+	font-size: 1.8em;
+	font-weight: bold;
+    color:rgb(255,255,255);
+    background-color:#C94D11;
+	padding:2px 0.5em;
+}
+.co11{
+    color: #000000;
+}
+.co12{
+    color:green;
+    font-weight:bold;
+}
+.co13{
+    color:#ee9b31;
+    text-shadow:1px 1px 2px #000000;
+    font-weight:bold;
+}
+.co14{
+    color:#626262;
+}
+.cof{
+    text-shadow: 0px 0px 2px #FFF;
+}
+.do1{
+	border-top: dotted 3px #0072E3;
+	line-height: 1em;
+	margin: -0.1em 0 -1em 0;
+}
+.do2{
+	border-style: solid;
+	border-color: #bcbcbc;
+	border-width: 3px;
+    border-top:none;
+    border-left:none;
+    border-right:none;
+}
+.half-ball{
+    border:3px solid black;
+    border-style:none solid solid none;
+    border-radius:100px;
+    width:11em;
+    height:11em;
+    padding:1em;
+    background-color:white;
+}
+.half-ball1{
+    border:6px solid black;
+    border-style:none solid solid none;
+    border-radius:50%;
+    width:4em;
+    height:4em;
+    padding:1em;
+    background-color:white;
+	margin:0 0 0 0;
+}
+.half-ball2{
+    border:3px solid black;
+    border-style:none solid solid none;
+    border-radius:70px;
+    width:6em;
+    height:6em;
+    padding:1em;
+    background-color:white;
+}
+.half-ball3{
+    border:3px solid black;
+    border-style:none none solid solid;
+    border-radius:80px;
+    width:5.5em;
+    height:5.5em;
+    padding:0.5em;
+    background-color:white;
+	margin:0 0 0 auto;
+}
+.postil-od1{
+    text-indent: -0.8em;
+	line-height: 120%;
+	color: #000000;
+	padding: 0.2em 0.2em 0.2em 0em;
+	margin: 0.6em 1% 1em 2.9em;
+	border-style: dotted;
+	border-color: white;
+	border-width: 1px;
+	border-left: thick #ee9b31 solid;
+}
+.duihua1 {
+    border: 2px solid rgb(77,77,77);
+    margin: 0.8em 8px 0px 24%;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius:8px;
+}
+.duihua2 {
+    border:2px solid rgb(77,77,77);
+    margin: 0.8em 12% 0px 8px;
+    padding-left:8px;
+    padding-right:8px;
+    border-radius:8px;
+}
+
+/*kid追加*/
+
+@font-face {
+    font-family: "title";
+    src: url(../Fonts/title.ttf);
+}
+.title{
+    font-family: title;
+}
+
+@font-face {
+    font-family: "tt1";
+	src: url(../Fonts/tt1.ttf);
+}
+.tt1{
+    font-family: tt1;
+}
+@font-face {
+    font-family: "tt2";
+    src:url("../Fonts/tt2.ttf");
+}
+.tt2{
+    font-family: tt2;
+}
+@font-face {
+    font-family: "illus1";
+    src:url("../Fonts/illus1.ttf");
+}
+.illus1{
+    font-family: illus1;
+}
+@font-face {
+    font-family: "illus-name";
+    src:url("../Fonts/illus-name.ttf");
+}
+.illus-name{
+    font-family: illus-name;
+}
+@font-face {
+    font-family: "illus-char";
+    src:url("../Fonts/illus-char.ttf");
+}
+.illus-char{
+    font-family: illus-char;
+}
+@font-face {
+    font-family: "cont1";
+    src:url("../Fonts/cont1.ttf");
+}
+.cont1{
+    font-family: cont1;
+}
+@font-face {
+    font-family: "cont2";
+    src:url("../Fonts/cont2.ttf");
+}
+.cont2{
+    font-family: cont2;
+}
+@font-face {
+    font-family: "char1";
+    src:url("../Fonts/char1.ttf");
+}
+.char1{
+    font-family: char1;
+}
+@font-face {
+    font-family: "set2";
+    src:url("../Fonts/set2.ttf");
+}
+.set2{
+    font-family: set2;
+}
+
+
+
+.fr{
+	float:right;
+}
+.fl{
+	float:left;
+}
+.vt{
+	vertical-align: top;
+}
+.vb{
+	vertical-align: bottom;
+}
+.vm{
+	vertical-align: middle;
+}
+.bs{
+	border-spacing:0;
+}
+.bc{
+	border-collapse:collapse;
+}
+.lh{
+	line-height:1em;
+}
+.pius1 {
+	line-height: 1.1em;
+	font-weight: bold;
+	margin: 2em 0 2em 0em;
+}
+.rotate1 {  
+   -webkit-transform: rotate(-5deg);
+   transform: rotate(-5deg);  
+}
+.t-box1{
+    border:5px solid black;
+    border-style:none solid solid none;
+    border-radius:100%;
+    width:11em;
+    height:11em;
+    padding:1em;
+    background-color:white;
+}
+.t-box2{
+    border:solid 5px #000;
+	border-style:solid none solid solid;
+    border-radius:100px;
+    width:3.5em;
+    height:3.5em;
+    padding:5px;
+    background-color:white;
+	margin: 15% 0 0 0;
+}
+.t-box3{
+	background-color:#fff;
+	color:#FF0000;
+	width:1em;
+	height:1em;
+	padding:2px;
+	border-radius:100%;
+	border:solid 1.5px #000;
+	margin:-1.7em 2.3em 0 auto;
+}
+.tco1{
+	color:#FF0000;
+}
+.ibox1{
+	width:6em;
+	border-left:solid 16px #F89745;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox2{
+	width:5.5em;
+	border-left:solid 16px #47B7A7;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox3{
+	width:7em;
+	border-left:solid 16px #8B71A0;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox4{
+	width:7.5em;
+	border-left:solid 16px #E25A98;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox5{
+	width:8em;
+	border-left:solid 16px #9ABC0E;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox6{
+	width:6em;
+	border-left:solid 16px #F28E02;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox7{
+	width:7.5em;
+	border-left:solid 16px #35C1E4;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+.ibox8{
+	width:7em;
+	border-left:solid 16px #C93120;
+	padding:1px;
+	background-color:#fff;
+	box-shadow:2px 2px 3px #000;
+	margin:0 0 0 2em;
+}
+
+.con-box1{
+	color:#fff;
+	background-color:#91A4CC;
+	padding:2px 2px 1px 2px;
+	border-radius:100px;
+}
+.con-box2{
+	color:#fff;
+	background-color:#E2D18A;
+	padding:2px 2px 1px 2px;
+	border-radius:100px;
+}
+.set-box1{
+	background-color:#fff;
+	border:solid 1px #000;
+	box-shadow:2px 3px 3px #000;
+	margin:3% auto;
+	padding:1em;
+	width:24em;
+}
+.set-box2{
+	border:solid 1px #000;
+	padding:10px;
+	width:20em;
+	margin:auto;
+
+}
+.work-line1{
+	border-bottom:solid 1px #A9A9A9;
+	width:42em;
+}
+.work-box1{
+	border-radius:15px;
+	border:solid 1px #000;
+	box-shadow:2px 3px 3px #B0B0B0;
+	width:8em;
+	padding:10px;
+}
+.work-box2{
+	border-radius:15px;
+	border:solid 1px #000;
+	box-shadow:2px 3px 3px #B0B0B0;
+	width:10em;
+	padding:10px;
+}
+.work-co1{
+	color:#B0B0B0;
+}
+.sbox1{
+	background-color:#fff;
+	border-radius:100px;
+	padding:12px 13px 12px 11px;
+	border:solid 5px #000;	
+	font-family: tt1;
+	font-size:1.5em;
+}
+.scr{
+	border:solid 1px #000;
+	border-radius:100px;
+	padding:1px 3px;
+}
+.school{
+	border:solid 2px #000;
+}
+.sline1{
+	border-bottom:solid 1px #A9A9A9;
+}
+.sline2{
+	border-left:solid 2px #000;
+}
+.sline3{
+	border-top:solid 2px #000;
+}
+.cont-box2{
+	border:solid 1px #000;
+	padding:2px;
+	width:5em;
+	border-radius:50%;
+	margin:-1em 0 0 15em;
+}
+.mob-box1{
+	border:solid 1.5px #000;
+	background-color:#fff;
+	padding:5px 10px;
+	border-radius:8px;
+	width:16em;
+	margin:0.5em 0 0 auto;
+	box-shadow:2px 2px 3px #8A8A8A;
+}
+.mob-box2{
+	border:solid 1.5px #000;
+	background-color:#fff;
+	padding:5px 10px;
+	border-radius:8px;
+	width:16em;
+	margin:0.5em auto 0 0;
+	box-shadow:2px 2px 3px #8A8A8A;
+}
+.mob-line1{
+	border-top:solid 1px #929292;
+	font-size:0.5em;
+	margin:-0.9em 0 -1.6em 0;
+}
+
+
+/*
+目录粗体：腾祥嘉丽超粗圆简，超圆体
+简介：方正超粗黑
+
+*/
+
+/*圖片相關*/
+.illus{
+	text-indent: 0em;
+	text-align: center;
+}
+.back{
+background-image: url(../Images/contents.jpg);
+background-repeat:no-repeat;
+background-position:top center;
+background-size:cover;
+}
+/*預設註釋樣式*/
+
+.footnote {
+    height: 1.2em!important;
+    width: auto;
+    border:0;
+}
+.duokan-footnote {
+    height: 1.2em!important;
+    width: auto;
+    border: 0;
+}
+.duokan-footnote-item {
+    text-indent: 0em;
+    font-family: "DK-SONGTI";
+    text-shadow: 0em 0em 0.1em #000000;
+    font-size: 0.9em;
+    text-align: left;
+}
+sup {
+    font-size: 0.75em;
+    line-height: 1.2;
+    vertical-align: super!important;
+}
+/*
+html代碼：
+
+<a class="duokan-footnote no-d" epub:type="noteref" href="#n1" id="A_1"><sup><img alt="note" class="footnote" src="../Images/note.png" /></sup></a>
+
+
+    <aside epub:type="footnote" id="n1">
+      <ol class="duokan-footnote-content">
+        <li class="duokan-footnote-item" id="n1" value="1">註：此處填寫註釋內容</li>
+      </ol>
+    </aside>
+*/

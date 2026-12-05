@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid">
+<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>理想国译丛012 · 罪孽的报应：德国和日本的战争记忆</dc:title>
+<dc:language>zh</dc:language>
+<dc:identifier id="uid">2042607931</dc:identifier>
+<dc:creator>[荷]伊恩·布鲁玛(著)</dc:creator>
+<dc:contributor>calibre (3.26.0) [https://calibre-ebook.com]</dc:contributor>
+<dc:publisher>广西师范大学出版社</dc:publisher>
+<dc:source>calibre:eba119fd-6d7e-4f5f-b9e2-3cee4076e1ec</dc:source>
+<dc:date opf:event="publication">2015-08-31T16:00:00+00:00</dc:date>
+<meta name="cover" content="cover_img" />
+<meta name="output encoding" content="utf-8" />
+<meta name="primary-writing-mode" content="horizontal-lr" />
+<!-- BEGIN INFORMATION ONLY 
+<meta name="Cover ThumbNail Image" content="Images/image00197.jpeg" />
+<meta name="ASIN" content="eba119fd-6d7e-4f5f-b9e2-3cee4076e1ec" />
+<meta name="HasFakeCover" content="0" />
+<meta name="Updated_Title" content="理想国译丛012 · 罪孽的报应：德国和日本的战争记忆" />
+<meta name="Creator-Major-Version" content="2" />
+<meta name="Embedded-Record-Count" content="0" />
+<meta name="cdeType" content="EBOK" />
+<meta name="Metadata-Record-Offset" content="0" />
+<meta name="Content-Language-Tag" content="zh" />
+<meta name="Creator-Build-Tag" content="0730-890adc2" />
+<meta name="StartOffset" content="81252" />
+<meta name="StartOffset" content="87453" />
+<meta name="Creator-Build-Number" content="0" />
+<meta name="Creator-Software" content="200" />
+<meta name="Creator-Minor-Version" content="9" />
+<meta name="MetadataResourceURI" content="kindle:embed:0001" />
+END INFORMATION ONLY -->
+</metadata>
+<manifest>
+<item id="item0" media-type="application/xhtml+xml" href="Text/cover_page.xhtml" />
+<item id="item1" media-type="application/xhtml+xml" href="Text/part0000.xhtml" />
+<item id="item2" media-type="application/xhtml+xml" href="Text/part0001.xhtml" />
+<item id="item3" media-type="application/xhtml+xml" href="Text/part0002.xhtml" />
+<item id="item4" media-type="application/xhtml+xml" href="Text/part0003.xhtml" />
+<item id="item5" media-type="application/xhtml+xml" href="Text/part0004.xhtml" />
+<item id="item6" media-type="application/xhtml+xml" href="Text/part0005.xhtml" />
+<item id="item7" media-type="application/xhtml+xml" href="Text/part0006.xhtml" />
+<item id="item8" media-type="application/xhtml+xml" href="Text/part0007.xhtml" />
+<item id="item9" media-type="application/xhtml+xml" href="Text/part0008.xhtml" />
+<item id="item10" media-type="application/xhtml+xml" href="Text/part0009.xhtml" />
+<item id="item11" media-type="application/xhtml+xml" href="Text/part0010.xhtml" />
+<item id="item12" media-type="application/xhtml+xml" href="Text/part0011.xhtml" />
+<item id="item13" media-type="application/xhtml+xml" href="Text/part0012.xhtml" />
+<item id="item14" media-type="application/xhtml+xml" href="Text/part0013.xhtml" />
+<item id="item15" media-type="application/xhtml+xml" href="Text/part0014.xhtml" />
+<item id="item16" media-type="application/xhtml+xml" href="Text/part0015.xhtml" />
+<item id="item17" media-type="application/xhtml+xml" href="Text/part0016.xhtml" />
+<item id="item18" media-type="application/xhtml+xml" href="Text/part0017.xhtml" />
+<item id="item19" media-type="application/xhtml+xml" href="Text/part0018.xhtml" />
+<item id="item20" media-type="application/xhtml+xml" href="Text/part0019.xhtml" />
+<item id="item21" media-type="application/xhtml+xml" href="Text/part0020.xhtml" />
+<item id="item22" media-type="application/xhtml+xml" href="Text/part0021.xhtml" />
+<item id="item23" media-type="application/xhtml+xml" href="Text/part0022.xhtml" />
+<item id="item24" media-type="application/xhtml+xml" href="Text/part0023.xhtml" />
+<item id="item25" media-type="application/xhtml+xml" href="Text/part0024.xhtml" />
+<item id="item26" media-type="application/xhtml+xml" href="Text/part0025.xhtml" />
+<item id="item27" media-type="text/css" href="Styles/style0001.css" />
+<item id="item28" media-type="text/css" href="Styles/style0002.css" />
+<item id="cover_img" media-type="image/jpeg" href="Images/cover00196.jpeg" />
+<item id="item30" media-type="image/jpeg" href="Images/image00198.jpeg" />
+<item id="item31" media-type="image/jpeg" href="Images/image00199.jpeg" />
+<item id="item32" media-type="image/jpeg" href="Images/image00200.jpeg" />
+<item id="ncx" media-type="application/x-dtbncx+xml" href="toc.ncx" />
+</manifest>
+<spine toc="ncx">
+<itemref idref="item0" linear="no"/>
+<itemref idref="item1"/>
+<itemref idref="item2"/>
+<itemref idref="item3"/>
+<itemref idref="item4"/>
+<itemref idref="item5"/>
+<itemref idref="item6"/>
+<itemref idref="item7"/>
+<itemref idref="item8"/>
+<itemref idref="item9"/>
+<itemref idref="item10"/>
+<itemref idref="item11"/>
+<itemref idref="item12"/>
+<itemref idref="item13"/>
+<itemref idref="item14"/>
+<itemref idref="item15"/>
+<itemref idref="item16"/>
+<itemref idref="item17"/>
+<itemref idref="item18"/>
+<itemref idref="item19"/>
+<itemref idref="item20"/>
+<itemref idref="item21"/>
+<itemref idref="item22"/>
+<itemref idref="item23"/>
+<itemref idref="item24"/>
+<itemref idref="item25"/>
+<itemref idref="item26"/>
+</spine>
+<tours>
+</tours>
+<guide>
+<reference type="text" title="start" href="Text/part0008.xhtml#7K4G1-7afa02d7b9464bddb2e956f33b768309" />
+<reference type="toc" title="目录" href="Text/part0007.xhtml#calibre_pb_0" />
+<reference type="cover" title="Cover" href="Text/cover_page.xhtml" />
+</guide>
+</package>

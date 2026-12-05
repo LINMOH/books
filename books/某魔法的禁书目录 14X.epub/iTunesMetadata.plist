@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>4464640</integer>
+	<key>BKDisplayName</key>
+	<string>某魔法的禁书目录 14X - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586852</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>DA71FE443406D5545F1FF17470D6CD85</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>8DFD522781E46C7826DC7C20635E05CC</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:eef0befd-1854-495b-83dc-09f8211e5ea8</string>
+		<key>unique-id</key>
+		<integer>-3376588232015152158</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;高阶灵装「C文书」引发了大规模魔法！上条当麻与天草式十字凄教徒·五和一起奔赴法国……！当科学与魔法交汇之时，上条当麻的故事就从此开始——！&lt;/p&gt;
+&lt;p&gt;十月。&lt;/p&gt;
+&lt;p&gt;突然，世界各地开始出现罗马正教的反科学示威活动。这些反对行动无非是对以学园都市为首的「科学阵营」的谴责。 &lt;/p&gt;
+&lt;p&gt;在世界陷入混乱之际，上条得知名为「C文书」的灵装是这次事件的罪魁祸首，于是与土御门一起飞往据说藏有「C文书」的法国旅游城市阿维尼翁。在阿维尼翁，当上条与天草式十字凄教徒五和重逢后，他们携手展开了对「C文书」的搜寻……就在他们面前，「神之右席」左方之火挡住了去路。&lt;/p&gt;
+&lt;p&gt;当科学与魔法交汇之时，上条当麻的故事就从此开始——！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>某魔法的禁书目录 14X</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:32Z</date>
+</dict>
+</plist>

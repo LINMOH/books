@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN"
+"http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+    <head>
+        <meta content="urn:uuid:c620434e-7359-11ef-9cbc-27ea326cd66f" name="dtb:uid" />
+        <meta content="0" name="dtb:depth" />
+        <meta content="0" name="dtb:totalPageCount" />
+        <meta content="0" name="dtb:maxPageNumber" />
+    </head>
+    <docTitle>
+        <text>败北女角太多了！</text>
+    </docTitle>
+    <docAuthor>
+        <text>雨森たきび</text>
+    </docAuthor>
+    <navMap>
+        <navPoint id="Cover" playOrder="1">
+            <navLabel>
+                <text>封面</text>
+            </navLabel>
+            <content src="Text/Cover.xhtml" />
+        </navPoint>
+        <navPoint id="chapter0" playOrder="2">
+<navLabel>
+<text>插图</text>
+</navLabel>
+<content src="Text/chapter0.xhtml"/>
+</navPoint>
+<navPoint id="chapter1" playOrder="3">
+<navLabel>
+<text>第一卷特典 蜜瓜 比食欲更加重要的东西</text>
+</navLabel>
+<content src="Text/chapter1.xhtml"/>
+</navPoint>
+<navPoint id="chapter2" playOrder="4">
+<navLabel>
+<text>Animate 第一次审查开始</text>
+</navLabel>
+<content src="Text/chapter2.xhtml"/>
+</navPoint>
+<navPoint id="chapter3" playOrder="5">
+<navLabel>
+<text>GAMERS 少女会议的 B to E</text>
+</navLabel>
+<content src="Text/chapter3.xhtml"/>
+</navPoint>
+<navPoint id="chapter4" playOrder="6">
+<navLabel>
+<text>虎穴 泳装少女的种种</text>
+</navLabel>
+<content src="Text/chapter4.xhtml"/>
+</navPoint>
+<navPoint id="chapter5" playOrder="7">
+<navLabel>
+<text>精文馆 随时都可以买</text>
+</navLabel>
+<content src="Text/chapter5.xhtml"/>
+</navPoint>
+<navPoint id="chapter6" playOrder="8">
+<navLabel>
+<text>三洋堂 普通的书也是纪念品</text>
+</navLabel>
+<content src="Text/chapter6.xhtml"/>
+</navPoint>
+<navPoint id="chapter7" playOrder="9">
+<navLabel>
+<text>TSUTAYA 甜点店的起源</text>
+</navLabel>
+<content src="Text/chapter7.xhtml"/>
+</navPoint>
+<navPoint id="chapter8" playOrder="10">
+<navLabel>
+<text>Bookwalker 好奇心会杀死男高中生</text>
+</navLabel>
+<content src="Text/chapter8.xhtml"/>
+</navPoint>
+<navPoint id="chapter9" playOrder="11">
+<navLabel>
+<text>蜜瓜 今天也输得很难看</text>
+</navLabel>
+<content src="Text/chapter9.xhtml"/>
+</navPoint>
+<navPoint id="chapter10" playOrder="12">
+<navLabel>
+<text>第二卷特典 蜜瓜 夏天的妖精爱搞恶作剧</text>
+</navLabel>
+<content src="Text/chapter10.xhtml"/>
+</navPoint>
+<navPoint id="chapter11" playOrder="13">
+<navLabel>
+<text>Animate 总感觉○○同学有点那个</text>
+</navLabel>
+<content src="Text/chapter11.xhtml"/>
+</navPoint>
+<navPoint id="chapter12" playOrder="14">
+<navLabel>
+<text>虎穴 泡沫与少女满溢而出的思念</text>
+</navLabel>
+<content src="Text/chapter12.xhtml"/>
+</navPoint>
+<navPoint id="chapter13" playOrder="15">
+<navLabel>
+<text>精文馆书店 创立 100 周年～源自 1923</text>
+</navLabel>
+<content src="Text/chapter13.xhtml"/>
+</navPoint>
+<navPoint id="chapter14" playOrder="16">
+<navLabel>
+<text>三洋堂书店 秘密的胸口</text>
+</navLabel>
+<content src="Text/chapter14.xhtml"/>
+</navPoint>
+<navPoint id="chapter15" playOrder="17">
+<navLabel>
+<text>Bookwalker 褐色女孩，向黎明奔去</text>
+</navLabel>
+<content src="Text/chapter15.xhtml"/>
+</navPoint>
+<navPoint id="chapter16" playOrder="18">
+<navLabel>
+<text>蜜瓜轻小说祭 2022 冬 光、诅咒与败犬女主</text>
+</navLabel>
+<content src="Text/chapter16.xhtml"/>
+</navPoint>
+<navPoint id="chapter17" playOrder="19">
+<navLabel>
+<text>第三卷特典 蜜瓜 小鞠爱逗猫</text>
+</navLabel>
+<content src="Text/chapter17.xhtml"/>
+</navPoint>
+<navPoint id="chapter18" playOrder="20">
+<navLabel>
+<text>A 店 两人是好友设定</text>
+</navLabel>
+<content src="Text/chapter18.xhtml"/>
+</navPoint>
+<navPoint id="chapter19" playOrder="21">
+<navLabel>
+<text>虎穴 学生会今天也很平静</text>
+</navLabel>
+<content src="Text/chapter19.xhtml"/>
+</navPoint>
+<navPoint id="chapter20" playOrder="22">
+<navLabel>
+<text>精文馆书店 想和靠谱男人见面的女人</text>
+</navLabel>
+<content src="Text/chapter20.xhtml"/>
+</navPoint>
+<navPoint id="chapter21" playOrder="23">
+<navLabel>
+<text>三洋堂书店 某书店的都市传说</text>
+</navLabel>
+<content src="Text/chapter21.xhtml"/>
+</navPoint>
+<navPoint id="chapter22" playOrder="24">
+<navLabel>
+<text>Bookwalker 只要好吃就行</text>
+</navLabel>
+<content src="Text/chapter22.xhtml"/>
+</navPoint>
+<navPoint id="chapter23" playOrder="25">
+<navLabel>
+<text>新一周的星期一～于社团活动室</text>
+</navLabel>
+<content src="Text/chapter23.xhtml"/>
+</navPoint>
+<navPoint id="chapter24" playOrder="26">
+<navLabel>
+<text>蜜瓜 ×GAGAGA15 周年 黑色的袋子是信赖之证</text>
+</navLabel>
+<content src="Text/chapter24.xhtml"/>
+</navPoint>
+<navPoint id="chapter25" playOrder="27">
+<navLabel>
+<text>丰桥动植物综合公园植物园区联动 1st</text>
+</navLabel>
+<content src="Text/chapter25.xhtml"/>
+</navPoint>
+<navPoint id="chapter26" playOrder="28">
+<navLabel>
+<text>第四卷特典 蜜瓜 需要帮忙随叫随到</text>
+</navLabel>
+<content src="Text/chapter26.xhtml"/>
+</navPoint>
+<navPoint id="chapter27" playOrder="29">
+<navLabel>
+<text>A 店特典 歌唱吧 败犬女主</text>
+</navLabel>
+<content src="Text/chapter27.xhtml"/>
+</navPoint>
+<navPoint id="chapter28" playOrder="30">
+<navLabel>
+<text>精文馆书店 请勿在店内向他人搭话</text>
+</navLabel>
+<content src="Text/chapter28.xhtml"/>
+</navPoint>
+<navPoint id="chapter29" playOrder="31">
+<navLabel>
+<text>三洋堂书店 两人关系家族公认</text>
+</navLabel>
+<content src="Text/chapter29.xhtml"/>
+</navPoint>
+<navPoint id="chapter30" playOrder="32">
+<navLabel>
+<text>到了四舍五入的年纪</text>
+</navLabel>
+<content src="Text/chapter30.xhtml"/>
+</navPoint>
+<navPoint id="chapter31" playOrder="33">
+<navLabel>
+<text>丰桥综合动植物公园联动 2nd</text>
+</navLabel>
+<content src="Text/chapter31.xhtml"/>
+</navPoint>
+<navPoint id="chapter32" playOrder="34">
+<navLabel>
+<text>第五卷特典 蜜瓜 恶魔也会开玩笑</text>
+</navLabel>
+<content src="Text/chapter32.xhtml"/>
+</navPoint>
+<navPoint id="chapter33" playOrder="35">
+<navLabel>
+<text>A 店 头发是女孩子的命</text>
+</navLabel>
+<content src="Text/chapter33.xhtml"/>
+</navPoint>
+<navPoint id="chapter34" playOrder="36">
+<navLabel>
+<text>Gamers 店 她说：「杂草这种草不存在。」</text>
+</navLabel>
+<content src="Text/chapter34.xhtml"/>
+</navPoint>
+<navPoint id="chapter35" playOrder="37">
+<navLabel>
+<text>精文馆书店 如果说手冷的人心暖，那么手暖的人（以下略）</text>
+</navLabel>
+<content src="Text/chapter35.xhtml"/>
+</navPoint>
+<navPoint id="chapter36" playOrder="38">
+<navLabel>
+<text>三洋堂书店 不碰见任何人就可以买到</text>
+</navLabel>
+<content src="Text/chapter36.xhtml"/>
+</navPoint>
+<navPoint id="chapter37" playOrder="39">
+<navLabel>
+<text>BOOKWALKER 桃园中学三年二班 学号 17 号</text>
+</navLabel>
+<content src="Text/chapter37.xhtml"/>
+</navPoint>
+<navPoint id="chapter38" playOrder="40">
+<navLabel>
+<text>第六卷特典 蜜瓜 美好的回忆，珍藏起来</text>
+</navLabel>
+<content src="Text/chapter38.xhtml"/>
+</navPoint>
+<navPoint id="chapter39" playOrder="41">
+<navLabel>
+<text>Animate 烧盐夕子（3○岁）的烦恼星期天</text>
+</navLabel>
+<content src="Text/chapter39.xhtml"/>
+</navPoint>
+<navPoint id="chapter40" playOrder="42">
+<navLabel>
+<text>Gamers 关心他人需要考虑对方处境</text>
+</navLabel>
+<content src="Text/chapter40.xhtml"/>
+</navPoint>
+<navPoint id="chapter41" playOrder="43">
+<navLabel>
+<text>精文馆书店 既健全又健康</text>
+</navLabel>
+<content src="Text/chapter41.xhtml"/>
+</navPoint>
+<navPoint id="chapter42" playOrder="44">
+<navLabel>
+<text>三洋堂书店 不如破罐子破摔吧</text>
+</navLabel>
+<content src="Text/chapter42.xhtml"/>
+</navPoint>
+<navPoint id="chapter43" playOrder="45">
+<navLabel>
+<text>Bookwalker 谁才是骗子？</text>
+</navLabel>
+<content src="Text/chapter43.xhtml"/>
+</navPoint>
+<navPoint id="chapter44" playOrder="46">
+<navLabel>
+<text>GAGAGA 夏季展览会 夏天的乐子就是早起</text>
+</navLabel>
+<content src="Text/chapter44.xhtml"/>
+</navPoint>
+<navPoint id="chapter45" playOrder="47">
+<navLabel>
+<text>蜜瓜轻小说祭 2023 夏 为这良辰吉日献上祝福</text>
+</navLabel>
+<content src="Text/chapter45.xhtml"/>
+</navPoint>
+<navPoint id="chapter46" playOrder="48">
+<navLabel>
+<text>SSS 蜜瓜特典 为这场闹剧降下帷幕</text>
+</navLabel>
+<content src="Text/chapter46.xhtml"/>
+</navPoint>
+<navPoint id="chapter47" playOrder="49">
+<navLabel>
+<text>后记</text>
+</navLabel>
+<content src="Text/chapter47.xhtml"/>
+</navPoint>
+<navPoint id="Credits" playOrder="50">
+<navLabel>
+<text>制作人员</text>
+</navLabel>
+<content src="Text/Credits.xhtml"/>
+</navPoint>
+    </navMap>
+</ncx>

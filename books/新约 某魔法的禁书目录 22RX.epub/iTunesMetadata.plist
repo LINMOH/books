@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>6770688</integer>
+	<key>BKDisplayName</key>
+	<string>新约 某魔法的禁书目录 22RX - 镰池和马</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>802586864</integer>
+	<key>artistName</key>
+	<string>镰池和马</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>E3CA71D54C80B4E6BC64848151F95950</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>66373784329F3C434E3E4E4BA61CF9F5</string>
+		<key>publisher-unique-id</key>
+		<string>uuid:40671f8d-e537-4cf7-8bde-d24d7bd76a0a</string>
+		<key>unique-id</key>
+		<integer>-3127090440645932994</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p style="font-weight: bold"&gt;「新约篇」终于完结！身着派对礼服的女主们齐聚庆祝会！&lt;/p&gt;
+&lt;p&gt;世界毁灭的威胁大恶魔科隆尊已经消失。以「学园都市统括理事长亚雷斯塔的牺牲」为代价，上条当麻终于，终于拯救了科学与魔法的世界。&lt;/p&gt;
+&lt;p&gt;这里是英国清教的圣地·温莎城。在庆祝会上受到热烈欢迎的上条转过目光，看向茵蒂克丝、御坂美琴、食蜂祈操等人的身影。真的，「和平」降临了。&lt;/p&gt;
+&lt;p&gt;——然而。&lt;/p&gt;
+&lt;p&gt;难道忘记了什么吗……没错，在科隆尊战斗结束后，上条的右手应该已经破裂了？！&lt;/p&gt;
+&lt;p&gt;随即。一只怪物袭击了温莎城。这只拥有翅膀的蜥蜴所代表的是什么呢？&lt;/p&gt;
+&lt;p&gt;这是一个魔法与科学交汇并集结的故事。请见证「新约」篇章的结局！&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>轻小说</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>新约 某魔法的禁书目录 22RX</string>
+	<key>updateDate</key>
+	<date>2026-06-08T04:47:44Z</date>
+</dict>
+</plist>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BKAllocatedSize</key>
+	<integer>5574656</integer>
+	<key>BKDisplayName</key>
+	<string>Re：从零开始的异世界生活-31</string>
+	<key>BKGenerationCount</key>
+	<integer>2</integer>
+	<key>BKInsertionDate</key>
+	<integer>804791866</integer>
+	<key>artistName</key>
+	<string>长月达平</string>
+	<key>book-info</key>
+	<dict>
+		<key>cover-image-hash</key>
+		<string>2D5E5267577B56972007E7C7D686A1CB</string>
+		<key>cover-image-path</key>
+		<string>OEBPS/Images/Cover.jpg</string>
+		<key>mime-type</key>
+		<string>application/epub+zip</string>
+		<key>package-file-hash</key>
+		<string>4411E941CABA15C5E1E29FCB445C43AC</string>
+		<key>publisher-unique-id</key>
+		<string>urn:uuid:5208e6bb-5d25-45b0-a7fd-b97d79a85fd4</string>
+		<key>unique-id</key>
+		<integer>4386226273248849325</integer>
+		<key>update-level</key>
+		<integer>2</integer>
+	</dict>
+	<key>bookDescription</key>
+	<string>&lt;div&gt;
+&lt;p&gt;「这是第一次……。有人说，相信我……」 &lt;/p&gt;
+&lt;p&gt;以赌命死斗为卖点，满足帝国鲜血渴望的剑奴孤岛「基奴海布」——也是跨越魔都骚动的菜月‧昴所面临的新关卡。没能解除「幼儿化」还得直接接受孤岛洗礼的昴，整合际遇相同的同伴，一同挑战残酷的生死搏斗。然而，孤岛宛如要嘲笑团结起来的他们，暗潮汹涌接连不断。 &lt;/p&gt;
+&lt;p&gt;而在命中注定的邂逅下，菜月‧昴再次与帝国最强大的恐怖对决——。 &lt;/p&gt;
+&lt;p&gt;「你，跟我认识的可怕家伙有着相似臭味呢。」 &lt;/p&gt;
+&lt;p&gt;超人气网路小说，欺瞒与荣光的第三十一幕。——我啊，不会再次看丢你。&lt;/p&gt;&lt;/div&gt;</string>
+	<key>genre</key>
+	<string>黑暗奇幻</string>
+	<key>isPreview</key>
+	<false/>
+	<key>itemName</key>
+	<string>Re：从零开始的异世界生活 31</string>
+	<key>updateDate</key>
+	<date>2026-07-03T17:17:46Z</date>
+</dict>
+</plist>

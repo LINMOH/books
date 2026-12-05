@@ -1,0 +1,145 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="2.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>弹珠汽水瓶里的千岁同学 5</dc:title>
+    <dc:creator opf:role="aut" opf:file-as="kid">裕梦</dc:creator>
+    <dc:identifier id="BookId" opf:scheme="UUID">urn:uuid:63adf839-bed4-41a5-9b05-76f5defd5688</dc:identifier>
+    <dc:date>2021-09-17T16:00:00+00:00</dc:date>
+    <dc:source>轻之国度</dc:source>
+    <dc:rights>epub制作者：kid(天使动漫论坛)</dc:rights>
+    <dc:subject>轻小说</dc:subject>
+    <dc:contributor opf:role="bkp">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:language>zh-CN</dc:language>
+    <dc:identifier opf:scheme="calibre">d379e605-8655-4545-bd62-faaa6da4e050</dc:identifier>
+    <meta content="0.8.7" name="Sigil version"/>
+    <meta name="cover" content="cover.jpg"/>
+    <meta name="calibre:title_sort" content="弹珠汽水瓶里的千岁同学 5"/>
+    <meta name="calibre:series" content="弹珠汽水瓶里的千岁同学"/>
+    <meta name="calibre:series_index" content="1.0"/>
+  </metadata>
+  <manifest>
+    <item href="Text/cover.xhtml" id="cover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/title.xhtml" id="title.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/message.xhtml" id="message.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/summary.xhtml" id="summary.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/author.xhtml" id="author.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus0.xhtml" id="illus0.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus1.xhtml" id="illus1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus2.xhtml" id="illus2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/illus3.xhtml" id="illus3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/contents-illus.xhtml" id="contents-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/contents.xhtml" id="contents.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/intro.xhtml" id="intro.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section000.xhtml" id="Section000.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section001.xhtml" id="Section001.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section002.xhtml" id="Section002.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section003.xhtml" id="Section003.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Section004.xhtml" id="Section004.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Postscript.xhtml" id="Postscript.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special-illus.xhtml" id="Special-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special-illus2.xhtml" id="Special-illus2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special-content1.xhtml" id="Special-content1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special-content2.xhtml" id="Special-content2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special1-illus.xhtml" id="Special1-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special1.xhtml" id="Special1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special2-illus.xhtml" id="Special2-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special2.xhtml" id="Special2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special3-illus.xhtml" id="Special3-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special3.xhtml" id="Special3.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special4-illus.xhtml" id="Special4-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special4.xhtml" id="Special4.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special5-illus.xhtml" id="Special5-illus.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Special5.xhtml" id="Special5.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Bookmark1.xhtml" id="Bookmark1.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Bookmark2.xhtml" id="Bookmark2.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/backcover.xhtml" id="backcover.xhtml" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/001.jpg" id="x001.jpg" media-type="image/jpeg"/>
+    <item href="Images/002.jpg" id="x002.jpg" media-type="image/jpeg"/>
+    <item href="Images/003.jpg" id="x003.jpg" media-type="image/jpeg"/>
+    <item href="Images/004.jpg" id="x004.jpg" media-type="image/jpeg"/>
+    <item href="Images/005.jpg" id="x005.jpg" media-type="image/jpeg"/>
+    <item href="Images/006.jpg" id="x006.jpg" media-type="image/jpeg"/>
+    <item href="Images/007.jpg" id="x007.jpg" media-type="image/jpeg"/>
+    <item href="Images/008.jpg" id="x008.jpg" media-type="image/jpeg"/>
+    <item href="Images/009.jpg" id="x009.jpg" media-type="image/jpeg"/>
+    <item href="Images/010.jpg" id="x010.jpg" media-type="image/jpeg"/>
+    <item href="Images/011.jpg" id="x011.jpg" media-type="image/jpeg"/>
+    <item href="Images/012.jpg" id="x012.jpg" media-type="image/jpeg"/>
+    <item href="Images/013.jpg" id="x013.jpg" media-type="image/jpeg"/>
+    <item href="Images/014.jpg" id="x014.jpg" media-type="image/jpeg"/>
+    <item href="Images/015.jpg" id="x015.jpg" media-type="image/jpeg"/>
+    <item href="Images/016.jpg" id="x016.jpg" media-type="image/jpeg"/>
+    <item href="Images/017.jpg" id="x017.jpg" media-type="image/jpeg"/>
+    <item href="Images/018.jpg" id="x018.jpg" media-type="image/jpeg"/>
+    <item href="Images/019.jpg" id="x019.jpg" media-type="image/jpeg"/>
+    <item href="Images/020.jpg" id="x020.jpg" media-type="image/jpeg"/>
+    <item href="Images/021.jpg" id="x021.jpg" media-type="image/jpeg"/>
+    <item href="Images/022.jpg" id="x022.jpg" media-type="image/jpeg"/>
+    <item href="Images/023.jpg" id="x023.jpg" media-type="image/jpeg"/>
+    <item href="Images/024.jpg" id="x024.jpg" media-type="image/jpeg"/>
+    <item href="Images/025.jpg" id="x025.jpg" media-type="image/jpeg"/>
+    <item href="Images/026.jpg" id="x026.jpg" media-type="image/jpeg"/>
+    <item href="Images/027.jpg" id="x027.jpg" media-type="image/jpeg"/>
+    <item href="Images/028.jpg" id="x028.jpg" media-type="image/jpeg"/>
+    <item href="Images/029.jpg" id="x029.jpg" media-type="image/jpeg"/>
+    <item href="Images/030.jpg" id="x030.jpg" media-type="image/jpeg"/>
+    <item href="Images/031.jpg" id="x031.jpg" media-type="image/jpeg"/>
+    <item href="Images/032.jpg" id="x032.jpg" media-type="image/jpeg"/>
+    <item href="Images/033.jpg" id="x033.jpg" media-type="image/jpeg"/>
+    <item href="Images/034.jpg" id="x034.jpg" media-type="image/jpeg"/>
+    <item href="Images/bc.jpg" id="bc.jpg" media-type="image/jpeg"/>
+    <item href="Images/co0.jpg" id="co0.jpg" media-type="image/jpeg"/>
+    <item href="Images/co1.jpg" id="co1.jpg" media-type="image/jpeg"/>
+    <item href="Images/co2.jpg" id="co2.jpg" media-type="image/jpeg"/>
+    <item href="Images/co3.jpg" id="co3.jpg" media-type="image/jpeg"/>
+    <item href="Images/co4.jpg" id="co4.jpg" media-type="image/jpeg"/>
+    <item href="Images/co5.jpg" id="co5.jpg" media-type="image/jpeg"/>
+    <item href="Images/cover.jpg" id="cover.jpg" media-type="image/jpeg"/>
+    <item href="Images/note.png" id="note.png" media-type="image/png"/>
+    <item href="Images/t1.png" id="t1.png" media-type="image/png"/>
+    <item href="Fonts/illus1.ttf" id="illus1.ttf" media-type="application/x-font-ttf"/>
+    <item href="Fonts/title.ttf" id="title.ttf" media-type="application/x-font-ttf"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="title.xhtml"/>
+    <itemref idref="message.xhtml"/>
+    <itemref idref="summary.xhtml"/>
+    <itemref idref="author.xhtml"/>
+    <itemref idref="illus0.xhtml"/>
+    <itemref idref="illus1.xhtml"/>
+    <itemref idref="illus2.xhtml"/>
+    <itemref idref="illus3.xhtml"/>
+    <itemref idref="contents-illus.xhtml"/>
+    <itemref idref="contents.xhtml"/>
+    <itemref idref="intro.xhtml"/>
+    <itemref idref="Section000.xhtml"/>
+    <itemref idref="Section001.xhtml"/>
+    <itemref idref="Section002.xhtml"/>
+    <itemref idref="Section003.xhtml"/>
+    <itemref idref="Section004.xhtml"/>
+    <itemref idref="Postscript.xhtml"/>
+    <itemref idref="Special-illus.xhtml"/>
+    <itemref idref="Special-illus2.xhtml"/>
+    <itemref idref="Special-content1.xhtml"/>
+    <itemref idref="Special-content2.xhtml"/>
+    <itemref idref="Special1-illus.xhtml"/>
+    <itemref idref="Special1.xhtml"/>
+    <itemref idref="Special2-illus.xhtml"/>
+    <itemref idref="Special2.xhtml"/>
+    <itemref idref="Special3-illus.xhtml"/>
+    <itemref idref="Special3.xhtml"/>
+    <itemref idref="Special4-illus.xhtml"/>
+    <itemref idref="Special4.xhtml"/>
+    <itemref idref="Special5-illus.xhtml"/>
+    <itemref idref="Special5.xhtml"/>
+    <itemref idref="Bookmark1.xhtml"/>
+    <itemref idref="Bookmark2.xhtml"/>
+    <itemref idref="backcover.xhtml"/>
+  </spine>
+  <guide>
+    <reference href="Text/cover.xhtml" title="封面" type="cover"/>
+  </guide>
+</package>

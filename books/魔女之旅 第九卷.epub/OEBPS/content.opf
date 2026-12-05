@@ -1,0 +1,103 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0" prefix="calibre: https://calibre-ebook.com">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id">魔女之旅 第九卷</dc:title>
+    <dc:creator id="id-2">白石定規</dc:creator>
+    <dc:identifier>calibre:220</dc:identifier>
+    <dc:identifier>uuid:1532ff60-8e40-458e-adee-415c3443655b</dc:identifier>
+    <dc:identifier id="BookId">urn:uuid:022a42a1-e44e-11ef-9d51-cbf5695d24a1</dc:identifier>
+    <dc:source>https://www.wenku8.cc/book/2255.htm</dc:source>
+    <dc:language>zh</dc:language>
+    <dc:contributor id="id-1">calibre (8.7.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:description>「老师，我们绝对要达成这个委托。」
+
+某个地方有一名魔女，她的名字叫伊蕾娜。
+她正难得与师父芙兰享受着优闲的旅行。
+这次她将会遇见住在神秘餐厅里的士官长与书记官、两名勤于探访历史的女学生、炭之魔女与优秀的助手、爱上王子的少女以及她困惑的家人，最后，还有出身自魔法师名家的少女，以及她的孤儿朋友。与魔女的邂逅，将为她们带来何种救赎？
+这是【灰】与【星尘】之魔女两人的旅行轨迹。
+以及开创未来之「离别」的故事──</dc:description>
+    <dc:publisher>GA文库</dc:publisher>
+    <dc:subject>轻小说</dc:subject>
+    <opf:meta refines="#id" property="title-type">main</opf:meta>
+    <opf:meta refines="#id" property="file-as">魔女之旅 第九卷</opf:meta>
+    <meta name="cover" content="img134319.jpg"/>
+    <meta property="dcterms:modified">2025-02-06T00:00:00Z</meta>
+    <opf:meta property="calibre:user_metadata">{
+  "#ill": {
+    "#extra#": null,
+    "#value#": null,
+    "category_sort": "value",
+    "colnum": 1,
+    "column": "value",
+    "datatype": "text",
+    "display": {
+      "description": "",
+      "use_decorations": false
+    },
+    "is_category": true,
+    "is_csp": false,
+    "is_custom": true,
+    "is_editable": true,
+    "is_multiple": null,
+    "is_multiple2": {},
+    "kind": "field",
+    "label": "ill",
+    "link_column": "value",
+    "name": "Illust",
+    "rec_index": 22,
+    "search_terms": [
+      "#ill"
+    ],
+    "table": "custom_column_1"
+  }
+}</opf:meta>
+    <opf:meta refines="#id-1" property="role" scheme="marc:relators">bkp</opf:meta>
+    <opf:meta refines="#id-2" property="role" scheme="marc:relators">aut</opf:meta>
+    <opf:meta refines="#id-2" property="file-as">白石定規</opf:meta>
+    <opf:meta property="belongs-to-collection" id="id-3">魔女之旅</opf:meta>
+    <opf:meta refines="#id-3" property="collection-type">series</opf:meta>
+    <opf:meta refines="#id-3" property="group-position">9</opf:meta>
+  </metadata>
+  <manifest>
+    <item href="Text/Cover.xhtml" id="Cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter0.xhtml" id="chapter0.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter1.xhtml" id="chapter1.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter2.xhtml" id="chapter2.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter3.xhtml" id="chapter3.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter4.xhtml" id="chapter4.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter5.xhtml" id="chapter5.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item href="Text/chapter6.xhtml" id="chapter6.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/chapter7.xhtml" id="chapter7.xhtml" media-type="application/xhtml+xml"/>
+    <item href="Text/Credits.xhtml" id="Credits.xhtml" media-type="application/xhtml+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncxuks" media-type="application/x-dtbncx+xml"/>
+    <item href="Styles/style.css" id="style.css" media-type="text/css"/>
+    <item href="Images/134319.jpg" id="img134319.jpg" media-type="image/jpeg"/>
+    <item href="Images/134320.jpg" id="img134320.jpg" media-type="image/jpeg"/>
+    <item href="Images/134321.jpg" id="img134321.jpg" media-type="image/jpeg"/>
+    <item href="Images/134322.jpg" id="img134322.jpg" media-type="image/jpeg"/>
+    <item href="Images/134323.jpg" id="img134323.jpg" media-type="image/jpeg"/>
+    <item href="Images/134324.jpg" id="img134324.jpg" media-type="image/jpeg"/>
+    <item href="Images/134325.jpeg" id="img134325.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134326.jpeg" id="img134326.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134327.jpeg" id="img134327.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134328.jpeg" id="img134328.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134329.jpeg" id="img134329.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134330.jpeg" id="img134330.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134331.jpeg" id="img134331.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134332.jpeg" id="img134332.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134333.jpeg" id="img134333.jpeg" media-type="image/jpeg"/>
+    <item href="Images/134334.jpeg" id="img134334.jpeg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncxuks">
+    <itemref idref="Cover.xhtml"/>
+    <itemref idref="chapter0.xhtml"/>
+    <itemref idref="chapter1.xhtml"/>
+    <itemref idref="chapter2.xhtml"/>
+    <itemref idref="chapter3.xhtml"/>
+    <itemref idref="chapter4.xhtml"/>
+    <itemref idref="chapter5.xhtml"/>
+    <itemref idref="chapter6.xhtml"/>
+    <itemref idref="chapter7.xhtml"/>
+    <itemref idref="Credits.xhtml"/>
+  </spine>
+</package>

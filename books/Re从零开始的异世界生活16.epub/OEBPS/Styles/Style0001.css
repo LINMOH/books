@@ -1,0 +1,397 @@
+h1{font-size: 1.5em;text-align: center;line-height: 1.2em;font-weight: bold;margin:0.8em 0;}
+
+.h2{font-size: 1.2em;text-align: center;line-height: 1.2em;font-weight: bold;margin:1.6em 0;}
+
+p {
+	text-indent:2em;line-height: 1.3em;margin-top: 0.4em;margin-bottom: 0.4em;}
+
+a{
+	text-decoration:none;
+}
+
+img{
+	width:100%;
+}
+
+.center{
+	text-align:center;
+}
+
+.left{
+	text-align:left;
+}
+
+.right{
+	text-align:right;
+}
+
+.fl{
+	float:left;
+}
+
+.fr{
+	float:right;
+}
+
+.em05{
+	font-size:50%;
+}
+
+.em06{
+	font-size:60%;
+}
+
+.em07{
+	font-size:70%;
+}
+
+.em08{
+	font-size:80%;
+}
+
+.em09{
+	font-size:90%;
+}
+
+.em10{
+	font-size:100%;
+}
+
+.em11{
+	font-size:110%;
+}
+
+.em12{
+	font-size:120%;
+}
+
+.em13{
+	font-size:130%;
+}
+
+.em14{
+	font-size:140%;
+}
+
+.em15{
+	font-size:150%;
+}
+
+.em20{
+	font-size:200%;
+}
+
+.em25{
+	font-size:250%;
+}
+
+.em30{
+	font-size:300%;
+}
+
+.em35{
+	font-size:350%;
+}
+
+.em45{
+	font-size:450%;
+}
+
+.lh160 p{
+	margin:1em 0;
+}
+
+.lh160{
+	line-height:160%;
+}
+
+.co-bai{
+	color:#ffffff;
+}
+
+.bold{
+	font-weight:bold;
+}
+
+/*书名*/
+.w-co1{
+	color:#F7AF0D
+}
+
+.w-co2{
+	color:#C30D23
+}
+
+.qipao-huang{
+	width:6em;
+	height:6em;
+	background-color:#F7AF0D;
+	border-radius:100%;
+}
+
+.rotate5{
+    -webkit-transform: rotate(-5deg);
+    transform: rotate(-5deg);
+}
+
+.rotate90{
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+/*目录*/
+.cont-qipao1{
+	background-color:#C30D22;
+	color:#ffffff;
+	border-radius:100%;
+	width:6em;
+    height:6em;
+}
+
+.cont-qipao2{
+	color:#ffffff;
+	background-color:#000000;
+	padding:2px;
+	border-radius:100%;
+	width:3em;
+    height:3em;
+}
+
+.cont-qipao3{
+	color:#ffffff;
+	background-color:#F7AF0D;
+	border-radius:100%;
+	width:2.5em;
+    height:2.5em;
+}
+
+.baibian{
+	margin:0.2em 0;
+	padding:0.3em 0;
+}
+
+/*简介*/
+.xuxian1{
+	border-bottom:2px dotted;
+	border-color:#73C645;
+}
+.xuxian2{
+	border-top:2px dotted;
+	border-color:#73C645;
+}
+
+.jj{
+	margin-top:0em;
+	margin-bottom:1em;
+}
+
+.shadow-hei{
+	text-shadow:0 0 3px #000000;
+}
+/*****************/
+
+
+
+/*彩页*/
+.kuang1{
+	background-color:#000000;
+	border:3px double #C5AF1D;
+	border-radius:30px;
+	width:6em;
+}
+
+.kuang2{
+	background-color:#000000;
+	border:3px double #00ADB8;
+	border-radius:10px;
+	width:6em;
+}
+
+.kuang-fen1{
+	background-color:#000000;
+	border:3px double #E83F90;
+	border-radius:10px;
+	width:6em;
+}
+
+.kuang4{
+	background-color:#000000;
+	border:3px double #39D6FF;
+	border-radius:10px;
+	width:6em;
+}
+
+.kuang5{
+	background-color:#000000;
+	border:3px double #E7003E;
+	border-radius:10px;
+	width:6em;
+}
+
+.kuang6{
+	background-color:#000000;
+	border:3px double #FCAE15;
+	border-radius:10px;
+	width:6em;
+}
+
+.kuang7{
+	background-color:#000000;
+	border:3px double #93E031;
+	border-radius:10px;
+	width:6em;
+}
+
+.kuang8{
+	background-color:#000000;
+	border:3px double #817EBA;
+	border-radius:10px;
+	width:6em;
+}
+
+.c-co-fen1{
+	color:#e86c9a;
+}
+
+.c-co-qing1{
+	color:#00ADB8;
+}
+
+.c-co-lan1{
+	color:#00b3db;
+}
+
+.c-co-lan2{
+	color:#009ab5;
+}
+
+.c-co-hong1{
+    color: #ad1748;
+}
+
+.c-co-huang1{
+	color:#ea9926;
+}
+
+.c-co-huang2{
+	color:#C5AF1D;
+}
+
+.c-co-lv1{
+	color:#23b3ac;
+}
+
+.c-co-zi1{
+	color:#e74e8d;
+}
+.c-co-zi2{
+	color:#732175;
+}
+
+
+.c-shadow-fen1{
+	text-shadow:0 0 3px #E83F90;
+}
+
+.c-shadow-lan1{
+	text-shadow:0 0 3px #39D6FF
+}
+
+.c-shadow-hong1{
+	text-shadow:0 0 3px #E7003E
+}
+
+.c-shadow-huang1{
+	text-shadow:0 0 3px #FCAE15
+}
+
+.c-shadow-cheng1{
+	text-shadow:0 0 3px #F59841
+}
+
+.c-shadow-cheng2{
+	text-shadow:0 0 3px #EB4706
+}
+
+.c-shadow-lv1{
+	text-shadow:0 0 3px #93E031
+}
+
+.shadow-box{
+	box-shadow: #000000 2px 2px 2px;
+}
+
+/*人物简介*/
+.kuang-hui{
+	background-color:#000000;
+	border:3px double #7F7F7F;
+	border-radius:10px;
+	width:8.5em;
+}
+
+.w-co-hui1{
+	color:#7F7F7F;
+}
+
+.chara-qipao1{
+	color:#ffffff;
+	background-color:#000000;
+	border-radius:100%;
+	padding:1px;
+	width:4em;
+	height:4em;
+}
+
+.chara-qipao3{
+	color:#ffffff;
+	background-color:#000000;
+	border-radius:100%;
+	padding:1px;
+	width:6em;
+	height:6em;
+}
+
+.chara-qipao2{
+	color:#ffffff;
+	background-color:#000000;
+	border-radius:100%;
+	padding:1px;
+	width:2.5em;
+	height:2.5em;
+}
+
+.kuang-hei{
+	border:2px solid #000000;
+	border-radius:10px;
+margin-top: 1em;
+}
+
+.box{
+	width:12em;
+	padding:0.1em;
+	border-radius: 24px;
+	background-color: #e5e5e5;
+}
+
+.vm {
+    vertical-align: middle;
+}
+
+
+
+@font-face {
+    font-family: "seguisym";
+    src: url(../Fonts/seguisym.ttf);
+}
+.seguisym{
+    font-family: seguisym, serif;
+}
+
+/*转载信息*/
+.message
+{text-align: justify;text-indent:0em;line-height:100%;font-size:0.9em}
+
+/*目录页*/
+.colorcont{color:#000000}
+.cont1{line-height:100%;text-align: center;margin:-0.1em 0 0 0}
+.cont2{line-height:100%;text-indent:1em;}
