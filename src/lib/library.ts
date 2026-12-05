@@ -25,6 +25,16 @@ export function useLibrary() {
   return { library, loadLibrary }
 }
 
+/**
+ * 封面缩略图地址。
+ * library.json 里存的是根路径绝对地址（/covers/xxx.jpg），
+ * 部署在子路径（如 GitHub Pages 的 /<repo>/）时必须补上 BASE_URL。
+ */
+export function coverUrl(cover: string | null): string {
+  if (!cover) return ''
+  return `${import.meta.env.BASE_URL}${cover.replace(/^\//, '')}`
+}
+
 /** 书籍原始文件地址（epub 为目录，需以 / 结尾） */
 export function bookFileUrl(book: Book): string {
   // 本地由 dev/preview 服务读取 books/；线上可通过 VITE_BOOKS_BASE

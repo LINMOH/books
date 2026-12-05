@@ -2,7 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import BookCard from '../components/BookCard.vue'
-import { bookById, bookFileUrl, booksInSeries, loadLibrary } from '../lib/library'
+import { bookById, bookFileUrl, booksInSeries, coverUrl, loadLibrary } from '../lib/library'
 import type { Book } from '../types'
 
 const route = useRoute()
@@ -38,7 +38,7 @@ const fileUrl = computed(() => (book.value ? bookFileUrl(book.value) : ''))
     <template v-else>
       <div class="detail-head">
         <div class="detail-cover">
-          <img v-if="book.cover" :src="book.cover" :alt="book.title" />
+          <img v-if="book.cover" :src="coverUrl(book.cover)" :alt="book.title" />
           <div v-else class="cover-fallback">
             <span class="fb-mark">{{ book.format }}</span>
             <span class="fb-title">{{ book.title }}</span>
